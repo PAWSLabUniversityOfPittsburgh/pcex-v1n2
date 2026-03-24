@@ -1,0 +1,76 @@
+{
+  "id" : "d75d973c-682b-4c51-b6dd-8ec233023b25",
+  "language" : "JAVA",
+  "activityName" : "csedpad.01.preliminary_topics.preliminarytopics(constants)",
+  "activityGoals" : [ {
+    "id" : "94f739c5-220f-4438-a4b5-47228786822b",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.01.preliminary_topics.preliminarytopics(constants)",
+    "fileName" : "Constant2.java",
+    "goalDescription" : "As a class assignment, calculate the area of a circle given its radius.",
+    "correctOutput" : "/Constant2.java:7: error: cannot find symbol\n        System.out.println(AreaOfCircle); \n                           ^\n  symbol:   variable AreaOfCircle\n  location: class Constant2\n1 error\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "dd2635ff-9045-4722-9604-20fda00ce051",
+      "number" : 1,
+      "content" : "public class Constant2 {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e2bb3180-17d5-4320-9201-0a9b02124d7b",
+      "number" : 2,
+      "content" : "//Declare a variable PI and a variable radius. Calculate the area of the circle using thecircle area formula and print the result.",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "daa215dd-73fa-4790-8abb-596b6eb4574e",
+      "number" : 3,
+      "content" : "    public static void main(String args[]) {",
+      "commentList" : [ "The following block displays the area of a circle with a radius equal to 5 question_1: what is the area of the given circle? answer_1: 78.54" ],
+      "indentLevel" : 1
+    }, {
+      "id" : "4a9bf636-f4c1-43d5-9f0b-a31ccdfa4c48",
+      "number" : 4,
+      "content" : "        final double PI = 3.1416;    ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "819ad15b-4b8c-4e2d-a119-805f2e627773",
+      "number" : 5,
+      "content" : "        int radius = 5;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "027dab3b-b5f4-4f63-98c0-a9400234d8bb",
+      "number" : 6,
+      "content" : "        double areaOfCircle = PI * Math.pow(radius, 2);       ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e7049639-593e-4526-ae37-6e3a9e7c8b32",
+      "number" : 7,
+      "content" : "        System.out.println(AreaOfCircle); ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1a7c3d68-97fb-499f-b266-a45e8fdd3bba",
+      "number" : 8,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "056cea5d-ec9f-498d-a1c3-17472e6abdf9",
+      "number" : 9,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

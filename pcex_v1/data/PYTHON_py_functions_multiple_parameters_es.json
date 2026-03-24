@@ -1,0 +1,942 @@
+{
+  "id": "3da59323-de6c-4904-93e6-ade870afb66e",
+  "language": "PYTHON",
+  "activityName": "py_functions_multiple_parameters_es",
+  "activityGoals": [
+    {
+      "id": "12f7fc2e-d77c-4a3b-824a-7f44a208613e",
+      "name": "Funcion con Multiples Parametros",
+      "order": 0,
+      "language": "PYTHON",
+      "activityName": "py_functions_multiple_parameters_es",
+      "fileName": "multiple_parameters_es.py",
+      "goalDescription": "Construir un programa que determine los ahorros actuales basado en su valor actual, el sueldo recibido y los gastos a deducir de ahí.",
+      "correctOutput": "Después del día de pago y los gastos, tendrás: $ 850",
+      "userInputList": [],
+      "userInput": "",
+      "lineList": [
+        {
+          "id": "886170f2-6df2-456f-91ab-620e4a11fdb4",
+          "number": 1,
+          "content": "# Paso 1 : Definir la función presupuesto que devuelve los ahorros actuales.",
+          "commentList": [],
+          "indentLevel": 0
+        },
+        {
+          "id": "90e9ccf6-9f54-4489-8df1-1a70a165eb19",
+          "number": 2,
+          "content": "def presupuesto(arriendo, servicios, comida, pago, ahorros_actuales):",
+          "commentList": [
+            "La línea 2 define una función llamada 'presupuesto' que toma cinco parámetros: 'arriendo', 'servicios', 'comida', 'pago' y 'ahorros_actuales'.",
+            "La palabra clave 'def' indica que estás creando una nueva función, lo que es fundamental para organizar tu código y reutilizar lógica sin repetirla.",
+            "Los parámetros son variables que se pasan a la función cuando se llama, permitiendo que la función trabaje con diferentes valores cada vez que se ejecuta. Sus nombres deben ser descriptivos para que el código sea más legible y fácil de entender.",
+            "Una buena práctica es documentar la función con un comentario o una cadena de documentación (docstring) que explique qué hace la función y qué representan los parámetros."
+          ],
+          "indentLevel": 0
+        },
+        {
+          "id": "737e7824-fb31-4542-96ef-2ab23d437087",
+          "number": 3,
+          "content": "    # Paso 1.1: sumar todos los gastos del mes",
+          "commentList": [],
+          "indentLevel": 1
+        },
+        {
+          "id": "2afcdebd-f6a2-4359-8e79-b78fe34095d4",
+          "number": 4,
+          "content": "    gastos_totales = arriendo + servicios + comida",
+          "commentList": [
+            "Esta línea calcula el total de los gastos del mes al sumar los valores de arriendo, servicios y comida. Esto es esencial para determinar cuánto dinero se ha gastado antes de calcular los ahorros actuales.",
+            "La sintaxis 'gastos_totales = arriendo + servicios + comida' utiliza el operador '+' para realizar la suma. Asegúrate de que las variables arriendo, servicios y comida contengan valores numéricos, de lo contrario, obtendrás un error."
+          ],
+          "indentLevel": 1
+        },
+        {
+          "id": "1c324f3d-88de-4303-becb-929b59984275",
+          "number": 5,
+          "content": "    # Paso 1.2: encontrar la cantidad total que queda después de recibir el pago",
+          "commentList": [],
+          "indentLevel": 1
+        },
+        {
+          "id": "ff44aa39-648c-420a-aebc-d746418c066e",
+          "number": 6,
+          "content": "    ahorros_actuales = ahorros_actuales + pago",
+          "commentList": [
+            "Esta línea actualiza el valor de 'ahorros_actuales' sumando el 'pago' recibido. Esto es crucial porque refleja el nuevo total de ahorros después de recibir ingresos.",
+            "La sintaxis 'ahorros_actuales = ahorros_actuales + pago' utiliza el operador de asignación '=' para almacenar el resultado de la suma. Es importante entender que esta línea no modifica el valor original de 'ahorros_actuales' fuera de esta función, sino que lo actualiza solo dentro de su contexto.",
+            "Un error común es pensar que esta línea afecta a la variable 'ahorros_actuales' fuera de la función. Recuerda que en Python, las variables definidas dentro de una función son locales a esa función a menos que se declare lo contrario."
+          ],
+          "indentLevel": 1
+        },
+        {
+          "id": "dde2c3f4-4d19-4d87-8851-8638205876bc",
+          "number": 7,
+          "content": "    # Paso 1.3: encontrar la cantidad total que queda después de los gastos",
+          "commentList": [],
+          "indentLevel": 1
+        },
+        {
+          "id": "9f4a917d-b54c-4cac-a07c-8d29c4fafba7",
+          "number": 8,
+          "content": "    ahorros_actuales = ahorros_actuales - gastos_totales",
+          "commentList": [
+            "Esta línea calcula los ahorros actuales después de restar los gastos totales de la cantidad que tienes después de recibir el pago. Es crucial para determinar cuánto dinero te queda después de cubrir tus gastos.",
+            "La sintaxis 'ahorros_actuales = ahorros_actuales - gastos_totales' utiliza el operador de resta '-' para actualizar el valor de 'ahorros_actuales'. Aquí, estás tomando el valor actual de 'ahorros_actuales' y restando 'gastos_totales', lo que refleja la reducción de tus ahorros debido a los gastos."
+          ],
+          "indentLevel": 1
+        },
+        {
+          "id": "dcbd583e-648e-4445-beb2-bfdf0c9af53c",
+          "number": 9,
+          "content": "    return (ahorros_actuales)",
+          "commentList": [
+            "Esta línea utiliza la instrucción 'return' para devolver el valor de 'ahorros_actuales' al lugar donde se llame a la función. Esto es crucial porque permite que el resultado del cálculo se utilice más adelante en el programa.",
+            "La sintaxis 'return (ahorros_actuales)' indica que la función 'presupuesto' finalizará su ejecución y enviará el valor de 'ahorros_actuales' como resultado. Es importante notar que el uso de paréntesis es opcional aquí, pero puede ayudar a mejorar la legibilidad.",
+            "Un error común es olvidar la instrucción 'return', lo que significa que la función no devolverá ningún valor y, por lo tanto, no podrás utilizar el resultado en otras partes de tu programa. Asegúrate siempre de incluir 'return' si necesitas que tu función devuelva un valor."
+          ],
+          "indentLevel": 1
+        },
+        {
+          "id": "57435a12-e12c-4ba6-afa2-2064fd98712e",
+          "number": 10,
+          "content": "# Paso 2: Mostrar los ahorros actuales",
+          "commentList": [],
+          "indentLevel": 0
+        },
+        {
+          "id": "7bc1bfde-0667-4b23-9d12-a863173e84dd",
+          "number": 11,
+          "content": "print(\"Después del día de pago y los gastos, tendrás: $\", presupuesto(900, 150, 300, 700, 1500))",
+          "commentList": [
+            "Esta línea imprime un mensaje en la consola que muestra el resultado de la función 'presupuesto'.",
+            "El uso de 'print' es fundamental para mostrar información al usuario, y aquí se utiliza para comunicar los ahorros actuales después de realizar los cálculos.",
+            "Es importante notar que la función 'presupuesto' se llama con argumentos específicos (900, 150, 300, 700, 1500), que representan los gastos y el pago, y el resultado de esta función se inserta en el mensaje."
+          ],
+          "indentLevel": 0
+        }
+      ],
+      "distractorList": [],
+      "blankLineList": [],
+      "alternatives": [],
+      "fullyWorkedOut": true
+    },
+    {
+      "id": "1307a9b4-89b5-4708-90e9-0f2361e7a9b1",
+      "name": "Funcion con Multiples Parametros Llamando Otra__68419c3511cf4a11873bc7a3-68419c3211cf4a11873bc7a1-1",
+      "order": 0,
+      "language": "PYTHON",
+      "activityName": "py_functions_multiple_parameters_es",
+      "fileName": "multiple_parameters_es_ch.py",
+      "goalDescription": "Construir un programa que determine los ahorros actuales basado en su valor actual, el sueldo recibido y los gastos a deducir de ahí. En este caso se utiliza una función adicional que calcula el sueldo pagado en base a el número total de horas trabajadas.",
+      "correctOutput": "Después del día de pago y los gastos, tendrás: $ 565.0",
+      "userInputList": [],
+      "userInput": "",
+      "lineList": [
+        {
+          "id": "0d327656-b7ab-405f-8c22-c434be7ca209",
+          "number": 1,
+          "content": "# Paso 1 : Definir la función calcular_pago que devuelve el pago final.",
+          "commentList": [],
+          "indentLevel": 0
+        },
+        {
+          "id": "356f539f-f843-48a4-8619-90e5fac0354f",
+          "number": 2,
+          "content": "def calcular_pago(horas_trabajadas):",
+          "commentList": [
+            "Esta línea define la función 'calcular_pago', que es esencial para calcular el pago de sueldo basado en las horas trabajadas. Al usar 'def', estás indicando que estás creando una nueva función que puede ser llamada más adelante en el programa.",
+            "La sintaxis 'def calcular_pago(horas_trabajadas):' incluye el nombre de la función seguido de paréntesis que contienen los parámetros. En este caso, 'horas_trabajadas' es un parámetro que la función utilizará para realizar sus cálculos.",
+            "Nota que todas las declaraciones que siguen a la línea de encabezado están indentadas.",
+            "Un error común es olvidar los dos puntos ':' al final de la definición de la función, lo que causará un error de sintaxis. Asegúrate de incluirlos siempre al definir funciones en Python."
+          ],
+          "indentLevel": 0
+        },
+        {
+          "id": "00d76d79-d771-4537-aaaf-3b7644154cc6",
+          "number": 3,
+          "content": "    # Paso 1.1: establecer la tarifa base de pago",
+          "commentList": [],
+          "indentLevel": 1
+        },
+        {
+          "id": "612b6176-6d59-4e24-b09d-00cabd8fb548",
+          "number": 4,
+          "content": "    tarifa_base = 10.0",
+          "commentList": [
+            "En esta línea, se establece la variable 'tarifa_base' con un valor de 10.0 (valor decimal). Esto significa que el pago por hora de trabajo es de 10.0 unidades monetarias."
+          ],
+          "indentLevel": 1
+        },
+        {
+          "id": "3aaa6c4a-5896-4c4e-aebc-c6ae8342e77f",
+          "number": 5,
+          "content": "    # Paso 1.2 determinar el pago total basado en las horas trabajadas (incluyendo posible tiempo extra)",
+          "commentList": [],
+          "indentLevel": 1
+        },
+        {
+          "id": "17570d60-f64c-456f-ba7b-c0a92c577042",
+          "number": 6,
+          "content": "    if horas_trabajadas <= 40:",
+          "commentList": [
+            "Esta línea utiliza una estructura condicional 'if' para evaluar si las horas trabajadas son menores o iguales a 40. Esto es importante porque determina cómo se calculará el pago del trabajador.",
+            "La sintaxis 'if horas_trabajadas <= 40:' significa que si la condición es verdadera (es decir, si el número de horas trabajadas es 40 o menos), se ejecutará el bloque de código que sigue a esta línea. En este caso, se calculará el pago normal sin horas extra. En caso contrario, se ejecutara el bloque else definido a partir de la linea 8 (pago de horas extras)."
+          ],
+          "indentLevel": 1
+        },
+        {
+          "id": "1ba7d3e0-1bad-4b1e-833d-0c46e4f6f6d7",
+          "number": 7,
+          "content": "        pago = horas_trabajadas * tarifa_base",
+          "commentList": [
+            "En esta línea, se calcula el pago total multiplicando las horas trabajadas por la tarifa base. Esto es fundamental porque determina cuánto se le pagará al trabajador si no ha trabajado horas extra.",
+            "La sintaxis 'pago = horas_trabajadas * tarifa_base' utiliza el operador de multiplicación '*' para obtener el total. Asegúrate de que 'horas_trabajadas' y 'tarifa_base' sean números, ya que de lo contrario, podrías obtener un error."
+          ],
+          "indentLevel": 2
+        },
+        {
+          "id": "c84831aa-e89b-40ce-bd3d-af9becc0f611",
+          "number": 8,
+          "content": "    else:",
+          "commentList": [
+            "La línea 8 es un bloque condicional que se activa si las horas trabajadas son mayores a 40. Aquí, se utiliza la palabra clave 'else' para indicar que se ejecutará un conjunto diferente de instrucciones si la condición anterior (horas_trabajadas <= 40) no se cumple.",
+            "Es importante entender que 'else' no lleva una condición; simplemente se ejecuta cuando la condición del 'if' es falsa (False). Esto puede ser confuso para algunos, ya que podría parecer que se necesita una condición adicional."
+          ],
+          "indentLevel": 1
+        },
+        {
+          "id": "aee16289-903d-49fd-bd01-97c72580f4df",
+          "number": 9,
+          "content": "        horas_extra = horas_trabajadas - 40",
+          "commentList": [
+            "Esta línea calcula las horas extra trabajadas si el total de horas trabajadas es mayor a 40 ya que en muchos trabajos, las horas que exceden las 40 se pagan a una tarifa más alta.",
+            "La sintaxis 'horas_extra = horas_trabajadas - 40' utiliza la resta para determinar cuántas horas adicionales se han trabajado. Asegúrate de que 'horas_trabajadas' sea un número entero o flotante, ya que de lo contrario podrías obtener un error."
+          ],
+          "indentLevel": 2
+        },
+        {
+          "id": "03135908-e8a2-4901-a8f6-7dd6ab8b57c7",
+          "number": 10,
+          "content": "        pago_normal = 40 * tarifa_base",
+          "commentList": [
+            "Esta línea calcula el pago normal por las primeras 40 horas trabajadas, multiplicando la tarifa base por 40 (la base del pago antes de considerar las horas extra). Este resultado se almacena en la variable 'pago_normal'",
+            "La sintaxis 'pago_normal = 40 * tarifa_base' utiliza el operador de multiplicación '*' para calcular el total. Asegúrate de que 'tarifa_base' esté definido antes de esta línea, de lo contrario, obtendrás un error de variable no definida."
+          ],
+          "indentLevel": 2
+        },
+        {
+          "id": "dbf490ec-824f-4f97-b0c9-47845ca17e4e",
+          "number": 11,
+          "content": "        pago_extra = horas_extra * (tarifa_base * 1.5)",
+          "commentList": [
+            "Esta línea calcula el pago extra que se debe recibir por las horas trabajadas que exceden las 40 horas estándar. Aquí, 'horas_extra' se multiplica por 'tarifa_base' incrementada en un 50% para reflejar el pago por horas extra. El resultado se almacena en la variable 'pago_extra'",
+            "La sintaxis 'horas_extra * (tarifa_base * 1.5)' implica que primero se multiplica 'tarifa_base' por 1.5, lo que significa que se está aumentando la tarifa base para las horas extra. Luego, este valor se multiplica por el número de horas extra trabajadas."
+          ],
+          "indentLevel": 2
+        },
+        {
+          "id": "563d0499-7002-4916-93f3-4902d388f00c",
+          "number": 12,
+          "content": "        pago = pago_normal + pago_extra",
+          "commentList": [
+            "Esta línea calcula el pago total sumando el pago normal y el pago extra. Esto es crucial porque permite que el programa maneje tanto las horas regulares como las horas extras trabajadas.",
+            "Un error común es olvidar que el pago extra solo se calcula si las horas trabajadas superan las 40. Si no se entiende esto, podrías pensar que siempre se suman horas extras, lo que no es correcto."
+          ],
+          "indentLevel": 2
+        },
+        {
+          "id": "9f206f3d-5b88-45c0-b888-e9fea83b433b",
+          "number": 13,
+          "content": "    return pago",
+          "commentList": [
+            "La línea 13, 'return pago' devuelve el valor calculado del pago total a la función que la llamó. Esto permite que el resultado del cálculo de pago sea utilizado en otras partes del programa.",
+            "La palabra clave 'return' indica que la función 'calcular_pago' finalizará su ejecución y enviará el valor de la variable 'pago' de vuelta al contexto donde se invocó la función. Es importante entender que sin esta línea, el cálculo del pago no podría ser utilizado en la función 'presupuesto'.",
+            "Un error común es olvidar la línea 'return', lo que resultaría en que la función no devuelva ningún valor, y podrías obtener un resultado inesperado o un error al intentar usar el valor del pago en otra parte del código."
+          ],
+          "indentLevel": 1
+        },
+        {
+          "id": "fa82eb55-6c82-42cb-802a-1c57d6b234f9",
+          "number": 14,
+          "content": "# Paso 2: Definir la función presupuesto que devuelve el ahorro actual",
+          "commentList": [],
+          "indentLevel": 0
+        },
+        {
+          "id": "7a4e87c2-174f-45fa-a753-4462c2f0c9c6",
+          "number": 15,
+          "content": "def presupuesto(alquiler, servicios, comida, horas_trabajadas, ahorros_actuales):",
+          "commentList": [
+            "Esta línea define la función 'presupuesto', que toma cinco parámetros: 'alquiler', 'servicios', 'comida', 'horas_trabajadas' y 'ahorros_actuales'.",
+            "La palabra clave 'def' indica que estás creando una nueva función, y el nombre de la función debe ser descriptivo para que otros programadores (o tú mismo en el futuro) entiendan su propósito.",
+            "Es importante que los nombres de los parámetros sean claros y representativos de los datos que se espera recibir, lo que ayuda a evitar confusiones sobre qué valores se deben pasar a la función.",
+            "Como buena práctica, asegúrate de documentar la función con un comentario o una cadena de documentación (docstring) que explique qué hace la función y qué significan sus parámetros."
+          ],
+          "indentLevel": 0
+        },
+        {
+          "id": "abd19c46-eedb-4f9b-9827-be0a5da52e09",
+          "number": 16,
+          "content": "    # Paso 2.1: sumar todos los gastos del mes",
+          "commentList": [],
+          "indentLevel": 1
+        },
+        {
+          "id": "c87274f1-4619-471c-af5d-b4363a208c92",
+          "number": 17,
+          "content": "    gastos_totales = alquiler + servicios + comida",
+          "commentList": [
+            "Esta línea calcula el total de gastos del mes sumando el alquiler, los servicios y la comida. Esto es crucial para determinar cuánto dinero se ha gastado antes de calcular los ahorros.",
+            "Un error común es olvidar que las variables deben ser numéricas. Si alguna de ellas es una cadena de texto, Python generará un error de tipo. Verifica que todas las entradas sean números."
+          ],
+          "indentLevel": 1
+        },
+        {
+          "id": "94d75342-b58e-4b5f-9eaf-47711059f96b",
+          "number": 18,
+          "content": "    # Paso 2.2: calcular el monto total del cheque basado en las horas",
+          "commentList": [],
+          "indentLevel": 1
+        },
+        {
+          "id": "29776be5-506a-4a3b-8765-9712b17e5fab",
+          "number": 19,
+          "content": "    cheque = calcular_pago(horas_trabajadas)",
+          "commentList": [
+            "La sintaxis 'cheque = calcular_pago(horas_trabajadas)' implica que estás invocando la función calcular_pago y almacenando su resultado en la variable cheque. Asegúrate de que horas_trabajadas tenga un valor numérico válido antes de esta línea para evitar errores.",
+            "Un error común es olvidar que la función calcular_pago debe ser definida antes de ser llamada. Si intentas llamar a la función antes de su definición, obtendrás un error de nombre no definido."
+          ],
+          "indentLevel": 1
+        },
+        {
+          "id": "6e883a7c-f2c0-4913-8b0f-7a3149ba98e9",
+          "number": 20,
+          "content": "    # Paso 2.3: encontrar el ahorro actual después de recibir el pago",
+          "commentList": [],
+          "indentLevel": 1
+        },
+        {
+          "id": "14dbfa70-b19d-4e5c-879b-6e52e2f087ec",
+          "number": 21,
+          "content": "    ahorros_actuales = ahorros_actuales + cheque",
+          "commentList": [
+            "Esta línea actualiza el valor de 'ahorros_actuales' sumando el monto del 'cheque' que se ha calculado previamente. Esto es crucial porque refleja el nuevo total de ahorros después de recibir el pago por las horas trabajadas.",
+            "La sintaxis 'ahorros_actuales = ahorros_actuales + cheque' utiliza el operador de asignación '=' para actualizar la variable 'ahorros_actuales'. Aquí, se toma el valor actual de 'ahorros_actuales' y se le suma el valor de 'cheque'. Es importante entender que esta operación no modifica el valor original de la variable 'ahorros_actuales' pasada como parámetro. Esto pasa porque en Python los parámetros de una función (definidos dentro de los paréntesis de def) son variables temporales que solo existen durante la ejecución de la función."
+          ],
+          "indentLevel": 1
+        },
+        {
+          "id": "5aeb1ae7-db96-4aad-a781-bfbcfcdb9802",
+          "number": 22,
+          "content": "    # Paso 2.4 encontrar el ahorro actual restante después de los gastos",
+          "commentList": [],
+          "indentLevel": 1
+        },
+        {
+          "id": "7e58182b-8770-44fe-85da-01805d58bfa5",
+          "number": 23,
+          "content": "    ahorros_actuales = ahorros_actuales - gastos_totales",
+          "commentList": [
+            "Esta línea actualiza el valor de 'ahorros_actuales' restando 'gastos_totales', lo que refleja el ahorro restante después de cubrir los gastos del mes.",
+            "La sintaxis 'ahorros_actuales = ahorros_actuales - gastos_totales' utiliza el operador de resta '-' para calcular la diferencia entre los ahorros actuales y los gastos totales."
+          ],
+          "indentLevel": 1
+        },
+        {
+          "id": "123c8c39-8f9d-4e6f-9546-b4f91d5eaa14",
+          "number": 24,
+          "content": "    return ahorros_actuales",
+          "commentList": [
+            "Esta línea devuelve el valor de ahorros_actuales, que representa la cantidad de dinero que queda después de deducir los gastos de los ingresos recibidos. Esto es crucial para que el programa pueda informar al usuario sobre su situación financiera actual.",
+            "La sintaxis 'return ahorros_actuales' indica que la función 'presupuesto' finalizará su ejecución y enviará de vuelta el valor de la variable ahorros_actuales al lugar donde fue llamada. Es importante entender que 'return' no solo finaliza la función, sino que también proporciona un resultado que puede ser utilizado posteriormente.",
+            "Un error común es olvidar que la función debe devolver un valor para que pueda ser utilizado. Si omites la línea de retorno, la función no proporcionará el resultado esperado, lo que puede llevar a confusiones sobre el estado de los ahorros."
+          ],
+          "indentLevel": 1
+        },
+        {
+          "id": "668a87c0-576a-42a9-b4c4-a16e0baa7ce0",
+          "number": 25,
+          "content": "print(\"Después del día de pago y los gastos, tendrás: $\", presupuesto(900, 150, 300, 41, 1500))",
+          "commentList": [
+            "Esta línea imprime un mensaje en la consola que muestra el resultado de la función presupuesto, que calcula los ahorros actuales después de recibir el pago y deducir los gastos.",
+            "El uso de print() es fundamental para mostrar información al usuario. Aquí, se utiliza para comunicar el resultado de la función presupuesto, que se llama con cinco parámetros específicos."
+          ],
+          "indentLevel": 0
+        }
+      ],
+      "distractorList": [
+        {
+          "id": "7d2a30ff-aa5b-42a4-834d-bc1ac546ff78",
+          "line": {
+            "id": "cd82c141-b348-4499-867f-b6cd458abc89",
+            "number": 0,
+            "content": "cheque = calcular_pago(servicios)",
+            "commentList": [
+              "Line modified by Jordan, explanation is needed"
+            ],
+            "indentLevel": 0
+          },
+          "helpList": [
+            "Line modified by Jordan, explanation is needed"
+          ]
+        },
+        {
+          "id": "039083a6-54b1-4978-9cb5-a39a373c203a",
+          "line": {
+            "id": "20339e2c-91b7-4925-87ad-a16942525a22",
+            "number": 0,
+            "content": "ahorros_actuales = ahorros_actuales - cheque",
+            "commentList": [
+              "Si eliges esta línea, podrías pensar que estás restando el cheque de tus ahorros actuales, lo cual es incorrecto. En realidad, el cheque representa el ingreso que has recibido, y deberías sumarlo a tus ahorros. Al restar el cheque, estarías disminuyendo tus ahorros en lugar de aumentarlos, lo que llevaría a un resultado erróneo en el cálculo de tus ahorros actuales. Es importante recordar que el cheque es el dinero que has ganado, y por lo tanto, debe ser sumado a tus ahorros. Esta confusión entre sumar y restar es un error común, pero entender la diferencia es crucial para el correcto funcionamiento del programa."
+            ],
+            "indentLevel": 0
+          },
+          "helpList": [
+            "Si eliges esta línea, podrías pensar que estás restando el cheque de tus ahorros actuales, lo cual es incorrecto. En realidad, el cheque representa el ingreso que has recibido, y deberías sumarlo a tus ahorros. Al restar el cheque, estarías disminuyendo tus ahorros en lugar de aumentarlos, lo que llevaría a un resultado erróneo en el cálculo de tus ahorros actuales. Es importante recordar que el cheque es el dinero que has ganado, y por lo tanto, debe ser sumado a tus ahorros. Esta confusión entre sumar y restar es un error común, pero entender la diferencia es crucial para el correcto funcionamiento del programa."
+          ]
+        },
+        {
+          "id": "0acb0b70-dff8-4107-99bd-8a77c55a0505",
+          "line": {
+            "id": "392af250-df5f-4dff-9671-a09cf2d1303f",
+            "number": 0,
+            "content": "ahorros_actuales = cheque",
+            "commentList": [
+              "Si seleccionas esta línea, podrías pensar que tus ahorros actuales deben ser simplemente el monto del cheque que recibiste. Sin embargo, esto ignora el hecho de que ya tenías ahorros antes de recibir el cheque. Al establecer tus ahorros actuales igual al cheque, perderías toda la información sobre tus ahorros previos, lo que no refleja la realidad de tus finanzas. Es fundamental que combines tus ahorros anteriores con el nuevo ingreso para obtener un total correcto. Esta línea no solo es incorrecta, sino que también simplifica demasiado el problema, lo que puede llevar a errores significativos en el cálculo final."
+            ],
+            "indentLevel": 0
+          },
+          "helpList": [
+            "Si seleccionas esta línea, podrías pensar que tus ahorros actuales deben ser simplemente el monto del cheque que recibiste. Sin embargo, esto ignora el hecho de que ya tenías ahorros antes de recibir el cheque. Al establecer tus ahorros actuales igual al cheque, perderías toda la información sobre tus ahorros previos, lo que no refleja la realidad de tus finanzas. Es fundamental que combines tus ahorros anteriores con el nuevo ingreso para obtener un total correcto. Esta línea no solo es incorrecta, sino que también simplifica demasiado el problema, lo que puede llevar a errores significativos en el cálculo final."
+          ]
+        },
+        {
+          "id": "186b13a9-9f02-4fc5-bf86-afcd999ff42f",
+          "line": {
+            "id": "a380a6bb-d8e8-449d-959a-68c78eee86ac",
+            "number": 0,
+            "content": "ahorros_actuales = ahorros_actuales + gastos_totales",
+            "commentList": [
+              "Si eliges esta línea, podrías estar confundiendo tus gastos con tus ingresos. Al sumar los gastos totales a tus ahorros actuales, estarías disminuyendo el total de tus ahorros, lo cual es incorrecto. Los gastos son dinero que sale, mientras que el cheque es dinero que entra. Es crucial que entiendas que los ahorros actuales deben aumentar con el ingreso del cheque, no disminuir con los gastos. Esta confusión es común entre los estudiantes que están aprendiendo a manejar finanzas, pero es esencial distinguir entre ingresos y gastos para que el programa funcione correctamente."
+            ],
+            "indentLevel": 0
+          },
+          "helpList": [
+            "Si eliges esta línea, podrías estar confundiendo tus gastos con tus ingresos. Al sumar los gastos totales a tus ahorros actuales, estarías disminuyendo el total de tus ahorros, lo cual es incorrecto. Los gastos son dinero que sale, mientras que el cheque es dinero que entra. Es crucial que entiendas que los ahorros actuales deben aumentar con el ingreso del cheque, no disminuir con los gastos. Esta confusión es común entre los estudiantes que están aprendiendo a manejar finanzas, pero es esencial distinguir entre ingresos y gastos para que el programa funcione correctamente."
+          ]
+        },
+        {
+          "id": "01dcebab-c187-48b9-9f5a-10f3e66dd71c",
+          "line": {
+            "id": "1ceafbe3-c61d-4171-8514-4426139e28da",
+            "number": 0,
+            "content": "cheque = horas_trabajadas * tarifa_base",
+            "commentList": [
+              "Si eliges esta línea, podrías pensar que el pago se calcula simplemente multiplicando las horas trabajadas por la tarifa base. Sin embargo, esto ignora el hecho de que si trabajas más de 40 horas, deberías recibir un pago adicional por las horas extra. Al usar este distractor, el programa no calcularía correctamente el pago total, lo que resultaría en un cheque incorrecto y, por ende, en un cálculo erróneo de los ahorros. La línea correcta utiliza la función 'calcular_pago' para asegurarse de que se tenga en cuenta el tiempo extra, lo cual es crucial para obtener el monto correcto del cheque."
+            ],
+            "indentLevel": 0
+          },
+          "helpList": [
+            "Si eliges esta línea, podrías pensar que el pago se calcula simplemente multiplicando las horas trabajadas por la tarifa base. Sin embargo, esto ignora el hecho de que si trabajas más de 40 horas, deberías recibir un pago adicional por las horas extra. Al usar este distractor, el programa no calcularía correctamente el pago total, lo que resultaría en un cheque incorrecto y, por ende, en un cálculo erróneo de los ahorros. La línea correcta utiliza la función 'calcular_pago' para asegurarse de que se tenga en cuenta el tiempo extra, lo cual es crucial para obtener el monto correcto del cheque."
+          ]
+        },
+        {
+          "id": "34628025-45b5-448f-a3de-e97e73e16c01",
+          "line": {
+            "id": "30dfb4ce-e8a2-4c99-b7d0-c7521ae2c018",
+            "number": 0,
+            "content": "cheque = ahorros_actuales",
+            "commentList": [
+              "Si eliges esta línea, podrías pensar que el cheque es simplemente igual a los ahorros actuales, lo cual es incorrecto. El cheque debe calcularse en función de las horas trabajadas y la tarifa, no ser igual a los ahorros. Esto causaría que el programa no refleje el pago real que se recibe, llevando a un cálculo erróneo de los ahorros. La línea correcta utiliza la función 'calcular_pago' para determinar el cheque basado en el trabajo realizado, lo que es fundamental para obtener un resultado correcto."
+            ],
+            "indentLevel": 0
+          },
+          "helpList": [
+            "Si eliges esta línea, podrías pensar que el cheque es simplemente igual a los ahorros actuales, lo cual es incorrecto. El cheque debe calcularse en función de las horas trabajadas y la tarifa, no ser igual a los ahorros. Esto causaría que el programa no refleje el pago real que se recibe, llevando a un cálculo erróneo de los ahorros. La línea correcta utiliza la función 'calcular_pago' para determinar el cheque basado en el trabajo realizado, lo que es fundamental para obtener un resultado correcto."
+          ]
+        },
+        {
+          "id": "9c1c31c4-c458-4488-8880-8e7c443208c1",
+          "line": {
+            "id": "ca0f34ed-ca54-4edf-a4b0-ad692e8fe6cf",
+            "number": 0,
+            "content": "cheque = alquiler + servicios + comida",
+            "commentList": [
+              "Si seleccionas esta línea, podrías pensar que el cheque se calcula sumando todos los gastos, lo cual es un error. El cheque debe reflejar el pago recibido por las horas trabajadas, no los gastos. Al usar este distractor, el programa no calcularía correctamente el monto que se recibe, lo que afectaría el cálculo de los ahorros. La línea correcta llama a la función 'calcular_pago' para obtener el cheque basado en las horas trabajadas, lo que es esencial para un cálculo preciso de los ahorros."
+            ],
+            "indentLevel": 0
+          },
+          "helpList": [
+            "Si seleccionas esta línea, podrías pensar que el cheque se calcula sumando todos los gastos, lo cual es un error. El cheque debe reflejar el pago recibido por las horas trabajadas, no los gastos. Al usar este distractor, el programa no calcularía correctamente el monto que se recibe, lo que afectaría el cálculo de los ahorros. La línea correcta llama a la función 'calcular_pago' para obtener el cheque basado en las horas trabajadas, lo que es esencial para un cálculo preciso de los ahorros."
+          ]
+        }
+      ],
+      "blankLineList": [
+        {
+          "id": "f68a47b8-56c7-4f24-8b46-bc8e070eea98",
+          "line": {
+            "id": "29776be5-506a-4a3b-8765-9712b17e5fab",
+            "number": 19,
+            "content": "    cheque = calcular_pago(horas_trabajadas)",
+            "commentList": [
+              "La sintaxis 'cheque = calcular_pago(horas_trabajadas)' implica que estás invocando la función calcular_pago y almacenando su resultado en la variable cheque. Asegúrate de que horas_trabajadas tenga un valor numérico válido antes de esta línea para evitar errores.",
+              "Un error común es olvidar que la función calcular_pago debe ser definida antes de ser llamada. Si intentas llamar a la función antes de su definición, obtendrás un error de nombre no definido."
+            ],
+            "indentLevel": 1
+          },
+          "helpList": [
+            "La sintaxis 'cheque = calcular_pago(horas_trabajadas)' implica que estás invocando la función calcular_pago y almacenando su resultado en la variable cheque. Asegúrate de que horas_trabajadas tenga un valor numérico válido antes de esta línea para evitar errores.",
+            "Un error común es olvidar que la función calcular_pago debe ser definida antes de ser llamada. Si intentas llamar a la función antes de su definición, obtendrás un error de nombre no definido."
+          ]
+        },
+        {
+          "id": "1f3c2a4e-ba01-4740-8063-d7f438943d3d",
+          "line": {
+            "id": "14dbfa70-b19d-4e5c-879b-6e52e2f087ec",
+            "number": 21,
+            "content": "    ahorros_actuales = ahorros_actuales + cheque",
+            "commentList": [
+              "Esta línea actualiza el valor de 'ahorros_actuales' sumando el monto del 'cheque' que se ha calculado previamente. Esto es crucial porque refleja el nuevo total de ahorros después de recibir el pago por las horas trabajadas.",
+              "La sintaxis 'ahorros_actuales = ahorros_actuales + cheque' utiliza el operador de asignación '=' para actualizar la variable 'ahorros_actuales'. Aquí, se toma el valor actual de 'ahorros_actuales' y se le suma el valor de 'cheque'. Es importante entender que esta operación no modifica el valor original de la variable 'ahorros_actuales' pasada como parámetro. Esto pasa porque en Python los parámetros de una función (definidos dentro de los paréntesis de def) son variables temporales que solo existen durante la ejecución de la función."
+            ],
+            "indentLevel": 1
+          },
+          "helpList": [
+            "Esta línea actualiza el valor de 'ahorros_actuales' sumando el monto del 'cheque' que se ha calculado previamente. Esto es crucial porque refleja el nuevo total de ahorros después de recibir el pago por las horas trabajadas.",
+            "La sintaxis 'ahorros_actuales = ahorros_actuales + cheque' utiliza el operador de asignación '=' para actualizar la variable 'ahorros_actuales'. Aquí, se toma el valor actual de 'ahorros_actuales' y se le suma el valor de 'cheque'. Es importante entender que esta operación no modifica el valor original de la variable 'ahorros_actuales' pasada como parámetro. Esto pasa porque en Python los parámetros de una función (definidos dentro de los paréntesis de def) son variables temporales que solo existen durante la ejecución de la función."
+          ]
+        }
+      ],
+      "alternatives": [
+        {
+          "id": "3cbae5f6-215a-4e9a-b6a0-4147f64affa1",
+          "alternativeTileIds": "cd82c141-b348-4499-867f-b6cd458abc89,29776be5-506a-4a3b-8765-9712b17e5fab",
+          "output": "  File \"<string>\", line 21\n    cheque = calcular_pago(horas_trabajadas)\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "e16e6410-6abb-46ca-8e7d-0c7d29ee471e",
+          "alternativeTileIds": "29776be5-506a-4a3b-8765-9712b17e5fab,cd82c141-b348-4499-867f-b6cd458abc89",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "dfb0c654-8d29-42eb-99e4-e2164785c316",
+          "alternativeTileIds": "cd82c141-b348-4499-867f-b6cd458abc89,30dfb4ce-e8a2-4c99-b7d0-c7521ae2c018",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "5eef4f52-83a2-4f8b-a54f-704d59f8c307",
+          "alternativeTileIds": "30dfb4ce-e8a2-4c99-b7d0-c7521ae2c018,cd82c141-b348-4499-867f-b6cd458abc89",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "d3e0971c-c0c1-4600-83e8-3f0b72d552a6",
+          "alternativeTileIds": "29776be5-506a-4a3b-8765-9712b17e5fab,30dfb4ce-e8a2-4c99-b7d0-c7521ae2c018",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "caf2354d-d137-4207-a438-7f631c5d2929",
+          "alternativeTileIds": "30dfb4ce-e8a2-4c99-b7d0-c7521ae2c018,29776be5-506a-4a3b-8765-9712b17e5fab",
+          "output": "  File \"<string>\", line 21\n    cheque = calcular_pago(horas_trabajadas)\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "cf05444c-3c0c-4003-8678-860398c025f5",
+          "alternativeTileIds": "cd82c141-b348-4499-867f-b6cd458abc89,1ceafbe3-c61d-4171-8514-4426139e28da",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "2223d43e-7a32-4167-ab94-0bed5f4375ac",
+          "alternativeTileIds": "1ceafbe3-c61d-4171-8514-4426139e28da,cd82c141-b348-4499-867f-b6cd458abc89",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "ba4e22af-b1a0-42a5-b5cd-109acc3d4f00",
+          "alternativeTileIds": "29776be5-506a-4a3b-8765-9712b17e5fab,1ceafbe3-c61d-4171-8514-4426139e28da",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "4f00b497-8dbf-4f8b-890e-820869ecbd49",
+          "alternativeTileIds": "1ceafbe3-c61d-4171-8514-4426139e28da,29776be5-506a-4a3b-8765-9712b17e5fab",
+          "output": "  File \"<string>\", line 21\n    cheque = calcular_pago(horas_trabajadas)\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "10c961a1-85b3-4158-b758-df88f3aaef6a",
+          "alternativeTileIds": "30dfb4ce-e8a2-4c99-b7d0-c7521ae2c018,1ceafbe3-c61d-4171-8514-4426139e28da",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "02f81fd3-bf5c-47db-aab5-324c8d85819b",
+          "alternativeTileIds": "1ceafbe3-c61d-4171-8514-4426139e28da,30dfb4ce-e8a2-4c99-b7d0-c7521ae2c018",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "84a0c2cc-9a71-49f3-899c-a535cf02694a",
+          "alternativeTileIds": "cd82c141-b348-4499-867f-b6cd458abc89,20339e2c-91b7-4925-87ad-a16942525a22",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "5837a6b7-1199-4c8a-8b5c-0ecc8e5ff632",
+          "alternativeTileIds": "20339e2c-91b7-4925-87ad-a16942525a22,cd82c141-b348-4499-867f-b6cd458abc89",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "71921636-97ca-4573-a4ec-ff81a073ac03",
+          "alternativeTileIds": "29776be5-506a-4a3b-8765-9712b17e5fab,20339e2c-91b7-4925-87ad-a16942525a22",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "4bc62aac-9534-46b4-9762-a4e6e09f335a",
+          "alternativeTileIds": "20339e2c-91b7-4925-87ad-a16942525a22,29776be5-506a-4a3b-8765-9712b17e5fab",
+          "output": "  File \"<string>\", line 21\n    cheque = calcular_pago(horas_trabajadas)\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "7e306496-991f-4276-949c-ffb74b8d4f33",
+          "alternativeTileIds": "30dfb4ce-e8a2-4c99-b7d0-c7521ae2c018,20339e2c-91b7-4925-87ad-a16942525a22",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "b8e1a4c9-948e-4ac3-af0d-06bc4b22c994",
+          "alternativeTileIds": "20339e2c-91b7-4925-87ad-a16942525a22,30dfb4ce-e8a2-4c99-b7d0-c7521ae2c018",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "210a0996-8311-4dd2-b8de-0fcdc00fb142",
+          "alternativeTileIds": "1ceafbe3-c61d-4171-8514-4426139e28da,20339e2c-91b7-4925-87ad-a16942525a22",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "8d14983d-5129-414c-937a-813ae1a18b32",
+          "alternativeTileIds": "20339e2c-91b7-4925-87ad-a16942525a22,1ceafbe3-c61d-4171-8514-4426139e28da",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "c9b987dc-8208-4d30-b2de-68bdca6624ea",
+          "alternativeTileIds": "cd82c141-b348-4499-867f-b6cd458abc89,ca0f34ed-ca54-4edf-a4b0-ad692e8fe6cf",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "a22f8803-6e33-4b63-8f6a-cf5609ff87ae",
+          "alternativeTileIds": "ca0f34ed-ca54-4edf-a4b0-ad692e8fe6cf,cd82c141-b348-4499-867f-b6cd458abc89",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "43892f69-69b1-4cd6-8b7f-8f1395c71728",
+          "alternativeTileIds": "29776be5-506a-4a3b-8765-9712b17e5fab,ca0f34ed-ca54-4edf-a4b0-ad692e8fe6cf",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "2662d068-d700-416e-97a5-6ca083913f8c",
+          "alternativeTileIds": "ca0f34ed-ca54-4edf-a4b0-ad692e8fe6cf,29776be5-506a-4a3b-8765-9712b17e5fab",
+          "output": "  File \"<string>\", line 21\n    cheque = calcular_pago(horas_trabajadas)\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "a45925de-1004-466c-8dba-77d1a7cb8014",
+          "alternativeTileIds": "30dfb4ce-e8a2-4c99-b7d0-c7521ae2c018,ca0f34ed-ca54-4edf-a4b0-ad692e8fe6cf",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "e4397859-3e5b-4fab-b71c-d5d377a6b0c0",
+          "alternativeTileIds": "ca0f34ed-ca54-4edf-a4b0-ad692e8fe6cf,30dfb4ce-e8a2-4c99-b7d0-c7521ae2c018",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "25856b28-f021-4a97-9233-f2001f810e32",
+          "alternativeTileIds": "1ceafbe3-c61d-4171-8514-4426139e28da,ca0f34ed-ca54-4edf-a4b0-ad692e8fe6cf",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "d552e14d-028f-4655-a42d-d0c10bc97850",
+          "alternativeTileIds": "ca0f34ed-ca54-4edf-a4b0-ad692e8fe6cf,1ceafbe3-c61d-4171-8514-4426139e28da",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "c4cb0d26-fd4e-49ad-8391-7a1884acbe4b",
+          "alternativeTileIds": "20339e2c-91b7-4925-87ad-a16942525a22,ca0f34ed-ca54-4edf-a4b0-ad692e8fe6cf",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "782d81f5-de5d-4387-9f22-742a4982fc1a",
+          "alternativeTileIds": "ca0f34ed-ca54-4edf-a4b0-ad692e8fe6cf,20339e2c-91b7-4925-87ad-a16942525a22",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "e37cf33e-792e-47c5-82be-bfaf68b55d23",
+          "alternativeTileIds": "cd82c141-b348-4499-867f-b6cd458abc89,14dbfa70-b19d-4e5c-879b-6e52e2f087ec",
+          "output": "  File \"<string>\", line 21\n    ahorros_actuales = ahorros_actuales + cheque\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "24942e0f-5786-416d-8a89-92a11df27028",
+          "alternativeTileIds": "14dbfa70-b19d-4e5c-879b-6e52e2f087ec,cd82c141-b348-4499-867f-b6cd458abc89",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "25f40c28-4653-4483-95dc-eb9dced33531",
+          "alternativeTileIds": "14dbfa70-b19d-4e5c-879b-6e52e2f087ec,29776be5-506a-4a3b-8765-9712b17e5fab",
+          "output": "Traceback (most recent call last):\n  File \"<string>\", line 25, in <module>\n  File \"<string>\", line 19, in presupuesto\nUnboundLocalError: cannot access local variable 'cheque' where it is not associated with a value",
+          "userInput": ""
+        },
+        {
+          "id": "411a1984-d273-4aba-87ce-aa7533c3b7a1",
+          "alternativeTileIds": "30dfb4ce-e8a2-4c99-b7d0-c7521ae2c018,14dbfa70-b19d-4e5c-879b-6e52e2f087ec",
+          "output": "  File \"<string>\", line 21\n    ahorros_actuales = ahorros_actuales + cheque\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "bc22e747-d30b-4247-afc2-5a859fd641ba",
+          "alternativeTileIds": "14dbfa70-b19d-4e5c-879b-6e52e2f087ec,30dfb4ce-e8a2-4c99-b7d0-c7521ae2c018",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "791035e7-5bc7-4c97-bd96-18a25bed11d4",
+          "alternativeTileIds": "1ceafbe3-c61d-4171-8514-4426139e28da,14dbfa70-b19d-4e5c-879b-6e52e2f087ec",
+          "output": "  File \"<string>\", line 21\n    ahorros_actuales = ahorros_actuales + cheque\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "9457d6ec-58e5-48c7-8310-8e828264c9d7",
+          "alternativeTileIds": "14dbfa70-b19d-4e5c-879b-6e52e2f087ec,1ceafbe3-c61d-4171-8514-4426139e28da",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "d531ff09-a36d-4a65-ad1a-c10bbc45eab9",
+          "alternativeTileIds": "20339e2c-91b7-4925-87ad-a16942525a22,14dbfa70-b19d-4e5c-879b-6e52e2f087ec",
+          "output": "  File \"<string>\", line 21\n    ahorros_actuales = ahorros_actuales + cheque\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "eb576ca9-d1f7-4a15-9d5a-4e60762b245d",
+          "alternativeTileIds": "14dbfa70-b19d-4e5c-879b-6e52e2f087ec,20339e2c-91b7-4925-87ad-a16942525a22",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "0f2967d3-d3d4-4522-acf7-71f7391af51e",
+          "alternativeTileIds": "ca0f34ed-ca54-4edf-a4b0-ad692e8fe6cf,14dbfa70-b19d-4e5c-879b-6e52e2f087ec",
+          "output": "  File \"<string>\", line 21\n    ahorros_actuales = ahorros_actuales + cheque\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "5ac8cc9b-b982-468b-91ee-7e83cade9ad3",
+          "alternativeTileIds": "14dbfa70-b19d-4e5c-879b-6e52e2f087ec,ca0f34ed-ca54-4edf-a4b0-ad692e8fe6cf",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "85fa0cca-9587-4171-b299-5925a3237fd7",
+          "alternativeTileIds": "cd82c141-b348-4499-867f-b6cd458abc89,a380a6bb-d8e8-449d-959a-68c78eee86ac",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "c5326ccd-e36d-4506-b04d-fc1c1a229758",
+          "alternativeTileIds": "a380a6bb-d8e8-449d-959a-68c78eee86ac,cd82c141-b348-4499-867f-b6cd458abc89",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "8aad5835-c788-45b6-9d1a-3054a031302b",
+          "alternativeTileIds": "29776be5-506a-4a3b-8765-9712b17e5fab,a380a6bb-d8e8-449d-959a-68c78eee86ac",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "87342130-7223-40e9-b15f-f5d8d74493d6",
+          "alternativeTileIds": "a380a6bb-d8e8-449d-959a-68c78eee86ac,29776be5-506a-4a3b-8765-9712b17e5fab",
+          "output": "  File \"<string>\", line 21\n    cheque = calcular_pago(horas_trabajadas)\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "a7658ae1-bcd3-4cdb-9c9e-cbe284286c12",
+          "alternativeTileIds": "30dfb4ce-e8a2-4c99-b7d0-c7521ae2c018,a380a6bb-d8e8-449d-959a-68c78eee86ac",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "dea3fa02-aeb7-415a-923a-85d4bdddd1ac",
+          "alternativeTileIds": "a380a6bb-d8e8-449d-959a-68c78eee86ac,30dfb4ce-e8a2-4c99-b7d0-c7521ae2c018",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "1c2bd4ce-08ff-4615-861d-47015040a7ab",
+          "alternativeTileIds": "1ceafbe3-c61d-4171-8514-4426139e28da,a380a6bb-d8e8-449d-959a-68c78eee86ac",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "2eea54c8-8870-43e3-aedd-7d3564267c99",
+          "alternativeTileIds": "a380a6bb-d8e8-449d-959a-68c78eee86ac,1ceafbe3-c61d-4171-8514-4426139e28da",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "e914e967-4788-414e-a404-1bf49f274a32",
+          "alternativeTileIds": "20339e2c-91b7-4925-87ad-a16942525a22,a380a6bb-d8e8-449d-959a-68c78eee86ac",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "18a2e8d9-bc62-401b-a9ff-2c8935821072",
+          "alternativeTileIds": "a380a6bb-d8e8-449d-959a-68c78eee86ac,20339e2c-91b7-4925-87ad-a16942525a22",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "c4429ce0-7755-455d-8a7b-6e1694518840",
+          "alternativeTileIds": "ca0f34ed-ca54-4edf-a4b0-ad692e8fe6cf,a380a6bb-d8e8-449d-959a-68c78eee86ac",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "bca2d376-e885-4427-831c-e5d13ee59d03",
+          "alternativeTileIds": "a380a6bb-d8e8-449d-959a-68c78eee86ac,ca0f34ed-ca54-4edf-a4b0-ad692e8fe6cf",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "aaf180c7-709f-490d-ab97-ca001bc941b6",
+          "alternativeTileIds": "14dbfa70-b19d-4e5c-879b-6e52e2f087ec,a380a6bb-d8e8-449d-959a-68c78eee86ac",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "c79781fc-843c-4423-b2a5-a1aad402902c",
+          "alternativeTileIds": "a380a6bb-d8e8-449d-959a-68c78eee86ac,14dbfa70-b19d-4e5c-879b-6e52e2f087ec",
+          "output": "  File \"<string>\", line 21\n    ahorros_actuales = ahorros_actuales + cheque\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "e17644fc-1917-47a9-9abf-f10408db5df9",
+          "alternativeTileIds": "cd82c141-b348-4499-867f-b6cd458abc89,392af250-df5f-4dff-9671-a09cf2d1303f",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "4609f65b-28d2-4526-871c-ec500a066cdb",
+          "alternativeTileIds": "392af250-df5f-4dff-9671-a09cf2d1303f,cd82c141-b348-4499-867f-b6cd458abc89",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "8aec09da-560f-43bb-a52d-286de1c06eee",
+          "alternativeTileIds": "29776be5-506a-4a3b-8765-9712b17e5fab,392af250-df5f-4dff-9671-a09cf2d1303f",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "d1b5d6f5-e2f4-471b-b706-aa9dff8c9faa",
+          "alternativeTileIds": "392af250-df5f-4dff-9671-a09cf2d1303f,29776be5-506a-4a3b-8765-9712b17e5fab",
+          "output": "  File \"<string>\", line 21\n    cheque = calcular_pago(horas_trabajadas)\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "9fc80488-240b-4155-bd35-4aceb2ca0157",
+          "alternativeTileIds": "30dfb4ce-e8a2-4c99-b7d0-c7521ae2c018,392af250-df5f-4dff-9671-a09cf2d1303f",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "750ecdef-349f-4148-aa12-ea1c44ceed28",
+          "alternativeTileIds": "392af250-df5f-4dff-9671-a09cf2d1303f,30dfb4ce-e8a2-4c99-b7d0-c7521ae2c018",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "5d06e81e-64ef-42b9-9bea-ec99017ab1d6",
+          "alternativeTileIds": "1ceafbe3-c61d-4171-8514-4426139e28da,392af250-df5f-4dff-9671-a09cf2d1303f",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "e4fe707b-e30b-43df-ace4-7b65555aad5b",
+          "alternativeTileIds": "392af250-df5f-4dff-9671-a09cf2d1303f,1ceafbe3-c61d-4171-8514-4426139e28da",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "3b92f807-7e55-46ab-b4f7-367a765857b2",
+          "alternativeTileIds": "20339e2c-91b7-4925-87ad-a16942525a22,392af250-df5f-4dff-9671-a09cf2d1303f",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "a7a41f6a-d441-4129-b2f4-827661235060",
+          "alternativeTileIds": "392af250-df5f-4dff-9671-a09cf2d1303f,20339e2c-91b7-4925-87ad-a16942525a22",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "acc83008-210e-4802-b74e-3da6cdf94629",
+          "alternativeTileIds": "ca0f34ed-ca54-4edf-a4b0-ad692e8fe6cf,392af250-df5f-4dff-9671-a09cf2d1303f",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "dee8de76-808f-474c-a8af-313a65317012",
+          "alternativeTileIds": "392af250-df5f-4dff-9671-a09cf2d1303f,ca0f34ed-ca54-4edf-a4b0-ad692e8fe6cf",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "0b8e609a-65cb-4553-9b18-bf04692488b4",
+          "alternativeTileIds": "14dbfa70-b19d-4e5c-879b-6e52e2f087ec,392af250-df5f-4dff-9671-a09cf2d1303f",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "511f519b-4393-47db-bbd2-aaa7fa479b42",
+          "alternativeTileIds": "392af250-df5f-4dff-9671-a09cf2d1303f,14dbfa70-b19d-4e5c-879b-6e52e2f087ec",
+          "output": "  File \"<string>\", line 21\n    ahorros_actuales = ahorros_actuales + cheque\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "94fcbcbb-dd33-48d9-acbc-0e81589f020d",
+          "alternativeTileIds": "a380a6bb-d8e8-449d-959a-68c78eee86ac,392af250-df5f-4dff-9671-a09cf2d1303f",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        },
+        {
+          "id": "8a4f86c0-7966-4142-95d0-2195f49245a4",
+          "alternativeTileIds": "392af250-df5f-4dff-9671-a09cf2d1303f,a380a6bb-d8e8-449d-959a-68c78eee86ac",
+          "output": "  File \"<string>\", line 23\n    ahorros_actuales = ahorros_actuales - gastos_totales\nIndentationError: unexpected indent",
+          "userInput": ""
+        }
+      ],
+      "fullyWorkedOut": false
+    }
+  ]
+}

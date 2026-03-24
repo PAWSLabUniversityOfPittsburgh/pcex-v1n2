@@ -1,0 +1,801 @@
+{
+  "id" : "a4521631-9e01-4cda-93f1-62318f2b3e10",
+  "language" : "JAVA",
+  "activityName" : "recursion.recursion_sum",
+  "activityGoals" : [ {
+    "id" : "1e89675e-7ca2-4438-9355-83716ed65be7",
+    "name" : "Recursively calculate the sum of all numbers from 1 to n",
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "recursion.recursion_sum",
+    "fileName" : "JRecursionSum1_ex.java",
+    "goalDescription" : "Using recursion, complete the sum1toN method so that it returns the total sum of all numbers from 1 to N.\nExamples:\n\n\n    sum1toN(3) => 6\n\n    sum1toN(5) => 15",
+    "correctOutput" : "Sum of 10 Numbers is: 55\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "2f849390-8a3b-4d3e-874d-0820c04f7773",
+      "number" : 1,
+      "content" : "public class JRecursionSum1{",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "380d3947-d095-43e4-bc08-10f89536db18",
+      "number" : 2,
+      "content" : "    int sum1toN(int n){",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "ec406e50-8317-441c-b91f-887e2fe53f6e",
+      "number" : 3,
+      "content" : "        if(n > 0){",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "785dc2f6-ca1d-4c04-9afe-791703362ddf",
+      "number" : 4,
+      "content" : "            return n + sum1toN(n-1);",
+      "commentList" : [ "This line implements the core logic of the recursive function by returning the sum of the current number 'n' and the result of the same function called with 'n-1'. ", "This effectively breaks down the problem into smaller subproblems, which is a key aspect of recursion.", "The syntax 'return n + sum1toN(n-1);' combines the current value 'n' with the result of the recursive call.", " The '+' operator adds these two values together, while 'sum1toN(n-1)' is a function call that computes the sum of numbers from 1 to 'n-1'." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "2ab75623-3c3e-46af-9dd3-2f518049f7f9",
+      "number" : 5,
+      "content" : "        }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a438c35c-d097-4e9f-81c1-1d8ca77515fb",
+      "number" : 6,
+      "content" : "        return 0;  ",
+      "commentList" : [ "This line returns 0 when the input n is not greater than 0, which serves as the base case for the recursion. ", "It is crucial because it prevents the recursive calls from continuing indefinitely, thus avoiding a stack overflow error.", "The syntax 'return 0;' is straightforward: 'return' is a keyword that exits the method and sends back a value, in this case, 0. ", "This indicates that the sum of numbers from 1 to 0 is 0, which is mathematically correct." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "946ac590-71c9-4eb0-9131-efde20461cb9",
+      "number" : 7,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "577cedfc-b480-4c0f-8c9f-99f5cee33473",
+      "number" : 8,
+      "content" : "    ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "87f54ddb-de12-42b0-a1ca-5a354486bdf5",
+      "number" : 9,
+      "content" : "    public static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e1153971-05c2-435b-883c-e853099bb2fa",
+      "number" : 10,
+      "content" : "        JRecursionSum1 rs = new JRecursionSum1();",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ffbc2b25-6765-4f1a-acfe-f84d5f2cb684",
+      "number" : 11,
+      "content" : "        int n = 10;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "308905ba-7c4b-4ac7-aa94-02ed0659a5dc",
+      "number" : 12,
+      "content" : "        System.out.println(\"Sum of 10 Numbers is: \"+rs.sum1toN(n));",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f3318abe-31fc-4a38-bf1d-672b67f013c6",
+      "number" : 13,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "27ad3e51-bce7-4976-b8e9-57653fe1cb88",
+      "number" : 14,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "5af0fe7b-4eb2-459b-a0da-e03f1125be14",
+      "line" : {
+        "id" : "accee3ae-0b3b-454d-82ce-dacf15f8c38b",
+        "number" : 0,
+        "content" : "return n * sum1toN(n-1);",
+        "commentList" : [ "You might think that to find the total sum of numbers from 1 to N, you could multiply N by the result of the recursive call. This is a common misconception where students confuse addition with multiplication. If you use this line instead of the correct one, the program will not compute the sum correctly; instead, it will calculate a product, which is not what you want. For example, sum1toN(3) would incorrectly return 6 (3 * 2) instead of the correct sum of 6 (1 + 2 + 3). The key aspect missing here is the understanding that summation requires adding the current number to the result of the recursive call, not multiplying it." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "You might think that to find the total sum of numbers from 1 to N, you could multiply N by the result of the recursive call. This is a common misconception where students confuse addition with multiplication. If you use this line instead of the correct one, the program will not compute the sum correctly; instead, it will calculate a product, which is not what you want. For example, sum1toN(3) would incorrectly return 6 (3 * 2) instead of the correct sum of 6 (1 + 2 + 3). The key aspect missing here is the understanding that summation requires adding the current number to the result of the recursive call, not multiplying it." ]
+    }, {
+      "id" : "118383d5-81cb-4aa8-ab26-58e6fe95739d",
+      "line" : {
+        "id" : "a4c68c2e-9a75-4cd2-a2d7-5cd9159b589f",
+        "number" : 0,
+        "content" : "return n - sum1toN(n-1);",
+        "commentList" : [ "You might think that subtracting the result of the recursive call from N could somehow yield the sum of numbers. This is a misunderstanding of how recursion works in this context. If you use this line, the program will not return the correct sum; instead, it will produce a negative number or zero for many inputs. For instance, sum1toN(3) would incorrectly return 3 - 2 = 1 instead of the correct sum of 6. The critical error here is in thinking that subtraction can replace addition in the context of summing a series of numbers." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "You might think that subtracting the result of the recursive call from N could somehow yield the sum of numbers. This is a misunderstanding of how recursion works in this context. If you use this line, the program will not return the correct sum; instead, it will produce a negative number or zero for many inputs. For instance, sum1toN(3) would incorrectly return 3 - 2 = 1 instead of the correct sum of 6. The critical error here is in thinking that subtraction can replace addition in the context of summing a series of numbers." ]
+    }, {
+      "id" : "e348b31f-cb29-4eae-bb7b-0cec82a69afb",
+      "line" : {
+        "id" : "d1f51890-f985-4c47-8432-78a8c06492b9",
+        "number" : 0,
+        "content" : "return sum1toN(n-1);",
+        "commentList" : [ "You might think that simply calling the recursive function without adding N would suffice to get the sum. This line would lead to an infinite recursion if N is greater than 0, as it would keep calling sum1toN with decreasing values of N without ever adding the current number. For example, sum1toN(3) would keep calling sum1toN(2), sum1toN(1), and sum1toN(0) indefinitely, leading to a stack overflow error. The mistake here is in not recognizing that you need to include the current number in the sum to get the correct result." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "You might think that simply calling the recursive function without adding N would suffice to get the sum. This line would lead to an infinite recursion if N is greater than 0, as it would keep calling sum1toN with decreasing values of N without ever adding the current number. For example, sum1toN(3) would keep calling sum1toN(2), sum1toN(1), and sum1toN(0) indefinitely, leading to a stack overflow error. The mistake here is in not recognizing that you need to include the current number in the sum to get the correct result." ]
+    }, {
+      "id" : "5041d240-f925-40b2-a3c0-f8bfa198c2bd",
+      "line" : {
+        "id" : "3f8a400a-4af5-474c-98da-cb54959fc998",
+        "number" : 0,
+        "content" : "return n;",
+        "commentList" : [ "You might think that returning 'n' is a valid base case because it seems logical to return the current number when the recursion stops. However, this would lead to incorrect results because it does not account for the sum of all numbers from 1 to N. Instead, it would just return the last number passed to the function, which does not fulfill the requirement of summing all numbers. The correct base case should return 0, which signifies that when there are no more numbers to add, the sum is complete. By using 'return n;' instead of 'return 0;', you would end up with a result that does not represent the total sum, leading to confusion and incorrect outputs." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "You might think that returning 'n' is a valid base case because it seems logical to return the current number when the recursion stops. However, this would lead to incorrect results because it does not account for the sum of all numbers from 1 to N. Instead, it would just return the last number passed to the function, which does not fulfill the requirement of summing all numbers. The correct base case should return 0, which signifies that when there are no more numbers to add, the sum is complete. By using 'return n;' instead of 'return 0;', you would end up with a result that does not represent the total sum, leading to confusion and incorrect outputs." ]
+    }, {
+      "id" : "5c0708db-0191-4a64-821a-97a1c0c42aef",
+      "line" : {
+        "id" : "abea74ba-f3cc-40a3-8b81-2b0598b38faa",
+        "number" : 0,
+        "content" : "return 1;",
+        "commentList" : [ "You might think that returning '1' is appropriate because it represents the smallest number in the range. However, this would not correctly represent the sum of numbers from 1 to N. Instead, it would incorrectly suggest that the sum is always at least 1, regardless of the value of N. This would lead to incorrect results, especially when N is 0 or negative. The base case should indicate that when there are no more numbers to add, the sum is complete, which is why 'return 0;' is the correct choice. By using 'return 1;', you would misrepresent the total sum, leading to confusion in your results." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "You might think that returning '1' is appropriate because it represents the smallest number in the range. However, this would not correctly represent the sum of numbers from 1 to N. Instead, it would incorrectly suggest that the sum is always at least 1, regardless of the value of N. This would lead to incorrect results, especially when N is 0 or negative. The base case should indicate that when there are no more numbers to add, the sum is complete, which is why 'return 0;' is the correct choice. By using 'return 1;', you would misrepresent the total sum, leading to confusion in your results." ]
+    }, {
+      "id" : "82575b46-75e7-40ad-94dd-344ee272f9c6",
+      "line" : {
+        "id" : "654744a8-6fc2-4eb5-b1eb-369db2633013",
+        "number" : 0,
+        "content" : "return n - 1;",
+        "commentList" : [ "You might consider returning 'n - 1' as a way to indicate that you are still summing numbers, but this is a misunderstanding of how the base case should function. The base case is meant to stop the recursion when it reaches a certain condition, not to continue modifying the input. Returning 'n - 1' would lead to an infinite loop if n is greater than 0, as it would never reach a point where the recursion stops. The correct base case should return 0, indicating that the sum is complete when there are no more numbers to add. By using 'return n - 1;', you would create an error in your program that prevents it from functioning correctly." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "You might consider returning 'n - 1' as a way to indicate that you are still summing numbers, but this is a misunderstanding of how the base case should function. The base case is meant to stop the recursion when it reaches a certain condition, not to continue modifying the input. Returning 'n - 1' would lead to an infinite loop if n is greater than 0, as it would never reach a point where the recursion stops. The correct base case should return 0, indicating that the sum is complete when there are no more numbers to add. By using 'return n - 1;', you would create an error in your program that prevents it from functioning correctly." ]
+    }, {
+      "id" : "ab8c04ed-c085-43d3-b2c6-ef8066be1bfc",
+      "line" : {
+        "id" : "08908568-3427-4abb-a249-2c3d6495f349",
+        "number" : 0,
+        "content" : "if(n != 0){",
+        "commentList" : [ "You might think that using 'if(n >= 0)' is correct because it includes zero in the condition. However, this leads to an incorrect implementation of the sum calculation. If you include zero, the function will return 0 when n is 0, but it will also incorrectly add 0 to the sum when n is greater than 0, which is unnecessary. The correct logic should only sum positive integers, so including zero would not contribute to the total sum and could lead to confusion about the expected output. The correct line specifically checks for positive integers, ensuring that the function behaves as intended." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "You might think that using 'if(n >= 0)' is correct because it includes zero in the condition. However, this leads to an incorrect implementation of the sum calculation. If you include zero, the function will return 0 when n is 0, but it will also incorrectly add 0 to the sum when n is greater than 0, which is unnecessary. The correct logic should only sum positive integers, so including zero would not contribute to the total sum and could lead to confusion about the expected output. The correct line specifically checks for positive integers, ensuring that the function behaves as intended." ]
+    }, {
+      "id" : "8f4807fe-fa53-44a1-9c86-586cdb3c0db3",
+      "line" : {
+        "id" : "8a1c4f70-80f8-4c16-8d60-99711d6ff021",
+        "number" : 0,
+        "content" : "return n - sum1toN(n-1);",
+        "commentList" : [ "You might consider 'if(n < 0)' because you think it might handle negative inputs. However, this condition would incorrectly trigger the base case for negative numbers, which is not what you want in this context. The function is designed to sum numbers from 1 to N, and negative numbers do not fit this requirement. If you use this line, the function would not execute the summation for positive integers, leading to incorrect results. The correct line checks for positive integers, allowing the recursion to function properly." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "You might consider 'if(n < 0)' because you think it might handle negative inputs. However, this condition would incorrectly trigger the base case for negative numbers, which is not what you want in this context. The function is designed to sum numbers from 1 to N, and negative numbers do not fit this requirement. If you use this line, the function would not execute the summation for positive integers, leading to incorrect results. The correct line checks for positive integers, allowing the recursion to function properly." ]
+    }, {
+      "id" : "e654bd46-c157-450f-8e23-249549382a6f",
+      "line" : {
+        "id" : "e6fc3d1a-ba49-4494-9e2c-42accbd1236f",
+        "number" : 0,
+        "content" : "return sum1toN(n-1);",
+        "commentList" : [ "You might think that 'if(n == 1)' is a good stopping point for the recursion because it represents the smallest positive integer. However, this condition would only allow the function to sum up to 1, completely ignoring any larger values of n. If n is greater than 1, the function would not execute the recursive call, and you would miss out on summing all the numbers leading up to n. The correct line checks if n is greater than 0, allowing the function to sum all integers from 1 to n, not just stopping at 1." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "You might think that 'if(n == 1)' is a good stopping point for the recursion because it represents the smallest positive integer. However, this condition would only allow the function to sum up to 1, completely ignoring any larger values of n. If n is greater than 1, the function would not execute the recursive call, and you would miss out on summing all the numbers leading up to n. The correct line checks if n is greater than 0, allowing the function to sum all integers from 1 to n, not just stopping at 1." ]
+    }, {
+      "id" : "91b4d1f1-3b0b-4b37-a8a7-eb991c089087",
+      "line" : {
+        "id" : "cb961c46-34fe-43f1-9821-1a19554c2efc",
+        "number" : 0,
+        "content" : "if(n != 0){",
+        "commentList" : [ "You might think that 'if(n != 0)' is a valid condition because it checks for any non-zero value. However, this condition would allow the function to proceed with negative values, which should not be included in the sum. If n is negative, the function would incorrectly attempt to sum negative integers, leading to unintended behavior. The correct line specifically checks for positive integers, ensuring that the function only processes valid inputs for summation." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "You might think that 'if(n != 0)' is a valid condition because it checks for any non-zero value. However, this condition would allow the function to proceed with negative values, which should not be included in the sum. If n is negative, the function would incorrectly attempt to sum negative integers, leading to unintended behavior. The correct line specifically checks for positive integers, ensuring that the function only processes valid inputs for summation." ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "2253ea67-d93f-4038-858c-d3e9a226a4b0",
+      "line" : {
+        "id" : "785dc2f6-ca1d-4c04-9afe-791703362ddf",
+        "number" : 4,
+        "content" : "            return n + sum1toN(n-1);",
+        "commentList" : [ "This line implements the core logic of the recursive function by returning the sum of the current number 'n' and the result of the same function called with 'n-1'. ", "This effectively breaks down the problem into smaller subproblems, which is a key aspect of recursion.", "The syntax 'return n + sum1toN(n-1);' combines the current value 'n' with the result of the recursive call.", " The '+' operator adds these two values together, while 'sum1toN(n-1)' is a function call that computes the sum of numbers from 1 to 'n-1'." ],
+        "indentLevel" : 3
+      },
+      "helpList" : [ "This line implements the core logic of the recursive function by returning the sum of the current number 'n' and the result of the same function called with 'n-1'. ", "This effectively breaks down the problem into smaller subproblems, which is a key aspect of recursion.", "The syntax 'return n + sum1toN(n-1);' combines the current value 'n' with the result of the recursive call.", " The '+' operator adds these two values together, while 'sum1toN(n-1)' is a function call that computes the sum of numbers from 1 to 'n-1'." ]
+    }, {
+      "id" : "19006345-b136-4f02-ae9b-1522edf4335a",
+      "line" : {
+        "id" : "a438c35c-d097-4e9f-81c1-1d8ca77515fb",
+        "number" : 6,
+        "content" : "        return 0;  ",
+        "commentList" : [ "This line returns 0 when the input n is not greater than 0, which serves as the base case for the recursion. ", "It is crucial because it prevents the recursive calls from continuing indefinitely, thus avoiding a stack overflow error.", "The syntax 'return 0;' is straightforward: 'return' is a keyword that exits the method and sends back a value, in this case, 0. ", "This indicates that the sum of numbers from 1 to 0 is 0, which is mathematically correct." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "This line returns 0 when the input n is not greater than 0, which serves as the base case for the recursion. ", "It is crucial because it prevents the recursive calls from continuing indefinitely, thus avoiding a stack overflow error.", "The syntax 'return 0;' is straightforward: 'return' is a keyword that exits the method and sends back a value, in this case, 0. ", "This indicates that the sum of numbers from 1 to 0 is 0, which is mathematically correct." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "547bfe7b-4057-40d2-bce1-58464a033941",
+    "name" : "Recursively calculate the sum of all numbers from 1 to n",
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "recursion.recursion_sum",
+    "fileName" : "JRecursionSum1_ch.java",
+    "goalDescription" : "Using recursion, complete the sum1toN method so that it returns the total sum of all numbers from 1 to N.\nExamples:\n\n\n    sum1toN(3) => 6\n\n    sum1toN(5) => 15",
+    "correctOutput" : "Sum of 10 Numbers is: 55\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "752d3671-b982-4878-93f1-56f9ef476920",
+      "number" : 1,
+      "content" : "public class JRecursionSum1{",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "97257189-bc91-4b54-858b-3e0c134ca307",
+      "number" : 2,
+      "content" : "    int sum1toN(int n){",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "666bcd32-ea30-48e1-8ac3-7e16d144a912",
+      "number" : 3,
+      "content" : "        if(n > 0){",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3bb01b2a-91f6-4ea4-9e74-ab6f1dfcaafd",
+      "number" : 4,
+      "content" : "            return n + sum1toN(n-1);",
+      "commentList" : [ "This line implements the core logic of the recursive function by returning the sum of the current number 'n' and the result of the same function called with 'n-1'. ", "This effectively breaks down the problem into smaller subproblems, which is a key aspect of recursion.", "The syntax 'return n + sum1toN(n-1);' combines the current value 'n' with the result of the recursive call.", " The '+' operator adds these two values together, while 'sum1toN(n-1)' is a function call that computes the sum of numbers from 1 to 'n-1'." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "ecd801ac-ab4d-4d2d-bae6-1db27cab4f71",
+      "number" : 5,
+      "content" : "        }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9b006919-6f0d-4a8c-8722-d8053b20b88e",
+      "number" : 6,
+      "content" : "        return 0;  ",
+      "commentList" : [ "This line returns 0 when the input n is not greater than 0, which serves as the base case for the recursion. ", "It is crucial because it prevents the recursive calls from continuing indefinitely, thus avoiding a stack overflow error.", "The syntax 'return 0;' is straightforward: 'return' is a keyword that exits the method and sends back a value, in this case, 0. ", "This indicates that the sum of numbers from 1 to 0 is 0, which is mathematically correct." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8ce88e90-06e5-468c-85ab-811d53cfbc7c",
+      "number" : 7,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "915aeac2-6ad3-43e4-ba51-6efb898eb42d",
+      "number" : 8,
+      "content" : "    ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a1447534-a4d1-483a-9311-a22367123589",
+      "number" : 9,
+      "content" : "    public static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "70cfdec9-2730-42b1-b969-65346aa439ee",
+      "number" : 10,
+      "content" : "        JRecursionSum1 rs = new JRecursionSum1();",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b03e098e-77a9-4a03-8c2d-f582791bf7ad",
+      "number" : 11,
+      "content" : "        int n = 10;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8b2e5512-fb11-4448-b1ac-6fd7bce4bff3",
+      "number" : 12,
+      "content" : "        System.out.println(\"Sum of 10 Numbers is: \"+rs.sum1toN(n));",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "19046690-8664-45f4-a525-433829ee28ab",
+      "number" : 13,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "fd104e23-cf0f-4bf2-914a-2381dd8fb283",
+      "number" : 14,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "8c802920-73f5-40fa-a2c9-0cde947d415e",
+      "line" : {
+        "id" : "41c61d1b-99cc-4bdf-b381-19e42f8a5126",
+        "number" : 0,
+        "content" : "return n * sum1toN(n-1);",
+        "commentList" : [ "You might think that to find the total sum of numbers from 1 to N, you could multiply N by the result of the recursive call. This is a common misconception where students confuse addition with multiplication. If you use this line instead of the correct one, the program will not compute the sum correctly; instead, it will calculate a product, which is not what you want. For example, sum1toN(3) would incorrectly return 6 (3 * 2) instead of the correct sum of 6 (1 + 2 + 3). The key aspect missing here is the understanding that summation requires adding the current number to the result of the recursive call, not multiplying it." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "You might think that to find the total sum of numbers from 1 to N, you could multiply N by the result of the recursive call. This is a common misconception where students confuse addition with multiplication. If you use this line instead of the correct one, the program will not compute the sum correctly; instead, it will calculate a product, which is not what you want. For example, sum1toN(3) would incorrectly return 6 (3 * 2) instead of the correct sum of 6 (1 + 2 + 3). The key aspect missing here is the understanding that summation requires adding the current number to the result of the recursive call, not multiplying it." ]
+    }, {
+      "id" : "fe829e7f-0afa-4502-b628-48aa6891c5f6",
+      "line" : {
+        "id" : "b0aa36f0-0ed9-40bb-9b95-b88cc29355e2",
+        "number" : 0,
+        "content" : "return n - sum1toN(n-1);",
+        "commentList" : [ "You might think that subtracting the result of the recursive call from N could somehow yield the sum of numbers. This is a misunderstanding of how recursion works in this context. If you use this line, the program will not return the correct sum; instead, it will produce a negative number or zero for many inputs. For instance, sum1toN(3) would incorrectly return 3 - 2 = 1 instead of the correct sum of 6. The critical error here is in thinking that subtraction can replace addition in the context of summing a series of numbers." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "You might think that subtracting the result of the recursive call from N could somehow yield the sum of numbers. This is a misunderstanding of how recursion works in this context. If you use this line, the program will not return the correct sum; instead, it will produce a negative number or zero for many inputs. For instance, sum1toN(3) would incorrectly return 3 - 2 = 1 instead of the correct sum of 6. The critical error here is in thinking that subtraction can replace addition in the context of summing a series of numbers." ]
+    }, {
+      "id" : "96e8e86d-89a1-428c-b5c9-3971192a0ef7",
+      "line" : {
+        "id" : "ab1b7e9e-d71c-48dd-bb51-944c89431951",
+        "number" : 0,
+        "content" : "return sum1toN(n-1);",
+        "commentList" : [ "You might think that simply calling the recursive function without adding N would suffice to get the sum. This line would lead to an infinite recursion if N is greater than 0, as it would keep calling sum1toN with decreasing values of N without ever adding the current number. For example, sum1toN(3) would keep calling sum1toN(2), sum1toN(1), and sum1toN(0) indefinitely, leading to a stack overflow error. The mistake here is in not recognizing that you need to include the current number in the sum to get the correct result." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "You might think that simply calling the recursive function without adding N would suffice to get the sum. This line would lead to an infinite recursion if N is greater than 0, as it would keep calling sum1toN with decreasing values of N without ever adding the current number. For example, sum1toN(3) would keep calling sum1toN(2), sum1toN(1), and sum1toN(0) indefinitely, leading to a stack overflow error. The mistake here is in not recognizing that you need to include the current number in the sum to get the correct result." ]
+    }, {
+      "id" : "a49afa15-e487-4c37-b0f0-303af505bdb0",
+      "line" : {
+        "id" : "68b68266-8da3-4032-a20d-7a0dad5dd117",
+        "number" : 0,
+        "content" : "return n;",
+        "commentList" : [ "You might think that returning 'n' is a valid base case because it seems logical to return the current number when the recursion stops. However, this would lead to incorrect results because it does not account for the sum of all numbers from 1 to N. Instead, it would just return the last number passed to the function, which does not fulfill the requirement of summing all numbers. The correct base case should return 0, which signifies that when there are no more numbers to add, the sum is complete. By using 'return n;' instead of 'return 0;', you would end up with a result that does not represent the total sum, leading to confusion and incorrect outputs." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "You might think that returning 'n' is a valid base case because it seems logical to return the current number when the recursion stops. However, this would lead to incorrect results because it does not account for the sum of all numbers from 1 to N. Instead, it would just return the last number passed to the function, which does not fulfill the requirement of summing all numbers. The correct base case should return 0, which signifies that when there are no more numbers to add, the sum is complete. By using 'return n;' instead of 'return 0;', you would end up with a result that does not represent the total sum, leading to confusion and incorrect outputs." ]
+    }, {
+      "id" : "db53e076-4bdb-4a78-81e2-3fcb0926fcec",
+      "line" : {
+        "id" : "b54a7631-7cbe-4eec-a22f-707500623080",
+        "number" : 0,
+        "content" : "return 1;",
+        "commentList" : [ "You might think that returning '1' is appropriate because it represents the smallest number in the range. However, this would not correctly represent the sum of numbers from 1 to N. Instead, it would incorrectly suggest that the sum is always at least 1, regardless of the value of N. This would lead to incorrect results, especially when N is 0 or negative. The base case should indicate that when there are no more numbers to add, the sum is complete, which is why 'return 0;' is the correct choice. By using 'return 1;', you would misrepresent the total sum, leading to confusion in your results." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "You might think that returning '1' is appropriate because it represents the smallest number in the range. However, this would not correctly represent the sum of numbers from 1 to N. Instead, it would incorrectly suggest that the sum is always at least 1, regardless of the value of N. This would lead to incorrect results, especially when N is 0 or negative. The base case should indicate that when there are no more numbers to add, the sum is complete, which is why 'return 0;' is the correct choice. By using 'return 1;', you would misrepresent the total sum, leading to confusion in your results." ]
+    }, {
+      "id" : "370832dd-be99-4dfb-b69f-5e8243a017a3",
+      "line" : {
+        "id" : "d3b2fb46-9a38-4331-9eab-cb34136af138",
+        "number" : 0,
+        "content" : "return n - 1;",
+        "commentList" : [ "You might consider returning 'n - 1' as a way to indicate that you are still summing numbers, but this is a misunderstanding of how the base case should function. The base case is meant to stop the recursion when it reaches a certain condition, not to continue modifying the input. Returning 'n - 1' would lead to an infinite loop if n is greater than 0, as it would never reach a point where the recursion stops. The correct base case should return 0, indicating that the sum is complete when there are no more numbers to add. By using 'return n - 1;', you would create an error in your program that prevents it from functioning correctly." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "You might consider returning 'n - 1' as a way to indicate that you are still summing numbers, but this is a misunderstanding of how the base case should function. The base case is meant to stop the recursion when it reaches a certain condition, not to continue modifying the input. Returning 'n - 1' would lead to an infinite loop if n is greater than 0, as it would never reach a point where the recursion stops. The correct base case should return 0, indicating that the sum is complete when there are no more numbers to add. By using 'return n - 1;', you would create an error in your program that prevents it from functioning correctly." ]
+    }, {
+      "id" : "defd2735-0837-4b68-89cc-a8a5cd0e2062",
+      "line" : {
+        "id" : "0edaefe4-831a-4cb2-9f92-3cd1d439fd62",
+        "number" : 0,
+        "content" : "if(n != 0){",
+        "commentList" : [ "You might think that using 'if(n >= 0)' is correct because it includes zero in the condition. However, this leads to an incorrect implementation of the sum calculation. If you include zero, the function will return 0 when n is 0, but it will also incorrectly add 0 to the sum when n is greater than 0, which is unnecessary. The correct logic should only sum positive integers, so including zero would not contribute to the total sum and could lead to confusion about the expected output. The correct line specifically checks for positive integers, ensuring that the function behaves as intended." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "You might think that using 'if(n >= 0)' is correct because it includes zero in the condition. However, this leads to an incorrect implementation of the sum calculation. If you include zero, the function will return 0 when n is 0, but it will also incorrectly add 0 to the sum when n is greater than 0, which is unnecessary. The correct logic should only sum positive integers, so including zero would not contribute to the total sum and could lead to confusion about the expected output. The correct line specifically checks for positive integers, ensuring that the function behaves as intended." ]
+    }, {
+      "id" : "4544758e-63d9-42b9-a0f0-3069fb649a2b",
+      "line" : {
+        "id" : "5dc9a6c2-0a41-4182-a898-ca707a478975",
+        "number" : 0,
+        "content" : "return n - sum1toN(n-1);",
+        "commentList" : [ "You might consider 'if(n < 0)' because you think it might handle negative inputs. However, this condition would incorrectly trigger the base case for negative numbers, which is not what you want in this context. The function is designed to sum numbers from 1 to N, and negative numbers do not fit this requirement. If you use this line, the function would not execute the summation for positive integers, leading to incorrect results. The correct line checks for positive integers, allowing the recursion to function properly." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "You might consider 'if(n < 0)' because you think it might handle negative inputs. However, this condition would incorrectly trigger the base case for negative numbers, which is not what you want in this context. The function is designed to sum numbers from 1 to N, and negative numbers do not fit this requirement. If you use this line, the function would not execute the summation for positive integers, leading to incorrect results. The correct line checks for positive integers, allowing the recursion to function properly." ]
+    }, {
+      "id" : "fe776f84-f4fc-448d-85dd-a088a1dd5f55",
+      "line" : {
+        "id" : "42d0695f-44d4-489f-9ea0-5f386c22fbbd",
+        "number" : 0,
+        "content" : "return sum1toN(n-1);",
+        "commentList" : [ "You might think that 'if(n == 1)' is a good stopping point for the recursion because it represents the smallest positive integer. However, this condition would only allow the function to sum up to 1, completely ignoring any larger values of n. If n is greater than 1, the function would not execute the recursive call, and you would miss out on summing all the numbers leading up to n. The correct line checks if n is greater than 0, allowing the function to sum all integers from 1 to n, not just stopping at 1." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "You might think that 'if(n == 1)' is a good stopping point for the recursion because it represents the smallest positive integer. However, this condition would only allow the function to sum up to 1, completely ignoring any larger values of n. If n is greater than 1, the function would not execute the recursive call, and you would miss out on summing all the numbers leading up to n. The correct line checks if n is greater than 0, allowing the function to sum all integers from 1 to n, not just stopping at 1." ]
+    }, {
+      "id" : "64acc857-b830-433a-b897-c98fce8887f6",
+      "line" : {
+        "id" : "d743ab5f-20ea-4536-aaca-8560046f1a51",
+        "number" : 0,
+        "content" : "if(n != 0){",
+        "commentList" : [ "You might think that 'if(n != 0)' is a valid condition because it checks for any non-zero value. However, this condition would allow the function to proceed with negative values, which should not be included in the sum. If n is negative, the function would incorrectly attempt to sum negative integers, leading to unintended behavior. The correct line specifically checks for positive integers, ensuring that the function only processes valid inputs for summation." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "You might think that 'if(n != 0)' is a valid condition because it checks for any non-zero value. However, this condition would allow the function to proceed with negative values, which should not be included in the sum. If n is negative, the function would incorrectly attempt to sum negative integers, leading to unintended behavior. The correct line specifically checks for positive integers, ensuring that the function only processes valid inputs for summation." ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "d43762d6-c9fc-4491-8a79-2638add6920f",
+      "line" : {
+        "id" : "3bb01b2a-91f6-4ea4-9e74-ab6f1dfcaafd",
+        "number" : 4,
+        "content" : "            return n + sum1toN(n-1);",
+        "commentList" : [ "This line implements the core logic of the recursive function by returning the sum of the current number 'n' and the result of the same function called with 'n-1'. ", "This effectively breaks down the problem into smaller subproblems, which is a key aspect of recursion.", "The syntax 'return n + sum1toN(n-1);' combines the current value 'n' with the result of the recursive call.", " The '+' operator adds these two values together, while 'sum1toN(n-1)' is a function call that computes the sum of numbers from 1 to 'n-1'." ],
+        "indentLevel" : 3
+      },
+      "helpList" : [ "This line implements the core logic of the recursive function by returning the sum of the current number 'n' and the result of the same function called with 'n-1'. ", "This effectively breaks down the problem into smaller subproblems, which is a key aspect of recursion.", "The syntax 'return n + sum1toN(n-1);' combines the current value 'n' with the result of the recursive call.", " The '+' operator adds these two values together, while 'sum1toN(n-1)' is a function call that computes the sum of numbers from 1 to 'n-1'." ]
+    }, {
+      "id" : "db3ff3dc-c000-493d-ade5-ab61d1746c2a",
+      "line" : {
+        "id" : "9b006919-6f0d-4a8c-8722-d8053b20b88e",
+        "number" : 6,
+        "content" : "        return 0;  ",
+        "commentList" : [ "This line returns 0 when the input n is not greater than 0, which serves as the base case for the recursion. ", "It is crucial because it prevents the recursive calls from continuing indefinitely, thus avoiding a stack overflow error.", "The syntax 'return 0;' is straightforward: 'return' is a keyword that exits the method and sends back a value, in this case, 0. ", "This indicates that the sum of numbers from 1 to 0 is 0, which is mathematically correct." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "This line returns 0 when the input n is not greater than 0, which serves as the base case for the recursion. ", "It is crucial because it prevents the recursive calls from continuing indefinitely, thus avoiding a stack overflow error.", "The syntax 'return 0;' is straightforward: 'return' is a keyword that exits the method and sends back a value, in this case, 0. ", "This indicates that the sum of numbers from 1 to 0 is 0, which is mathematically correct." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "80c09f66-da51-4872-b7aa-bc1d3c0b0f11",
+      "alternativeTileIds" : "d3b2fb46-9a38-4331-9eab-cb34136af138,b0aa36f0-0ed9-40bb-9b95-b88cc29355e2",
+      "output" : "Sum of 10 Numbers is: 9\n",
+      "userInput" : ""
+    }, {
+      "id" : "2c3a858a-bd6a-49d0-acac-a3b80d19f963",
+      "alternativeTileIds" : "b0aa36f0-0ed9-40bb-9b95-b88cc29355e2,d3b2fb46-9a38-4331-9eab-cb34136af138",
+      "output" : "Sum of 10 Numbers is: 4\n",
+      "userInput" : ""
+    }, {
+      "id" : "28ace183-c2a3-4f1a-9586-bf17451db5a4",
+      "alternativeTileIds" : "d3b2fb46-9a38-4331-9eab-cb34136af138,9b006919-6f0d-4a8c-8722-d8053b20b88e",
+      "output" : "Sum of 10 Numbers is: 9\n",
+      "userInput" : ""
+    }, {
+      "id" : "9b2f21fd-a123-4d34-b6b4-1eee588e2502",
+      "alternativeTileIds" : "9b006919-6f0d-4a8c-8722-d8053b20b88e,d3b2fb46-9a38-4331-9eab-cb34136af138",
+      "output" : "Sum of 10 Numbers is: 0\n",
+      "userInput" : ""
+    }, {
+      "id" : "ec7745e1-4dac-408b-b35e-7e5383b81fcb",
+      "alternativeTileIds" : "b0aa36f0-0ed9-40bb-9b95-b88cc29355e2,9b006919-6f0d-4a8c-8722-d8053b20b88e",
+      "output" : "Sum of 10 Numbers is: 5\n",
+      "userInput" : ""
+    }, {
+      "id" : "1648e4bf-793e-4e83-bcc3-72c82fac5b56",
+      "alternativeTileIds" : "9b006919-6f0d-4a8c-8722-d8053b20b88e,b0aa36f0-0ed9-40bb-9b95-b88cc29355e2",
+      "output" : "Sum of 10 Numbers is: 0\n",
+      "userInput" : ""
+    }, {
+      "id" : "73bee416-51c1-4da8-9ebd-0317a3fb910f",
+      "alternativeTileIds" : "d3b2fb46-9a38-4331-9eab-cb34136af138,41c61d1b-99cc-4bdf-b381-19e42f8a5126",
+      "output" : "Sum of 10 Numbers is: 9\n",
+      "userInput" : ""
+    }, {
+      "id" : "57d8d2b9-f6d5-40d6-9758-fc87a59c5499",
+      "alternativeTileIds" : "41c61d1b-99cc-4bdf-b381-19e42f8a5126,d3b2fb46-9a38-4331-9eab-cb34136af138",
+      "output" : "Sum of 10 Numbers is: -3628800\n",
+      "userInput" : ""
+    }, {
+      "id" : "3521d87f-0de8-49f9-b9ef-26a9c1b4b235",
+      "alternativeTileIds" : "b0aa36f0-0ed9-40bb-9b95-b88cc29355e2,41c61d1b-99cc-4bdf-b381-19e42f8a5126",
+      "output" : "java.lang.StackOverflowError\nJRecursionSum1.sum1toN(JRecursionSum1.java:3)\n",
+      "userInput" : ""
+    }, {
+      "id" : "beb61da1-a37a-48e4-b190-a30623c4b0dc",
+      "alternativeTileIds" : "41c61d1b-99cc-4bdf-b381-19e42f8a5126,b0aa36f0-0ed9-40bb-9b95-b88cc29355e2",
+      "output" : "java.lang.StackOverflowError\nJRecursionSum1.sum1toN(JRecursionSum1.java:6)\n",
+      "userInput" : ""
+    }, {
+      "id" : "c14deeeb-1ade-4e90-a1b1-5301c066f146",
+      "alternativeTileIds" : "9b006919-6f0d-4a8c-8722-d8053b20b88e,41c61d1b-99cc-4bdf-b381-19e42f8a5126",
+      "output" : "Sum of 10 Numbers is: 0\n",
+      "userInput" : ""
+    }, {
+      "id" : "609023c2-3876-4534-af96-52e761f167ff",
+      "alternativeTileIds" : "41c61d1b-99cc-4bdf-b381-19e42f8a5126,9b006919-6f0d-4a8c-8722-d8053b20b88e",
+      "output" : "Sum of 10 Numbers is: 0\n",
+      "userInput" : ""
+    }, {
+      "id" : "88dddb77-3ef7-495c-a53c-42ff139a74b5",
+      "alternativeTileIds" : "d3b2fb46-9a38-4331-9eab-cb34136af138,b54a7631-7cbe-4eec-a22f-707500623080",
+      "output" : "Sum of 10 Numbers is: 9\n",
+      "userInput" : ""
+    }, {
+      "id" : "115e0959-3f5d-4aab-993e-a4ec7525e23b",
+      "alternativeTileIds" : "b54a7631-7cbe-4eec-a22f-707500623080,d3b2fb46-9a38-4331-9eab-cb34136af138",
+      "output" : "Sum of 10 Numbers is: 1\n",
+      "userInput" : ""
+    }, {
+      "id" : "a568167d-af8e-4a7d-aba1-bec6bc394f03",
+      "alternativeTileIds" : "b0aa36f0-0ed9-40bb-9b95-b88cc29355e2,b54a7631-7cbe-4eec-a22f-707500623080",
+      "output" : "Sum of 10 Numbers is: 6\n",
+      "userInput" : ""
+    }, {
+      "id" : "544887c2-d114-4a16-a196-e15599398eec",
+      "alternativeTileIds" : "b54a7631-7cbe-4eec-a22f-707500623080,b0aa36f0-0ed9-40bb-9b95-b88cc29355e2",
+      "output" : "Sum of 10 Numbers is: 1\n",
+      "userInput" : ""
+    }, {
+      "id" : "94be8000-38d4-4b2c-abb8-952f1e44bbef",
+      "alternativeTileIds" : "9b006919-6f0d-4a8c-8722-d8053b20b88e,b54a7631-7cbe-4eec-a22f-707500623080",
+      "output" : "Sum of 10 Numbers is: 0\n",
+      "userInput" : ""
+    }, {
+      "id" : "c65896a9-c059-42cd-99bd-71183011260d",
+      "alternativeTileIds" : "b54a7631-7cbe-4eec-a22f-707500623080,9b006919-6f0d-4a8c-8722-d8053b20b88e",
+      "output" : "Sum of 10 Numbers is: 1\n",
+      "userInput" : ""
+    }, {
+      "id" : "0ce35559-108b-4db1-a19d-c8fead73aa71",
+      "alternativeTileIds" : "41c61d1b-99cc-4bdf-b381-19e42f8a5126,b54a7631-7cbe-4eec-a22f-707500623080",
+      "output" : "Sum of 10 Numbers is: 3628800\n",
+      "userInput" : ""
+    }, {
+      "id" : "22469d56-97a0-4e10-bc31-d299dba7bf6b",
+      "alternativeTileIds" : "b54a7631-7cbe-4eec-a22f-707500623080,41c61d1b-99cc-4bdf-b381-19e42f8a5126",
+      "output" : "Sum of 10 Numbers is: 1\n",
+      "userInput" : ""
+    }, {
+      "id" : "c75a6d24-1db5-4d6e-88ff-02939e4110b8",
+      "alternativeTileIds" : "d3b2fb46-9a38-4331-9eab-cb34136af138,3bb01b2a-91f6-4ea4-9e74-ab6f1dfcaafd",
+      "output" : "Sum of 10 Numbers is: 9\n",
+      "userInput" : ""
+    }, {
+      "id" : "3a6eacd1-44df-4f4d-a6e7-53d2854b1a09",
+      "alternativeTileIds" : "3bb01b2a-91f6-4ea4-9e74-ab6f1dfcaafd,d3b2fb46-9a38-4331-9eab-cb34136af138",
+      "output" : "Sum of 10 Numbers is: 54\n",
+      "userInput" : ""
+    }, {
+      "id" : "92f096f4-6fb1-4123-b952-e175a4b0fd51",
+      "alternativeTileIds" : "b0aa36f0-0ed9-40bb-9b95-b88cc29355e2,3bb01b2a-91f6-4ea4-9e74-ab6f1dfcaafd",
+      "output" : "java.lang.StackOverflowError\nJRecursionSum1.sum1toN(JRecursionSum1.java:6)\n",
+      "userInput" : ""
+    }, {
+      "id" : "0d13fb98-f1cd-40a4-8b95-2c61643548e6",
+      "alternativeTileIds" : "3bb01b2a-91f6-4ea4-9e74-ab6f1dfcaafd,b0aa36f0-0ed9-40bb-9b95-b88cc29355e2",
+      "output" : "java.lang.StackOverflowError\nJRecursionSum1.sum1toN(JRecursionSum1.java:6)\n",
+      "userInput" : ""
+    }, {
+      "id" : "d5d9e393-44e6-4af1-add8-39ea30b612ac",
+      "alternativeTileIds" : "9b006919-6f0d-4a8c-8722-d8053b20b88e,3bb01b2a-91f6-4ea4-9e74-ab6f1dfcaafd",
+      "output" : "Sum of 10 Numbers is: 0\n",
+      "userInput" : ""
+    }, {
+      "id" : "770731b9-a0c6-4587-bd8c-083211e33a00",
+      "alternativeTileIds" : "41c61d1b-99cc-4bdf-b381-19e42f8a5126,3bb01b2a-91f6-4ea4-9e74-ab6f1dfcaafd",
+      "output" : "java.lang.StackOverflowError\nJRecursionSum1.sum1toN(JRecursionSum1.java:6)\n",
+      "userInput" : ""
+    }, {
+      "id" : "9d64333c-f9dc-433d-a108-2e5e5a14110b",
+      "alternativeTileIds" : "3bb01b2a-91f6-4ea4-9e74-ab6f1dfcaafd,41c61d1b-99cc-4bdf-b381-19e42f8a5126",
+      "output" : "java.lang.StackOverflowError\nJRecursionSum1.sum1toN(JRecursionSum1.java:6)\n",
+      "userInput" : ""
+    }, {
+      "id" : "4353f331-6bd1-4659-ae26-54ab0ca9ef39",
+      "alternativeTileIds" : "b54a7631-7cbe-4eec-a22f-707500623080,3bb01b2a-91f6-4ea4-9e74-ab6f1dfcaafd",
+      "output" : "Sum of 10 Numbers is: 1\n",
+      "userInput" : ""
+    }, {
+      "id" : "4ef96014-9c9e-4cfe-a93a-7e8a13be2fdb",
+      "alternativeTileIds" : "3bb01b2a-91f6-4ea4-9e74-ab6f1dfcaafd,b54a7631-7cbe-4eec-a22f-707500623080",
+      "output" : "Sum of 10 Numbers is: 56\n",
+      "userInput" : ""
+    }, {
+      "id" : "f16c7ea9-88ee-48b8-b842-3314d3212cf4",
+      "alternativeTileIds" : "d3b2fb46-9a38-4331-9eab-cb34136af138,ab1b7e9e-d71c-48dd-bb51-944c89431951",
+      "output" : "Sum of 10 Numbers is: 9\n",
+      "userInput" : ""
+    }, {
+      "id" : "c063672b-74c4-4dc2-a0d4-5fc026130021",
+      "alternativeTileIds" : "ab1b7e9e-d71c-48dd-bb51-944c89431951,d3b2fb46-9a38-4331-9eab-cb34136af138",
+      "output" : "Sum of 10 Numbers is: -1\n",
+      "userInput" : ""
+    }, {
+      "id" : "8e8494ec-e142-4dbd-9652-c0ea4d37cd74",
+      "alternativeTileIds" : "b0aa36f0-0ed9-40bb-9b95-b88cc29355e2,ab1b7e9e-d71c-48dd-bb51-944c89431951",
+      "output" : "java.lang.StackOverflowError\nJRecursionSum1.sum1toN(JRecursionSum1.java:6)\n",
+      "userInput" : ""
+    }, {
+      "id" : "d971d39f-5353-4b5a-ab6a-4a22fcf32404",
+      "alternativeTileIds" : "ab1b7e9e-d71c-48dd-bb51-944c89431951,b0aa36f0-0ed9-40bb-9b95-b88cc29355e2",
+      "output" : "java.lang.StackOverflowError\nJRecursionSum1.sum1toN(JRecursionSum1.java:6)\n",
+      "userInput" : ""
+    }, {
+      "id" : "fb8009ea-74d1-44a2-848a-acf7a06ffe24",
+      "alternativeTileIds" : "9b006919-6f0d-4a8c-8722-d8053b20b88e,ab1b7e9e-d71c-48dd-bb51-944c89431951",
+      "output" : "Sum of 10 Numbers is: 0\n",
+      "userInput" : ""
+    }, {
+      "id" : "5769ddd9-78ce-413c-874c-d2a185d1f53f",
+      "alternativeTileIds" : "ab1b7e9e-d71c-48dd-bb51-944c89431951,9b006919-6f0d-4a8c-8722-d8053b20b88e",
+      "output" : "Sum of 10 Numbers is: 0\n",
+      "userInput" : ""
+    }, {
+      "id" : "8527f94f-831a-44f1-b648-548c6f74be9a",
+      "alternativeTileIds" : "41c61d1b-99cc-4bdf-b381-19e42f8a5126,ab1b7e9e-d71c-48dd-bb51-944c89431951",
+      "output" : "java.lang.StackOverflowError\nJRecursionSum1.sum1toN(JRecursionSum1.java:6)\n",
+      "userInput" : ""
+    }, {
+      "id" : "831745f4-90ff-400f-9ed0-75103672a436",
+      "alternativeTileIds" : "ab1b7e9e-d71c-48dd-bb51-944c89431951,41c61d1b-99cc-4bdf-b381-19e42f8a5126",
+      "output" : "java.lang.StackOverflowError\nJRecursionSum1.sum1toN(JRecursionSum1.java:6)\n",
+      "userInput" : ""
+    }, {
+      "id" : "2730456d-11d9-4223-8ec8-0bad033f3c1c",
+      "alternativeTileIds" : "b54a7631-7cbe-4eec-a22f-707500623080,ab1b7e9e-d71c-48dd-bb51-944c89431951",
+      "output" : "Sum of 10 Numbers is: 1\n",
+      "userInput" : ""
+    }, {
+      "id" : "dd9ba951-ce78-497f-88ff-c806e3402547",
+      "alternativeTileIds" : "ab1b7e9e-d71c-48dd-bb51-944c89431951,b54a7631-7cbe-4eec-a22f-707500623080",
+      "output" : "Sum of 10 Numbers is: 1\n",
+      "userInput" : ""
+    }, {
+      "id" : "96d89d16-2cdd-46b7-927f-10ece330fb8d",
+      "alternativeTileIds" : "3bb01b2a-91f6-4ea4-9e74-ab6f1dfcaafd,ab1b7e9e-d71c-48dd-bb51-944c89431951",
+      "output" : "java.lang.StackOverflowError\nJRecursionSum1.sum1toN(JRecursionSum1.java:6)\n",
+      "userInput" : ""
+    }, {
+      "id" : "68985f15-d501-4754-82af-8be1553d352b",
+      "alternativeTileIds" : "ab1b7e9e-d71c-48dd-bb51-944c89431951,3bb01b2a-91f6-4ea4-9e74-ab6f1dfcaafd",
+      "output" : "java.lang.StackOverflowError\nJRecursionSum1.sum1toN(JRecursionSum1.java:6)\n",
+      "userInput" : ""
+    }, {
+      "id" : "f142e750-d7bd-47df-927a-e27974715b46",
+      "alternativeTileIds" : "d3b2fb46-9a38-4331-9eab-cb34136af138,0edaefe4-831a-4cb2-9f92-3cd1d439fd62",
+      "output" : "/JRecursionSum1.java:9: error: illegal start of expression\n    public static void main(String[] args) {\n    ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "74c3261e-6d9a-4281-8c7b-1c852b4eb35a",
+      "alternativeTileIds" : "0edaefe4-831a-4cb2-9f92-3cd1d439fd62,d3b2fb46-9a38-4331-9eab-cb34136af138",
+      "output" : "/JRecursionSum1.java:9: error: illegal start of expression\n    public static void main(String[] args) {\n    ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "5885a51e-1c38-4c6a-aa2f-ee9cf11b183c",
+      "alternativeTileIds" : "b0aa36f0-0ed9-40bb-9b95-b88cc29355e2,0edaefe4-831a-4cb2-9f92-3cd1d439fd62",
+      "output" : "/JRecursionSum1.java:9: error: illegal start of expression\n    public static void main(String[] args) {\n    ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "e749c217-9e06-483d-8776-f59d38ddf625",
+      "alternativeTileIds" : "0edaefe4-831a-4cb2-9f92-3cd1d439fd62,b0aa36f0-0ed9-40bb-9b95-b88cc29355e2",
+      "output" : "/JRecursionSum1.java:9: error: illegal start of expression\n    public static void main(String[] args) {\n    ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "e9ee0a79-0015-46b4-a436-b4861a4e9dbb",
+      "alternativeTileIds" : "9b006919-6f0d-4a8c-8722-d8053b20b88e,0edaefe4-831a-4cb2-9f92-3cd1d439fd62",
+      "output" : "/JRecursionSum1.java:9: error: illegal start of expression\n    public static void main(String[] args) {\n    ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "c1abf943-b8d8-4b87-b4bb-f3cecb7fb1f3",
+      "alternativeTileIds" : "0edaefe4-831a-4cb2-9f92-3cd1d439fd62,9b006919-6f0d-4a8c-8722-d8053b20b88e",
+      "output" : "/JRecursionSum1.java:9: error: illegal start of expression\n    public static void main(String[] args) {\n    ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "1828754e-4693-4637-85e7-70df3a550614",
+      "alternativeTileIds" : "41c61d1b-99cc-4bdf-b381-19e42f8a5126,0edaefe4-831a-4cb2-9f92-3cd1d439fd62",
+      "output" : "/JRecursionSum1.java:9: error: illegal start of expression\n    public static void main(String[] args) {\n    ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "6d50d269-a109-4c0f-b684-ab963332da34",
+      "alternativeTileIds" : "0edaefe4-831a-4cb2-9f92-3cd1d439fd62,41c61d1b-99cc-4bdf-b381-19e42f8a5126",
+      "output" : "/JRecursionSum1.java:9: error: illegal start of expression\n    public static void main(String[] args) {\n    ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "d17fa4a5-eef6-4542-a03c-6a6e7f3e6d3c",
+      "alternativeTileIds" : "b54a7631-7cbe-4eec-a22f-707500623080,0edaefe4-831a-4cb2-9f92-3cd1d439fd62",
+      "output" : "/JRecursionSum1.java:9: error: illegal start of expression\n    public static void main(String[] args) {\n    ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "97bf5171-070d-4a8c-9d7d-ea9128f5ab37",
+      "alternativeTileIds" : "0edaefe4-831a-4cb2-9f92-3cd1d439fd62,b54a7631-7cbe-4eec-a22f-707500623080",
+      "output" : "/JRecursionSum1.java:9: error: illegal start of expression\n    public static void main(String[] args) {\n    ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "f7bbe720-f675-4791-99db-863044cd09df",
+      "alternativeTileIds" : "3bb01b2a-91f6-4ea4-9e74-ab6f1dfcaafd,0edaefe4-831a-4cb2-9f92-3cd1d439fd62",
+      "output" : "/JRecursionSum1.java:9: error: illegal start of expression\n    public static void main(String[] args) {\n    ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "317087ac-66e5-469e-9ef9-6637ff321ba0",
+      "alternativeTileIds" : "0edaefe4-831a-4cb2-9f92-3cd1d439fd62,3bb01b2a-91f6-4ea4-9e74-ab6f1dfcaafd",
+      "output" : "/JRecursionSum1.java:9: error: illegal start of expression\n    public static void main(String[] args) {\n    ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "cced33d6-0939-4753-8b91-dc78ff818aa6",
+      "alternativeTileIds" : "ab1b7e9e-d71c-48dd-bb51-944c89431951,0edaefe4-831a-4cb2-9f92-3cd1d439fd62",
+      "output" : "/JRecursionSum1.java:9: error: illegal start of expression\n    public static void main(String[] args) {\n    ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "a717330e-b8f4-4086-a0bf-5070810a78e1",
+      "alternativeTileIds" : "0edaefe4-831a-4cb2-9f92-3cd1d439fd62,ab1b7e9e-d71c-48dd-bb51-944c89431951",
+      "output" : "/JRecursionSum1.java:9: error: illegal start of expression\n    public static void main(String[] args) {\n    ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "5b3689ac-2f8f-420b-a4c7-b968ba31350a",
+      "alternativeTileIds" : "d3b2fb46-9a38-4331-9eab-cb34136af138,68b68266-8da3-4032-a20d-7a0dad5dd117",
+      "output" : "Sum of 10 Numbers is: 9\n",
+      "userInput" : ""
+    }, {
+      "id" : "554dee26-ceea-420a-bc74-37e0a314740f",
+      "alternativeTileIds" : "68b68266-8da3-4032-a20d-7a0dad5dd117,d3b2fb46-9a38-4331-9eab-cb34136af138",
+      "output" : "Sum of 10 Numbers is: 10\n",
+      "userInput" : ""
+    }, {
+      "id" : "9eb8c7e6-8e69-42bc-b4f0-5b4f24363c9f",
+      "alternativeTileIds" : "b0aa36f0-0ed9-40bb-9b95-b88cc29355e2,68b68266-8da3-4032-a20d-7a0dad5dd117",
+      "output" : "Sum of 10 Numbers is: 5\n",
+      "userInput" : ""
+    }, {
+      "id" : "df7c5bc2-d20e-4a5c-95b8-1609f2367d34",
+      "alternativeTileIds" : "68b68266-8da3-4032-a20d-7a0dad5dd117,b0aa36f0-0ed9-40bb-9b95-b88cc29355e2",
+      "output" : "Sum of 10 Numbers is: 10\n",
+      "userInput" : ""
+    }, {
+      "id" : "3e514cff-68dc-4ff9-aa43-60140894d599",
+      "alternativeTileIds" : "9b006919-6f0d-4a8c-8722-d8053b20b88e,68b68266-8da3-4032-a20d-7a0dad5dd117",
+      "output" : "Sum of 10 Numbers is: 0\n",
+      "userInput" : ""
+    }, {
+      "id" : "12c99c81-823d-4cfd-b9de-6df579087997",
+      "alternativeTileIds" : "68b68266-8da3-4032-a20d-7a0dad5dd117,9b006919-6f0d-4a8c-8722-d8053b20b88e",
+      "output" : "Sum of 10 Numbers is: 10\n",
+      "userInput" : ""
+    }, {
+      "id" : "84f8258a-71b0-402f-b349-5e4914e69b91",
+      "alternativeTileIds" : "41c61d1b-99cc-4bdf-b381-19e42f8a5126,68b68266-8da3-4032-a20d-7a0dad5dd117",
+      "output" : "Sum of 10 Numbers is: 0\n",
+      "userInput" : ""
+    }, {
+      "id" : "fcebde83-c257-4b11-9e3b-2eec97e5290e",
+      "alternativeTileIds" : "68b68266-8da3-4032-a20d-7a0dad5dd117,41c61d1b-99cc-4bdf-b381-19e42f8a5126",
+      "output" : "Sum of 10 Numbers is: 10\n",
+      "userInput" : ""
+    }, {
+      "id" : "d44a7edc-ba18-4ea3-ad6c-721595fc9cfe",
+      "alternativeTileIds" : "b54a7631-7cbe-4eec-a22f-707500623080,68b68266-8da3-4032-a20d-7a0dad5dd117",
+      "output" : "Sum of 10 Numbers is: 1\n",
+      "userInput" : ""
+    }, {
+      "id" : "86a435bb-f0ff-4f4b-8c3e-1634a8f62025",
+      "alternativeTileIds" : "68b68266-8da3-4032-a20d-7a0dad5dd117,b54a7631-7cbe-4eec-a22f-707500623080",
+      "output" : "Sum of 10 Numbers is: 10\n",
+      "userInput" : ""
+    }, {
+      "id" : "0e01794d-4a5b-4594-991e-7602e96cb0da",
+      "alternativeTileIds" : "3bb01b2a-91f6-4ea4-9e74-ab6f1dfcaafd,68b68266-8da3-4032-a20d-7a0dad5dd117",
+      "output" : "Sum of 10 Numbers is: 55\n",
+      "userInput" : ""
+    }, {
+      "id" : "e76e6f77-1e3e-4a89-8a52-4912c82cf9a4",
+      "alternativeTileIds" : "68b68266-8da3-4032-a20d-7a0dad5dd117,3bb01b2a-91f6-4ea4-9e74-ab6f1dfcaafd",
+      "output" : "Sum of 10 Numbers is: 10\n",
+      "userInput" : ""
+    }, {
+      "id" : "21965e32-f141-4d77-b7ef-d3cb31c937ca",
+      "alternativeTileIds" : "ab1b7e9e-d71c-48dd-bb51-944c89431951,68b68266-8da3-4032-a20d-7a0dad5dd117",
+      "output" : "Sum of 10 Numbers is: 0\n",
+      "userInput" : ""
+    }, {
+      "id" : "561756b9-c075-431f-99d3-53901351d5a8",
+      "alternativeTileIds" : "68b68266-8da3-4032-a20d-7a0dad5dd117,ab1b7e9e-d71c-48dd-bb51-944c89431951",
+      "output" : "Sum of 10 Numbers is: 10\n",
+      "userInput" : ""
+    }, {
+      "id" : "dad8d5e7-8b8e-4584-9f2a-c72b57e2e2fa",
+      "alternativeTileIds" : "0edaefe4-831a-4cb2-9f92-3cd1d439fd62,68b68266-8da3-4032-a20d-7a0dad5dd117",
+      "output" : "/JRecursionSum1.java:9: error: illegal start of expression\n    public static void main(String[] args) {\n    ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "512be289-4379-4356-b42a-19c0f3f8c6aa",
+      "alternativeTileIds" : "68b68266-8da3-4032-a20d-7a0dad5dd117,0edaefe4-831a-4cb2-9f92-3cd1d439fd62",
+      "output" : "/JRecursionSum1.java:9: error: illegal start of expression\n    public static void main(String[] args) {\n    ^\n1 error\n",
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

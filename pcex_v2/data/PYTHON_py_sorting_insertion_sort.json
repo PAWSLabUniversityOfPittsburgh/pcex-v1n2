@@ -1,0 +1,397 @@
+{
+  "id" : "cd4eca7c-93c5-470b-8aaf-0225aec58e91",
+  "language" : "PYTHON",
+  "activityName" : "py_sorting_insertion_sort",
+  "activityGoals" : [ {
+    "id" : "e6717057-124f-4c9a-80c8-dc683bf86f93",
+    "name" : "Insertion Sort",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_sorting_insertion_sort",
+    "fileName" : "insertion_sort_ex.py",
+    "goalDescription" : "Insertion sort works similarly to how one would sort a hand of cards: by choosing an element and searching through the rest of the array to determine its proper place. Construct a function that performs insertion sort in ascending order on the given list. ",
+    "correctOutput" : "[-20, 0, 2, 5, 25, 30]",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "f38768bd-151a-4c91-9992-7b6081504ef3",
+      "number" : 1,
+      "content" : "# Define the insertion sorting function that sorts the given list in an ascending order",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d1e5d700-6fbd-4bfa-a003-184eac0797cc",
+      "number" : 2,
+      "content" : "def insertion_sort(data):",
+      "commentList" : [ "We want to define our function to take in a single parameter -- the list we’d like to sort." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "115aa275-745d-456b-a0a8-1962347807f7",
+      "number" : 3,
+      "content" : "    for i in range(1, len(data)):",
+      "commentList" : [ "The outer loop of insertion sort traverses through the entire list, starting at index 1 (the second element). This is because we want to later create a variable (j) that is always equal to i-1, so we start the outer loop at i=1 to keep j greater than or equal to zero." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b310cc1e-162f-4c4c-9067-ffc49687d143",
+      "number" : 4,
+      "content" : "        current = data[i]",
+      "commentList" : [ "We initialize the variable current equal to the value at index i of the array." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "def87876-229b-49bf-904f-79e51b6b12b9",
+      "number" : 5,
+      "content" : "        j = i-1",
+      "commentList" : [ " Insertion sort works by comparing the current value to its predecessor, and then (if the current value is smaller than its predecessor) comparing the current element to the elements before the predecessor. Therefore, we want a variable to start at i-1 -- the predecessor to the current element." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8934eedc-99ae-4cee-bd49-4cc4edb5bdb3",
+      "number" : 6,
+      "content" : "        while j>=0 and current < data[j]:",
+      "commentList" : [ "The outer loop iterates through the list sequentially, whereas the inner while loop will iterate through the list backwards if the current element is smaller than its predecessor. We want the algorithm to keep comparing current to smaller and smaller elements of the list until it finds the index it should be at, so we initialize the while loop condition to run until either there are no more elements to traverse backwards through, or we find the right place for current to reside in the array" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "cec3c18e-9a55-4475-8c6d-ba99211474bf",
+      "number" : 7,
+      "content" : "            data[j+1] = data[j]",
+      "commentList" : [ "If current is smaller than its predecessor, we want to swap their positions. However, we don’t want to swap current just yet, because we might end up needing to make more swaps afterwards if current still isn’t in the right place. It’s easier to keep track of current’s initial position by instead swapping array elements directly, keeping current in reserve assigned to the current element of the list (that is, the current element before any swaps happened)." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "22ac2f68-37dd-4526-8f6c-99d8188293fc",
+      "number" : 8,
+      "content" : "            j -=1",
+      "commentList" : [ "Since we’re traversing backwards, we need to decrement j." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "31465658-cd91-4edc-b09b-42945d27265f",
+      "number" : 9,
+      "content" : "        data[j+1] = current",
+      "commentList" : [ "When the while loop has finished, we know the proper position of current: index j+1 (and not j, since j decrements after each iteration of the while loop -- if we were to specify that current should go at index j after the loop finishes, current would be one index too far to the left in the array)." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "bffb2fd6-2cd3-4b0a-9971-28243267cbee",
+      "number" : 10,
+      "content" : "    return data",
+      "commentList" : [ "Once the outer loop has finished, the array is sorted and we can return it to the caller." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d5af4967-c6e7-4075-835b-6e30c33224ff",
+      "number" : 11,
+      "content" : "num_list = [30, -20, 25, 0, 2, 5]",
+      "commentList" : [ "We initialize the list." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "4488ee1d-b307-4fbf-b6f1-eaf99ac168c8",
+      "number" : 12,
+      "content" : "print(insertion_sort(num_list))",
+      "commentList" : [ "We call ins_sort() on the list we initialized. Because we want to print the list after it’s been sorted, we enclose the function call in a print statement." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "610473e1-3e79-4b7d-b268-481698aede27",
+    "name" : "Insertion Sort",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_sorting_insertion_sort",
+    "fileName" : "insertion_sort_ch.py",
+    "goalDescription" : "Insertion sort works similarly to how one would sort a hand of cards: by choosing an element and searching through the rest of the array to determine its proper place. Construct a function that performs insertion sort in descending order on the given list.",
+    "correctOutput" : "[30, 25, 5, 2, 0, -20]",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "d12f835a-3728-46d5-957f-20b95589a239",
+      "number" : 1,
+      "content" : "# Define the insertion sorting function that sorts the given list in a descending order",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "dde6efae-dc71-4fad-ac26-7e61740a202f",
+      "number" : 2,
+      "content" : "def insertion_sort(data):",
+      "commentList" : [ "We want to define our function to take in a single parameter -- the list we’d like to sort." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "8cff92a8-d117-4719-8369-d11f747ae388",
+      "number" : 3,
+      "content" : "    for i in range(1, len(data)):",
+      "commentList" : [ "The outer loop of insertion sort traverses through the entire list, starting at index 1 (the second element). This is because we want to later create a variable (j) that is always equal to i-1, so we start the outer loop at i=1 to keep j greater than or equal to zero." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a8749914-67b3-4e0f-a28b-4b4703ffcd4a",
+      "number" : 4,
+      "content" : "        current = data[i]",
+      "commentList" : [ "We initialize the variable current equal to the value at index i of the array." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e6d43e50-f53f-4314-a2f2-168a308f83a7",
+      "number" : 5,
+      "content" : "        j = i-1",
+      "commentList" : [ "Insertion sort works by comparing the current value to its predecessor, and then (if the current value is greater than its predecessor) comparing the current element to the elements before the predecessor. Therefore, we want a variable to start at i-1 -- the predecessor to the current element." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c5a70334-1a2d-4569-8f66-f139f2be2d01",
+      "number" : 6,
+      "content" : "        while j>=0 and current > data[j]:",
+      "commentList" : [ "The outer loop iterates through the list sequentially, whereas the inner while loop will iterate through the list backwards if the current element is greater than its predecessor. We want the algorithm to keep comparing current to larger and larger elements of the list until it finds the index it should be at, so we initialize the while loop condition to run until either there are no more elements to traverse backwards through, or we find the right place for current to reside in the array." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "07b6c62e-8719-455a-877e-5498e09a6e63",
+      "number" : 7,
+      "content" : "            data[j+1] = data[j]",
+      "commentList" : [ "If current is smaller than its predecessor, we want to swap their positions. However, we don’t want to swap current just yet, because we might end up needing to make more swaps afterwards if current still isn’t in the right place. It’s easier to keep track of current’s initial position by instead swapping array elements directly, keeping current in reserve assigned to the current element of the list (that is, the current element before any swaps happened)." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "3e3033db-cad4-4069-b926-3bb7c43063eb",
+      "number" : 8,
+      "content" : "            j -=1",
+      "commentList" : [ "Since we’re traversing backwards, we need to decrement j." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "7d5da758-bc5b-4a33-bab8-b5e6e4469bfc",
+      "number" : 9,
+      "content" : "        data[j+1] = current",
+      "commentList" : [ "When the while loop has finished, we know the proper position of current: index j+1 (and not j, since j decrements after each iteration of the while loop -- if we were to specify that current should go at index j after the loop finishes, current would be one index too far to the left in the array)." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0c314127-eeb1-4f3b-80f7-634a28aa99a8",
+      "number" : 10,
+      "content" : "    return data",
+      "commentList" : [ "Once the outer loop has finished, the array is sorted and we can return it to the caller. " ],
+      "indentLevel" : 1
+    }, {
+      "id" : "aad3b92a-5033-460d-9e6d-a1ca4c9a8ba8",
+      "number" : 11,
+      "content" : "num_list = [30, -20, 25, 0, 2, 5]",
+      "commentList" : [ "We initialized the list" ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c347c041-7862-4e50-abb3-ac23fe4de9c7",
+      "number" : 12,
+      "content" : "print(insertion_sort(num_list))",
+      "commentList" : [ "We call InsSort() on the list we initialized. Because we want to print the list after it’s been sorted, we enclose the function call in a print statement. " ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "9025bce9-4ffb-4ae0-bceb-91f9fcec9fda",
+      "line" : {
+        "id" : "6e9db9d6-65c0-431a-83bb-d33d95466d63",
+        "number" : 0,
+        "content" : "while j>0 and current > data[j]:",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "9965bd56-cae1-4a23-82b2-b2d38ec42356",
+      "line" : {
+        "id" : "96bf52f2-0e1e-4cbc-b470-b6de0b02799a",
+        "number" : 0,
+        "content" : "while j>=0 and current < data[j]:",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "64b2153b-7267-483f-b25c-4b26975c16c5",
+      "line" : {
+        "id" : "24dc2fc8-e259-48a4-aaad-2d17765eb436",
+        "number" : 0,
+        "content" : "data[j] = data[j+1]",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "8e02a2cb-7d03-4c4a-805d-9614dc13cbe0",
+      "line" : {
+        "id" : "59962eb7-9fec-442a-9661-c383ed1a8b5f",
+        "number" : 0,
+        "content" : "data[i+1] = data[i]",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "6181f32a-9e4c-4411-aa61-9094c91bfff0",
+      "line" : {
+        "id" : "19a7fd0a-805a-4e9a-8599-e0d56ff0b508",
+        "number" : 0,
+        "content" : "while j>=0 and current < data[j]:",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "7d17c443-d272-40f5-88e4-50b12dd03f67",
+      "line" : {
+        "id" : "c5a70334-1a2d-4569-8f66-f139f2be2d01",
+        "number" : 6,
+        "content" : "        while j>=0 and current > data[j]:",
+        "commentList" : [ "The outer loop iterates through the list sequentially, whereas the inner while loop will iterate through the list backwards if the current element is greater than its predecessor. We want the algorithm to keep comparing current to larger and larger elements of the list until it finds the index it should be at, so we initialize the while loop condition to run until either there are no more elements to traverse backwards through, or we find the right place for current to reside in the array." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "The outer loop iterates through the list sequentially, whereas the inner while loop will iterate through the list backwards if the current element is greater than its predecessor. We want the algorithm to keep comparing current to larger and larger elements of the list until it finds the index it should be at, so we initialize the while loop condition to run until either there are no more elements to traverse backwards through, or we find the right place for current to reside in the array." ]
+    }, {
+      "id" : "6ee5e97e-7b52-4019-9c3f-aa7aa12d0f76",
+      "line" : {
+        "id" : "07b6c62e-8719-455a-877e-5498e09a6e63",
+        "number" : 7,
+        "content" : "            data[j+1] = data[j]",
+        "commentList" : [ "If current is smaller than its predecessor, we want to swap their positions. However, we don’t want to swap current just yet, because we might end up needing to make more swaps afterwards if current still isn’t in the right place. It’s easier to keep track of current’s initial position by instead swapping array elements directly, keeping current in reserve assigned to the current element of the list (that is, the current element before any swaps happened)." ],
+        "indentLevel" : 3
+      },
+      "helpList" : [ "If current is smaller than its predecessor, we want to swap their positions. However, we don’t want to swap current just yet, because we might end up needing to make more swaps afterwards if current still isn’t in the right place. It’s easier to keep track of current’s initial position by instead swapping array elements directly, keeping current in reserve assigned to the current element of the list (that is, the current element before any swaps happened)." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "401ed4f5-88ed-436c-9d77-6c06d58c1da8",
+      "alternativeTileIds" : "07b6c62e-8719-455a-877e-5498e09a6e63,c5a70334-1a2d-4569-8f66-f139f2be2d01",
+      "output" : "  File \"<string>\", line 6\n    data[j+1] = data[j]\n    ^\nIndentationError: unexpected indent",
+      "userInput" : ""
+    }, {
+      "id" : "bd65758b-8774-4ffa-8a5d-7e8d960ded7c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "640a0ba5-cbb0-4bdf-9137-dbaa53310eae",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "17e1dac2-c6fe-4f67-9acf-58d9e9fdc514",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "78e5412d-8781-464e-b4e2-b6f7136fbc22",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8c7a151a-3c0e-42b0-9da4-2f38fdd5cfbe",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "30df7b8b-e440-4f9b-839a-89d3de229abb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "90cc6751-2df6-4457-ac17-dfff3c2ed32c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "502ebbad-a8e3-4e3c-b9b8-cedd3921e0d6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0bdbeb73-8746-47e5-a792-fd1cfbbd7d75",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "bfddcf49-f888-485e-8d94-10e8675984ec",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c3496023-770c-4c6d-8e80-762f48c96d7b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e63d8bab-e752-4750-b782-e71b21bd356e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a372ecc9-a378-4e12-81c5-d596e165b540",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "13f2f2d6-ae58-49ce-bcf1-752912c623f4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3f4bd51b-bc0e-43cc-8dd2-c437adc8cdf1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d65120b0-b6ea-4e47-852b-3491348a5041",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "70cbf64b-d658-49b2-b1c9-13bed4ae23a9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3f08af1d-d172-4cc5-9eeb-b07607ec9cb9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "73bfc8d5-9b19-4eaa-9938-e0b71aacae19",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9f651093-c762-40e4-81b9-4a51538c0c7b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e90d33aa-a4ec-41bf-8e29-fc33acd76456",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "12de9c6f-3d9f-4a15-aa7d-da63f8a6651f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "71b9ba6c-804f-4db0-a9ee-bd7c793057f7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fe805219-575b-48ca-97ea-8653173155b9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7151c645-8945-4b2b-aee3-5e53a46cfc03",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1f99bca7-da0b-44f7-a292-4e906a1320fd",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "40ca7db4-f7bb-4e8f-adc7-dcc4c0eb3aa3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8dfd8360-f88a-4209-aee0-7bb55b7fa611",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

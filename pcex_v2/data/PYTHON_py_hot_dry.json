@@ -1,0 +1,888 @@
+{
+  "id" : "fdd0c372-7b85-4e98-b51f-33a817b11661",
+  "language" : "PYTHON",
+  "activityName" : "py_hot_dry",
+  "activityGoals" : [ {
+    "id" : "b6c13b28-7430-4ba6-9205-eaf7dcb290af",
+    "name" : "Determining the Weather Condition (Case 1)",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_hot_dry",
+    "fileName" : "py_boolean_dry_hot1.py",
+    "goalDescription" : "Construct a program that determines whether it is both too hot and too dry based on the inputs that it receives from the user.",
+    "correctOutput" : "Enter 1 if it is too hot, otherwise enter 0:\nEnter 1 if it is too dry, otherwise enter 0:\nYes! It is too hot and too dry.",
+    "userInputList" : [ "1", "1" ],
+    "userInput" : "1 1",
+    "lineList" : [ {
+      "id" : "d2a56f8f-9b82-44f9-bcf1-4e1e05d5992e",
+      "number" : 1,
+      "content" : "#Step 1: Read the user input for determining whether it is too hot",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "636be494-4c6f-42e5-9edc-c32b85032e76",
+      "number" : 2,
+      "content" : "text = input(\"Enter 1 if it is too hot, otherwise enter 0:\")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter whether it is too hot, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "14b68fc6-5dfa-4eb5-b1f2-ddc9bbac0762",
+      "number" : 3,
+      "content" : "input_num = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "271f0b72-2b12-4746-ba77-0fc496d9c474",
+      "number" : 4,
+      "content" : "#Step 2: Determine whether it is too hot",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "83bece52-8ae6-4814-9e87-39db5928797f",
+      "number" : 5,
+      "content" : "if input_num == 1 :",
+      "commentList" : [ "To determine whether it is too hot, we need to compare the integer that the user entered with 1. If the integer is 1, then variable too_hot should be initialized to True. Otherwise, variable too_hot should be initialized to False.", "To check if the integer that the user entered is 1, we need to use == operator. ", "If the integer is equal to 1, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a2f198ac-b1f0-4ab0-85e0-1f4e45a6371a",
+      "number" : 6,
+      "content" : "    too_hot = True",
+      "commentList" : [ "This statement initializes variable too_hot to True." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "6aa756c6-c16d-4a36-b3e6-b15c017d9e53",
+      "number" : 7,
+      "content" : "else:",
+      "commentList" : [ "If the above if test fails (i.e., when the integer that the user entered is different from 1), we should initialize variable too_hot to False.", "The statement inside the body of this else statement is executed when the if condition is False, i.e., when the integer that the user entered is different from 1. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "5313f0e2-dec6-4e85-8afc-e0cda5c38436",
+      "number" : 8,
+      "content" : "    too_hot = False",
+      "commentList" : [ "This statement initializes variable too_hot to False." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "5a65b3b0-bcda-4c5a-b954-cfb8e3e5f89f",
+      "number" : 9,
+      "content" : "#Step 3: Read the user input for determining whether it is too dry",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "27ce70f9-a910-4045-9299-7a91ad1e4640",
+      "number" : 10,
+      "content" : "text = input(\"Enter 1 if it is too dry, otherwise enter 0:\")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter whether it is too dry, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0e17a161-56b1-4b20-a064-d19de8087bf5",
+      "number" : 11,
+      "content" : "input_num = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f055185b-7a43-4a9c-b58f-c286d314e146",
+      "number" : 12,
+      "content" : "#Step 4: Determine whether it is too dry",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0aae27f8-7740-41e1-8d5c-83399880ecbc",
+      "number" : 13,
+      "content" : "if input_num == 1 :",
+      "commentList" : [ "To determine whether it is too dry, we need to compare the integer that the user entered with 1. If the integer is 1, then variable too_dry should be initialized to True. Otherwise, variable too_dry should be initialized to False.", "To check if the integer that the user entered is 1, we need to use == operator. ", "If the integer is equal to 1, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ed0251b3-a987-4315-a237-478437432b94",
+      "number" : 14,
+      "content" : "    too_dry = True",
+      "commentList" : [ "This statement initializes variable too_dry to True." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "aa4be3f0-0e1e-4cfd-bbf5-4ad645b1dc30",
+      "number" : 15,
+      "content" : "else:",
+      "commentList" : [ "If the above if test fails (i.e., when the integer that the user entered is different from 1), we should initialize variable too_dry to False.", "The statement inside the body of this else statement is executed when the if condition is False, i.e., when the integer that the user entered is different from 1. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f6fa77ff-9384-4203-87f8-9fde5c0b758a",
+      "number" : 16,
+      "content" : "    too_dry = False",
+      "commentList" : [ "This statement initializes variable too_dry to False." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "aa223c9b-f678-475c-81e1-a4c1f31f0d93",
+      "number" : 17,
+      "content" : "#Step 5: Write the boolean expression to determine whether it is both too hot and too dry",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d1219acb-a1b7-4b3a-aaa7-a7add70cdd3f",
+      "number" : 18,
+      "content" : "result = too_hot and too_dry",
+      "commentList" : [ "We need two conditions to determine whether it is too hot and too dry. We use the and operator to combine the two conditions. The first condition is to test if it is too hot and the second condition is to test if it is too dry.", "Note that the and operator yields the result True if both conditions are True." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c16d8e11-7f9f-499f-afaa-f907dd456546",
+      "number" : 19,
+      "content" : "#Step 6: Print the result",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "33b45279-70f8-40bc-a577-da19d76b8f77",
+      "number" : 20,
+      "content" : "if result == True :",
+      "commentList" : [ "To determine whether it is both too hot and too dry, we need to check the value of variable result. If variable result is True, we print a message that shows it is both too hot and too dry. Otherwise, we print a message that shows the weather condition 'too hot and too dry' is not met.", "To check if the variable result is True, we need to use == operator. Note that we could also use the following if statement to perform this check:<br>if result : ", "If the variable result is True, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "57235b7f-54c3-4333-a24d-8c230d7410cf",
+      "number" : 21,
+      "content" : "    print(\"Yes! It is too hot and too dry.\")",
+      "commentList" : [ "This statement prints to the default standard output stream the text in the double quotes. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c7733b71-fd39-4560-b361-10bd535a975d",
+      "number" : 22,
+      "content" : "else:",
+      "commentList" : [ "If the above if test fails (i.e., when variable result is False), we should print a message that shows the weather condition 'too hot and too dry' is not met.", "The statement inside the body of this else statement is executed when the if condition is False, i.e., when variable result is False. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "1e77ebe1-15ef-4118-9b0d-0d2cba9a7f25",
+      "number" : 23,
+      "content" : "    print(\"No! the weather condition 'too hot and too dry' is not met.\")",
+      "commentList" : [ "This statement prints to the default standard output stream the text in the double quotes. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    } ],
+    "distractorList" : [ {
+      "id" : "750ae9b7-496b-473f-99b2-0572af49e6fc",
+      "line" : {
+        "id" : "daea521f-8cd4-4c9f-9065-28a832f89024",
+        "number" : 0,
+        "content" : "result = not ( too_hot and too_dry )",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "d3fbd6e3-ca71-4845-9ff1-c112a87f7ed9",
+      "line" : {
+        "id" : "c555e518-b30c-45b7-b1cf-87a5e45e5aa4",
+        "number" : 0,
+        "content" : "result = not ( too_hot or too_dry )",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "a71f5da5-c6e6-445c-a545-e180d6310721",
+      "line" : {
+        "id" : "728b6abb-8e5d-4d36-b9ea-854c54c0a8ae",
+        "number" : 0,
+        "content" : "result = not too_hot or not too_dry",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "9db85791-c67d-46e2-af11-e3e2a6458fc1",
+      "line" : {
+        "id" : "876b93b6-ae6b-47a4-9dd7-0fbf71e8dd9d",
+        "number" : 0,
+        "content" : "result = not too_hot and too_dry",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "4e7692fd-282a-4d1d-a105-82cf6754dfb7",
+      "line" : {
+        "id" : "d1219acb-a1b7-4b3a-aaa7-a7add70cdd3f",
+        "number" : 18,
+        "content" : "result = too_hot and too_dry",
+        "commentList" : [ "We need two conditions to determine whether it is too hot and too dry. We use the and operator to combine the two conditions. The first condition is to test if it is too hot and the second condition is to test if it is too dry.", "Note that the and operator yields the result True if both conditions are True." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We need two conditions to determine whether it is too hot and too dry. We use the and operator to combine the two conditions. The first condition is to test if it is too hot and the second condition is to test if it is too dry.", "Note that the and operator yields the result True if both conditions are True." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "1b59ec4a-867c-4203-9c8c-a7fea9711428",
+    "name" : "Determining the Weather Condition (Case 2)",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_hot_dry",
+    "fileName" : "py_boolean_dry_hot2.py",
+    "goalDescription" : "Construct a program that determines whether it is either too hot or too dry (or both) based on the inputs that it receives from the user.",
+    "correctOutput" : "Enter 1 if it is too hot, otherwise enter 0:\nEnter 1 if it is too dry, otherwise enter 0:\nYes! It is either too hot or too dry (or both).",
+    "userInputList" : [ "0", "1" ],
+    "userInput" : "0 1",
+    "lineList" : [ {
+      "id" : "66bba3f7-93dd-4d81-87b6-95ee11508aa2",
+      "number" : 1,
+      "content" : "#Step 1: Read the user input for determining whether it is too hot",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "1ddd95be-c8d4-45bc-b650-2036c8bdb63a",
+      "number" : 2,
+      "content" : "text = input(\"Enter 1 if it is too hot, otherwise enter 0:\")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter whether it is too hot, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c2209cd5-5cfb-499b-b059-44ac20cd6a14",
+      "number" : 3,
+      "content" : "input_num = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "fa4479da-a4ef-45da-a555-0547950c35fa",
+      "number" : 4,
+      "content" : "#Step 2: Determine whether it is too hot",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d5bfdcc5-28dd-4be5-a0d7-162e5fdf3699",
+      "number" : 5,
+      "content" : "if input_num == 1 :",
+      "commentList" : [ "To determine whether it is too hot, we need to compare the integer that the user entered with 1. If the integer is 1, then variable too_hot should be initialized to True. Otherwise, variable too_hot should be initialized to False.", "To check if the integer that the user entered is 1, we need to use == operator. ", "If the integer is equal to 1, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "081421a6-c33e-4e0d-b6f8-897a5aaf9c0d",
+      "number" : 6,
+      "content" : "    too_hot = True",
+      "commentList" : [ "This statement initializes variable too_hot to True." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "ac951912-cd91-47d0-87a4-5b51930519da",
+      "number" : 7,
+      "content" : "else:",
+      "commentList" : [ "If the above if test fails (i.e., when the integer that the user entered is different from 1), we should initialize variable too_hot to False.", "The statement inside the body of this else statement is executed when the if condition is False, i.e., when the integer that the user entered is different from 1. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "aee3be06-cf38-4de7-b1da-521c716918d6",
+      "number" : 8,
+      "content" : "    too_hot = False",
+      "commentList" : [ "This statement initializes variable too_hot to False." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b35f57af-364f-4173-9292-71eb0913fb5c",
+      "number" : 9,
+      "content" : "#Step 3: Read the user input for determining whether it is too dry",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f74aa84e-fd80-4d39-83c8-567a3d57efee",
+      "number" : 10,
+      "content" : "text = input(\"Enter 1 if it is too dry, otherwise enter 0:\")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter whether it is too dry, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "93003a64-36db-4a91-9a15-03f36fbcfae1",
+      "number" : 11,
+      "content" : "input_num = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6ec4894a-332d-4e0b-beb1-1fa45ec12ac2",
+      "number" : 12,
+      "content" : "#Step 4: Determine whether it is too dry",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "7f0a3fbd-2cb6-4480-a616-4ed63db85c18",
+      "number" : 13,
+      "content" : "if input_num == 1 :",
+      "commentList" : [ "To determine whether it is too dry, we need to compare the integer that the user entered with 1. If the integer is 1, then variable too_dry should be initialized to True. Otherwise, variable too_dry should be initialized to False.", "To check if the integer that the user entered is 1, we need to use == operator. ", "If the integer is equal to 1, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b6649685-61de-4e7c-bd0f-18541b03291a",
+      "number" : 14,
+      "content" : "    too_dry = True",
+      "commentList" : [ "This statement initializes variable too_dry to True." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "542d4d5f-9403-439d-86ec-9135bef2dfeb",
+      "number" : 15,
+      "content" : "else:",
+      "commentList" : [ "If the above if test fails (i.e., when the integer that the user entered is different from 1), we should initialize variable too_dry to False.", "The statement inside the body of this else statement is executed when the if condition is False, i.e., when the integer that the user entered is different from 1. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0b917520-38d3-40da-9037-30b3a569e975",
+      "number" : 16,
+      "content" : "    too_dry = False",
+      "commentList" : [ "This statement initializes variable too_dry to False." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "f20939da-6bdf-4c57-a735-95059a29a0d1",
+      "number" : 17,
+      "content" : "#Step 5: Write the boolean expression to determine whether it is either too hot or too dry (or both)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "1fdf2be0-e32e-44ec-95dc-2c5ca675acc7",
+      "number" : 18,
+      "content" : "result = too_hot or too_dry",
+      "commentList" : [ "We need two conditions to determine whether it is either too hot or too dry (or both). We use the or operator to combine the two conditions. The first condition is to test if it is too hot and the second condition is to test if it is too dry.", "Note that the or operator yields the result True if at least one of the conditions is True." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "163a4b6f-1333-42b6-9682-e34878abd4ca",
+      "number" : 19,
+      "content" : "#Step 6: Print the result",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "7290084c-e899-4d94-b113-3ecaad946589",
+      "number" : 20,
+      "content" : "if result == True :",
+      "commentList" : [ "To determine whether it is either too hot or too dry (or both), we need to check the value of variable result. If variable result is True, we print a message that shows it is either too hot or too dry (or both). Otherwise, we print a message that shows the weather condition 'too hot or too dry (or both)' is not met.", "To check if the variable result is True, we need to use == operator. Note that we could also use the following if statement to perform this check:<br>if result : ", "If the variable result is True, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "93e263b6-3cc9-489b-80cd-7e3bcc9ed71a",
+      "number" : 21,
+      "content" : "    print(\"Yes! It is either too hot or too dry (or both).\")",
+      "commentList" : [ "This statement prints to the default standard output stream the text in the double quotes. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "36eb2c9f-2c4e-40d3-88b1-40ade7b330db",
+      "number" : 22,
+      "content" : "else:",
+      "commentList" : [ "If the above if test fails (i.e., when variable result is False), we should print a message that shows the weather condition 'too hot or too dry (or both)' is not met.", "The statement inside the body of this else statement is executed when the if condition is False, i.e., when variable result is False. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "7141e425-2017-4d67-ae49-4c504e4d57fd",
+      "number" : 23,
+      "content" : "    print(\"No! the weather condition 'too hot or too dry (or both)' is not met.\")",
+      "commentList" : [ "This statement prints to the default standard output stream the text in the double quotes. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    } ],
+    "distractorList" : [ {
+      "id" : "467462f0-0230-47ed-b8f2-bbf2974ed56a",
+      "line" : {
+        "id" : "a82ecf1d-d8f9-4985-a4cb-395480730fbf",
+        "number" : 0,
+        "content" : "result = too_hot and too_dry",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "dd301a68-9041-467f-a25b-d406e065e4fc",
+      "line" : {
+        "id" : "4ad11acd-32e4-4bd9-ab6d-aab8a9657e7e",
+        "number" : 0,
+        "content" : "result = too_hot and not too_dry",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "4e44776f-f884-4b99-be16-52f5cade7928",
+      "line" : {
+        "id" : "2b64b8e8-d164-47fb-992c-efe5d8544bdc",
+        "number" : 0,
+        "content" : "result = too_hot or not too_dry",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "77690c70-eaaf-4791-8214-57545ce804ee",
+      "line" : {
+        "id" : "c994958b-600a-4517-b8dc-5fd0f065cd91",
+        "number" : 0,
+        "content" : "result = not (too_hot or too_dry)",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "ae946710-d9c4-4a4e-b727-e2ac639f058f",
+      "line" : {
+        "id" : "1fdf2be0-e32e-44ec-95dc-2c5ca675acc7",
+        "number" : 18,
+        "content" : "result = too_hot or too_dry",
+        "commentList" : [ "We need two conditions to determine whether it is either too hot or too dry (or both). We use the or operator to combine the two conditions. The first condition is to test if it is too hot and the second condition is to test if it is too dry.", "Note that the or operator yields the result True if at least one of the conditions is True." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We need two conditions to determine whether it is either too hot or too dry (or both). We use the or operator to combine the two conditions. The first condition is to test if it is too hot and the second condition is to test if it is too dry.", "Note that the or operator yields the result True if at least one of the conditions is True." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "d53abf6c-c128-4b80-badc-bff6d0ed0fd2",
+      "alternativeTileIds" : "4ad11acd-32e4-4bd9-ab6d-aab8a9657e7e",
+      "output" : null,
+      "userInput" : "0 1"
+    }, {
+      "id" : "9138c255-3a2f-477d-b24c-76d430e20fac",
+      "alternativeTileIds" : "a82ecf1d-d8f9-4985-a4cb-395480730fbf",
+      "output" : null,
+      "userInput" : "0 1"
+    }, {
+      "id" : "aaf411d6-9969-4820-9f76-e3d5b7fcb9b0",
+      "alternativeTileIds" : "2b64b8e8-d164-47fb-992c-efe5d8544bdc",
+      "output" : null,
+      "userInput" : "0 1"
+    }, {
+      "id" : "c7bbf2a7-abb6-48f3-a497-740712acc1d7",
+      "alternativeTileIds" : "c994958b-600a-4517-b8dc-5fd0f065cd91",
+      "output" : null,
+      "userInput" : "0 1"
+    } ],
+    "fullyWorkedOut" : false
+  }, {
+    "id" : "3e13bf84-272f-451a-a2db-db2c17d0f90a",
+    "name" : "Determining the Weather Condition (Case 3)",
+    "order" : 2,
+    "language" : "PYTHON",
+    "activityName" : "py_hot_dry",
+    "fileName" : "py_boolean_dry_hot3.py",
+    "goalDescription" : "Construct a program that determines whether it is too hot but not too dry based on the inputs that it receives from the user.",
+    "correctOutput" : "Enter 1 if it is too hot, otherwise enter 0:\nEnter 1 if it is too dry, otherwise enter 0:\nYes! It is too hot but not too dry.",
+    "userInputList" : [ "1", "0" ],
+    "userInput" : "1 0",
+    "lineList" : [ {
+      "id" : "13961370-9333-442a-ba31-f882347d9328",
+      "number" : 1,
+      "content" : "#Step 1: Read the user input for determining whether it is too hot",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f4f8903c-ae22-496f-984c-dbedbe944588",
+      "number" : 2,
+      "content" : "text = input(\"Enter 1 if it is too hot, otherwise enter 0:\")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter whether it is too hot, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "45bcd6ca-b19d-4262-8f8d-401f42f8dd7b",
+      "number" : 3,
+      "content" : "input_num = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9e0d9c46-d915-4cfa-b112-daf6b8d75475",
+      "number" : 4,
+      "content" : "#Step 2: Determine whether it is too hot",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "5ab1fecd-a16e-496f-adee-92839f8bd2f4",
+      "number" : 5,
+      "content" : "if input_num == 1 :",
+      "commentList" : [ "To determine whether it is too hot, we need to compare the integer that the user entered with 1. If the integer is 1, then variable too_hot should be initialized to True. Otherwise, variable too_hot should be initialized to False.", "To check if the integer that the user entered is 1, we need to use == operator. ", "If the integer is equal to 1, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "3cbd8248-db43-42ec-adfa-dc2d7a2b346a",
+      "number" : 6,
+      "content" : "    too_hot = True",
+      "commentList" : [ "This statement initializes variable too_hot to True." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "52a1cba5-c73c-4acd-a7b8-21d5e3217f4e",
+      "number" : 7,
+      "content" : "else:",
+      "commentList" : [ "If the above if test fails (i.e., when the integer that the user entered is different from 1), we should initialize variable too_hot to False.", "The statement inside the body of this else statement is executed when the if condition is False, i.e., when the integer that the user entered is different from 1. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ef2bb540-7242-43d5-8240-bcc3da2d0386",
+      "number" : 8,
+      "content" : "    too_hot = False",
+      "commentList" : [ "This statement initializes variable too_hot to False." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "0657401f-622f-45b4-824c-207d97a38d25",
+      "number" : 9,
+      "content" : "#Step 3: Read the user input for determining whether it is too dry",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "3721564d-9fc2-41b5-8ea2-81761f434f40",
+      "number" : 10,
+      "content" : "text = input(\"Enter 1 if it is too dry, otherwise enter 0:\")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter whether it is too dry, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0f61cc73-3ea0-4ffe-89de-66d9286cdadf",
+      "number" : 11,
+      "content" : "input_num = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "8173d571-dacb-4abe-ba92-2a5990ef9287",
+      "number" : 12,
+      "content" : "#Step 4: Determine whether it is too dry",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "df1ef21e-46b0-4362-8b0d-00e50c9fa9b6",
+      "number" : 13,
+      "content" : "if input_num == 1 :",
+      "commentList" : [ "To determine whether it is too dry, we need to compare the integer that the user entered with 1. If the integer is 1, then variable too_dry should be initialized to True. Otherwise, variable too_dry should be initialized to False.", "To check if the integer that the user entered is 1, we need to use == operator. ", "If the integer is equal to 1, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "df916b50-7a18-411b-a948-ff5ae48263ab",
+      "number" : 14,
+      "content" : "    too_dry = True",
+      "commentList" : [ "This statement initializes variable too_dry to True." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "2f98949d-fe3f-4853-9647-e3013a0519c4",
+      "number" : 15,
+      "content" : "else:",
+      "commentList" : [ "If the above if test fails (i.e., when the integer that the user entered is different from 1), we should initialize variable too_dry to False.", "The statement inside the body of this else statement is executed when the if condition is False, i.e., when the integer that the user entered is different from 1. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6a6bd6c6-1c54-4b72-af91-cc43aae84263",
+      "number" : 16,
+      "content" : "    too_dry = False",
+      "commentList" : [ "This statement initializes variable too_dry to False." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a19c01c7-0981-4e47-9261-8a5f54fecd7a",
+      "number" : 17,
+      "content" : "#Step 5: Write the boolean expression to determine whether it is too hot but not too dry",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "42adc575-f2ed-41b7-84cb-0e977bfafea8",
+      "number" : 18,
+      "content" : "result = too_hot and not too_dry",
+      "commentList" : [ "We need two conditions to determine whether it is too hot but not too dry. We use the and operator to combine the two conditions. The first condition is to test if it is too hot and the second condition is to test if it is not too dry.", "We test whether it is not too dry by inverting the condition that tests whether it is too dry. Note that we invert the condition by using not operator.", "Note that the and operator yields the result True if both conditions are True. Also, note that the not operator takes a single condition and evaluates to True if that condition is False and to False if the condition is True. " ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f2d873fa-844b-4b8e-bbaa-907db18e0421",
+      "number" : 19,
+      "content" : "#Step 6: Print the result",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "129f20c3-bb64-46a3-8fb1-3d6352c633f9",
+      "number" : 20,
+      "content" : "if result == True :",
+      "commentList" : [ "To determine whether it is too hot but not too dry, we need to check the value of variable result. If variable result is True, we print a message that shows it is too hot but not too dry. Otherwise, we print a message that shows the weather condition 'too hot but not too dry' is not met.", "To check if the variable result is True, we need to use == operator. Note that we could also use the following if statement to perform this check:<br>if result : ", "If the variable result is True, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2b36dd9c-fd0b-499d-a083-4a93e5fb48e8",
+      "number" : 21,
+      "content" : "    print(\"Yes! It is too hot but not too dry.\")",
+      "commentList" : [ "This statement prints to the default standard output stream the text in the double quotes. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "698b140b-24ca-4f80-9231-30770f54ce03",
+      "number" : 22,
+      "content" : "else:",
+      "commentList" : [ "If the above if test fails (i.e., when variable result is False), we should print a message that shows the weather condition 'too hot but not too dry' is not met.", "The statement inside the body of this else statement is executed when the if condition is False, i.e., when variable result is False. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "532523bd-c5cc-423a-a52a-12fa77993a94",
+      "number" : 23,
+      "content" : "    print(\"No! the weather condition 'too hot but not too dry' is not met.\")",
+      "commentList" : [ "This statement prints to the default standard output stream the text in the double quotes. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    } ],
+    "distractorList" : [ {
+      "id" : "6bde43ed-b695-4c09-a7a8-87646504d941",
+      "line" : {
+        "id" : "ce020f81-9548-462b-a9c4-335463fec66f",
+        "number" : 0,
+        "content" : "result = too_hot and too_dry",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "43c043c6-918a-4426-9331-059d6ac9b4a3",
+      "line" : {
+        "id" : "c56ba8c4-d37e-4bdc-9e36-87812a3164c8",
+        "number" : 0,
+        "content" : "result = not too_hot or too_dry",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "06651ec7-b93a-4fd5-81df-98400b410c5a",
+      "line" : {
+        "id" : "7c14d443-a2bc-46d2-b184-cf45e38d801e",
+        "number" : 0,
+        "content" : "result = not too_hot and too_dry",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "8948bc4c-347e-4a96-a743-ce16d8111c70",
+      "line" : {
+        "id" : "a2fb817d-0c53-49e4-aa09-73f42c6b36b3",
+        "number" : 0,
+        "content" : "result = not ( too_hot or too_dry )",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "197bdbea-e9c5-4cbb-8f2a-ab1130852626",
+      "line" : {
+        "id" : "42adc575-f2ed-41b7-84cb-0e977bfafea8",
+        "number" : 18,
+        "content" : "result = too_hot and not too_dry",
+        "commentList" : [ "We need two conditions to determine whether it is too hot but not too dry. We use the and operator to combine the two conditions. The first condition is to test if it is too hot and the second condition is to test if it is not too dry.", "We test whether it is not too dry by inverting the condition that tests whether it is too dry. Note that we invert the condition by using not operator.", "Note that the and operator yields the result True if both conditions are True. Also, note that the not operator takes a single condition and evaluates to True if that condition is False and to False if the condition is True. " ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We need two conditions to determine whether it is too hot but not too dry. We use the and operator to combine the two conditions. The first condition is to test if it is too hot and the second condition is to test if it is not too dry.", "We test whether it is not too dry by inverting the condition that tests whether it is too dry. Note that we invert the condition by using not operator.", "Note that the and operator yields the result True if both conditions are True. Also, note that the not operator takes a single condition and evaluates to True if that condition is False and to False if the condition is True. " ]
+    } ],
+    "alternatives" : [ {
+      "id" : "90e0eb10-d5c2-427f-8650-b772dad200a7",
+      "alternativeTileIds" : "c56ba8c4-d37e-4bdc-9e36-87812a3164c8",
+      "output" : null,
+      "userInput" : "1 0"
+    }, {
+      "id" : "dfdb5400-4350-46e4-aa39-9ca8c5a53d62",
+      "alternativeTileIds" : "ce020f81-9548-462b-a9c4-335463fec66f",
+      "output" : null,
+      "userInput" : "1 0"
+    }, {
+      "id" : "e640387b-d309-4760-8c34-e0abac2b059b",
+      "alternativeTileIds" : "7c14d443-a2bc-46d2-b184-cf45e38d801e",
+      "output" : null,
+      "userInput" : "1 0"
+    }, {
+      "id" : "d6aa8742-ffad-4af0-b6f3-dd1488e8e7a0",
+      "alternativeTileIds" : "a2fb817d-0c53-49e4-aa09-73f42c6b36b3",
+      "output" : null,
+      "userInput" : "1 0"
+    } ],
+    "fullyWorkedOut" : false
+  }, {
+    "id" : "44f2118b-f9cb-4905-b107-8b7b04e53236",
+    "name" : "Determining the Weather Condition (Case 4)",
+    "order" : 3,
+    "language" : "PYTHON",
+    "activityName" : "py_hot_dry",
+    "fileName" : "py_boolean_dry_hot4.py",
+    "goalDescription" : "Construct a program that determines whether it is either too hot or too dry but not both based on the inputs that it receives from the user.",
+    "correctOutput" : "Enter 1 if it is too hot, otherwise enter 0:\nEnter 1 if it is too dry, otherwise enter 0:\nYes! it is either too hot or too dry but not both.",
+    "userInputList" : [ "0", "1" ],
+    "userInput" : "0 1",
+    "lineList" : [ {
+      "id" : "8df201b2-a300-4de1-b35e-61384a99f6a8",
+      "number" : 1,
+      "content" : "#Step 1: Read the user input for determining whether it is too hot",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "89580e3f-9034-4467-85c6-2cc280a0f911",
+      "number" : 2,
+      "content" : "text = input(\"Enter 1 if it is too hot, otherwise enter 0:\")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter whether it is too hot, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "50048821-0142-439f-8bc3-9ba9b24dafd0",
+      "number" : 3,
+      "content" : "input_num = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ddcf3b0c-7fc1-4df2-9a3a-e12066f3fd3d",
+      "number" : 4,
+      "content" : "#Step 2: Determine whether it is too hot",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "72f33459-ec5d-4310-a9e3-1bd8a89b7510",
+      "number" : 5,
+      "content" : "if input_num == 1 :",
+      "commentList" : [ "To determine whether it is too hot, we need to compare the integer that the user entered with 1. If the integer is 1, then variable too_hot should be initialized to True. Otherwise, variable too_hot should be initialized to False.", "To check if the integer that the user entered is 1, we need to use == operator. ", "If the integer is equal to 1, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6cb9a094-bcfe-4805-8d80-6e431ab344bb",
+      "number" : 6,
+      "content" : "    too_hot = True",
+      "commentList" : [ "This statement initializes variable too_hot to True." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "4f86453c-7d16-41e0-9046-03c2e42248a0",
+      "number" : 7,
+      "content" : "else:",
+      "commentList" : [ "If the above if test fails (i.e., when the integer that the user entered is different from 1), we should initialize variable too_hot to False.", "The statement inside the body of this else statement is executed when the if condition is False, i.e., when the integer that the user entered is different from 1. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "52c577ab-b195-4787-b6c5-cf86ae39d857",
+      "number" : 8,
+      "content" : "    too_hot = False",
+      "commentList" : [ "This statement initializes variable too_hot to False." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b581d580-2cf4-436b-ac22-d00f3b8239dc",
+      "number" : 9,
+      "content" : "#Step 3: Read the user input for determining whether it is too dry",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "8691b69a-5778-46f0-8361-9725c260f5a8",
+      "number" : 10,
+      "content" : "text = input(\"Enter 1 if it is too dry, otherwise enter 0:\")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter whether it is too dry, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "87b0732d-a2cd-48aa-bdb4-ad3274309057",
+      "number" : 11,
+      "content" : "input_num = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "8ed91ffa-a00e-4677-9cc6-58ce57bd8aca",
+      "number" : 12,
+      "content" : "#Step 4: Determine whether it is too dry",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "7e902009-29e6-4b4e-8a27-92ab9c5b38bc",
+      "number" : 13,
+      "content" : "if input_num == 1 :",
+      "commentList" : [ "To determine whether it is too dry, we need to compare the integer that the user entered with 1. If the integer is 1, then variable too_dry should be initialized to True. Otherwise, variable too_dry should be initialized to False.", "To check if the integer that the user entered is 1, we need to use == operator. ", "If the integer is equal to 1, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "4c9fc298-469c-4376-afbe-d2b2a07d815b",
+      "number" : 14,
+      "content" : "    too_dry = True",
+      "commentList" : [ "This statement initializes variable too_dry to True." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "cb25895f-fc5f-426a-a724-bdfbb189e6ce",
+      "number" : 15,
+      "content" : "else:",
+      "commentList" : [ "If the above if test fails (i.e., when the integer that the user entered is different from 1), we should initialize variable too_dry to False.", "The statement inside the body of this else statement is executed when the if condition is False, i.e., when the integer that the user entered is different from 1. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c29ebc0c-9f68-4ab4-8f4f-a35ab3f4d54b",
+      "number" : 16,
+      "content" : "    too_dry = False",
+      "commentList" : [ "This statement initializes variable too_dry to False." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "f225fe59-4665-41c8-8488-434b1d461c6c",
+      "number" : 17,
+      "content" : "#Step 5: Write the boolean expression to determine whether it is either too hot or too dry but not both.",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "cce33ab0-cb39-4dbd-b195-a6ef669156d1",
+      "number" : 18,
+      "content" : "result1 = ( too_hot or too_dry ) and not ( too_hot and too_dry )",
+      "commentList" : [ "We need one condition to determine whether it is either too hot or too dry and another condition to test if it is not both too dry and too hot. We use the and operator to combine these two conditions.", "(too_hot or too_dry): We need to combine the too_hot and too_dry conditions using the or operator because it yields True when at least one condition is True.<br><br>not ( too_hot and too_dry ): We check if it's not both too_hot and too_dry by inverting the condition that checks if it's both too hot and too dry. We invert the condition by using not operator.", "Note that the and operator yields the result True if both conditions are True. The or operator, on the other hand, yields the result True if at least one of the conditions is True. Also, note that the not operator takes a single condition and evaluates to True if that condition is False and to False if the condition is True. " ],
+      "indentLevel" : 0
+    }, {
+      "id" : "83db4b1d-a262-4f07-aa84-c22b89b3cc00",
+      "number" : 19,
+      "content" : "result2 = too_hot ^ too_dry",
+      "commentList" : [ "This is a simpler way to check if it is either too hot or too dry but not both. In this expression we combine the conditions using the ^ (called XOR) operator.", "The ^ operator yields the result True if and only if one condition is True but not both." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "55e3dd8b-1501-4f97-a6a2-955db8bc773d",
+      "number" : 20,
+      "content" : "#Step 6: Print the result",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "be134a8b-e12a-496b-82df-901ee8122a63",
+      "number" : 21,
+      "content" : "if result1 == True :",
+      "commentList" : [ "To determine whether it is either too hot or too dry but not both, we need to check the value of variable result1. If variable result1 is True, we print a message that shows it is either too hot or too dry but not both. Otherwise, we print a message that shows the weather condition 'too hot or too dry but not both' is not met.", "To check if the variable result1 is True, we need to use == operator. Note that we could also use the following if statement to perform this check:<br>if result1 : ", "If the variable result1 is True, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2add4e88-456a-413f-ac59-c81b3c2ac12a",
+      "number" : 22,
+      "content" : "    print(\"Yes! it is either too hot or too dry but not both.\")",
+      "commentList" : [ "This statement prints to the default standard output stream the text in the double quotes. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "3a7b5a10-64dd-4eea-8cdc-ba5b6e94a3ef",
+      "number" : 23,
+      "content" : "else:",
+      "commentList" : [ "If the above if test fails (i.e., when variable result is False), we should print a message that shows the weather condition 'too hot or too dry but not both' is not met.", "The statement inside the body of this else statement is executed when the if condition is False, i.e., when variable result is False. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "73eda2a0-3ad3-4631-a028-2117bc8e1d04",
+      "number" : 24,
+      "content" : "    print(\"No! the weather condition 'too hot or too dry but not both' is not met.\")",
+      "commentList" : [ "This statement prints to the default standard output stream the text in the double quotes. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    } ],
+    "distractorList" : [ {
+      "id" : "8189441b-7086-4a63-89bb-5943fe15f2cb",
+      "line" : {
+        "id" : "7f5234bb-dd07-4034-add7-0c02fcfbe73d",
+        "number" : 0,
+        "content" : "result1 = not ( too_hot or too_dry )",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "3f7f5a00-5f5d-4a4b-8703-70304e17c522",
+      "line" : {
+        "id" : "efcd5ff4-7918-42cd-9897-26a1ec09e8ad",
+        "number" : 0,
+        "content" : "result1 = ( too_hot or too_dry ) and ( too_hot and too_dry )",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "fcc8a3e5-c012-413e-9faf-ea760520ca06",
+      "line" : {
+        "id" : "fd0c0312-690d-4b85-b7ea-9aa79bdbbd03",
+        "number" : 0,
+        "content" : "result1 = ( too_hot or too_dry) and not ( too_hot or too_dry )",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "be651f2e-90a4-4ea9-b90d-e1b76446fa1b",
+      "line" : {
+        "id" : "d78d7776-8088-4c92-9b14-cac427c6b011",
+        "number" : 0,
+        "content" : "result1 = ( too_hot or not too_dry) and not ( too_hot and too_dry )",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "1ff41d3e-edd8-4670-8c80-ca102d5bfbfc",
+      "line" : {
+        "id" : "cce33ab0-cb39-4dbd-b195-a6ef669156d1",
+        "number" : 18,
+        "content" : "result1 = ( too_hot or too_dry ) and not ( too_hot and too_dry )",
+        "commentList" : [ "We need one condition to determine whether it is either too hot or too dry and another condition to test if it is not both too dry and too hot. We use the and operator to combine these two conditions.", "(too_hot or too_dry): We need to combine the too_hot and too_dry conditions using the or operator because it yields True when at least one condition is True.<br><br>not ( too_hot and too_dry ): We check if it's not both too_hot and too_dry by inverting the condition that checks if it's both too hot and too dry. We invert the condition by using not operator.", "Note that the and operator yields the result True if both conditions are True. The or operator, on the other hand, yields the result True if at least one of the conditions is True. Also, note that the not operator takes a single condition and evaluates to True if that condition is False and to False if the condition is True. " ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We need one condition to determine whether it is either too hot or too dry and another condition to test if it is not both too dry and too hot. We use the and operator to combine these two conditions.", "(too_hot or too_dry): We need to combine the too_hot and too_dry conditions using the or operator because it yields True when at least one condition is True.<br><br>not ( too_hot and too_dry ): We check if it's not both too_hot and too_dry by inverting the condition that checks if it's both too hot and too dry. We invert the condition by using not operator.", "Note that the and operator yields the result True if both conditions are True. The or operator, on the other hand, yields the result True if at least one of the conditions is True. Also, note that the not operator takes a single condition and evaluates to True if that condition is False and to False if the condition is True. " ]
+    } ],
+    "alternatives" : [ {
+      "id" : "3002ef8a-28ae-454e-9c13-278cc494d376",
+      "alternativeTileIds" : "efcd5ff4-7918-42cd-9897-26a1ec09e8ad",
+      "output" : null,
+      "userInput" : "0 1"
+    }, {
+      "id" : "7920ce26-e0f9-429f-a332-0e7a5ec5dc0e",
+      "alternativeTileIds" : "7f5234bb-dd07-4034-add7-0c02fcfbe73d",
+      "output" : null,
+      "userInput" : "0 1"
+    }, {
+      "id" : "7af388e4-53fa-44a5-9071-1663a22ed7cd",
+      "alternativeTileIds" : "d78d7776-8088-4c92-9b14-cac427c6b011",
+      "output" : null,
+      "userInput" : "0 1"
+    }, {
+      "id" : "8c77e9a4-8daf-49a1-a2fb-d6d32695421e",
+      "alternativeTileIds" : "fd0c0312-690d-4b85-b7ea-9aa79bdbbd03",
+      "output" : null,
+      "userInput" : "0 1"
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

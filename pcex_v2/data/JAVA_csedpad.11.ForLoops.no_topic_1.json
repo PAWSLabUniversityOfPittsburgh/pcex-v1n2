@@ -1,0 +1,288 @@
+{
+  "id" : "9c01ad15-db0e-448c-a4a0-c6519d787165",
+  "language" : "JAVA",
+  "activityName" : "csedpad.11.ForLoops.no_topic_1",
+  "activityGoals" : [ {
+    "id" : "e11f24f8-75ae-4b4a-a34a-f06330e580bd",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.11.ForLoops.no_topic_1",
+    "fileName" : "CountDown.java",
+    "goalDescription" : "this is a program for a countdown display for launching a rocket in space which must show numbers in decreasing order from 10 to 1.",
+    "correctOutput" : "counter = 10\ncounter = 9\ncounter = 8\ncounter = 7\ncounter = 6\ncounter = 5\ncounter = 4\ncounter = 3\ncounter = 2\ncounter = 1\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "d4dbb05f-f7b7-4f50-a699-40b4e354d175",
+      "number" : 1,
+      "content" : "public class CountDown {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "915acc58-c9fe-446d-b6d4-5b3fab344a01",
+      "number" : 2,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "90cf04b2-0756-4e6d-a096-5fca5174d1ac",
+      "number" : 3,
+      "content" : "//Display the value of counter in decreasing manner from 10 to 1.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b782cdb1-1144-49cf-bf1a-71560519bc8c",
+      "number" : 4,
+      "content" : "\t\tfor(int counter=10;counter>0;counter--){",
+      "commentList" : [ "the for loop has initial value of counter as 10, it checks the condition on whether the counter is greater than 0 if true the body of the for loop is executed and the couner value is displayed as it runs from 10 to 1 in decreasing manner. question_1:Please explain what the following for loop does? answer_1: the for loop has initial value of counter as 10, it checks the condition on whether the counter is greater than 0 if true, the body of the for loop is executed and the couner value is displayed as it runs from 10 to 1 in decreasing manner." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "10d848fa-215f-4b67-ba73-3450c774c34a",
+      "number" : 5,
+      "content" : "\t\t\tSystem.out.println(\"counter = \" + counter);",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "d633dc3d-e94a-4615-9cb9-2d746711bbf3",
+      "number" : 6,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "63333ab2-3c4d-4c0b-9139-90e770a07158",
+      "number" : 7,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b889ef07-9166-4ed4-b029-7ea2cb961c3f",
+      "number" : 8,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "626e8e3a-bac0-41e4-9240-73849dfef86b",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.11.ForLoops.no_topic_1",
+    "fileName" : "SumOddNumbers.java",
+    "goalDescription" : "50 chickens are separated in odd-numbered and even-numbered cages with the first chicken being in cage 1 and the last chicken in cage 50. Each cage's number indicates the number of eggs that the chicken lays such that chicken in cage n lays n eggs. How many eggs can be collected from all the chickens in the odd-numbered cages? This program computes that",
+    "correctOutput" : "/SumOddNumbers.java:1: error: class eggsCollectedOddNumbers is public, should be declared in a file named eggsCollectedOddNumbers.java\npublic class eggsCollectedOddNumbers {\n       ^\n1 error\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "e02032f9-ceb2-4a82-a550-981cd9fab6c0",
+      "number" : 1,
+      "content" : "public class eggsCollectedOddNumbers {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "fa4e3c0b-7af9-451a-9271-0394dbbc22ae",
+      "number" : 2,
+      "content" : "    public static void main(String args[]){",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c1fbcebf-1789-4d38-b0b6-160458eba02d",
+      "number" : 3,
+      "content" : "//specify a variable to store the count of all the eggs collected .",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0b91af37-160c-459c-bf25-eb2362b8180b",
+      "number" : 4,
+      "content" : "        int eggsCollected=0;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8c30d829-9c6d-4193-97ba-855d29fa08fe",
+      "number" : 5,
+      "content" : "//find the eggs collected from odd-numberered cages(1-50)",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "85ae86d9-2afd-4065-b469-f725eeea38f0",
+      "number" : 6,
+      "content" : "        for(int i=1; i<=50; i+=2){",
+      "commentList" : [ "the for loop starts from 1 and iterates over the odd numbers less than 50. The eggsCollected in the body of the for loop sums up all the value of the eggs collected for odd-numbered vages question_1: Please explain what the following for loop does? answer_1:the for loop starts from 1 and iterates over the odd numbers less than 50. The eggsCollected in the body of the for loop sums up all the value of the eggs collected for odd-numbered vages" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "384720d8-86c9-4dff-8b33-e005df489a67",
+      "number" : 7,
+      "content" : "            eggsCollected = eggsCollected + i;",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "525fadb4-99fb-41a7-a025-96cd182fa2e1",
+      "number" : 8,
+      "content" : "        }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8f1d5967-045e-404f-b94a-424dde824c47",
+      "number" : 9,
+      "content" : "        System.out.println(\"There are \" + eggsCollected+\" eggs collected\");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5aedd67b-8f25-449e-8d7c-af1d7011032c",
+      "number" : 10,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b8cc13b0-3db8-4ed1-bb25-58aeca6ca713",
+      "number" : 11,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "36677afe-081d-4d78-8ffb-b9b8a5b8bc91",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.11.ForLoops.no_topic_1",
+    "fileName" : "PrimeCheck.java",
+    "goalDescription" : "This program checks whether a number is a prime number or not and displays the result.",
+    "correctOutput" : "79 is a prime number.\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "cdf974f2-37f2-408a-a3eb-1b4d343eddbe",
+      "number" : 1,
+      "content" : "public class PrimeCheck {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c53d0e03-b994-434b-8b0e-3e6038e72af4",
+      "number" : 2,
+      "content" : "    public static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "fcd487af-e3f9-4d62-85c4-0c1b1e4d36c9",
+      "number" : 3,
+      "content" : "//specify a variable  to check whether it is prime or not .",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "008a06ff-1e7c-445d-a6ae-e441e65408fc",
+      "number" : 4,
+      "content" : "        int num = 79;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "af19bd3d-5ba1-479b-aa12-3cc3a9b81df9",
+      "number" : 5,
+      "content" : "        boolean flag = false;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "15a90754-a569-4af0-ad18-e1aa905ff818",
+      "number" : 6,
+      "content" : "//Check whether the number is prime or not.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f4fa4b3e-c422-44ab-828c-742601afe198",
+      "number" : 7,
+      "content" : "        for(int i = 2; i <= num/2; ++i)",
+      "commentList" : [ "the for loop iterates from 2 to num/2 in an increasing manner. the if statement checks if the number is divisible by any number in the range 2 to num/2. If true, the loop breaks and the number is displayed as composite. here 79 is prime and is displayed as prime. question_1: explain what does the following block of code do ? answer_1:  the for loop iterates from 2 to num/2 in an increasing manner. the if statement checks if the number is divisible by any number in the range 2 to num/2. If true, the loop breaks and the number is displayed as composite. here 79 is prime and is displayed as prime." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7d347654-c7bd-48ce-8a14-1f7d38baf89f",
+      "number" : 8,
+      "content" : "        {",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3cc0c5a8-2855-4efc-8c97-3d84a9e29411",
+      "number" : 9,
+      "content" : "            if(num % i == 0)",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "9d240079-6ab5-449d-9d9d-9f29c693b13e",
+      "number" : 10,
+      "content" : "            {",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "7825a8d0-8ee3-481e-b3c4-ef01152e962e",
+      "number" : 11,
+      "content" : "                flag = true;",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "f195cf56-5df9-43e3-9a75-f34b59aa6b24",
+      "number" : 12,
+      "content" : "                break;",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "3bc2c128-6f4d-4f53-b5e2-4f43cebd37ad",
+      "number" : 13,
+      "content" : "            }",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "3409f433-1470-47bf-9529-6bd6e8c622fa",
+      "number" : 14,
+      "content" : "        }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f4379c05-b0b0-4e40-be51-f6f706c7a752",
+      "number" : 15,
+      "content" : "        if (!flag)",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "288b2223-8a0b-46f8-9913-e79480e13ecc",
+      "number" : 16,
+      "content" : "            System.out.println(num + \" is a prime number.\");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "cc488816-2f99-4b69-9412-45af578e4167",
+      "number" : 17,
+      "content" : "        else",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "aee8cebf-8327-4894-9801-1515141c9de7",
+      "number" : 18,
+      "content" : "            System.out.println(num + \" is not a prime number.\");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8849fa09-ec51-4f09-9fd4-7552b96b6b0c",
+      "number" : 19,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "bd0bef5a-fdcd-46dc-8cd0-9a6c821cb554",
+      "number" : 20,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

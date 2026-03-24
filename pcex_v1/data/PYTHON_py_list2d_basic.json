@@ -1,0 +1,990 @@
+{
+  "id" : "3d0e3477-2a83-4ed5-bc16-9c4753d8ee1a",
+  "language" : "PYTHON",
+  "activityName" : "py_list2d_basic",
+  "activityGoals" : [ {
+    "id" : "f71401c1-24ee-48b7-9134-0f43f56be09f",
+    "name" : "Updating Two-Dimensional List (Case 1)",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_list2d_basic",
+    "fileName" : "py_list2d_basic1.py",
+    "goalDescription" : "Construct a program that initializes a 3x4 two-dimensional matrix that has the numbers 1 through 12 for entries, updates the last row to a list filled with 5s, then sets the left-most element in the middle row of the matrix to be 20, and finally prints the matrix.",
+    "correctOutput" : "[[1, 2, 3, 4], [20, 6, 7, 8], [5, 5, 5, 5]]",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "aa7c72ec-83b2-4c8a-b165-cf05a7d0f0be",
+      "number" : 1,
+      "content" : "#Step 1: Define a 3x4 two-dimensional list ",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f35c8d15-1b56-4256-b6cd-2296f81e3751",
+      "number" : 2,
+      "content" : "matrix = [[ 1, 2, 3, 4 ],",
+      "commentList" : [ "We need to use two-dimensional list (a list of lists) to create a matrix. Each matrix row corresponds to a sublist in the two-dimensional list. This statement creates a 3x4 two-dimensional list called matrix and initializes its entries with numbers 1 through 12.", "Note that lists can naturally span multiple lines if we want them to because they are contained by a pair of brackets." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "897a14d7-539f-434c-abd4-cd99137ac229",
+      "number" : 3,
+      "content" : "          [ 5, 6, 7, 8 ],",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "53ab501b-72eb-4915-9bc8-b4f2293d69ea",
+      "number" : 4,
+      "content" : "          [ 9, 10, 11, 12]]",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f3aff87a-5726-44dd-89bc-9e9e8490a296",
+      "number" : 5,
+      "content" : "#Step 2: Update the two-dimensional list ",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c4a4a817-6bb9-4317-8de2-480efa9ac754",
+      "number" : 6,
+      "content" : "matrix[2] = [5, 5, 5, 5]",
+      "commentList" : [ "This statement assigns a list of 5s to the last row of the matrix.", "In a two-dimensional list, we can get an entire matrix row (a nested sublist) by using one index. The row index could start at 0 and continue up to but not including the length of the two-dimensional list, i.e., the number of rows in the two-dimensional list.", "In this statement, the list on the right-hand side of the assignment operator is the new list that we want to assign to the matrix row. The index of the last row in the matrix is 2. So, matrix[2] corresponds to the last row in the matrix." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e8b7549c-9a04-482a-bd36-8894be7e8df8",
+      "number" : 7,
+      "content" : "matrix[1][0] = 20",
+      "commentList" : [ "This statement sets the left-most element in the middle row of the matrix to be 20.", "In a two-dimensional list, we can access an element within a matrix row (a nested sublist) by using two indices. The first index in [] is the row index and the second index in [] is the column index. The row index could start at 0 and continue up to but not including the length of the two-dimensional list, i.e., the number of rows in the two-dimensional list. The column index could start at 0 and continue up to but not including the length of the row, i.e., the number of elements within the row.", "The left-most element of a row has the column index of 0. We want to update the element in the middle row of the matrix, so we should use the row index of 1. So, matrix[1][0] corresponds to the left-most element in the middle row of the matrix." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "becf8c84-a2b2-48c9-a193-89200bd4cdb4",
+      "number" : 8,
+      "content" : "#Step 3: Print the list",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e1bbdc6e-e158-46b3-b2bb-621003b01798",
+      "number" : 9,
+      "content" : "print(matrix)",
+      "commentList" : [ "We can see the content of the two-dimensional list by calling the print function and passing the two-dimensional list to that. This statement will print the entire matrix followed by the end-of-line character." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "c759d2b9-7f82-4584-a697-9b249d527a53",
+      "line" : {
+        "id" : "b15f038f-449a-4ac2-8b23-5a1a561765fa",
+        "number" : 0,
+        "content" : "matrix[3] = [5, 5, 5, 5]",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "bbd50856-f23f-4c11-8904-e9009fe8f8a3",
+      "line" : {
+        "id" : "573f1eb2-2345-4372-8e3b-177b1647840d",
+        "number" : 0,
+        "content" : "matrix[1] = [5, 5, 5, 5]",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "fb12b43a-bbae-4d8d-8f8e-a67a44b8e15b",
+      "line" : {
+        "id" : "f8ba270e-888b-478b-acb6-db46745a5aac",
+        "number" : 0,
+        "content" : "matrix[1][3] = 20",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "40adb979-40c2-4a63-8e84-fbd82324269a",
+      "line" : {
+        "id" : "9b296bb3-e3ee-48dd-b80f-1bdb5769a829",
+        "number" : 0,
+        "content" : "matrix[2][0] = 20",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "7b08b3f2-2bcb-425b-ae19-e576908f2961",
+      "line" : {
+        "id" : "00ee41f8-66a2-4c91-be84-71160dd9cda7",
+        "number" : 0,
+        "content" : "matrix[0][2] = 20",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "7ae1dd26-befe-4326-b518-ecfaeb864ea7",
+      "line" : {
+        "id" : "c4a4a817-6bb9-4317-8de2-480efa9ac754",
+        "number" : 6,
+        "content" : "matrix[2] = [5, 5, 5, 5]",
+        "commentList" : [ "This statement assigns a list of 5s to the last row of the matrix.", "In a two-dimensional list, we can get an entire matrix row (a nested sublist) by using one index. The row index could start at 0 and continue up to but not including the length of the two-dimensional list, i.e., the number of rows in the two-dimensional list.", "In this statement, the list on the right-hand side of the assignment operator is the new list that we want to assign to the matrix row. The index of the last row in the matrix is 2. So, matrix[2] corresponds to the last row in the matrix." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "This statement assigns a list of 5s to the last row of the matrix.", "In a two-dimensional list, we can get an entire matrix row (a nested sublist) by using one index. The row index could start at 0 and continue up to but not including the length of the two-dimensional list, i.e., the number of rows in the two-dimensional list.", "In this statement, the list on the right-hand side of the assignment operator is the new list that we want to assign to the matrix row. The index of the last row in the matrix is 2. So, matrix[2] corresponds to the last row in the matrix." ]
+    }, {
+      "id" : "3dd64dff-c9ca-426c-a3e4-64548b186d94",
+      "line" : {
+        "id" : "e8b7549c-9a04-482a-bd36-8894be7e8df8",
+        "number" : 7,
+        "content" : "matrix[1][0] = 20",
+        "commentList" : [ "This statement sets the left-most element in the middle row of the matrix to be 20.", "In a two-dimensional list, we can access an element within a matrix row (a nested sublist) by using two indices. The first index in [] is the row index and the second index in [] is the column index. The row index could start at 0 and continue up to but not including the length of the two-dimensional list, i.e., the number of rows in the two-dimensional list. The column index could start at 0 and continue up to but not including the length of the row, i.e., the number of elements within the row.", "The left-most element of a row has the column index of 0. We want to update the element in the middle row of the matrix, so we should use the row index of 1. So, matrix[1][0] corresponds to the left-most element in the middle row of the matrix." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "This statement sets the left-most element in the middle row of the matrix to be 20.", "In a two-dimensional list, we can access an element within a matrix row (a nested sublist) by using two indices. The first index in [] is the row index and the second index in [] is the column index. The row index could start at 0 and continue up to but not including the length of the two-dimensional list, i.e., the number of rows in the two-dimensional list. The column index could start at 0 and continue up to but not including the length of the row, i.e., the number of elements within the row.", "The left-most element of a row has the column index of 0. We want to update the element in the middle row of the matrix, so we should use the row index of 1. So, matrix[1][0] corresponds to the left-most element in the middle row of the matrix." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "e2001eab-6fa8-41b5-8c06-b9b3313176b3",
+    "name" : "Updating Two-Dimensional List (Case 2)",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_list2d_basic",
+    "fileName" : "py_list2d_basic2.py",
+    "goalDescription" : "Construct a program that initializes a 3x3 two-dimensional matrix that has the numbers 1 through 9 for entries, updates the middle row to a list filled with 1s, then sets the top-right element of the matrix to be 10, and finally prints the matrix.",
+    "correctOutput" : "[[1, 2, 10], [1, 1, 1], [7, 8, 9]]",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "a6fe65c9-a575-42a8-bad1-2f45aad840a2",
+      "number" : 1,
+      "content" : "#Step 1: Define a 3x3 two-dimensional list ",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d900c4f1-ce1b-4e8f-9181-93af2566636d",
+      "number" : 2,
+      "content" : "matrix = [[ 1, 2, 3 ],",
+      "commentList" : [ "We need to use two-dimensional list (a list of lists) to create a matrix. Each matrix row corresponds to a sublist in the two-dimensional list. This statement creates a 3x3 two-dimensional list called matrix and initializes its entries with numbers 1 through 9.", "Note that lists can naturally span multiple lines if we want them to because they are contained by a pair of brackets." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9a69d978-9698-4d13-b8d9-e25b6dc4d6bb",
+      "number" : 3,
+      "content" : "          [ 4, 5, 6 ],",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9114916a-5914-4149-bc85-92886feece53",
+      "number" : 4,
+      "content" : "          [ 7, 8, 9 ]]",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "bb9e2343-3fbc-470b-9f4e-07b2856ea4f9",
+      "number" : 5,
+      "content" : "#Step 2: Update the two-dimensional list ",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "82bbeec4-801b-4fba-b2d7-972f96c6f448",
+      "number" : 6,
+      "content" : "matrix[1] = [1, 1, 1]",
+      "commentList" : [ "This statement assigns a list of 1s to the middle row of the matrix.", "In a two-dimensional list, we can get an entire matrix row (a nested sublist) by using one index. The row index could start at 0 and continue up to but not including the length of the two-dimensional list, i.e., the number of rows in the two-dimensional list matrix.", "In this statement, the list on the right-hand side of the assignment operator is the new list that we want to assign to the matrix row. The index of the middle row in the matrix is 1. So, matrix[1] corresponds to the middle row in the matrix." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0a7f8654-f9b0-432e-ab27-3ca1dd2ff067",
+      "number" : 7,
+      "content" : "matrix[0][2] = 10",
+      "commentList" : [ "This statement sets the top-right element of the matrix to be 10.", "In a two-dimensional list, we can access an element within a matrix row (a nested sublist) by using two indices. The first index in [] is the row index and the second index in [] is the column index. The row index could start at 0 and continue up to but not including the length of the two-dimensional list, i.e., the number of rows in the two-dimensional list. The column index could start at 0 and continue up to but not including the length of the row, i.e., the number of elements within the row.", "The top-right element of the matrix has the row index of 0 and the column index of 2. So, matrix[0][2] corresponds to the top-right element of the matrix." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "4b3e55ae-f3ae-4376-97b3-316e80d1bc27",
+      "number" : 8,
+      "content" : "#Step 3: Print the list",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9592caaf-e337-45d8-8fe4-bfaf49181fc9",
+      "number" : 9,
+      "content" : "print(matrix)",
+      "commentList" : [ "We can see the content of the two-dimensional list by calling the print function and passing the two-dimensional list to that. This statement will print the entire matrix followed by the end-of-line character." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "753721f6-2479-4f8d-94c4-545092275b5e",
+      "line" : {
+        "id" : "c39051d2-609b-430d-8910-057278620e96",
+        "number" : 0,
+        "content" : "matrix[2] = [1, 1, 1]",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "90d7c981-5b00-4a61-8898-1ad997a42eb8",
+      "line" : {
+        "id" : "061fe1ed-1d0c-4911-ab7e-d330a89db1a5",
+        "number" : 0,
+        "content" : "matrix[0] = [1, 1, 1]",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "ccade04c-2a01-4838-886c-4666f654562b",
+      "line" : {
+        "id" : "d524148a-3cc4-41e2-9775-edc735e58472",
+        "number" : 0,
+        "content" : "matrix[0][3] = 10",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "45f0617d-3a64-4124-94d2-6a24254f8a7a",
+      "line" : {
+        "id" : "808bfa99-1570-495a-9ed9-8a1298bc0c14",
+        "number" : 0,
+        "content" : "matrix[1][3] = 10",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "8fa2f2da-7e22-4bfe-af64-944adc65fbdb",
+      "line" : {
+        "id" : "8ff6757a-749f-42ab-b0de-fc27605de191",
+        "number" : 0,
+        "content" : "matrix[2][0] = 10",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "2bfab507-3686-438e-b86a-3f3dc9d80770",
+      "line" : {
+        "id" : "9627cc4e-4fb2-4617-b9fe-697c8ac455f5",
+        "number" : 0,
+        "content" : "matrix[3][3] = 10",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "09ed367d-f497-4cd9-a714-f71e8d9b4c39",
+      "line" : {
+        "id" : "82bbeec4-801b-4fba-b2d7-972f96c6f448",
+        "number" : 6,
+        "content" : "matrix[1] = [1, 1, 1]",
+        "commentList" : [ "This statement assigns a list of 1s to the middle row of the matrix.", "In a two-dimensional list, we can get an entire matrix row (a nested sublist) by using one index. The row index could start at 0 and continue up to but not including the length of the two-dimensional list, i.e., the number of rows in the two-dimensional list matrix.", "In this statement, the list on the right-hand side of the assignment operator is the new list that we want to assign to the matrix row. The index of the middle row in the matrix is 1. So, matrix[1] corresponds to the middle row in the matrix." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "This statement assigns a list of 1s to the middle row of the matrix.", "In a two-dimensional list, we can get an entire matrix row (a nested sublist) by using one index. The row index could start at 0 and continue up to but not including the length of the two-dimensional list, i.e., the number of rows in the two-dimensional list matrix.", "In this statement, the list on the right-hand side of the assignment operator is the new list that we want to assign to the matrix row. The index of the middle row in the matrix is 1. So, matrix[1] corresponds to the middle row in the matrix." ]
+    }, {
+      "id" : "3246a9d9-5777-413d-b68a-a48f56507cac",
+      "line" : {
+        "id" : "0a7f8654-f9b0-432e-ab27-3ca1dd2ff067",
+        "number" : 7,
+        "content" : "matrix[0][2] = 10",
+        "commentList" : [ "This statement sets the top-right element of the matrix to be 10.", "In a two-dimensional list, we can access an element within a matrix row (a nested sublist) by using two indices. The first index in [] is the row index and the second index in [] is the column index. The row index could start at 0 and continue up to but not including the length of the two-dimensional list, i.e., the number of rows in the two-dimensional list. The column index could start at 0 and continue up to but not including the length of the row, i.e., the number of elements within the row.", "The top-right element of the matrix has the row index of 0 and the column index of 2. So, matrix[0][2] corresponds to the top-right element of the matrix." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "This statement sets the top-right element of the matrix to be 10.", "In a two-dimensional list, we can access an element within a matrix row (a nested sublist) by using two indices. The first index in [] is the row index and the second index in [] is the column index. The row index could start at 0 and continue up to but not including the length of the two-dimensional list, i.e., the number of rows in the two-dimensional list. The column index could start at 0 and continue up to but not including the length of the row, i.e., the number of elements within the row.", "The top-right element of the matrix has the row index of 0 and the column index of 2. So, matrix[0][2] corresponds to the top-right element of the matrix." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "020cd0ce-92e6-4271-9e6b-bbb0c1e4e7a2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "43c7ddf4-4596-4feb-aa55-d1718e4d6a71",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1fd6331e-5ae9-4e6b-a266-5a9be996eae2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "494531c4-3d27-47a9-8bc9-c6a2c84d6347",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "562326cb-cda3-4a5d-ac83-347cf58d64d9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "33d5660b-498d-472b-9144-33e9085249d2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f66eca84-55e8-4829-a121-4a3fd8a88b42",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2987c701-068c-4849-8324-43c0d4cdef31",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d59b2a60-6639-4bd8-b7d8-f86ce22bb294",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8741d923-6d83-44b7-8a51-cb8685a13977",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "314fc9c9-a0b3-4cde-8076-1ab089250850",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9beb4949-b37b-42e4-a31f-751ff1c395a7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a06281c0-c9cd-4f4a-9d0d-2d3b641c0e5f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a94ef016-29d1-451a-bfa3-75af2e972493",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1167663a-70c5-4120-a8a5-8f6062070562",
+      "alternativeTileIds" : "0a7f8654-f9b0-432e-ab27-3ca1dd2ff067,82bbeec4-801b-4fba-b2d7-972f96c6f448",
+      "output" : "[[1, 2, 10], [1, 1, 1], [7, 8, 9]]",
+      "userInput" : ""
+    }, {
+      "id" : "911bfea3-51aa-4875-a80f-b6e4344bd57a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c9c9138a-97e8-4a8e-9d65-fbf84e9c367d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0adef6f6-498f-4bda-86c6-04688e27e888",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9d98debc-beee-464b-93c7-822027171849",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e1112e44-7a49-4e2a-a492-eafe376b3d84",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f541f84b-034e-413f-89c9-190e44c53972",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "22c4f9e6-f4cd-4ddd-93b3-0e6280d426f0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "182b3f52-8bd9-4142-9697-9fbe7a32bbd8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f5443967-c66a-4627-b8ad-7d0d35610bbf",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6f203dd0-7e85-436a-af7c-ca55093c33d6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d7edd575-87fa-4cc7-80b5-691e939c861d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1514feb3-1755-49a8-b1ea-c9fcd35873c7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ce28a4d4-4e0c-4cd5-8d5d-b615f916ebf2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f7baa4b0-cba0-49a5-ab26-3a9a0e6c9b8b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "cd22c6a4-9e60-405f-b360-515ddf9f98e9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9324ca69-b423-4271-9d35-47e36e5c4e3d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8ec57149-9f68-432a-a552-f43c73abf27a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2fd14ded-223b-40cb-bd48-5ce01f22330b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "40546638-47cf-4169-a80b-d866f918bdec",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8d835f8b-afc6-469b-9651-ef79b4686365",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "52b7d62a-d105-4e7a-9fea-7368ae2eda1c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f125a2f2-0bae-4a42-bd52-f7c49f4c0679",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7cda997e-f74b-45af-917f-2fa5f58a3fdb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0aaf1fea-2863-44d7-9234-e9cfd70289c1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5d80e0e7-bfbb-41c3-ad4b-e9931c39856f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0e6e26aa-006e-4ba4-a03a-ea21e0fda036",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "23dc44e0-c2b8-4681-9c22-c6c1561149d6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "85c32aa7-e278-4c1b-8e75-385bd3f9c98f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ad285922-8afa-40fd-85d8-f01d3c70513e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a7e518b5-d8f4-411a-9ad6-86ed54db8c1e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "42f6b02c-d5c9-48f8-9b67-78dd4c7417c9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "013ebeb8-dd1d-4a53-af14-0e4cf5af900b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "74322021-d840-4a01-aa0b-a454a86e00e4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0a44440b-d146-47ed-a5a3-641d8f23d433",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "add6cc0b-1e0c-4893-a3c2-a78f02127cd0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "28f9aaf6-9ca7-43fa-8b9f-30de8558e5f9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1e75ece5-ab3f-4c91-a121-49eb3ce3499d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a98e0296-d035-4c5d-be51-c230fbf59fc1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5de81b2d-ccee-4dc0-b09e-a623d6d3e9cc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6c6b805c-07a8-4232-b023-3009e06993a2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  }, {
+    "id" : "abe11543-3592-4232-8a81-b463e4343905",
+    "name" : "Updating Two-Dimensional List (Case 3)",
+    "order" : 2,
+    "language" : "PYTHON",
+    "activityName" : "py_list2d_basic",
+    "fileName" : "py_list2d_basic3.py",
+    "goalDescription" : "Construct a program that initializes a 2x4 two-dimensional matrix that has multiples of 10 from 10 to 80 for entries, updates the last row to a list holding values 1,3,5,7, then sets the second element of the first row to be 8, and finally prints the matrix.",
+    "correctOutput" : "[[10, 8, 30, 40], [1, 3, 5, 7]]",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "8d73ba8f-b0c7-4d9e-a8df-8f4028ffb674",
+      "number" : 1,
+      "content" : "#Step 1: Define a 2x4 two-dimensional list ",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ef8cf382-3e22-47d3-b787-fb9ba198888b",
+      "number" : 2,
+      "content" : "matrix = [[ 10, 20, 30, 40 ],",
+      "commentList" : [ "We need to use two-dimensional list (a list of lists) to create a matrix. Each matrix row corresponds to a sublist in the two-dimensional list. This statement creates a 2x4 two-dimensional list called matrix and initializes its entries with multiples of 10 from 10 to 80.", "Note that lists can naturally span multiple lines if we want them to because they are contained by a pair of brackets." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "52b1f394-2bd9-4cf7-bfb6-8c6e3b4c5630",
+      "number" : 3,
+      "content" : "          [ 50, 60, 70, 80 ]]",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2d286a35-a34d-4f6b-b577-cfcca5dfe53f",
+      "number" : 4,
+      "content" : "#Step 2: Update the two-dimensional list ",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9ce56fc6-ae8c-4d3e-bc7b-0f04e0a53ce8",
+      "number" : 5,
+      "content" : "matrix[1] = [1, 3, 5, 7]",
+      "commentList" : [ "This statement assigns a list holding values 1,3,5,7 to the last row of the matrix.", "In a two-dimensional list, we can get an entire matrix row (a nested sublist) by using one index. The row index could start at 0 and continue up to but not including the length of the two-dimensional list, i.e., the number of rows in the two-dimensional list.", "In this statement, the list on the right-hand side of the assignment operator is the new list that we want to assign to the matrix row. The index of the last row in the matrix is 1. So, matrix[1] corresponds to the last row in the matrix." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "10cf1bf7-2904-4f81-b0dc-2e6627e4e425",
+      "number" : 6,
+      "content" : "matrix[0][1] = 8",
+      "commentList" : [ "This statement sets the second element of the first row in the matrix to be 8.", "In a two-dimensional list, we can access an element within a matrix row (a nested sublist) by using two indices. The first index in [] is the row index and the second index in [] is the column index. The row index could start at 0 and continue up to but not including the length of the two-dimensional list, i.e., the number of rows in the two-dimensional list. The column index could start at 0 and continue up to but not including the length of the row, i.e., the number of elements within the row.", "The second element of the first row in the matrix has the row index of 0 and the column index of 1. So, matrix[0][1] corresponds to the second element in the first row of the matrix." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c88b44bb-1864-4d32-81c8-c4e1d0e27feb",
+      "number" : 7,
+      "content" : "#Step 3: Print the list",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b493661d-eb1d-4ea6-b955-1c575f0c805c",
+      "number" : 8,
+      "content" : "print(matrix)",
+      "commentList" : [ "We can see the content of the two-dimensional list by calling the print function and passing the two-dimensional list to that. This statement will print the entire matrix." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "7b5d21a1-c5dc-4f90-97f9-15a61189136a",
+      "line" : {
+        "id" : "283135eb-403c-4ffc-b3b7-80c1ee0deaec",
+        "number" : 0,
+        "content" : "matrix[2] = [1, 3, 5, 7]",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "f988bdad-2fcd-4c10-84de-b847da041f26",
+      "line" : {
+        "id" : "5632a981-3acd-4a78-9fa8-7eaef713cb17",
+        "number" : 0,
+        "content" : "matrix[0] = [1, 3, 5, 7]",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "8a07d12e-084a-4412-8979-c8eec58a0fa9",
+      "line" : {
+        "id" : "7d7f83f7-d739-431f-8774-d5b5c0175027",
+        "number" : 0,
+        "content" : "matrix[1][2] = 8",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "16751e8c-7c58-4e19-a75e-cdace8c8d116",
+      "line" : {
+        "id" : "2158a250-db7c-4f88-801f-f02825a41229",
+        "number" : 0,
+        "content" : "matrix[1][0] = 8",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "ee2bf68c-23d0-4ceb-bbb6-bfe061aad853",
+      "line" : {
+        "id" : "274e079f-800e-4433-bbd0-be9535af0503",
+        "number" : 0,
+        "content" : "matrix[2][1] = 8",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "abe869e5-5a47-41be-855d-a952a63e40d6",
+      "line" : {
+        "id" : "e3137531-21c2-4e14-be85-9b0258c0f54a",
+        "number" : 0,
+        "content" : "matrix[0][2] = 8",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "90113da4-6e5e-45c2-b9b3-8b91f63e0079",
+      "line" : {
+        "id" : "9ce56fc6-ae8c-4d3e-bc7b-0f04e0a53ce8",
+        "number" : 5,
+        "content" : "matrix[1] = [1, 3, 5, 7]",
+        "commentList" : [ "This statement assigns a list holding values 1,3,5,7 to the last row of the matrix.", "In a two-dimensional list, we can get an entire matrix row (a nested sublist) by using one index. The row index could start at 0 and continue up to but not including the length of the two-dimensional list, i.e., the number of rows in the two-dimensional list.", "In this statement, the list on the right-hand side of the assignment operator is the new list that we want to assign to the matrix row. The index of the last row in the matrix is 1. So, matrix[1] corresponds to the last row in the matrix." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "This statement assigns a list holding values 1,3,5,7 to the last row of the matrix.", "In a two-dimensional list, we can get an entire matrix row (a nested sublist) by using one index. The row index could start at 0 and continue up to but not including the length of the two-dimensional list, i.e., the number of rows in the two-dimensional list.", "In this statement, the list on the right-hand side of the assignment operator is the new list that we want to assign to the matrix row. The index of the last row in the matrix is 1. So, matrix[1] corresponds to the last row in the matrix." ]
+    }, {
+      "id" : "b5854778-0e5f-410c-98a8-383f51d4b913",
+      "line" : {
+        "id" : "10cf1bf7-2904-4f81-b0dc-2e6627e4e425",
+        "number" : 6,
+        "content" : "matrix[0][1] = 8",
+        "commentList" : [ "This statement sets the second element of the first row in the matrix to be 8.", "In a two-dimensional list, we can access an element within a matrix row (a nested sublist) by using two indices. The first index in [] is the row index and the second index in [] is the column index. The row index could start at 0 and continue up to but not including the length of the two-dimensional list, i.e., the number of rows in the two-dimensional list. The column index could start at 0 and continue up to but not including the length of the row, i.e., the number of elements within the row.", "The second element of the first row in the matrix has the row index of 0 and the column index of 1. So, matrix[0][1] corresponds to the second element in the first row of the matrix." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "This statement sets the second element of the first row in the matrix to be 8.", "In a two-dimensional list, we can access an element within a matrix row (a nested sublist) by using two indices. The first index in [] is the row index and the second index in [] is the column index. The row index could start at 0 and continue up to but not including the length of the two-dimensional list, i.e., the number of rows in the two-dimensional list. The column index could start at 0 and continue up to but not including the length of the row, i.e., the number of elements within the row.", "The second element of the first row in the matrix has the row index of 0 and the column index of 1. So, matrix[0][1] corresponds to the second element in the first row of the matrix." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "95e80f62-d46e-4420-a378-d7d0650a732a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "daf55506-2668-4eed-8fcb-8fc6b43f44df",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5a9b9176-e62a-4c0c-a0e5-c60e18e59948",
+      "alternativeTileIds" : "10cf1bf7-2904-4f81-b0dc-2e6627e4e425,9ce56fc6-ae8c-4d3e-bc7b-0f04e0a53ce8",
+      "output" : "[[10, 8, 30, 40], [1, 3, 5, 7]]",
+      "userInput" : ""
+    }, {
+      "id" : "4a76ec27-8b30-43c2-8b88-13dca2fc9136",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "130b6089-0186-4cfb-9ea5-8d92c5fcbcd4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "aaa2a2f9-aeb6-45c1-8b1d-d0586f32b828",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7b98825c-ab4f-40c6-aefd-546ef660860a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c57e9d6b-b68c-44fd-bf7a-cbb6b09c5a52",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d12d934e-f60f-4e5f-87e2-ebe82bc64fcd",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ebf891f6-9851-4d1e-8a1a-406628e12a0c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1f101231-e473-447e-9a4d-2b607b288b3e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c829d21d-a5da-493b-8fc8-2e27e3cc6dce",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ca66b1ef-a97e-4130-9a09-01574c4d3396",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7a99e9b7-f262-4c48-8f3f-4f167da94719",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1840e949-52ad-40db-90a7-54cf8335eb4b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a1e44f1b-9f47-4582-9b5a-431da419d372",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5bc411f4-a884-4482-a6a4-6aaf70c91500",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "49e0e913-0b0b-4709-bc0e-83938168e9b5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2555bf6d-a8f7-4265-a2f6-ac4376f82a57",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e4c36fba-45d3-4b61-9b34-f1f856ec93c5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2b04b77f-78a3-4a9c-a080-2d474339640b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7557b1df-9ada-4e3c-95c4-a4b8d5a6d30b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2019d868-c8c5-42e4-b5f7-976f35d8699d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9c95fd7e-b531-420d-b77e-9dc96b5baf35",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "efe8ecaf-1d02-4301-bac9-23f9f718cda1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "81922954-ff1b-4e73-b025-93a98066e303",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6e11c3d9-751c-4bb9-ac69-a27bb9dc6e0d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7f928747-deda-4b21-88c0-99ba5cb46cda",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e10e2a68-577b-46e9-b809-49ff540a5404",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "99478f4e-94b3-4eab-bc80-f5299c4d51df",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9ffc0f23-c596-4871-a687-5fd21114a8ac",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6829384b-409f-4d52-9013-b616807f1b58",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ce6fa010-1eab-464e-bfad-74afd3c870da",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1067d14e-b301-4154-92ab-f53a2808f649",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d2dbbe76-a123-466a-b693-43de5fe215d9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ed2c2fae-8f5e-4bcc-9448-d3df8f06a7ca",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "91d61756-65af-4f0f-9001-95aff3a34e7f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a73de20f-dca7-44c1-88d8-c911fa58b1ad",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a87e267b-d48f-4cb5-91c4-6aa21e4d5202",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ec372849-19cc-499f-8466-62602f5940fc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "84557f0d-6f13-4018-80d8-573353846e20",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5f03c236-8607-41d4-b9ca-2f88e081d43e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "00306209-7d34-4d29-9c14-ac50beb0c3ae",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "12763945-a60d-4511-a014-b3e97bf4a5a4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ee5a1cd0-c9f7-496b-8bb9-9f45bcd96983",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "930bbf66-142a-477a-9b8f-82752aad2f5b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0e77a3db-5b9a-4b78-b59a-cbb86e1a9f4d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "546d6e31-f878-4699-8262-56eaac6994b8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "193c4ce7-8428-4983-ae6e-9700f8d9bed5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "96ae42c7-4c2d-46e3-81b9-6cf33fcc2b68",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c75baec9-1308-4803-b55e-4df1f015f595",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d39539f0-2a51-42b7-8b10-830b27bf942c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8e7efe80-6cb8-4217-85d9-7bae72fb7af8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "bc352426-3110-468c-95b2-9ad18a7852d4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "88e41c22-d414-4454-901f-b306a7baeb2f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

@@ -1,0 +1,2317 @@
+{
+  "id" : "d45f3c04-3ff8-4394-a758-faa5f092f3b0",
+  "language" : "PYTHON",
+  "activityName" : "objects_classes_tv",
+  "activityGoals" : [ {
+    "id" : "11638460-5766-42ec-9568-e878a42e4a05",
+    "name" : "The Class for Representing a TV (Case 1)",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "objects_classes_tv",
+    "fileName" : "py_tv1.py",
+    "goalDescription" : "Construct a class that represents a TV. The class should contain data that represents the TV's state (power on or off, current channel). The state of the TV could be accessed or changed only through the getter and setter methods. The class should also include methods to change the state of the TV (turn on/off, change channels). Assume that the valid channel range is from 1 to 120 (both inclusive).",
+    "correctOutput" : "tv1's channel is 30\ntv2's channel is 2",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "c9aa4122-273c-406d-b32c-3b90f8ae3bd5",
+      "number" : 1,
+      "content" : "#Step 1: Define the class",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "82e9026c-3d55-49fb-b3ed-6bd476590392",
+      "number" : 2,
+      "content" : "class TV1 :",
+      "commentList" : [ "We define the class named TV1 to represent a TV." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "5950721c-afbb-409a-8a79-d88d07586fc2",
+      "number" : 3,
+      "content" : "    #Step 1.1: Initialize the state of the TV",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "da772cf9-3e10-47e9-904b-f39473556c80",
+      "number" : 4,
+      "content" : "    def __init__(self):",
+      "commentList" : [ "We want to initialize the attributes of the TV when we create an instance of the TV1 class. We do this by defining an __init__ method, which is run automatically by Python each time an instance is created. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b969f3e5-f77e-42dd-969b-f0c5b36ea682",
+      "number" : 5,
+      "content" : "        self.__on = False",
+      "commentList" : [ "This statement sets the on/off state of the TV to False because, by default, the TV is off.<br>self is the instance of the class and self.__on shows whether the TV is on. The self.__on is True when the TV is on, and False otherwise. We start the attribute name by two underscore (self.__on) to prevent accessing the attribute directly from outside of the class." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "709cfaea-bfc2-4664-b3b5-663bb68e0fb4",
+      "number" : 6,
+      "content" : "        self.__channel = 1   ",
+      "commentList" : [ "This statement sets the TV channel to 1 because, we assume that the default channel of the TV is 1.<br>self is the instance of the class and self.__channel shows the current TV channel. We start the attribute name by two underscore (self.__channel) to prevent accessing the attribute directly from outside of the class." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5f82be91-f568-4742-a2c6-cdb0f013edfb",
+      "number" : 7,
+      "content" : "    #Step 1.2: Define the methods to change the on/off state of the TV ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "897e6345-43df-42a6-af6d-a4608c5fe954",
+      "number" : 8,
+      "content" : "    def turn_on(self) :",
+      "commentList" : [ "This method turns on the TV. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "96ed3a43-20b3-43d0-a6a9-e8cddba091bd",
+      "number" : 9,
+      "content" : "        self.__on = True",
+      "commentList" : [ "This statement sets the on/off state of the TV to True to turn on the TV.<br>self is the instance of the class and self.__on shows whether the TV is on. We start the attribute name by two underscore (self.__on) to prevent accessing the attribute directly from outside of the class." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4154724b-814b-4849-ae05-9091c55a5d0d",
+      "number" : 10,
+      "content" : "    def turn_off(self) :",
+      "commentList" : [ "This method turns off the TV. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d8f196f6-584f-4118-8b19-81eeea5114c2",
+      "number" : 11,
+      "content" : "        self.__on = False",
+      "commentList" : [ "This statement sets the on/off state of the TV to False to turn off the TV.<br>self is the instance of the class and self.__on shows whether the TV is on. We start the attribute name by two underscore (self.__on) to prevent accessing the attribute directly from outside of the class." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "05231f75-c2d6-4b8d-89b8-b57826c2964c",
+      "number" : 12,
+      "content" : "    #Step 1.3: Define the methods to change the channel of the TV ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e6ebb64e-d4eb-40fd-b780-96a51001ed1d",
+      "number" : 13,
+      "content" : "    def set_channel(self, new_channel) :",
+      "commentList" : [ "This method sets the current channel of the TV to a channel (new_channel) that is specified as the method's parameter. The first argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, only the last parameter (new_channel) must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "1ac92163-05c0-474e-a2bc-0b044e61f01b",
+      "number" : 14,
+      "content" : "        if self.__on and new_channel >= 1 and new_channel <= 120 :",
+      "commentList" : [ "We need to perform a test to check whether the conditions for setting the current channel of the TV to the given channel exist. The current channel of the TV could be set to the given channel only when the TV is on and the given channel is within the valid channel range. A valid range for the TV channel is from 1 to 120 (both inclusive).", "The if statement tests whether the TV is on and the given channel is greater than or equal to 1 and less than or equal to 120. If the TV is on and the given channel is greater than or equal to 1 and less than or equal to 120, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped.", "Note that the and operator yields the result True if both conditions are True." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "838f88fd-5733-4e12-a9c3-b182893d4a2b",
+      "number" : 15,
+      "content" : "            self.__channel = new_channel",
+      "commentList" : [ "This statement sets the current TV channel to the given value (new_channel).<br>self is the instance of the class and self.__channel shows the current TV channel. We start the attribute name by two underscore (self.__channel) to prevent accessing the attribute directly from outside of the class." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "e42ad0ea-c6e9-47f6-927d-56e4513fa121",
+      "number" : 16,
+      "content" : "    def channel_up(self) :",
+      "commentList" : [ "This method increases the current channel number of the TV by 1. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.<br><br>This method does not have any parameters because the only data that we need to use in this method are the instance attributes of the class (the TV on/off state and the current channel of the TV) and we can directly access the instance attributes from the methods that are inside the class. ", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "91020634-ef06-4e2b-99f1-51606483d093",
+      "number" : 17,
+      "content" : "        if self.__on and self.__channel < 120 :",
+      "commentList" : [ "We need to perform a test to check whether the conditions for increasing the current channel number by 1 exist. The current channel of the TV could be increased by 1 only when the TV is on and the current channel is less than 120.", "The if statement tests whether the TV is on and the current channel is less than 120. If the TV is on and the current channel is less than 120, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped.", "Note that the and operator yields the result True if both conditions are True." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1e5b11f7-983c-4990-bcd9-6f720d846a14",
+      "number" : 18,
+      "content" : "            self.__channel += 1",
+      "commentList" : [ "This statement increases the current channel number of the TV by 1.<br>self is the instance of the class and self.__channel shows the current TV channel. We start the attribute name by two underscore (self.__channel) to prevent accessing the attribute directly from outside of the class.", "The increment operator (+=) adds 1 to the value of instance attribute self.__channel and the result is stored back into the instance attribute self.__channel. Therefore, it is functionally equivalent to the statement self.__channel = self.__channel + 1." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "8c24c0a5-b9c7-4219-9a9d-f61e498f21a3",
+      "number" : 19,
+      "content" : "    def channel_down(self) :",
+      "commentList" : [ "This method decrease the current channel number of the TV by 1. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.<br><br>This method does not have any parameters because the only data that we need to use in this method are the instance attributes of the class (the TV on/off state and the current channel of the TV) and we can directly access the instance attributes from the methods that are inside the class. ", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "62916249-eee1-4b1b-8686-e54a11fba15e",
+      "number" : 20,
+      "content" : "        if self.__on and self.__channel > 1 :",
+      "commentList" : [ "We need to perform a test to check whether the conditions for decreasing the current channel number by 1 exist. The channel of the TV could be decreased by 1 only when the TV is on and the current channel is greater than 1.", "The if statement tests whether the TV is on and the current channel is greater than 1. If the TV is on and the current channel is greater than 1, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped.", "Note that the and operator yields the result True if both conditions are True." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e78a14f8-34c1-443b-9a15-21c9d1cffecb",
+      "number" : 21,
+      "content" : "            self.__channel -= 1",
+      "commentList" : [ "This statement decreases the channel number of the TV by 1.<br>self is the instance of the class and self.__channel shows the current TV channel. We start the attribute name by two underscore (self.__channel) to prevent accessing the attribute directly from outside of the class.", "The decrement operator (-=) subtracts 1 from the value of instance attribute self.__channel and the result is stored back into the instance attribute self.__channel. Therefore, it is functionally equivalent to the statement self.__channel = self.__channel - 1. " ],
+      "indentLevel" : 3
+    }, {
+      "id" : "e6a03cd7-8ca2-4f0c-9831-31af840b0f2d",
+      "number" : 22,
+      "content" : "    #Step 1.4: Define the methods to get the current state of the TV ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d93bc062-6160-49a0-9eee-e9ec1e210761",
+      "number" : 23,
+      "content" : "    def get_channel(self) :",
+      "commentList" : [ "This method returns the current channel of the TV. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e027d310-dd4c-4e69-9a9b-ef8b3b72be8a",
+      "number" : 24,
+      "content" : "        return self.__channel",
+      "commentList" : [ "This statement returns the current channel of the TV.<br>self is the instance of the class and self.__channel is the current channel of the instance. We start the attribute name by two underscore (self.__channel) to prevent accessing the attribute directly from outside of the class." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d4429652-6b4f-497b-8616-25eb6dca2f9f",
+      "number" : 25,
+      "content" : "    def is_on(self) :",
+      "commentList" : [ "This method returns whether the TV is on/off. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "f6669f5c-6bdc-451b-98f0-86a97cc87b7d",
+      "number" : 26,
+      "content" : "        return self.__on",
+      "commentList" : [ "This statement returns whether the TV is on/off.<br>self is the instance of the class and self.__on shows whether the TV is on. We start the attribute name by two underscore (self.__on) to prevent accessing the attribute directly from outside of the class." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4c815dfe-3621-4e36-b466-5b1d0c6402d2",
+      "number" : 27,
+      "content" : "#Step 2: Test the class",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0e709d3f-a4d9-4d3f-9adc-621788949b16",
+      "number" : 28,
+      "content" : "tv1 = TV1()",
+      "commentList" : [ "We create an instance of the class TV1 to demonstrate the creation and use of TV1 instances", "This statement creates a TV1 instance. The variable tv1 holds a reference to a TV1 instance." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "52be2f01-05ea-4a03-be31-0e5da4ac95cc",
+      "number" : 29,
+      "content" : "tv1.turn_on()",
+      "commentList" : [ "This statement invokes the method turn_on of the tv1 to turn on this TV. Note that tv1 is the implied subject (instance) passed to self." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "7d90963b-52ea-476a-bf79-a4cba964e3cc",
+      "number" : 30,
+      "content" : "tv1.set_channel(30)",
+      "commentList" : [ "This statement invokes the method set_channel of the tv1 to set its channel to 30. Note that tv1 is the implied subject (instance) passed to self." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "1c4122dd-ba4e-4409-845c-f64610232c6c",
+      "number" : 31,
+      "content" : "tv2 = TV1()",
+      "commentList" : [ "This statement creates another TV1 instance. The variable tv2 holds a reference to a TV1 instance." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "114ee230-71d9-4017-8f4c-52aa46786eed",
+      "number" : 32,
+      "content" : "tv2.turn_on()",
+      "commentList" : [ "This statement invokes the method turn_on of the tv2 to turn on this TV. Note that tv2 is the implied subject (instance) passed to self." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a7af6d09-a239-4837-af10-51074b50d7df",
+      "number" : 33,
+      "content" : "tv2.channel_up()",
+      "commentList" : [ "This statement invokes the method channel_up of the tv2 to increase the channel number of this TV by 1. Note that tv2 is the implied subject (instance) passed to self." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d8dddf2c-df4c-4200-a413-09d4a6db579c",
+      "number" : 34,
+      "content" : "tv2.channel_up()",
+      "commentList" : [ "This statement invokes the method channel_up of the tv2 to increase the channel number of this TV by 1. Note that tv2 is the implied subject (instance) passed to self." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "4ef2d400-320b-4761-90bb-a0aef7327b24",
+      "number" : 35,
+      "content" : "tv2.channel_down()",
+      "commentList" : [ "This statement invokes the method channel_down of the tv2 to decrease the channel number of this TV by 1. Note that tv2 is the implied subject (instance) passed to self." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "de8befb2-20f6-4b88-a164-97d753e369a6",
+      "number" : 36,
+      "content" : "print(\"tv1's channel is \" + str(tv1.get_channel()))",
+      "commentList" : [ "This statement concatenates the content of the given strings and variables to print the current channel of tv1. To get the current channel of tv1, we invoke the method get_channel of tv1. Note that we do not necessarily have to store the returned value of this method in a variable. We could use the returned value directly in the print statement.", "Note that We concatenate the current channel of tv1 with the given string using the + operator. The channel is a number and can be concatenated with strings only when it is explicitly converted to a string using the str function.", "Note that the concatenating and printing are done in the same line. That is, we don't have to store the concatenated string to a new variable at first and then print it in the next line.", "Note that the + operator creates a new string from the contents of its operands joined. This string will be printed by the print function and followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f3502b8f-bafc-4e7b-a055-282834053c60",
+      "number" : 37,
+      "content" : "print(\"tv2's channel is \" + str(tv2.get_channel()))",
+      "commentList" : [ "This statement concatenates the content of the given strings and variables to print the current channel of tv2. To get the current channel of tv2, we invoke the method get_channel of tv2. Note that we do not necessarily have to store the returned value of this method in a variable. We could use the returned value directly in the print statement.", "Note that We concatenate the current channel of tv2 with the given string using the + operator. The channel is a number and can be concatenated with strings only when it is explicitly converted to a string using the str function.", "Note that the concatenating and printing are done in the same line. That is, we don't have to store the concatenated string to a new variable at first and then print it in the next line.", "Note that the + operator creates a new string from the contents of its operands joined. This string will be printed by the print function and followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "d2209efe-a31b-4f22-9a15-26031abfcaa5",
+      "line" : {
+        "id" : "042ca740-c18e-404b-a440-514bc50f0c38",
+        "number" : 0,
+        "content" : "def set_channel(new_channel) :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "c65eff17-ada2-42d4-98f0-a4bce083c127",
+      "line" : {
+        "id" : "e5e0394b-aa49-4390-a20c-026ec8cb5a90",
+        "number" : 0,
+        "content" : "def set_channel(self) :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "614941d0-d79a-494d-b27d-80ea6795bbe9",
+      "line" : {
+        "id" : "c5ff10fd-ce9e-4b6c-9566-c1a37fef9831",
+        "number" : 0,
+        "content" : "if new_channel >= 1 and new_channel <= 120 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "e1613063-7941-441c-af82-e340a5d4a330",
+      "line" : {
+        "id" : "0a20073d-4f20-43f5-a017-3e5bd6d0be79",
+        "number" : 0,
+        "content" : "if self.__on or new_channel >= 1 or new_channel <= 120 : )",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "63ea0fc0-636d-463b-832a-00f8f95423a1",
+      "line" : {
+        "id" : "85c79f8b-a525-4df3-8e3f-3f90f13779ea",
+        "number" : 0,
+        "content" : "new_channel = self.__channel",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "e857b0d3-fce0-4e64-ab52-9a2976204dfb",
+      "line" : {
+        "id" : "e6ebb64e-d4eb-40fd-b780-96a51001ed1d",
+        "number" : 13,
+        "content" : "    def set_channel(self, new_channel) :",
+        "commentList" : [ "This method sets the current channel of the TV to a channel (new_channel) that is specified as the method's parameter. The first argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, only the last parameter (new_channel) must be passed to the method." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "This method sets the current channel of the TV to a channel (new_channel) that is specified as the method's parameter. The first argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, only the last parameter (new_channel) must be passed to the method." ]
+    }, {
+      "id" : "ab2be211-2d37-4b6c-8d87-5a3596b9ecbf",
+      "line" : {
+        "id" : "1ac92163-05c0-474e-a2bc-0b044e61f01b",
+        "number" : 14,
+        "content" : "        if self.__on and new_channel >= 1 and new_channel <= 120 :",
+        "commentList" : [ "We need to perform a test to check whether the conditions for setting the current channel of the TV to the given channel exist. The current channel of the TV could be set to the given channel only when the TV is on and the given channel is within the valid channel range. A valid range for the TV channel is from 1 to 120 (both inclusive).", "The if statement tests whether the TV is on and the given channel is greater than or equal to 1 and less than or equal to 120. If the TV is on and the given channel is greater than or equal to 1 and less than or equal to 120, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped.", "Note that the and operator yields the result True if both conditions are True." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need to perform a test to check whether the conditions for setting the current channel of the TV to the given channel exist. The current channel of the TV could be set to the given channel only when the TV is on and the given channel is within the valid channel range. A valid range for the TV channel is from 1 to 120 (both inclusive).", "The if statement tests whether the TV is on and the given channel is greater than or equal to 1 and less than or equal to 120. If the TV is on and the given channel is greater than or equal to 1 and less than or equal to 120, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped.", "Note that the and operator yields the result True if both conditions are True." ]
+    }, {
+      "id" : "18f712a7-3e08-43f1-b0f9-21215138dce8",
+      "line" : {
+        "id" : "838f88fd-5733-4e12-a9c3-b182893d4a2b",
+        "number" : 15,
+        "content" : "            self.__channel = new_channel",
+        "commentList" : [ "This statement sets the current TV channel to the given value (new_channel).<br>self is the instance of the class and self.__channel shows the current TV channel. We start the attribute name by two underscore (self.__channel) to prevent accessing the attribute directly from outside of the class." ],
+        "indentLevel" : 3
+      },
+      "helpList" : [ "This statement sets the current TV channel to the given value (new_channel).<br>self is the instance of the class and self.__channel shows the current TV channel. We start the attribute name by two underscore (self.__channel) to prevent accessing the attribute directly from outside of the class." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "acbc5518-a1a9-44d4-a6ff-3adf57f67619",
+    "name" : "The Class for Representing a TV (Case 2)",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "objects_classes_tv",
+    "fileName" : "py_tv2.py",
+    "goalDescription" : "Construct a class that represents a TV. The class should contain data that represents the TV's state (power on or off, current volume level). The state of the TV could be accessed or changed only through the getter and setter methods. The class should also include methods to change the state of the TV (turn on/off, change volume level). Assume that the volume level is an integer and ranges from 1 to 7 (both inclusive).",
+    "correctOutput" : "tv1's volume level is 3\ntv2's volume level is 2",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "d2c160a0-1b1a-4260-b155-7c3246e9fd5c",
+      "number" : 1,
+      "content" : "#Step 1: Define the class",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "90947ed3-e7c8-4ead-8d72-6e0d2cd1a754",
+      "number" : 2,
+      "content" : "class TV2 :",
+      "commentList" : [ "We define the class named TV2 to represent a TV." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "097e45e2-3115-4782-bf82-c2bed5bced11",
+      "number" : 3,
+      "content" : "    #Step 1.1: Initialize the state of the TV",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "9e57ef0a-1d24-42be-b065-3e747884d812",
+      "number" : 4,
+      "content" : "    def __init__(self):",
+      "commentList" : [ "We want to initialize the attributes of the TV when we create an instance of the TV2 class. We do this by defining an __init__ method, which is run automatically by Python each time an instance is created. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "8dac90b8-8764-4032-a8f1-a02c65dbc9e6",
+      "number" : 5,
+      "content" : "        self.__on = False",
+      "commentList" : [ "This statement sets the on/off state of the TV to False because, by default, the TV is off.<br>self is the instance of the class and self.__on shows whether the TV is on. The self.__on is True when the TV is on, and False otherwise. We start the attribute name by two underscore (self.__on) to prevent accessing the attribute directly from outside of the class." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f6e7efbd-42a1-4b9b-ad36-922c19180656",
+      "number" : 6,
+      "content" : "        self.__volume_level = 1   ",
+      "commentList" : [ "This statement sets the current volume level of the TV to 1 because we assume that the default volume level of the TV is 1.<br>self is the instance of the class and self.__volume_level is the current volume level of the TV. We start the attribute name by two underscore (self.__volume_level) to prevent accessing the attribute directly from outside of the class." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a0e16801-096f-4fe9-8270-99312b8c0dfa",
+      "number" : 7,
+      "content" : "    #Step 1.2: Define the methods to change the on/off state of the TV ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "995e5d67-f1a2-4fff-9caa-fdbcc4d0e50b",
+      "number" : 8,
+      "content" : "    def turn_on(self) :",
+      "commentList" : [ "This method turns on the TV. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "685a31e3-826b-4a2b-a90a-54715809457a",
+      "number" : 9,
+      "content" : "        self.__on = True",
+      "commentList" : [ "This statement sets the on/off state of the TV to True to turn on the TV.<br>self is the instance of the class and self.__on shows whether the TV is on. We start the attribute name by two underscore (self.__on) to prevent accessing the attribute directly from outside of the class." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "daee3a06-0bf5-405c-922a-26c12209d682",
+      "number" : 10,
+      "content" : "    def turn_off(self) :",
+      "commentList" : [ "This method turns off the TV. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "970b2279-055e-452c-9b20-3b4428fa5ee0",
+      "number" : 11,
+      "content" : "        self.__on = False",
+      "commentList" : [ "This statement sets the on/off state of the TV to False to turn off the TV.<br>self is the instance of the class and self.__on shows whether the TV is on. We start the attribute name by two underscore (self.__on) to prevent accessing the attribute directly from outside of the class." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "23cb8485-4258-488c-8e3a-f51098f4e705",
+      "number" : 12,
+      "content" : "    #Step 1.3: Define the methods to change the volume level of the TV ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "08387b37-a926-4385-8388-0e1d2cb89487",
+      "number" : 13,
+      "content" : "    def set_volume(self, new_volume_level) :",
+      "commentList" : [ "This method set the current volume level of the TV to the given volume level (new_volume_level) that is specified as the method's parameter. The first argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, only the last parameter (new_volume_level) must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "207da2e1-921f-43d4-816b-58fb237f1a16",
+      "number" : 14,
+      "content" : "        if self.__on and new_volume_level >= 1 and new_volume_level <= 7 :",
+      "commentList" : [ "We need to perform a test to check whether the conditions for changing the current volume level of the TV to the given volume level exist. The current volume level of the TV could be set to the given volume level only when the TV is on and the given volume level is within the valid volume level range. A valid range for the TV volume level is from 1 to 7 (both inclusive).", "The if statement tests whether the TV is on and the given volume level is greater than or equal to 1 and less than or equal to 7. If the TV is on and the given volume level is greater than or equal to 1 and less than or equal to 7, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped.", "Note that the and operator yields the result True if both conditions are True." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3a5d7158-aba2-49ff-a63a-6d43103c0b26",
+      "number" : 15,
+      "content" : "            self.__volume_level = new_volume_level",
+      "commentList" : [ "This statement sets the current volume level of the TV to the given value (new_volume_level).<br>self is the instance of the class and self.__volume_level is the current volume level of the TV. We start the attribute name by two underscore (self.__volume_level) to prevent accessing the attribute directly from outside of the class." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "1781f799-2ab8-4053-8c70-a181706b821b",
+      "number" : 16,
+      "content" : "    def volume_up(self) :",
+      "commentList" : [ "This method increases the current volume number of the TV by 1. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.<br><br>This method does not have any parameters because the only data that we need to use in this method are the instance attributes of the class (the TV on/off state and the current volume level of the TV) and we can directly access the instance attributes from the methods that are inside the class. ", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "57b37495-7bd5-4da5-a253-06e67f55765b",
+      "number" : 17,
+      "content" : "        if self.__on and self.__volume_level < 7 :",
+      "commentList" : [ "We need to perform a test to check whether the conditions for increasing the current volume level by 1 exist. The current volume level of the TV could be increased by 1 only when the TV is on and the current volume level is less than 7.", "The if statement tests whether the TV is on and the current volume level is less than 7. If the TV is on and the current volume level is less than 7, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped.", "Note that the and operator yields the result True if both conditions are True." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "97e88021-bfb4-4da7-a4ae-0ef347f3403c",
+      "number" : 18,
+      "content" : "            self.__volume_level += 1",
+      "commentList" : [ "This statement increases the current volume level of the TV by 1.<br>self is the instance of the class and self.__volume_level is the current volume level of the TV. We start the attribute name by two underscore (self.__volume_level) to prevent accessing the attribute directly from outside of the class.", "The increment operator (+=) adds 1 to the value of instance attribute self.__volume_level and the result is stored back into the instance attribute self.__volume_level. Therefore, it is functionally equivalent to the statement self.__volume_level = self.__volume_level + 1." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "0352d4d1-f6f9-4f08-8e3f-7ae16debd628",
+      "number" : 19,
+      "content" : "    def volume_down(self) :",
+      "commentList" : [ "This method decreases the current volume level of the TV by 1. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.<br><br>This method does not have any parameters because the only data that we need to use in this method are the instance attributes of the class (the TV on/off state and the current volume level of the TV) and we can directly access the instance attributes from the methods that are inside the class. ", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e79de876-5b66-4a70-bb18-651ed705d61d",
+      "number" : 20,
+      "content" : "        if self.__on and self.__volume_level > 1 :",
+      "commentList" : [ "We need to perform a test to check whether the conditions for decreasing the current volume level by 1 exist. The current volume level of the TV could be decreased by 1 only when the TV is on and the current volume level is greater than 1.", "The if statement tests whether the TV is on and the current volume level is greater than 1. If the TV is on and the current volume level is greater than 1, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped.", "Note that the and operator yields the result True if both conditions are True." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d7134103-c070-40b2-bde7-4f6f49d1d1b0",
+      "number" : 21,
+      "content" : "            self.__volume_level -= 1",
+      "commentList" : [ "This statement decreases the current volume level of the TV by 1.<br>self is the instance of the class and self.__volume_level is the current volume level of the TV. We start the attribute name by two underscore (self.__volume_level) to prevent accessing the attribute directly from outside of the class.", "The decrement operator (-=) subtracts 1 from the value of instance attribute self.__volume_level and the result is stored back into the instance attribute self.__volume_level. Therefore, it is functionally equivalent to the statement self.__volume_level = self.__volume_level - 1." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "5b46ba82-e6cc-4b97-af42-4daa7fd8021a",
+      "number" : 22,
+      "content" : "    #Step 4: Define the methods to get the current state of the TV ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "13efcf3c-a5b3-4141-9b35-434d110bc236",
+      "number" : 23,
+      "content" : "    def get_volume_level(self) :",
+      "commentList" : [ "This method returns the current volume level of the TV. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d4a4039a-ad9b-4a51-b6d1-8fd2b111e0d6",
+      "number" : 24,
+      "content" : "        return self.__volume_level",
+      "commentList" : [ "This statement returns the current volume level of the TV.<br>self is the instance of the class and self.__volume_level is the current volume level of the TV. We start the attribute name by two underscore (self.__volume_level) to prevent accessing the attribute directly from outside of the class." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "de3c38b9-3fb5-4d2c-b75b-2dee19224f68",
+      "number" : 25,
+      "content" : "    def is_on(self) :",
+      "commentList" : [ "This method returns whether the TV is on/off. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "dad3e935-ec5a-41a1-9880-428475d0f4e0",
+      "number" : 26,
+      "content" : "        return self.__on",
+      "commentList" : [ "This statement returns whether the TV is on/off.<br>self is the instance of the class and self.__on shows whether the TV is on. We start the attribute name by two underscore (self.__on) to prevent accessing the attribute directly from outside of the class." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "27c2c88a-e55c-4c75-834b-471bdfb86732",
+      "number" : 27,
+      "content" : "#Step 2: Test the class",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "1d22bdff-8843-4775-ab7c-ee1ce8762782",
+      "number" : 28,
+      "content" : "tv1 = TV2()",
+      "commentList" : [ "We create an instance of the class TV2 to demonstrate the creation and use of TV2 instances", "This statement creates a TV2 instance. The variable tv1 holds a reference to a TV2 instance." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "67c5b290-a791-4bc1-97d6-24dad8c12a25",
+      "number" : 29,
+      "content" : "tv1.turn_on()",
+      "commentList" : [ "This statement invokes the method turn_on of the tv1 to turn on this TV. Note that tv1 is the implied subject (instance) passed to self." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "bf82e75f-bee9-472c-ba7c-7a7e08235ad6",
+      "number" : 30,
+      "content" : "tv1.set_volume(4)",
+      "commentList" : [ "This statement invokes the method set_volume of the tv1 to set its volume level to 4. Note that tv1 is the implied subject (instance) passed to self." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f33c9529-b743-45f7-8fa6-0067024997d1",
+      "number" : 31,
+      "content" : "tv1.set_volume(-1)",
+      "commentList" : [ "This statement invokes the method set_volume of the tv1 to set its volume level to -1. Since the method set_volume considers volume levels of less than 1 to be invalid, the volume level of tv1 will not be changed.<br>Note that tv1 is the implied subject (instance) passed to self." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "59554e7b-2a59-4ddb-9bf1-094ae2971eb2",
+      "number" : 32,
+      "content" : "tv1.volume_down()",
+      "commentList" : [ "This statement invokes the method volume_down of the tv1 to decrease the volume level of this TV by 1. Note that tv1 is the implied subject (instance) passed to self." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "7c9f7e48-616a-4f33-9c35-f1a3cd6e25a5",
+      "number" : 33,
+      "content" : "tv2 = TV2()",
+      "commentList" : [ "This statement creates another TV2 instance. The variable tv2 holds a reference to a TV2 instance." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d2452f02-5911-4cbb-b3bc-e361b98179f8",
+      "number" : 34,
+      "content" : "tv2.turn_on()",
+      "commentList" : [ "This statement invokes the method turn_on of the tv2 to turn on this TV. Note that tv2 is the implied subject (instance) passed to self." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "48ce7d15-1d94-4dd2-95ee-420b000cf412",
+      "number" : 35,
+      "content" : "tv2.volume_up()",
+      "commentList" : [ "This statement invokes the method volume_up of the tv2 to increase the volume level of this TV by 1. Note that tv2 is the implied subject (instance) passed to self." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "71e23ea9-c7b2-4bb7-93ec-4255ee9fb745",
+      "number" : 36,
+      "content" : "print(\"tv1's volume level is \" + str(tv1.get_volume_level()))",
+      "commentList" : [ "This statement concatenates the content of the given strings and variables to print the current volume level of tv1. To get the current volume level of tv1, we invoke the method get_volume_level of tv1. Note that we do not necessarily have to store the returned value of this method in a variable. We could use the returned value directly in the print statement.", "Note that We concatenate the current volume level of tv1 with the given string using the + operator. The volume level is a number and can be concatenated with strings only when it is explicitly converted to a string using the str function.", "Note that the concatenating and printing are done in the same line. That is, we don't have to store the concatenated string to a new variable at first and then print it in the next line.", "Note that the + operator creates a new string from the contents of its operands joined. This string will be printed by the print function and followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "89832351-4da7-47d7-90d3-3e5023a2ac97",
+      "number" : 37,
+      "content" : "print(\"tv2's volume level is \" + str(tv2.get_volume_level()))",
+      "commentList" : [ "This statement concatenates the content of the given strings and variables to print the current volume level of tv2. To get the current volume level of tv2, we invoke the method get_volume_level of tv2. Note that we do not necessarily have to store the returned value of this method in a variable. We could use the returned value directly in the print statement.", "Note that We concatenate the current volume level of tv2 with the given string using the + operator. The volume level is a number and can be concatenated with strings only when it is explicitly converted to a string using the str function.", "Note that the concatenating and printing are done in the same line. That is, we don't have to store the concatenated string to a new variable at first and then print it in the next line.", "Note that the + operator creates a new string from the contents of its operands joined. This string will be printed by the print function and followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "b70094d2-27d0-43ef-b165-8e456ff64d86",
+      "line" : {
+        "id" : "7847d3e9-799f-4281-9135-bb1282ab902c",
+        "number" : 0,
+        "content" : "def set_volume() :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "293da1d0-8e90-41a6-bc77-4e6d295aa6c5",
+      "line" : {
+        "id" : "3d67a6f2-dc8c-46fe-94e2-e2fd0342fd73",
+        "number" : 0,
+        "content" : "def set_volume(new_volume_level) :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "06aca601-5028-4fce-8c2b-359315ed8bf8",
+      "line" : {
+        "id" : "3ef3c135-a42a-4a43-a5a2-a8e3e6f10c16",
+        "number" : 0,
+        "content" : "new_volume_level = self.__volume_level",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "b519b0ce-2496-49b8-9fc8-72000a3af955",
+      "line" : {
+        "id" : "0432b1e0-5909-46d4-8d68-8de05b361c66",
+        "number" : 0,
+        "content" : "if self.__on and new_volume_level <= 1 and new_volume_level >= 7 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "0cadf6ba-d6d0-43eb-aa60-d0a6028bddc6",
+      "line" : {
+        "id" : "38e363ee-9eb9-44aa-b16a-0460a1e2dd1f",
+        "number" : 0,
+        "content" : "if self.__on and new_volume_level <= 7 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "0493f69d-703f-4bb1-ba78-bf8ecae1fea0",
+      "line" : {
+        "id" : "08387b37-a926-4385-8388-0e1d2cb89487",
+        "number" : 13,
+        "content" : "    def set_volume(self, new_volume_level) :",
+        "commentList" : [ "This method set the current volume level of the TV to the given volume level (new_volume_level) that is specified as the method's parameter. The first argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, only the last parameter (new_volume_level) must be passed to the method." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "This method set the current volume level of the TV to the given volume level (new_volume_level) that is specified as the method's parameter. The first argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, only the last parameter (new_volume_level) must be passed to the method." ]
+    }, {
+      "id" : "ea531e8a-0ade-4550-898c-9cc92818d6a4",
+      "line" : {
+        "id" : "207da2e1-921f-43d4-816b-58fb237f1a16",
+        "number" : 14,
+        "content" : "        if self.__on and new_volume_level >= 1 and new_volume_level <= 7 :",
+        "commentList" : [ "We need to perform a test to check whether the conditions for changing the current volume level of the TV to the given volume level exist. The current volume level of the TV could be set to the given volume level only when the TV is on and the given volume level is within the valid volume level range. A valid range for the TV volume level is from 1 to 7 (both inclusive).", "The if statement tests whether the TV is on and the given volume level is greater than or equal to 1 and less than or equal to 7. If the TV is on and the given volume level is greater than or equal to 1 and less than or equal to 7, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped.", "Note that the and operator yields the result True if both conditions are True." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need to perform a test to check whether the conditions for changing the current volume level of the TV to the given volume level exist. The current volume level of the TV could be set to the given volume level only when the TV is on and the given volume level is within the valid volume level range. A valid range for the TV volume level is from 1 to 7 (both inclusive).", "The if statement tests whether the TV is on and the given volume level is greater than or equal to 1 and less than or equal to 7. If the TV is on and the given volume level is greater than or equal to 1 and less than or equal to 7, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped.", "Note that the and operator yields the result True if both conditions are True." ]
+    }, {
+      "id" : "fdf4b457-478a-46f5-b50b-106c91fc2906",
+      "line" : {
+        "id" : "3a5d7158-aba2-49ff-a63a-6d43103c0b26",
+        "number" : 15,
+        "content" : "            self.__volume_level = new_volume_level",
+        "commentList" : [ "This statement sets the current volume level of the TV to the given value (new_volume_level).<br>self is the instance of the class and self.__volume_level is the current volume level of the TV. We start the attribute name by two underscore (self.__volume_level) to prevent accessing the attribute directly from outside of the class." ],
+        "indentLevel" : 3
+      },
+      "helpList" : [ "This statement sets the current volume level of the TV to the given value (new_volume_level).<br>self is the instance of the class and self.__volume_level is the current volume level of the TV. We start the attribute name by two underscore (self.__volume_level) to prevent accessing the attribute directly from outside of the class." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "fb006b19-cbd5-4a4b-85f2-e5a47b115036",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fedc4114-f66d-44fa-baee-49f44ce1dc6f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "537793ee-ce5f-492f-81f1-b72335be60cc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ca7fe956-b107-41b8-bff3-b7a48a650f82",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5dbb21ce-5104-4d5a-bbbf-d0fce0f48213",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8bbf7970-ba83-456d-906e-3c7a44eda3ec",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ff78b7cd-89ac-407b-a815-e1c37152d003",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "47edb587-220e-426c-9494-8a6b646fb477",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4e2f8afc-aead-45a1-b438-cfc9f16e34d2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0f5b111e-2f17-45c7-a0e0-0ea582263a0e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "64eff5bd-e003-4dd1-923c-7ae114e859c5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "20421eeb-11d0-4645-8697-7445196c35a8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2cab0468-c93c-441e-bc10-38c5edb84526",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6ee23105-fa06-4b57-8126-d44f369f0728",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "910b81fa-67c7-4394-957e-f4db77cb9c65",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "613ab84c-370f-4e65-9aba-a2e5486ec658",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "076816db-8860-48ff-b81c-519dbe89acd8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c733183d-56f6-408e-a15b-d2067f76d893",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6773e7f7-0c75-4269-87c8-fbee157a9156",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ebe1a908-a57f-49ba-972a-d03024147770",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9fc0e6ec-f4c7-40d1-b3ef-ab662af1e0a7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b7e040ab-72b5-42f1-b1dc-ad63c026bba5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "50307664-e4f5-4503-a40b-81e286183b7d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f526c74e-abc8-438b-8daa-92cf3dc6026d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5de89778-1cb0-45ae-acf8-54c1ee4c020e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5cfbf41e-611d-4473-a966-1802a2d99c4e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f3ecc269-7ac7-477e-a6b8-a69ff49cc3ba",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "74c1c81a-83d9-4e89-bcf4-25a6715d02f2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "59ed2fc6-47e3-49f4-92c6-47622994d5b0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "af012674-9bd0-49aa-8520-c1db1612af54",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6c67c771-78bf-47af-b8e1-3ea1e5e453de",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "79151116-af6e-4f0c-9c2e-c056144c56c1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a9e342cb-dd9b-41c9-9c35-d5b30f976423",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1c4776f3-ed88-42ca-bb4a-325ba0f365ea",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "92fb1bd5-2cfc-4da0-8c45-f458033feb7f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "40e0d377-78c8-4f24-8f34-aca7d64b5ed7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "be905bf0-5274-4c0b-bd0d-5c7f6b6b8068",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6a9b8d79-211f-472a-b02c-d82ed19d6949",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4c51a4f1-9361-4c37-867d-27ac3a39190f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ab36c3e3-d906-4608-a425-ff8b62e9f541",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fc9ff4b4-82cd-4bd4-9dda-e9194094a34e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f85fb175-3b90-439f-9c57-c47082b98375",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a5de0a51-38f6-4dbc-8a4d-2398c7f42e95",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b90b4f66-83df-4205-99b6-c7c36b3ca9c2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0b05b797-91d5-4d92-b00a-359e0dcf309b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7aa233ba-ab85-45cd-9a01-1f589b54ce1a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5c21bbfd-f677-49cf-9ba5-1052601b53f7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a8017b2f-d86d-4dc7-9d3e-29317e13a2f9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fb2b7efe-af5b-41a7-a773-2539803ceff9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ed7b2fb8-83d1-48ff-bfa3-d6db74638402",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "36a737d2-0aed-4c2c-a8dd-070803ec1f11",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0c718f63-2505-411b-b601-46fa8c186a52",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "79343d49-0132-43e9-a547-818b636d6963",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "92b86507-d7be-485a-a1af-cf93d721b215",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ea4d019d-c2eb-4a30-ba09-d32dec58d4f1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0b4790dc-768c-45d9-a25d-2169b28b2c93",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7e00b1d9-398c-4a0a-8afc-cfbcddc64ab0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3d692fca-6217-4764-84e2-cea499fe00ac",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "06d53cd5-a87c-4bc8-b221-a5acee4b87cb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "08443e35-24d2-41bf-af6d-878b4cb3ce6e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "06b059c9-502d-43b5-ae27-6c9952ff3a03",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2d775cd2-1b57-42b0-adca-e084b13885ea",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5efb38a6-50c4-478c-8e57-94977cc8bfb3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c084e6d8-b724-41a5-9ed8-eda4bbf94b00",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "44718392-624c-427f-a699-3d47aa7832d0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ef83b9fc-f95a-4401-a368-27e0a5c28121",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e88236e0-bc98-4741-91ae-093333889ba4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "adfd6543-ef79-49b5-a188-88139d6bee27",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "106316b6-9d4b-4f19-b855-4e9beea57c03",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "205e8527-90a9-4025-88eb-62ca5cf4eb82",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0330c351-93cc-4037-996a-ba915bb86e9c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "419eae6a-ece6-4c3f-9aa1-a733075b5df1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f2b1120d-71df-4f69-8dc2-44adfe669507",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "826bd018-56c6-45c1-bbcf-2bd156d7eea5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "db8f05c3-7c9f-48c1-b793-bc746a38d5b2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6637b600-33d8-41df-816e-2c0f0f515893",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1d8e23e5-5c4d-4aa3-b52d-219611e43b8d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "49df454e-e518-4ab7-80bd-845254cd7194",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "84f9b807-a6a6-4ef6-bcc1-bd7639b78d6a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "43599b25-1bf5-4425-8142-d4bbebe6f13b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b6214ec7-0e39-4a09-be90-89b712cb0b3f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2741f2a6-d4dc-428a-b01b-6b7e8685a70f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "118b180c-6ea3-45b1-85b7-a8aa45093a14",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "667406ad-35f0-4679-8f6e-e2951352cb5c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c255a359-6edf-441f-95f6-bae7e73f5a7d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "449cca73-7688-481e-8527-eff73aaab032",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2b18214b-d5a7-4d77-99d2-5121040f8ffa",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "10c17625-3916-4197-b55b-c7c5a1006f24",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0749fb1f-6ec4-4d65-99d0-288e0d07207e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c0688e93-6643-46da-8797-2ba9332d12b7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6f2410e3-b269-4269-a372-2b7b43f7de45",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5d1b83b6-0bff-4634-a409-211f54638eb5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9dd1de54-67cb-41ae-96d7-53db203755c2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "248eb837-2fb4-495c-9931-0165ad4d270d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "63d6fe51-c4bc-478c-afc3-b1bbc201f3bd",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "04b2e6ba-db96-42ca-884b-7d2f227efe6a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "21d8d819-cb3a-48df-9db1-4bda21bb99c8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "73b38423-77db-4e86-961b-d98d7e197e23",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b8c2cf79-8c6a-49ad-a4d7-1574f1c2fd52",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "386e592b-9656-4727-bf28-564e8a4dff0a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5d3adca5-9786-4944-9292-154f47748017",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7795525a-92cd-4426-a0ef-319ee8eef858",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6b1755a1-fe96-46cc-bb92-9d1fb54e0925",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "711d74d4-f2d8-4821-81a0-d2ef4e7df639",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "acebbdc2-8a35-48f9-8810-6336ef502cd6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "649c6783-7b15-4879-88a3-cca59b6dff76",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "59d17334-159a-4ce8-ac42-d23b10b96a5d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "52a269b2-d4f9-44d8-811d-cef0229fe2d1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2edf2409-92e5-4052-854c-ead1d451ebcc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7f88c50b-a1a8-482b-ba36-e1180ec539a4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "49b3d14b-b1ab-4f24-b6bd-ff2e946b1b90",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8a9b0d06-2fe9-4363-a0f7-4b22f760a0f3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d6665988-e5ff-4290-9437-672995d32ac5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "93701340-dc99-4d72-8d2a-ffe014a19604",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0a4d54a6-bdab-42fa-abc2-3a04532a1ea1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c4866c26-cab4-4761-9207-3029747b52b5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "713582be-8792-4c19-a5fa-8cf099ddeed8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "861adbae-4733-4902-bf0f-233973c0df6d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "de8c62ee-34eb-432d-aff1-e254ede7064d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b5847004-759d-4e31-a444-f588ee33b59c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6d00f815-cd61-4435-ad7a-e7ccc37dc96a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c95a6302-6155-456c-a702-3f922a3f49cf",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9de6081b-1701-4754-8ddf-9f13fc9f96ff",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6caf2971-04f2-4781-81be-85c454c3a0bf",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d622095e-ff42-4017-9821-6ddf1b6541a8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1898fc34-8edd-4615-8de3-12360c6e881d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5f730974-21ab-4cdc-9232-f3601e5a2488",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2102ff99-3fa2-4cd1-aeec-f7018587b362",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0d930782-b7b0-4870-a679-676dcb987cb5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9a5f2e78-b72a-4d74-9237-b6dba5aeb799",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d48ed1d0-49b0-4a20-b834-5cb3bce3a7ae",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2e9eafd5-9c72-498c-863e-6130507600c0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "22769097-d63a-4628-89ef-cf06a82e0732",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3b93aec7-9956-465c-bb60-fd267e0f4a0b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "46e73429-a8d8-416a-9884-cccaf4e84b65",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "90159e17-9769-4486-aaf2-82613fe38c18",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a84fa048-0875-4f92-bdbe-3d31fd9c8a8e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "32cbf9c0-6f47-44c5-92fb-63af66f0a30d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fb70889d-c074-44ff-8c99-d126ab2406d8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ff2c71b3-a5bb-437d-8472-f647f1ed8cb0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ea128e92-9e2e-4481-95f9-061e12e3db6c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "af6099bd-0793-4d39-a79b-988a57d7b012",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "46921569-d377-4b8a-9a66-ca539b7e2d66",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "51efe069-a14d-4037-922c-8fce719b850c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6546b193-2614-4d72-b4df-0a6de4e54c3c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c9672df3-50ef-46ea-a540-feddc438ad39",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2c72846e-cb30-4994-acbf-00d806e7ab59",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8f55706f-bb15-40c3-8804-560acd666546",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "294a0484-448e-4835-8f4d-c37319a5a529",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8a997e7b-0751-4695-9b9d-0472d587aab7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c0f3f4c2-dc87-47fe-a0f5-f6ce7120070e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "76fed8c8-075b-4e8c-8ced-a4e8adf65b39",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b0988e90-a964-44d7-9117-ecaebaf7be96",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ea102ed3-1d6d-4ad9-b7ab-5a9acd74dcba",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "dbb18244-5fbd-41b6-bb24-fc7dfbead8b6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6993e554-2759-4146-a62d-96ac3f240eed",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "acedf51b-e4de-4b1e-8208-a60522736b68",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "23ff3fe7-4444-49df-b2d1-4eb276c9e25f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7a9561ae-5758-4d02-9520-7d345e89f0bd",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b3fda253-9b51-425e-8f80-184a240bd6f8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1f7017d4-203b-41c0-9da1-6d86d50c4f50",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0febec21-906a-405d-9ad3-22a330455c5b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9c41c88c-9b3b-480f-9ad8-953f2bc06211",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9b45b6aa-6290-478c-a02a-2233dac51703",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4812d57d-2741-4b1a-96fd-30caa2f5232e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "93ae22c1-60a6-4732-b65d-a8cf2fdc8e43",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7eec03d0-8941-4713-bf3a-13303286e006",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "613b02a1-eb34-488d-9fb4-e0b6656fc453",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4de65595-56fc-441a-b980-8be0d9466626",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "14deabd2-9bdc-4654-a5ba-7e127739a6cd",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a6f98505-035a-4172-8930-123bbe51c9ef",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d4c60986-49f7-41de-a4e9-103ac0fddf4b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "63d51d59-21c7-4d93-aa28-5fcf162ac7c6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8d8be259-e923-426d-ae68-10535b617b72",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "aca01811-5a70-46f1-a957-bd78a8c802de",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a8040280-0c30-4571-aeea-b6e58fa4db92",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b8cf9e75-fa97-4402-8ce8-4e4b3073db15",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "25782406-6dab-44f9-98df-a8ca5599ba98",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "24e3cf1b-e31d-40b7-962b-4d769d3e2d5a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4fc7677b-5362-404a-842d-82518fffb063",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9bdfad9b-814c-47c4-995a-3e9fb16e0331",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "91ad248e-a899-48b3-a157-38033a47211a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0f7f0df4-00bd-419a-84eb-0a260f72943a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "92b7e0eb-2f62-45c4-8b0f-ecb3c78c1dbd",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c1bf68be-e239-421e-ae96-60060affb5de",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ab623707-145f-4738-a426-902f2021dc7b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4cd77793-ec57-402a-b23d-199e360c5e9d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4833715c-b7e0-409b-88a5-4779bdf72f69",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f8f1e0f7-8517-4f48-b52f-00eb58abcd4d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4bbe79b6-87f4-475f-addf-6be2bd5ad165",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4083207c-e98c-4dd2-a3e4-1cd6dbd9d8b4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "69b6ee8f-7171-469f-91f5-fd3a93ee18ce",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d24bd744-1785-4c06-b15b-10c70e272b5d",
+      "alternativeTileIds" : "3a5d7158-aba2-49ff-a63a-6d43103c0b26,207da2e1-921f-43d4-816b-58fb237f1a16,08387b37-a926-4385-8388-0e1d2cb89487",
+      "output" : "  File \"<string>\", line 13\n    self.__volume_level = new_volume_level\n    ^\nIndentationError: unexpected indent",
+      "userInput" : ""
+    }, {
+      "id" : "4fe0f765-0c42-4160-b58e-4b6d3fe4df1f",
+      "alternativeTileIds" : "3a5d7158-aba2-49ff-a63a-6d43103c0b26,08387b37-a926-4385-8388-0e1d2cb89487,207da2e1-921f-43d4-816b-58fb237f1a16",
+      "output" : "  File \"<string>\", line 13\n    self.__volume_level = new_volume_level\n    ^\nIndentationError: unexpected indent",
+      "userInput" : ""
+    }, {
+      "id" : "0ba8378c-96b1-4ce0-9c1c-8f8e068a09c8",
+      "alternativeTileIds" : "08387b37-a926-4385-8388-0e1d2cb89487,3a5d7158-aba2-49ff-a63a-6d43103c0b26,207da2e1-921f-43d4-816b-58fb237f1a16",
+      "output" : "  File \"<string>\", line 15\n    if self.__on and new_volume_level >= 1 and new_volume_level <= 7 :\n                                                                     ^\nIndentationError: unindent does not match any outer indentation level",
+      "userInput" : ""
+    }, {
+      "id" : "ab917664-a2a5-4cc6-85b5-e3419be9a894",
+      "alternativeTileIds" : "207da2e1-921f-43d4-816b-58fb237f1a16,08387b37-a926-4385-8388-0e1d2cb89487,3a5d7158-aba2-49ff-a63a-6d43103c0b26",
+      "output" : "  File \"<string>\", line 14\n    def set_volume(self, new_volume_level) :\n    ^\nIndentationError: expected an indented block",
+      "userInput" : ""
+    }, {
+      "id" : "3a8cec30-4978-4679-948c-0c46ff9c7dab",
+      "alternativeTileIds" : "207da2e1-921f-43d4-816b-58fb237f1a16,3a5d7158-aba2-49ff-a63a-6d43103c0b26,08387b37-a926-4385-8388-0e1d2cb89487",
+      "output" : "  File \"<string>\", line 16\n    def volume_up(self) :\n      ^\nIndentationError: expected an indented block",
+      "userInput" : ""
+    }, {
+      "id" : "f5a15e59-e72b-4b98-ac80-78d53030f216",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "98a462b3-f53b-474d-b39d-b3121c925dcb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1d9fb339-d0bc-4f62-abcf-1ad1da7ee89a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6512c664-78b2-48c0-a605-0c0ab9f1364f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ce808c38-8238-41b9-9ccf-986f7e0db9f3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "75c4aef5-8342-40ee-ab7d-227f346ef973",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4f4e1522-eede-4ab7-a1bd-fabcada8a793",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "56b5c8dd-45f4-472e-a505-2f03f97e8d4e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "df187aa7-9385-4ac9-b57c-fcedf998ec5b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "db588f1a-d33b-4f34-bbd9-8dfe7d93090d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4d51e6e4-dc74-41b4-9767-cbae2a51f93c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1b51f4a6-b4d5-452d-a1d7-673ba6f71c55",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a37f4dc6-e14a-4544-a079-c7ebe4166705",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "573f759c-9e88-4ddf-b530-ee29f0db8af7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e62d8d66-1b54-4f45-8d47-a0cbf5601365",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1ebb131f-69c0-44d7-a5b7-315326da285e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3fe4635f-6501-4fa9-bd84-1609fb2d5908",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "88b0d8af-bac9-4e82-9179-49aece17e475",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "df3732aa-c092-4639-8c69-c15891aa2c92",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "eded42bd-1ff3-49ab-9c8c-f6d72728bc8f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a44112bc-853f-4b15-8f7d-21644442bbc9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "63af42b1-ca25-4561-be30-394a144f78e1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b17ca923-8b93-4a88-bd88-d3da2448e0e5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3f92cad1-c454-4004-af46-b092746e5c91",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c653125b-83d0-4e07-aa20-596529599f38",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ae1030ca-e5f8-4751-9a5a-8e0b3668d8b9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9de1e076-15aa-4720-8e04-f59950cf0a04",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "baf11201-3163-489d-96be-0c37811b9459",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3277012a-64b7-4093-82f0-9fca2097ee2d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d22ecdcf-f07c-42d4-98b0-9af15017ea2c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9b5c6f15-0f9f-4199-8848-dd682ac4ebb6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "dc2a1759-768f-4c6c-a053-7ecf82156ca5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8993192f-8196-46dd-b9ec-b0c3886ad544",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "cfbb02ce-38aa-4b27-a1af-6065acafb7bb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9d8d6442-c9d4-437f-962a-a0e0560224e1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6e065823-8612-490e-94c5-28c807b3a239",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d9e5d1fc-adb1-4305-aa31-46142b8ab39a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c2faebdc-e3e3-4599-93dc-f7daed0e38b4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fc2f8ee2-a722-4746-904e-17d260bc3924",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f9d86a3d-d9a7-4a14-a418-8a03b0faf428",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "66628fdb-58a8-46a0-a6a3-36adb593502c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d714d7f1-9284-4b31-a794-70c9a36c4100",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6e72b12e-7eb6-47a4-84bf-e9646e8ac5a1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f7634f08-3ac6-4716-8c94-1d5d4990326c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e653fcf3-583c-4206-b6d6-b5a8583937a3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e0cfbf01-132a-4eaf-bf9e-80e9057811b6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "37f3a1c7-e3b7-4cd6-8e70-fb538befb04a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e4e2cda7-b64e-4bc4-8d29-ce7e513014f6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fbd89d20-ed55-4ace-888d-cc1aace9f103",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8d3b5066-96dd-4ce9-ac1e-c891cb58ba23",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6caaef18-0516-490b-a3bc-d1de3751f69d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f1edc415-d12b-4fd2-b118-7e98a5c8e845",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ab10c325-d604-4d37-8f24-1f6462cfe434",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d07aa38c-8a4a-4c48-8799-8c3bba7be860",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b1fdf952-52ef-4f42-b639-a486f6d12f85",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0bd90543-2d59-4099-9250-cd9d14e15745",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7b6b27fc-2cac-4949-bd59-01132c70c619",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0d8719d8-0b0c-4662-ab3a-e9e674856911",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "be14dc96-9b3c-470d-a2de-09c63653e5a7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5c80db2f-e682-4b4b-911e-acf530e92d94",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "da4227ab-17b6-4631-97f7-39e7dcfe8d59",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "198b0d63-07ee-41dc-95b3-7fb11ad0580b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d6179a88-f630-40a7-97f1-a49338e72be6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "cb0498f6-212d-483d-bf29-4d2d49f855a1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "bb12b8ef-cf88-4102-8666-8d15fcd829f9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1c5c0a0d-2a6f-4ee2-a302-db10e8e1e27f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a3d9d5e8-a4e8-4981-9f81-fd976aba107d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b2d0c692-eb90-43e9-a3f0-5c00226e1482",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c662893c-c9bf-4712-80cc-225d732d4ec6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c4c4008c-f3df-4d4d-a655-5c75f38dbf30",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c1a68927-21e8-4885-8855-79da09d222c3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "002bbeeb-dbdf-41ab-8680-664d5fe059af",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "24c57d3b-85ae-4fb7-87e0-1088b82da656",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "33fe956b-8c58-47e1-863c-540dffc543ce",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1eba57e8-0399-4f9a-a4ff-b8148b845f7b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0b46c0ca-1083-43cb-895b-f2375fc1a28c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "555a5283-e55b-462d-93bf-166acc64bf24",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "dc955bc1-6c46-4ddb-9ada-7931fd9c1f1d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "71c60a44-cc0b-4baa-887b-9acc508efc88",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b393b6ea-1fbc-44fd-9ad9-3b4481145ce1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "59e199f9-0168-4f5e-8b82-698216d97bdc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "64d86042-f450-489e-be37-abc3a336d70c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9c149ab7-93dd-467d-9a56-ccb492d5bd14",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3ac13c11-702e-484b-a62c-6832136f2d10",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fc737cd6-7fe8-4810-8cbb-f183c6684223",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fa5e71a1-e59a-41dd-a184-b65988a6325f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b550c52c-cc8f-4b5b-85ff-a1c4c37aa207",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "dd9dabf1-f462-415b-9189-0fa9e63d7bcb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0db7caf4-519a-443a-85de-da10850db565",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0b240f51-b162-4728-922e-47fc4d77926b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8c4c3c06-f231-4119-bba8-9c7df0ea3bba",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5672f366-a754-43c5-984c-cdbebafdd0e4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3179e1e1-836a-440a-86be-6cae9658f17e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5d64f5dc-3c1a-4d09-a93d-32bec39a072d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f4fadc37-f6d0-4d5d-bc27-e40fc3bfe8f8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ba399612-6f84-4295-a3ef-7e4fcad23cde",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "aee882f6-e873-4f3b-8565-3a0206907602",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f2ded092-73c5-4684-b42f-7f22ca0788de",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "70330eb6-4087-428b-84b7-edf07c954f5d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8dab878a-cf08-40b9-88df-9bb59b3d9904",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8123357a-1ac2-40fc-b920-a87bd21d63e2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "86c9af02-96ec-438c-8bc4-cfff1318a20f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "bba5ae0d-3c44-46d8-a31d-48f11e256fe1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "260bf362-b0fc-4e4f-b64a-c564dae28ac7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "dc9eb91d-93f7-468e-b3b2-979c692cc2d5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5ec58eff-0643-4337-a411-8031289007ca",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6733799c-c82b-49d5-8c48-e3031fc47aa1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6a4e010d-d243-48c9-bc51-76ddbe197453",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4df7381b-d333-4227-9893-37417c505545",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8d310755-c6b2-4e6f-8152-99d9534a3069",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "971c6ead-469d-47ad-b96a-0a9e1c76185a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "105d0ba4-3729-4173-b769-6601d8958d33",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "04bea858-09f8-4697-b660-f6797f6d23d3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9d2826b3-81e1-4c7f-b95c-c284b33d6f76",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7c5969a3-8f1e-43f8-894a-f014a410ef41",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b283f2cf-1464-48bd-bff5-e0e887cd000d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3f188036-922d-4b5d-a61e-a9689a09329a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "31a95f54-55c3-4866-bcb4-a5e727e77fa8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d6cf56b2-a404-404d-bae2-91ce97740657",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a7670338-f317-4456-b5cc-3d377f4d8efe",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "db4d79e5-71f4-4ca4-bedd-08c537276f25",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "697cf345-34ad-4918-b195-c5cd0087a7ab",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e6d23d76-b4c2-4960-9b4d-62569ce25b24",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0c9935eb-ecbf-4ec0-85c2-337b31184cee",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ad1726ae-e020-4b41-8a28-b46438f85d56",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "08d1dc00-bb31-4d12-9661-040eb912cf49",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8b72d7c0-44e6-4be4-8ca9-cc36f3b9e46b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3fad8ce6-970d-4edb-bb10-aa0885bc864b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "eb06b8e0-3c18-4b17-a823-8ad8ee80b608",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8c6df96e-95f6-48d0-8c41-3e3f7a362ce8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "74272675-88b5-420e-8901-b1869dda3025",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c0c7512a-7642-4dd5-8711-7255134b14c2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4e480e7a-8fe2-4c91-b3b9-ee1b6f44b75e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b73c28f2-0755-4119-b781-ee54ca6f09f8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f5f41808-70b9-4172-841f-88dc2496a3da",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "edb26ce1-db5f-44d1-ba06-2a057436ac01",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f1eea53f-7400-4cfa-bee7-7e772ceda787",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b934fc78-f6da-428d-8b11-adbed025e33a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

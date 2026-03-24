@@ -1,0 +1,206 @@
+{
+  "id" : "4a7bb791-d5e2-4b7c-a0e9-8ff8e999b9fe",
+  "language" : "PYTHON",
+  "activityName" : "py_range_two",
+  "activityGoals" : [ {
+    "id" : "58ca0571-5166-4b0c-bb6a-eb0db26917e0",
+    "name" : "Printing Consecutive Numbers Within a Specified Range (Case 1) ",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_range_two",
+    "fileName" : "py_range2_1.py",
+    "goalDescription" : "Construct a program that prints a sequence of numbers from 1 (inclusive) to 9 (inclusive).",
+    "correctOutput" : "1\n2\n3\n4\n5\n6\n7\n8\n9",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "015f45fb-e67b-46c7-b52d-fdd785df08e8",
+      "number" : 1,
+      "content" : "#Step 1: Iterate through the numbers in the sequence",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "93319d21-aa7d-4d46-9b89-6fc0df04be7c",
+      "number" : 2,
+      "content" : "for num in range(1, 10): ",
+      "commentList" : [ "We need to repeat printing the numbers that are in a sequence from 1 (inclusive) to 9 (inclusive). To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop 9 times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop.<br><br>We use the range function because it generates a sequence of numbers for the for loop. Here, we want a sequence that starts at 1 with every integer number up to but not including 10. We get this sequence by calling the function range(1,10).", "Note that all statements inside the loop need to be indented with respect to the loop header." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "07d7718e-7f52-4cab-8511-e70ad503ab23",
+      "number" : 3,
+      "content" : "    #Step 1.1: Print each number in the sequence",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "93b2eba2-0108-40be-aab6-843ed81102b6",
+      "number" : 4,
+      "content" : "    print(num)",
+      "commentList" : [ "This statement prints each number in the sequence to the default standard output stream. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    } ],
+    "distractorList" : [ {
+      "id" : "23dac058-a7e9-41fe-98da-d400dc5bfcc8",
+      "line" : {
+        "id" : "e8b6e0c0-ed0b-4fa5-849a-c25e2c5fb066",
+        "number" : 0,
+        "content" : "for num in range(0, 10):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "f2e90369-6829-46a6-ab2e-006de673b02c",
+      "line" : {
+        "id" : "4fd13a15-fe08-4645-b71d-8a8ed3fab3b4",
+        "number" : 0,
+        "content" : "for num in range(1, 11):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "69573914-9f5c-4ece-b1b5-8a5204e34e90",
+      "line" : {
+        "id" : "a77e9a35-4a8a-46c8-87c5-4590a1a869fa",
+        "number" : 0,
+        "content" : "for num in range(1, 10):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "c2d64e34-6f22-41dd-9e05-a4c167cc3225",
+      "line" : {
+        "id" : "9841a2cc-1d69-4f0a-854e-8c7a5a37cb8c",
+        "number" : 0,
+        "content" : "for num in range(10, 1):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "abfa7546-e66a-403f-8581-016b972aa63f",
+      "line" : {
+        "id" : "93319d21-aa7d-4d46-9b89-6fc0df04be7c",
+        "number" : 2,
+        "content" : "for num in range(1, 10): ",
+        "commentList" : [ "We need to repeat printing the numbers that are in a sequence from 1 (inclusive) to 9 (inclusive). To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop 9 times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop.<br><br>We use the range function because it generates a sequence of numbers for the for loop. Here, we want a sequence that starts at 1 with every integer number up to but not including 10. We get this sequence by calling the function range(1,10).", "Note that all statements inside the loop need to be indented with respect to the loop header." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We need to repeat printing the numbers that are in a sequence from 1 (inclusive) to 9 (inclusive). To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop 9 times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop.<br><br>We use the range function because it generates a sequence of numbers for the for loop. Here, we want a sequence that starts at 1 with every integer number up to but not including 10. We get this sequence by calling the function range(1,10).", "Note that all statements inside the loop need to be indented with respect to the loop header." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "5aa9eb19-c156-4269-ae51-fd85b6c04afe",
+    "name" : "Printing Consecutive Numbers Within a Specified Range (Case 2) ",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_range_two",
+    "fileName" : "py_range2_2.py",
+    "goalDescription" : "Construct a program that prints a sequence of numbers from 8 (inclusive) to 14 (inclusive).",
+    "correctOutput" : "8\n9\n10\n11\n12\n13\n14",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "4e65f610-0960-4691-8e8b-b3d47cec38c5",
+      "number" : 1,
+      "content" : "#Step 1: Iterate through the numbers in the sequence",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "23bd69b3-f4f7-4e99-be3e-3d8b3d06ec0c",
+      "number" : 2,
+      "content" : "for num in range(8, 15): ",
+      "commentList" : [ "We need to repeat printing the numbers that are in a sequence from 8 (inclusive) to 14 (inclusive). To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop 7 times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop.<br><br>We use the range function because it generates a sequence of numbers for the for loop. Here, we want a sequence that starts at 8 with every integer number up to but not including 15. We get this sequence by calling the function range(8,15).", "Note that all statements inside the loop need to be indented with respect to the loop header." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "df7975d4-a8d1-45bd-96af-d0ab5977885a",
+      "number" : 3,
+      "content" : "    #Step 1.1: Print each number in the sequence",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "9a5a0c5a-2c65-4401-a22b-994f22878b70",
+      "number" : 4,
+      "content" : "    print(num)",
+      "commentList" : [ "This statement prints each number in the sequence to the default standard output stream. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    } ],
+    "distractorList" : [ {
+      "id" : "e0d6e9df-12a6-4e94-9151-ff5e7920f1af",
+      "line" : {
+        "id" : "b33c2e68-caf6-481a-9b81-d1b894c5f695",
+        "number" : 0,
+        "content" : "for num in range(8, 16):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "19e32666-1817-416e-9d9b-adc6ebc5c8ab",
+      "line" : {
+        "id" : "89ad4aa2-e976-4aff-ade1-a93ee7ba3dfc",
+        "number" : 0,
+        "content" : "for num in range(8, 13):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "bdf98d7a-961e-49b4-995e-7eac1f2d4d78",
+      "line" : {
+        "id" : "cb87cf05-d2f3-4fa1-8bfb-859d3b7f2c1d",
+        "number" : 0,
+        "content" : "for num in range(7, 15):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "e331bb1e-e975-4c9c-bb43-8f6803cd36b4",
+      "line" : {
+        "id" : "0d3a96f3-a1df-4725-ae00-0a02a8543bf4",
+        "number" : 0,
+        "content" : "for num in range(9, 15):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "218805c5-1dd6-447d-aa12-400696ed2028",
+      "line" : {
+        "id" : "23bd69b3-f4f7-4e99-be3e-3d8b3d06ec0c",
+        "number" : 2,
+        "content" : "for num in range(8, 15): ",
+        "commentList" : [ "We need to repeat printing the numbers that are in a sequence from 8 (inclusive) to 14 (inclusive). To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop 7 times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop.<br><br>We use the range function because it generates a sequence of numbers for the for loop. Here, we want a sequence that starts at 8 with every integer number up to but not including 15. We get this sequence by calling the function range(8,15).", "Note that all statements inside the loop need to be indented with respect to the loop header." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We need to repeat printing the numbers that are in a sequence from 8 (inclusive) to 14 (inclusive). To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop 7 times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop.<br><br>We use the range function because it generates a sequence of numbers for the for loop. Here, we want a sequence that starts at 8 with every integer number up to but not including 15. We get this sequence by calling the function range(8,15).", "Note that all statements inside the loop need to be indented with respect to the loop header." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "6d28406f-8008-49f8-90aa-877f38ef756f",
+      "alternativeTileIds" : "0d3a96f3-a1df-4725-ae00-0a02a8543bf4",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "19b7ba8f-61c6-48bf-b2c9-383b1ab6827a",
+      "alternativeTileIds" : "b33c2e68-caf6-481a-9b81-d1b894c5f695",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0919d70d-da9a-420c-8dc3-74be402fe2a7",
+      "alternativeTileIds" : "cb87cf05-d2f3-4fa1-8bfb-859d3b7f2c1d",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1dbb2353-da56-416b-92cc-252f7732fa56",
+      "alternativeTileIds" : "89ad4aa2-e976-4aff-ade1-a93ee7ba3dfc",
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

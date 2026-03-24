@@ -1,0 +1,406 @@
+{
+  "id" : "f6e11891-1c53-4f7b-a543-ae626f4ddb4f",
+  "language" : "JAVA",
+  "activityName" : "for_loops.j_squares",
+  "activityGoals" : [ {
+    "id" : "39fa388b-b634-44cd-b8d5-664b91a86605",
+    "name" : "Printing the Squares of Numbers Within a Specified Range (Case 1) ",
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "for_loops.j_squares",
+    "fileName" : "JWriteSquaresEven.java",
+    "goalDescription" : "Construct a program to write out the squares of even positive integers less than or equal to 10.",
+    "correctOutput" : "2 squared = 4\n4 squared = 16\n6 squared = 36\n8 squared = 64\n10 squared = 100\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "7f5eebe1-82fb-4e0e-92fc-5dd881a776e5",
+      "number" : 1,
+      "content" : "public class JWriteSquaresEven {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "27df81e5-8bf6-49cb-b046-7601dc8222ed",
+      "number" : 2,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "2b1c49a1-3709-4ddd-b759-b01b1753290e",
+      "number" : 3,
+      "content" : "\t\t//Step 1: Iterate through the numbers in the sequence",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "20fb89d7-3b51-4381-8f7d-653a5f1dc69a",
+      "number" : 4,
+      "content" : "\t\tfor (int num = 2; num <= 10; num += 2) {",
+      "commentList" : [ "We need to repeat the same process for each of the even positive integers that are less than or equal to 10. To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop a certain number of times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop. Here, we want the for loop to start counting from 2 (2 is the first positive even number) with every even integer number up to (including) 10.<br><br>To do this, we initialize variable num to 2, loop until reaching 10 (inclusive), and increment num by 2 after each iteration of the loop.", "In the first part of the loop header, we define a control variable num and initialize it to 2. In the second part of the loop header, we test whether the control variable has reached the termination threshold. The loop is repeated if the control variable is less than or equal to 10 and terminates when the control variable reaches 11. In the third part of the loop header, we increment the control variable by 2 after each iteration of the loop (because we want to print only every even integer numbers).", "Note that the first part is executed once before the loop starts, the second part is executed before each iteration, and the third part is executed after each iteration of the loop. Also note that the += operator adds the value on the the right-hand side of the assignment operator (i.e., 2) to the current value of the variable on the left-hand side (i.e., value of variable num) and that value is stored in the variable num. Thus, this statement is equivalent to the statement num = num + 2." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7bd84aa4-f0df-46e7-9e7e-cfa51f88be22",
+      "number" : 5,
+      "content" : "\t\t\t//Step 1.1: Square and print each number in the sequence",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "5881d542-dc15-4058-b716-e9491ddede18",
+      "number" : 6,
+      "content" : "\t\t\tSystem.out.println(num + \" squared = \" + (num * num));",
+      "commentList" : [ "In each iteration of the loop, this statement prints the square number to the default standard output stream. To square each number in the sequence, we multiply it by itself using the multiplication (*) operator.<br><br>Note that we do not necessarily have to store the squared number in a variable. The multiplication may also be performed directly in the println statement.", "The expression in the argument of the println method returns a string that is obtained by concatenating the given string and value of the variables." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "dba7a6e1-1c2a-4690-b83e-5739dace5ba8",
+      "number" : 7,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "874a9959-0175-4feb-82ba-e9b564178c53",
+      "number" : 8,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "543584fd-e951-4eba-8881-37d13cede42e",
+      "number" : 9,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "e8515d0b-6fb8-4fc7-8255-82fa56d8c011",
+      "line" : {
+        "id" : "911b0d13-4a3b-47c0-b2b5-02b67e079c04",
+        "number" : 0,
+        "content" : "for (int num = 1; num <= 10; num += 4) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "8abf7ba6-3d01-4380-854a-ce307b1550d6",
+      "line" : {
+        "id" : "c114655b-7bf3-4887-9e87-3eb33e0e015d",
+        "number" : 0,
+        "content" : "for (int num = 1; num < 10; num += 2) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "fa06c24c-ec53-42ea-ac76-57d040640847",
+      "line" : {
+        "id" : "d54ec89c-1afa-4052-9494-c1cfc842d0ea",
+        "number" : 0,
+        "content" : "for (int num = 2; num < 10 ; num += 1) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "0058054c-1d4e-4768-9208-f418b740c891",
+      "line" : {
+        "id" : "5941657c-6dae-4fa1-bab0-9edd1e2a70e6",
+        "number" : 0,
+        "content" : "for (int num = 2; num <= 10; num += 3) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "a427efdc-68ff-43fa-b851-3dbc815a2703",
+      "line" : {
+        "id" : "20fb89d7-3b51-4381-8f7d-653a5f1dc69a",
+        "number" : 4,
+        "content" : "\t\tfor (int num = 2; num <= 10; num += 2) {",
+        "commentList" : [ "We need to repeat the same process for each of the even positive integers that are less than or equal to 10. To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop a certain number of times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop. Here, we want the for loop to start counting from 2 (2 is the first positive even number) with every even integer number up to (including) 10.<br><br>To do this, we initialize variable num to 2, loop until reaching 10 (inclusive), and increment num by 2 after each iteration of the loop.", "In the first part of the loop header, we define a control variable num and initialize it to 2. In the second part of the loop header, we test whether the control variable has reached the termination threshold. The loop is repeated if the control variable is less than or equal to 10 and terminates when the control variable reaches 11. In the third part of the loop header, we increment the control variable by 2 after each iteration of the loop (because we want to print only every even integer numbers).", "Note that the first part is executed once before the loop starts, the second part is executed before each iteration, and the third part is executed after each iteration of the loop. Also note that the += operator adds the value on the the right-hand side of the assignment operator (i.e., 2) to the current value of the variable on the left-hand side (i.e., value of variable num) and that value is stored in the variable num. Thus, this statement is equivalent to the statement num = num + 2." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need to repeat the same process for each of the even positive integers that are less than or equal to 10. To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop a certain number of times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop. Here, we want the for loop to start counting from 2 (2 is the first positive even number) with every even integer number up to (including) 10.<br><br>To do this, we initialize variable num to 2, loop until reaching 10 (inclusive), and increment num by 2 after each iteration of the loop.", "In the first part of the loop header, we define a control variable num and initialize it to 2. In the second part of the loop header, we test whether the control variable has reached the termination threshold. The loop is repeated if the control variable is less than or equal to 10 and terminates when the control variable reaches 11. In the third part of the loop header, we increment the control variable by 2 after each iteration of the loop (because we want to print only every even integer numbers).", "Note that the first part is executed once before the loop starts, the second part is executed before each iteration, and the third part is executed after each iteration of the loop. Also note that the += operator adds the value on the the right-hand side of the assignment operator (i.e., 2) to the current value of the variable on the left-hand side (i.e., value of variable num) and that value is stored in the variable num. Thus, this statement is equivalent to the statement num = num + 2." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "78860bd7-aa7b-419f-afe0-a020e2dafcd2",
+    "name" : "Printing the Squares of Numbers Within a Specified Range (Case 2) ",
+    "order" : 1,
+    "language" : "JAVA",
+    "activityName" : "for_loops.j_squares",
+    "fileName" : "JWriteSquaresOdd.java",
+    "goalDescription" : "Construct a program to write out the squares of odd positive integers less than 10.",
+    "correctOutput" : "1 squared = 1\n3 squared = 9\n5 squared = 25\n7 squared = 49\n9 squared = 81\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "92120ce6-8e83-4a3e-8450-dabefc498dc4",
+      "number" : 1,
+      "content" : "public class JWriteSquaresOdd {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "023a45a7-0df2-4a4b-9710-80b8e9d75c80",
+      "number" : 2,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a68743b1-4e31-4e59-b578-7c734527f561",
+      "number" : 3,
+      "content" : "\t\t//Step 1: Iterate through the numbers in the sequence",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "edef396f-f959-45fc-ad3e-564d4d6c6565",
+      "number" : 4,
+      "content" : "\t\tfor (int num = 1; num < 10; num += 2) {",
+      "commentList" : [ "We need to repeat the same process for each of the odd positive integers that are less than 10. To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop a certain number of times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop. Here, we want the for loop to start counting from 1 (1 is the first positive odd number) with every odd integer number up to but not including 10.<br><br>To do this, we initialize variable num to 1, loop until reaching 10 (exclusive), and increment num by 2 after each iteration of the loop.", "In the first part of the loop header, we define a control variable num and initialize it to 1. In the second part of the loop header, we test whether the control variable has reached the termination threshold. The loop is repeated if the control variable is less than 10 and terminates when the control variable reaches 10. In the third part of the loop header, we increment the control variable by 2 after each iteration of the loop (because we want to print only every odd integer numbers).", "Note that the first part is executed once before the loop starts, the second part is executed before each iteration, and the third part is executed after each iteration of the loop. Also note that the += operator adds the value on the the right-hand side of the assignment operator (i.e., 2) to the current value of the variable on the left-hand side (i.e., value of variable num) and that value is stored in the variable num. Thus, this statement is equivalent to the statement num = num + 2." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "29a09d8a-be34-48b8-9708-b13ce48182e0",
+      "number" : 5,
+      "content" : "\t\t\t//Step 1.1: Square and print each number in the sequence",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "e6bc5102-3b00-4096-b8a8-a2c317a5176d",
+      "number" : 6,
+      "content" : "\t\t\tSystem.out.println(num + \" squared = \" + (num * num));",
+      "commentList" : [ "In each iteration of the loop, this statement prints the square number to the default standard output stream. To square each number in the sequence, we multiply it by itself using the multiplication (*) operator.<br><br>Note that we do not necessarily have to store the squared number in a variable. The multiplication may also be performed directly in the println statement.", "The expression in the argument of the println method returns a string that is obtained by concatenating the given string and value of the variables." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "516b62af-2f16-4650-9cd6-8dbdc28fd1e5",
+      "number" : 7,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4408238f-70c6-4c04-946d-59c3cca0fdf3",
+      "number" : 8,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "2a5f0ad0-d931-4b08-85b7-31fc1ea07853",
+      "number" : 9,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "c6e227a5-5628-4cd7-b1c0-4272d66abac3",
+      "line" : {
+        "id" : "ef73a463-4d8e-45d8-8b2c-3a75503028b8",
+        "number" : 0,
+        "content" : "for (int num = 10; num <= 1; num += 2) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "6355ab32-9c14-4b26-b44e-c2123d8e2340",
+      "line" : {
+        "id" : "6b2a7ac8-1284-4377-8566-c07efedd3985",
+        "number" : 0,
+        "content" : "for (int num = 1; num <= 12; num += 2) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "39ca5df5-e5ab-45d1-a5d2-e83621dcde56",
+      "line" : {
+        "id" : "fde43323-e76f-4aca-befc-4a716897189a",
+        "number" : 0,
+        "content" : "for (int num = 2; num < 11 ; num += 1) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "0d42ac33-60ce-421a-88ef-eabef7c36eaf",
+      "line" : {
+        "id" : "89952f2b-482e-47c6-a41d-fa3f0bf31e17",
+        "number" : 0,
+        "content" : "for (int num = 10; num <= 2; num += 1) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "bcb5d8db-7b9a-4dbe-8e9f-0ec20faedef3",
+      "line" : {
+        "id" : "edef396f-f959-45fc-ad3e-564d4d6c6565",
+        "number" : 4,
+        "content" : "\t\tfor (int num = 1; num < 10; num += 2) {",
+        "commentList" : [ "We need to repeat the same process for each of the odd positive integers that are less than 10. To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop a certain number of times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop. Here, we want the for loop to start counting from 1 (1 is the first positive odd number) with every odd integer number up to but not including 10.<br><br>To do this, we initialize variable num to 1, loop until reaching 10 (exclusive), and increment num by 2 after each iteration of the loop.", "In the first part of the loop header, we define a control variable num and initialize it to 1. In the second part of the loop header, we test whether the control variable has reached the termination threshold. The loop is repeated if the control variable is less than 10 and terminates when the control variable reaches 10. In the third part of the loop header, we increment the control variable by 2 after each iteration of the loop (because we want to print only every odd integer numbers).", "Note that the first part is executed once before the loop starts, the second part is executed before each iteration, and the third part is executed after each iteration of the loop. Also note that the += operator adds the value on the the right-hand side of the assignment operator (i.e., 2) to the current value of the variable on the left-hand side (i.e., value of variable num) and that value is stored in the variable num. Thus, this statement is equivalent to the statement num = num + 2." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need to repeat the same process for each of the odd positive integers that are less than 10. To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop a certain number of times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop. Here, we want the for loop to start counting from 1 (1 is the first positive odd number) with every odd integer number up to but not including 10.<br><br>To do this, we initialize variable num to 1, loop until reaching 10 (exclusive), and increment num by 2 after each iteration of the loop.", "In the first part of the loop header, we define a control variable num and initialize it to 1. In the second part of the loop header, we test whether the control variable has reached the termination threshold. The loop is repeated if the control variable is less than 10 and terminates when the control variable reaches 10. In the third part of the loop header, we increment the control variable by 2 after each iteration of the loop (because we want to print only every odd integer numbers).", "Note that the first part is executed once before the loop starts, the second part is executed before each iteration, and the third part is executed after each iteration of the loop. Also note that the += operator adds the value on the the right-hand side of the assignment operator (i.e., 2) to the current value of the variable on the left-hand side (i.e., value of variable num) and that value is stored in the variable num. Thus, this statement is equivalent to the statement num = num + 2." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "480fab57-4d01-469c-baaa-06a5c3860aaf",
+      "alternativeTileIds" : "ef73a463-4d8e-45d8-8b2c-3a75503028b8",
+      "output" : "",
+      "userInput" : ""
+    }, {
+      "id" : "0b2ee08d-21da-4933-93d7-61fd39783017",
+      "alternativeTileIds" : "6b2a7ac8-1284-4377-8566-c07efedd3985",
+      "output" : "1 squared = 1\n3 squared = 9\n5 squared = 25\n7 squared = 49\n9 squared = 81\n11 squared = 121\n",
+      "userInput" : ""
+    }, {
+      "id" : "5e4e6c32-dc67-4d34-9113-25f2d731e5c3",
+      "alternativeTileIds" : "fde43323-e76f-4aca-befc-4a716897189a",
+      "output" : "2 squared = 4\n3 squared = 9\n4 squared = 16\n5 squared = 25\n6 squared = 36\n7 squared = 49\n8 squared = 64\n9 squared = 81\n10 squared = 100\n",
+      "userInput" : ""
+    }, {
+      "id" : "e8d402f4-e476-4b43-a5d9-d3007ef129f7",
+      "alternativeTileIds" : "89952f2b-482e-47c6-a41d-fa3f0bf31e17",
+      "output" : "",
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  }, {
+    "id" : "f29c00a3-8a57-452d-867c-cb587103842c",
+    "name" : "Printing the Squares of Numbers Within a Specified Range (Case 3) ",
+    "order" : 2,
+    "language" : "JAVA",
+    "activityName" : "for_loops.j_squares",
+    "fileName" : "JWriteSquaresRange.java",
+    "goalDescription" : "Construct a program to write out the squares of every number between 20 and 25, both inclusive.",
+    "correctOutput" : "20 squared = 400\n21 squared = 441\n22 squared = 484\n23 squared = 529\n24 squared = 576\n25 squared = 625\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "158d6405-1329-4217-8afb-7a1ef601a829",
+      "number" : 1,
+      "content" : "public class JWriteSquaresRange {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "bd39f1d9-bd5a-4ccd-b760-64617c86cafd",
+      "number" : 2,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "04802cd0-3b86-40ea-8c7d-ae024782b180",
+      "number" : 3,
+      "content" : "\t\t//Step 1: Iterate through the numbers in the sequence",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b9495dc8-8baa-4557-9b65-2370d376c423",
+      "number" : 4,
+      "content" : "\t\tfor (int num = 20; num <= 25; num++) {",
+      "commentList" : [ "We need to repeat the same process for each of the integers between 20 and 25, both inclusive. To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop a certain number of times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop. Here, we want the for loop to start counting from 20 with every integer number up to (including) 25.<br><br>To do this, we initialize variable num to 20, loop until reaching 25 (inclusive), and increment num by 1 after each iteration of the loop.", "In the first part of the loop header, we define a control variable num and initialize it to 20. In the second part of the loop header, we test whether the control variable has reached the termination threshold. The loop is repeated if the control variable is less than or equal to 25 and terminates when the control variable reaches 26. In the third part of the loop header, we increment the control variable by 1 after each iteration of the loop.", "Note that the first part is executed once before the loop starts, the second part is executed before each iteration, and the third part is executed after each iteration of the loop. Also note that the increment operator (++) adds 1 to the value of variable num and the result is stored back into the variable num. Therefore, it is functionally equivalent to the statement num = num + 1." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "fc166173-12c6-42ee-97ae-590542a1a885",
+      "number" : 5,
+      "content" : "\t\t\t//Step 1.1: Square and print each number in the sequence",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "6e9a54ab-fdfe-48dc-89a9-f2285ed959b9",
+      "number" : 6,
+      "content" : "\t\t\tSystem.out.println(num + \" squared = \" + (num * num));",
+      "commentList" : [ "In each iteration of the loop, this statement prints the square number to the default standard output stream. To square each number in the sequence, we multiply it by itself using the multiplication (*) operator.<br><br>Note that we do not necessarily have to store the squared number in a variable. The multiplication may also be performed directly in the println statement.", "The expression in the argument of the println method returns a string that is obtained by concatenating the given string and value of the variables." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "f67f8992-b11f-471d-b37a-f9d51f8a6a34",
+      "number" : 7,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2f6c2be8-3d03-4a9a-b3d0-f886662bb8e7",
+      "number" : 8,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "af849389-c9af-44b7-bb96-d0b2030350ab",
+      "number" : 9,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "9a41aa91-0829-4dbc-b239-39f2d0209692",
+      "line" : {
+        "id" : "c4ca52ef-8b07-409d-8024-24c9094935f8",
+        "number" : 0,
+        "content" : "for (int num = 20; num <= 25; num += 2) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "8571a2a4-6276-4cce-9fef-9fc2f3b54c89",
+      "line" : {
+        "id" : "323a79c6-e6d8-4c90-8036-2c41a170cf0c",
+        "number" : 0,
+        "content" : "for (int num = 20; num < 25; num += 2) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "2a370424-ae86-4238-ab0f-949ce25e97fc",
+      "line" : {
+        "id" : "603575e7-b62d-44c8-812e-d26c679add00",
+        "number" : 0,
+        "content" : "for (int num = 25; num <= 20 ; num += 1) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "28b5a96a-7ed4-4734-8985-8bec62f1cdb1",
+      "line" : {
+        "id" : "bb59d1ff-71e5-49c3-8032-4aafec6ae614",
+        "number" : 0,
+        "content" : "for (int num = 25; num < 20; num += 2) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "9ecf31ea-5041-44e4-b757-ab92f8e6eb5c",
+      "line" : {
+        "id" : "b9495dc8-8baa-4557-9b65-2370d376c423",
+        "number" : 4,
+        "content" : "\t\tfor (int num = 20; num <= 25; num++) {",
+        "commentList" : [ "We need to repeat the same process for each of the integers between 20 and 25, both inclusive. To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop a certain number of times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop. Here, we want the for loop to start counting from 20 with every integer number up to (including) 25.<br><br>To do this, we initialize variable num to 20, loop until reaching 25 (inclusive), and increment num by 1 after each iteration of the loop.", "In the first part of the loop header, we define a control variable num and initialize it to 20. In the second part of the loop header, we test whether the control variable has reached the termination threshold. The loop is repeated if the control variable is less than or equal to 25 and terminates when the control variable reaches 26. In the third part of the loop header, we increment the control variable by 1 after each iteration of the loop.", "Note that the first part is executed once before the loop starts, the second part is executed before each iteration, and the third part is executed after each iteration of the loop. Also note that the increment operator (++) adds 1 to the value of variable num and the result is stored back into the variable num. Therefore, it is functionally equivalent to the statement num = num + 1." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need to repeat the same process for each of the integers between 20 and 25, both inclusive. To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop a certain number of times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop. Here, we want the for loop to start counting from 20 with every integer number up to (including) 25.<br><br>To do this, we initialize variable num to 20, loop until reaching 25 (inclusive), and increment num by 1 after each iteration of the loop.", "In the first part of the loop header, we define a control variable num and initialize it to 20. In the second part of the loop header, we test whether the control variable has reached the termination threshold. The loop is repeated if the control variable is less than or equal to 25 and terminates when the control variable reaches 26. In the third part of the loop header, we increment the control variable by 1 after each iteration of the loop.", "Note that the first part is executed once before the loop starts, the second part is executed before each iteration, and the third part is executed after each iteration of the loop. Also note that the increment operator (++) adds 1 to the value of variable num and the result is stored back into the variable num. Therefore, it is functionally equivalent to the statement num = num + 1." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "bcc40c8b-a709-4c69-99f8-ecb40a780250",
+      "alternativeTileIds" : "603575e7-b62d-44c8-812e-d26c679add00",
+      "output" : "",
+      "userInput" : ""
+    }, {
+      "id" : "c069e9af-ec98-40eb-856f-6b4135584f16",
+      "alternativeTileIds" : "bb59d1ff-71e5-49c3-8032-4aafec6ae614",
+      "output" : "",
+      "userInput" : ""
+    }, {
+      "id" : "feac68f7-a78a-45a2-ba99-e0a05074a5c5",
+      "alternativeTileIds" : "c4ca52ef-8b07-409d-8024-24c9094935f8",
+      "output" : "20 squared = 400\n22 squared = 484\n24 squared = 576\n",
+      "userInput" : ""
+    }, {
+      "id" : "a4fad0ee-2fc1-4fb6-8421-b9b25cc844df",
+      "alternativeTileIds" : "323a79c6-e6d8-4c90-8036-2c41a170cf0c",
+      "output" : "20 squared = 400\n22 squared = 484\n24 squared = 576\n",
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

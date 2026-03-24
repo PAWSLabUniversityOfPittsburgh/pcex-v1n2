@@ -1,0 +1,1005 @@
+{
+  "id" : "93b88910-d345-4c74-a021-b1ecb70c5a3a",
+  "language" : "PYTHON",
+  "activityName" : "py_queue_queue",
+  "activityGoals" : [ {
+    "id" : "25e51f27-c673-4733-91cf-bb73a129c70c",
+    "name" : "Queue Implementation",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_queue_queue",
+    "fileName" : "queue_impl.py",
+    "goalDescription" : "Implementing Queue. Using Class to construct a Queue structure.",
+    "correctOutput" : "3\n['cat']",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "c0ba7b61-47a5-4546-890a-83c508ba4012",
+      "number" : 1,
+      "content" : "# Define a Queue Class",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "194403b4-1850-4e5b-92ce-17b2781af9c0",
+      "number" : 2,
+      "content" : "class Queue:",
+      "commentList" : [ "We define the class named Queue to represent a Queue structure." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2436797a-8a7b-4a4a-b669-8fca85843997",
+      "number" : 3,
+      "content" : "    # Initializing the queue",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a9898328-eefd-4d44-bc18-13702616deca",
+      "number" : 4,
+      "content" : "    def __init__(self):",
+      "commentList" : [ "We want to initialize the Queue. We do this by defining an __init__ method, which is run automatically by Python each time an instance is created. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "16090617-a993-4a99-bbe1-3aafa25a15b0",
+      "number" : 5,
+      "content" : "        self.items =[]",
+      "commentList" : [ "This statement initiates an empty list. self is the instance of the class and self.items created an empty list." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "fa372843-dcc1-4e46-a16e-1959d03e9948",
+      "number" : 6,
+      "content" : "    # Adding elements to the queue",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e5213acb-d889-44f1-b380-08636e3eed68",
+      "number" : 7,
+      "content" : "    def enqueue(self, item):",
+      "commentList" : [ "This method adds a new element to the list (item) that is specified as the method's parameter. The first argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, only the last parameter (item) must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "ef7c523d-5825-4ccf-83fe-9d9a4f3c03d2",
+      "number" : 8,
+      "content" : "        self.items.insert(0,item)",
+      "commentList" : [ " This statement uses the built-in function insert() to add the last parameter (item) to the initialized list." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "902289df-4f64-426e-99bd-366df5690691",
+      "number" : 9,
+      "content" : "    # Removing elements to the queue",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "908f6c90-ea04-4d4c-b5d8-b89957280ba8",
+      "number" : 10,
+      "content" : "    def dequeue(self):",
+      "commentList" : [ "This method dequeues the last element out of the list. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "75cd6d6d-a3f9-4b9d-a6b6-d6fb089c3312",
+      "number" : 11,
+      "content" : "        return self.items.pop()",
+      "commentList" : [ " This statement return the dequeued element by using the built-in function pop(). By default, pop() function pops the last element in the list" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "777ca751-d049-4ad7-85e5-b291b6cd82bb",
+      "number" : 12,
+      "content" : "    # Returning the queue as a string",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b0120afe-ff92-414c-8d35-f31c665bf6de",
+      "number" : 13,
+      "content" : "    def __str__(self):",
+      "commentList" : [ "The __str__ method in Python represents the class objects as a string, which is called when the built-in functions print() and str() are invoked on the object and return a string.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "9fd479e0-a787-48f2-b5cc-1e220b9a9bdf",
+      "number" : 14,
+      "content" : "        return str(self.items)",
+      "commentList" : [ "This statement returns a string. We use the built-in function str() to convert all the elements in the list to string." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "efda40fa-bf29-462c-840e-cb29bc008849",
+      "number" : 15,
+      "content" : "q=Queue()",
+      "commentList" : [ "We create an instance of the class Queue to demonstrate the creation and use of Queue instances.", "This statement creates a Queue instance. The variable q holds a reference to a Queue instance." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b5d9180d-e238-40c6-9b45-6734105b9042",
+      "number" : 16,
+      "content" : "q.enqueue('cat')",
+      "commentList" : [ "This statement invokes the method enqueue() of q to pass the parameter ‘cat’ and add it to the list. Note that q is the implied subject (instance) passed to self." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "7675d4d9-cf6f-480d-9e52-069c4b285c1b",
+      "number" : 17,
+      "content" : "q.enqueue(3)",
+      "commentList" : [ "This statement invokes the method enqueue() of q to pass the parameter 3 and add it to the list. Note that q is the implied subject (instance) passed to self." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e4480488-6702-44c1-aa80-ea6b189a86ca",
+      "number" : 18,
+      "content" : "print(q.dequeue())",
+      "commentList" : [ "This statement prints the dequeued element of the list. To get the dequeued element, we invoke the method dequeue() of q. Note that we do not necessarily have to store the returned value of this method in a variable. We could use the returned value directly in the print statement." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d7649d4a-2e79-4285-84bc-8bc3109d4fb0",
+      "number" : 19,
+      "content" : "print(q)",
+      "commentList" : [ "This statement invoke the _str_ method and return the current list as a string." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "ad92a57f-589a-4abf-a779-7f2d233a4b0c",
+    "name" : "Solving Josephus Problem",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_queue_queue",
+    "fileName" : "queue_ch.py",
+    "goalDescription" : "Construct a program by using Queue structure to solve a Josephus problem. Josephus problem is a counting-out game. N people are in a circle, labeled as 1, 2, 3, … ,n. Given a skip number k, counting from the person labeled as 1, in every round, after k number of people are skipped, the next person will be counted out of the circle. Repeat the process with the remaining people until only one person remains. Then free the last one person. The program should return the last freed  person.",
+    "correctOutput" : "Brad",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "934cbf74-a902-41a0-981c-2b4be32b1d2f",
+      "number" : 1,
+      "content" : "# Define a Queue Class",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "8d8d3d65-8e0c-4eea-8ff8-a0a145ed4565",
+      "number" : 2,
+      "content" : "class Queue:",
+      "commentList" : [ "We define the class named Queue to represent a Queue structure." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a9603e6f-a147-47f2-b158-95f617d70d5d",
+      "number" : 3,
+      "content" : "    # Initializing the queue",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e3bfd5e0-26c7-4bca-875a-a189c0ca556b",
+      "number" : 4,
+      "content" : "    def __init__(self):",
+      "commentList" : [ "We want to initialize the Queue. We do this by defining an __init__ method, which is run automatically by Python each time an instance is created. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "373b9e4a-9a3c-474e-8948-abd73c16e6d3",
+      "number" : 5,
+      "content" : "        self.items = []",
+      "commentList" : [ " This statement initiates an empty list. self is the instance of the class and self.items created an empty list." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c278a9b3-5290-48ad-bb11-fb7f82198820",
+      "number" : 6,
+      "content" : "    # Adding elements to the queue",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "f829b1c1-76f1-424c-91cd-ebf70577fd11",
+      "number" : 7,
+      "content" : "    def enqueue(self,item):",
+      "commentList" : [ "This method adds a new element to the list (item) that is specified as the method's parameter. The first argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", " Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, only the last parameter (item) must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "20b42d1b-cc98-453b-bd24-9e55224a1456",
+      "number" : 8,
+      "content" : "        self.items.insert(0,item)",
+      "commentList" : [ "This statement uses the built-in function insert() to add the last parameter (item) to the initialized list." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "409ac6d4-54e7-4189-b3b0-854022dc3c1b",
+      "number" : 9,
+      "content" : "    # Removing elements from the queue",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "224cc079-13f4-4d7a-b4e3-bf1887c4ca08",
+      "number" : 10,
+      "content" : "    def dequeue(self):",
+      "commentList" : [ "This method dequeues the last element out of the list. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", " Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "827cb868-c82f-4fe7-9047-5a6f4ce7703e",
+      "number" : 11,
+      "content" : "        return self.items.pop()",
+      "commentList" : [ "This statement return the dequeued element by using the built-in function pop(). By default, pop() function pops the last element in the list." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "cd2856b8-a186-48f2-a6d5-3b45a06535c4",
+      "number" : 12,
+      "content" : "    # Checking the size of the queue",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "937fbb7f-eda0-4eb7-b79a-e79a252a86e3",
+      "number" : 13,
+      "content" : "    def size(self):",
+      "commentList" : [ "This statement checks the size of the list. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "6a81c622-43e8-4313-8d98-ebb266d2abbc",
+      "number" : 14,
+      "content" : "        return  len(self.items)",
+      "commentList" : [ "It uses the built-in function len() to evaluate and return the number of elements in the list.", "Note that the function len(lst) returns the number of the values in the list." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "321d498b-3599-477f-9d21-147762594f2e",
+      "number" : 15,
+      "content" : "# Define a function to solve Josephus problem",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "00af8269-9264-48b8-ba3e-ebb6f6b9a2f6",
+      "number" : 16,
+      "content" : "def circle(k,name_list):",
+      "commentList" : [ "We need to first declare the function so that we can call it later. The following lines declare the function circle that uses Queue to solve Josephus problem. The function first stores the given name list into the queue. After skipping k number of elements, dequeue the next element. Repeat the process until there is only one element left. Then free the last one element and return the element.", "Note that all statements following the header line are indented." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "91ab8f57-519c-4a20-8e39-426bbae9f816",
+      "number" : 17,
+      "content" : "    q = Queue()",
+      "commentList" : [ "We create an instance of the class Queue to demonstrate the creation and use of Queue instances.", "This statement creates a Queue instance. The variable q holds a reference to a Queue instance." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "bcb111ae-99ae-4a4f-b02f-7df2c3051481",
+      "number" : 18,
+      "content" : "    for i in range(len(name_list)):",
+      "commentList" : [ "We need to store the list parameter into the queue. To do this, we need to use a loop structure. We use for loop to iterate the list parameter. We use the range function because it generates a sequence of numbers for the for loop. Here, we want a sequence that starts at 0 with every integer number up to but not including the total number of the elements in list. We get the number of the elements by using the built-in function len()." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "2f0f0c36-c196-4409-9f8e-5169a1a4b463",
+      "number" : 19,
+      "content" : "    # We are trying to store the elements from the name_list into the queue structure",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "dad2bade-4cf8-4156-8665-e00cebf0fc24",
+      "number" : 20,
+      "content" : "        q.enqueue(name_list[i])",
+      "commentList" : [ "This statement invokes the method enqueue() of q to pass the each element from the list parameter and add it to the queue. Note that q is the implied subject (instance) passed to self." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f08305fc-5d7d-43a9-a3bd-6fa860118b4d",
+      "number" : 21,
+      "content" : "    i = 0",
+      "commentList" : [ "This statement initiates variable i for the following while loop." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "2883dcf8-512d-42cb-be9e-42c465cbf73c",
+      "number" : 22,
+      "content" : "    while q.size() != 1:",
+      "commentList" : [ "We need to repeat the process of skipping k number of elements in the list and removing the next element until there is only one element left. We use while loop to repeat the process and using Boolean operator != to check if there are only one element left in the queue. We invokes the method size() of q to check the size of the current queue. Note that q is the implied subject (instance) passed to self." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "2cbcfa57-d600-40a6-8c46-b149f8ffd8f4",
+      "number" : 23,
+      "content" : "    # We are trying to count each element till the kth element",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "2b5561bf-dc1d-4614-9c3e-7e241a5a654d",
+      "number" : 24,
+      "content" : "        temp = q.dequeue()",
+      "commentList" : [ "We create a variable temp to store the dequeued elements. We invokes the method dequeue() of q to remove the elements from the queue. Note that q is the implied subject (instance) passed to self." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "bad9e736-a9e9-414f-be74-dc0c0dff4714",
+      "number" : 25,
+      "content" : "        if i != k:",
+      "commentList" : [ "We need to check if the previous dequeued element is within the k number of the elements. If it is within the k number of the elements, we skip the element and put it back to the queue; if it is k+1th element, we remove it out of the queue and recounting the element from the beginning. To achieve this, we use if – else statement.", "The if statement tests whether the current element is the k+1th element. If it is not, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped and else statement is invoked." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "efece7e1-329f-4233-84bf-903f25ab2189",
+      "number" : 26,
+      "content" : "        # We need to restore the non-kth elements so the Kth element is out of the queue.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d41084f2-7147-40fc-8287-6381ad8fad9e",
+      "number" : 27,
+      "content" : "            q.enqueue(temp)",
+      "commentList" : [ "This statement invokes the method enqueue() of q to pass the previous dequeued element back to the queue. Note that q is the implied subject (instance) passed to self." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "f00431cb-b8d3-45d9-b918-ffa79380fd8f",
+      "number" : 28,
+      "content" : "        else:",
+      "commentList" : [ "Else statement. When previous if statement is skipped, else statement is invoked." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2e6109bb-4c49-442a-b51b-5ce995959e10",
+      "number" : 29,
+      "content" : "            i = 0",
+      "commentList" : [ "This statement resets variable i." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "2c29725f-b823-498b-8e6b-33ba57eb1226",
+      "number" : 30,
+      "content" : "        i += 1",
+      "commentList" : [ " We need to count the number of elements that are skipped. Therefore, each time that an element is skipped, we need to increment the number of the skipped elements by 1." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ca84102f-94e2-41f6-a16a-921842e690eb",
+      "number" : 31,
+      "content" : "    return q.dequeue()",
+      "commentList" : [ "This statement returns the last skipped element from the queue. We invokes the method dequeue() of q to remove the last element from the queue. Note that q is the implied subject (instance) passed to self." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "eb7d92a1-e827-4964-b22c-e2d109766a71",
+      "number" : 32,
+      "content" : "name_list = [\"Lily\",\"David\",\"Susan\",\"Julia\",\"David\",\"Brad\"]",
+      "commentList" : [ "An initiated name list." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "44906b82-d0dd-4d1a-b81e-fcdb8e5c238f",
+      "number" : 33,
+      "content" : "print(circle(7,name_list))",
+      "commentList" : [ "This statement prints the circle result of name_list. To get the result, we invoke the method circle(). Note that we do not necessarily have to store the returned value of this method in a variable. We could use the returned value directly in the print statement." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "c00809be-601a-4e91-a6a0-88076c634c3a",
+      "line" : {
+        "id" : "b97025cc-b63b-45b8-85eb-a4135af73a53",
+        "number" : 0,
+        "content" : "q.dequeue(name_list[i])",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "defde1f1-1a44-4c06-bf6c-6bdae86bbd59",
+      "line" : {
+        "id" : "19e5ec4e-dbee-455a-b60d-949639627d2e",
+        "number" : 0,
+        "content" : "temp=q.enqueue()",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "bf6603a7-8b7f-4d90-85b2-3badc4b21f46",
+      "line" : {
+        "id" : "f4d85900-88c2-4620-a13a-df51c1d508e9",
+        "number" : 0,
+        "content" : "q.dequeue(temp)",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "66f0b3c3-1860-4396-94f2-70519ba7329e",
+      "line" : {
+        "id" : "dad2bade-4cf8-4156-8665-e00cebf0fc24",
+        "number" : 20,
+        "content" : "        q.enqueue(name_list[i])",
+        "commentList" : [ "This statement invokes the method enqueue() of q to pass the each element from the list parameter and add it to the queue. Note that q is the implied subject (instance) passed to self." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "This statement invokes the method enqueue() of q to pass the each element from the list parameter and add it to the queue. Note that q is the implied subject (instance) passed to self." ]
+    }, {
+      "id" : "ece710e8-9640-48a7-9431-9076ef1bbf80",
+      "line" : {
+        "id" : "2b5561bf-dc1d-4614-9c3e-7e241a5a654d",
+        "number" : 24,
+        "content" : "        temp = q.dequeue()",
+        "commentList" : [ "We create a variable temp to store the dequeued elements. We invokes the method dequeue() of q to remove the elements from the queue. Note that q is the implied subject (instance) passed to self." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We create a variable temp to store the dequeued elements. We invokes the method dequeue() of q to remove the elements from the queue. Note that q is the implied subject (instance) passed to self." ]
+    }, {
+      "id" : "e5c2a58c-171e-43d8-9876-9fa3e082ea59",
+      "line" : {
+        "id" : "d41084f2-7147-40fc-8287-6381ad8fad9e",
+        "number" : 27,
+        "content" : "            q.enqueue(temp)",
+        "commentList" : [ "This statement invokes the method enqueue() of q to pass the previous dequeued element back to the queue. Note that q is the implied subject (instance) passed to self." ],
+        "indentLevel" : 3
+      },
+      "helpList" : [ "This statement invokes the method enqueue() of q to pass the previous dequeued element back to the queue. Note that q is the implied subject (instance) passed to self." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "d750fbc2-9e23-4427-8e3a-21265cdb8b15",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "94f9adac-ec7e-49fb-964b-d8323e834311",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2ee62e43-f5e6-4562-8691-1d2fadba770b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "507fc185-65c3-4fdb-8368-de3d61471ae5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9c54ce48-7269-492c-81cd-8eb43caaa00a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "03cb9410-ad01-4281-8b72-33553d3b0b4c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b3b78638-c3af-4d07-bcfe-a68fb910c5e3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7db4ba47-dd14-4563-937b-9fc630886c36",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "041fb640-056c-4eb7-a0e3-7966a73abe2c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ae47b57c-8bef-4353-8f4e-c04515b82845",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a2057fad-9701-4c0a-8bb6-6976f1079453",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "81fb97c3-601e-4db9-a37f-d213fee27d22",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0759e78e-b012-49d9-a735-b1070528fb15",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "98d12967-b984-4627-8c8b-09212ad8e201",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7c8fd706-0f06-4bef-8504-350436b679af",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9cdb94e3-2be0-43a5-b4d9-aa710b92a5c2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "aa6d651e-f686-4abf-81a0-66285f72e316",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7e84738f-84cb-486b-a098-cd8870d93f6a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d68b072b-7312-4832-9f19-00973cd7f075",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e65e17b4-00fa-4a99-b7e8-c549cd150ce3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "bee55403-7580-47ce-8f2d-68d9df4116fa",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "19c5d474-fb72-43a9-9184-80ce5d8f9eb2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c15b7f96-c6ed-4907-b263-2d6331a7cbd3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "430c64da-96fc-43ad-806f-f9ff513b81b6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "55f7c187-8699-4f0f-9005-82f04207148e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7a86e05c-be73-4bdc-aba8-69817a921599",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e35519ab-2c08-4f74-9ef3-7fe5306167e7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fea93524-a79b-4429-b825-b0843206b699",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b28beed6-a9bc-4814-b283-e4c044eca983",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0c40066c-c701-4b59-a87b-60367517dad3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6c36257f-e2c5-4b44-ad85-d0a4adea7d62",
+      "alternativeTileIds" : "dad2bade-4cf8-4156-8665-e00cebf0fc24,d41084f2-7147-40fc-8287-6381ad8fad9e,2b5561bf-dc1d-4614-9c3e-7e241a5a654d",
+      "output" : "  File \"<string>\", line 25\n    if i != k:\n             ^\nIndentationError: unindent does not match any outer indentation level",
+      "userInput" : ""
+    }, {
+      "id" : "60bc1739-6771-4fed-9ec1-3653202d3d2d",
+      "alternativeTileIds" : "2b5561bf-dc1d-4614-9c3e-7e241a5a654d,dad2bade-4cf8-4156-8665-e00cebf0fc24,d41084f2-7147-40fc-8287-6381ad8fad9e",
+      "output" : "Traceback (most recent call last):\n  File \"<string>\", line 33, in <module>\n  File \"<string>\", line 20, in circle\n  File \"<string>\", line 11, in dequeue\nIndexError: pop from empty list",
+      "userInput" : ""
+    }, {
+      "id" : "34f9add3-bf72-45a9-a037-149b01c5b050",
+      "alternativeTileIds" : "2b5561bf-dc1d-4614-9c3e-7e241a5a654d,d41084f2-7147-40fc-8287-6381ad8fad9e,dad2bade-4cf8-4156-8665-e00cebf0fc24",
+      "output" : "  File \"<string>\", line 25\n    if i != k:\n             ^\nIndentationError: unindent does not match any outer indentation level",
+      "userInput" : ""
+    }, {
+      "id" : "51871c63-b6db-47cd-9838-6120910e36c1",
+      "alternativeTileIds" : "d41084f2-7147-40fc-8287-6381ad8fad9e,2b5561bf-dc1d-4614-9c3e-7e241a5a654d,dad2bade-4cf8-4156-8665-e00cebf0fc24",
+      "output" : "  File \"<string>\", line 27\n    q.enqueue(name_list[i])\n    ^\nIndentationError: expected an indented block",
+      "userInput" : ""
+    }, {
+      "id" : "cf6fa3c0-1a96-44b3-b804-fd90b02f6986",
+      "alternativeTileIds" : "d41084f2-7147-40fc-8287-6381ad8fad9e,dad2bade-4cf8-4156-8665-e00cebf0fc24,2b5561bf-dc1d-4614-9c3e-7e241a5a654d",
+      "output" : "  File \"<string>\", line 27\n    temp = q.dequeue()\n       ^\nIndentationError: expected an indented block",
+      "userInput" : ""
+    }, {
+      "id" : "05a52438-2f86-46ee-9630-36ecfdcf86bb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1af77a44-4f42-4169-98ef-3011265b5314",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "aa7a8c17-95f9-4e7e-88ac-962954e144dd",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b84dd902-b2ca-4be1-9d54-086ec7289ffb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0b91a073-ca64-4d8a-9334-fac4d2ccec47",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "833ff2d6-54b8-48ed-a719-584ed7dc17d5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "871f2ca4-fc79-45d4-b791-92b80041eb2c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "76ea1569-f05f-415f-a953-4a3138346096",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "00556ab9-427e-4250-80e5-20cfddd791e9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3dcd814d-9934-483a-9808-b7a7e2d5a36a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f517c327-f55d-4089-8029-2bd5d794770e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "992d0b77-4096-4dcc-a2b4-6c030f6f643b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "383f2101-e9a9-432b-809b-6c6c7fb793ca",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "dcb38d74-5cae-4892-9ab6-f7debb13025d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e62d0c29-23f0-4415-b612-226d00be3fb3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "90ffdbb6-42e7-4217-9f7c-a013b27f2805",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4486d6e5-fe52-4798-bfc9-c0597562171f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "150defd3-279b-44c8-9f5a-5ba7a0a990fc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "31195e41-28ce-4fca-9f74-b48d9166adbb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4cb49c20-0bac-44ee-8381-dc6a70337f05",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "74cff523-d8c0-4a63-bd79-838be341f2b1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2175522a-a920-4475-b293-556ad1abf587",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a5388c51-3775-401d-8b21-fe1bb584d93f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "64db05a4-fb91-4fa0-9f17-d12b7cb66f53",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "eda7200d-293e-4d60-ae29-7c2e149c2e92",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "695db9c9-1598-4938-aec6-c11326e8d1cf",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9125e836-f7de-4d54-bbd4-800db0f8fd91",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6cae6c42-c0e3-42b5-a119-5969eb98af2b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "39c689c9-4de9-41d7-8e9c-a7c8b577e7aa",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8669c9ed-0e8e-454d-8883-9f77165bcfca",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f680ef29-19c7-4ec7-a1ad-0d4e6081308f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4eeb522f-c1fa-41fd-83d2-40991224f389",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "62f66094-6d9c-4224-bc62-70ce9054d474",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "add9211a-bdae-4143-83cf-9739bf63dcc5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4d8b44a4-c90e-4520-a101-fcf97e04909a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "848bfdef-22c3-4501-a15e-06c197dc3819",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "894a8bb2-eb62-4ad1-8b5f-999fd5b8d8b3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "734826fe-93f1-4e44-b0bb-f8b3710c8521",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "bd17e890-9420-4fbf-85a6-be4cec07b932",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "bd77c488-6fbe-4faf-aba0-bf283376b976",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "636f8b72-ff79-4321-8161-5dde9b07b215",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f83a4f5e-cb84-473b-9891-31b789e20c51",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a597d801-c069-4bdb-a284-14ee81a578eb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9ee3ef5e-c52f-40f9-bf77-f75c568a9965",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a349f07c-4d17-4561-8891-9a6f95e4d23c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f0cf6ab3-707a-4a5c-bf73-07acc5db123c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "bec546b0-b1ff-4343-8594-c623e3d0710f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c9a83e80-32cf-4dea-8893-1d64135187ce",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "34fad23e-4977-4c95-bab7-68345d32cbd5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e3739eb8-7d6c-49c6-ad4c-0c5eee743d58",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "26f24c47-0e1a-4d40-92a6-dc09c0a8e7a6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "130c38d4-a660-4312-9e52-9e2fdb621b6a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "96e4213b-ab83-4335-b75d-af2d9e8e40fa",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4c945945-fa7b-4148-9cdb-3b2b644d883c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "db5dffa3-c211-47e6-9991-ae6a9630d081",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8c815bcf-d82d-461f-bb19-4cf91dd65dfe",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "edecfbfb-a5cb-42be-a70a-46daa18e050b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5355094e-5689-4ff4-abf3-186f37f801b4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "20d1ba8e-e564-49a5-87b5-036edee9b3fd",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f90ac35f-3fa2-4557-951f-dd458e68a474",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1bda3a21-3890-4577-bae4-73379e77b06d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "57893deb-bbe4-44a8-823a-afb3bda1eeb7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fd54992f-2fd1-4d59-9fc0-33501bcc452d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "58f3965b-8ee9-46c2-a6d0-f5396488798f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "10eff0a9-5cf4-41cf-adcf-2a2d58852f10",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "39f325f2-beb8-4400-83c3-69f12c6ed5c6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4f2c224d-8fea-4ea2-bc34-7180029da2f3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "21fdc426-eeee-43c6-86c5-ba07b8625e77",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "338c5bd2-0dde-4c4b-91ed-b34cfc9d6b97",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1965f627-b768-449c-a1e7-fc75b633b650",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0b4fb997-56c7-4690-9706-e6945dd8ad86",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4c91f5b6-55c6-4b3a-bba1-44a2739bcdf8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "af5c3c0d-3679-439a-a749-b3dfba49a5ca",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "58a7d7f5-99ac-4a11-80ea-b84e3b1f1db1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7358393d-3def-44eb-b9a0-98b92fd63c12",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8897267a-6225-49db-98c9-aad1757100ae",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3faf2b30-6b7d-4fd2-81e6-96d9f39b30f7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "eec8ab75-1e4a-4a37-9187-4b647fa3c66b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "11c5464c-cecd-4542-bad0-99bc76969891",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "100d316d-a30d-45ed-9c85-40d725cc9c71",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5b60078f-eb94-4f5c-abdd-79dee393e757",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e874e04e-a1d5-4b13-b12d-70de87070bcb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e9b90b1e-cfad-4d4a-aa9f-6787bea43753",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8313213e-9e91-4776-ab10-8df5c43f1c84",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

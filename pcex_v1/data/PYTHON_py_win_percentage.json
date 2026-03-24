@@ -1,0 +1,692 @@
+{
+  "id" : "7dacaa83-0e25-4e97-bd80-498a00db6df3",
+  "language" : "PYTHON",
+  "activityName" : "py_win_percentage",
+  "activityGoals" : [ {
+    "id" : "e2477f23-e3b7-4830-bd83-ae93248b9236",
+    "name" : "Calculating the Winning Percentage of a Sports Team (Case 1)",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_win_percentage",
+    "fileName" : "py_win_percentage.py",
+    "goalDescription" : "Construct a program that receives from the user the number of games that a sports team won in a tournament of 12 games and calculates the winning percentage of that sports team. The program must ask for the number of the games won until the user enters a valid number.",
+    "correctOutput" : "Enter the number of games that the sports team won in the tournament: \nEnter the number of games that the sports team won in the tournament: \nEnter the number of games that the sports team won in the tournament: \nEnter the number of games that the sports team won in the tournament: \nWinning percentage: 0.4166666666666667",
+    "userInputList" : [ "-1", "13", "15", "5" ],
+    "userInput" : "-1 13 15 5",
+    "lineList" : [ {
+      "id" : "54bcac1b-0ff4-42c5-9571-88b3ec482eb7",
+      "number" : 1,
+      "content" : "#Step 1: Assign initial values to the variables which we need for this program",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "43451970-6bf8-4967-8747-f7ceca55badd",
+      "number" : 2,
+      "content" : "total_games = 12",
+      "commentList" : [ "We need variable total_games to store the total number of games in the tournament. This is required for calculating the percentage of the games that the sports team won. We initialize it to 12 because we have 12 games in the tournament." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "7ce5cb88-2510-4b07-8907-11f956ff68df",
+      "number" : 3,
+      "content" : "#Step 2: Read the number that the user enters",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "85c461da-53ce-4be4-8283-bfa2f5d05e2c",
+      "number" : 4,
+      "content" : "text = input(\"Enter the number of games that the sports team won in the tournament: \")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the number of games that the sports team won in the tournament, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "1de49ceb-edd7-435a-a032-4a705abbb417",
+      "number" : 5,
+      "content" : "wins = int(text)      ",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9b788a3f-33b5-4f5b-bfd0-208be7963327",
+      "number" : 6,
+      "content" : "#Step 3: Validate the user input, ask for a valid input as long as the user enters an invalid number; otherwise stop",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "3653437a-a937-4b68-887e-29bb52a6dd28",
+      "number" : 7,
+      "content" : "while wins < 0 or wins > total_games :",
+      "commentList" : [ "We need to validate the number that the user has entered and ask for a valid input as long as the user enters an invalid number. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the number that the user entered is an invalid number.<br><br>The input is an invalid number if it is outside the valid range, that is when the number that the user enters is negative or greater than the total number of games in the tournament.", "The body of the while loop is repeated as long as the user enters an integer that is negative (less than zero) or greater than the total number of games in the tournament. The loop terminates when the loop condition evaluates to False, that is when the user enters a non-negative number that is less than or equal to the total number of games in the tournament.<br><br>Note that the logical or operator is True if one or the other or both operands are True." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "305c6e40-97f5-488d-8d94-d25527c8871f",
+      "number" : 8,
+      "content" : "    text = input(\"Enter the number of games that the sports team won in the tournament: \")",
+      "commentList" : [ "We prompt the user to enter the number of games that the sports team won because the previous number was not a valid number. To read the input value from the user, we need to use the input() function.<br><br>This statement prompts the user to enter the number of games that the sports team won in the tournament, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "36d475b8-a8d4-433c-96c8-8a5fbf2f5e61",
+      "number" : 9,
+      "content" : "    wins = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "3cebeac1-07e0-46a1-8bc5-d0572348f7c5",
+      "number" : 10,
+      "content" : "#Step 4: Calculate and print the percentage of games won by a team",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "74254e0a-d099-4b64-88b8-f73838b22a62",
+      "number" : 11,
+      "content" : "ratio = wins / total_games",
+      "commentList" : [ "We need to calculate the percentage of game that the sports team won by dividing the number of games won by the total number of games in the tournament. We store the result of the division into variable ratio.<br><br>Note that since we want to keep the fractional part of the division result, we need to use the real division by using / operator." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e03371aa-1dc7-40c6-ab31-3ea50ac2a916",
+      "number" : 12,
+      "content" : "print(\"Winning percentage:\", ratio)",
+      "commentList" : [ "This statement prints to the default standard output stream the text \"Winning percentage:\" and the value of variable ratio.<br>The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "0c4e37e6-eea5-4726-bae0-cdc540a227f3",
+      "line" : {
+        "id" : "49ef4e12-2b58-4e78-a017-9cabb0976ccf",
+        "number" : 0,
+        "content" : "while wins < 0 and wins > total_games :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "71521bb1-9b91-420b-b212-c013bf2adc32",
+      "line" : {
+        "id" : "172de059-d0e9-4a0e-909f-f72341af400b",
+        "number" : 0,
+        "content" : "while wins > 0 and  wins <= total_games :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "a91a180c-ac32-403d-9d09-475bce9bbc45",
+      "line" : {
+        "id" : "37743e71-f966-49fb-af16-d9ee5292b566",
+        "number" : 0,
+        "content" : "while wins > 0 or wins <= total_games :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "5f946f06-2e75-473b-b328-5883a8a2df6a",
+      "line" : {
+        "id" : "d09a8adf-525a-4e8c-9690-ecdb5328a6fa",
+        "number" : 0,
+        "content" : "ratio = wins // total_games",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "ef4258ac-a9c7-4f50-9cf1-d55e82e75aba",
+      "line" : {
+        "id" : "3653437a-a937-4b68-887e-29bb52a6dd28",
+        "number" : 7,
+        "content" : "while wins < 0 or wins > total_games :",
+        "commentList" : [ "We need to validate the number that the user has entered and ask for a valid input as long as the user enters an invalid number. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the number that the user entered is an invalid number.<br><br>The input is an invalid number if it is outside the valid range, that is when the number that the user enters is negative or greater than the total number of games in the tournament.", "The body of the while loop is repeated as long as the user enters an integer that is negative (less than zero) or greater than the total number of games in the tournament. The loop terminates when the loop condition evaluates to False, that is when the user enters a non-negative number that is less than or equal to the total number of games in the tournament.<br><br>Note that the logical or operator is True if one or the other or both operands are True." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We need to validate the number that the user has entered and ask for a valid input as long as the user enters an invalid number. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the number that the user entered is an invalid number.<br><br>The input is an invalid number if it is outside the valid range, that is when the number that the user enters is negative or greater than the total number of games in the tournament.", "The body of the while loop is repeated as long as the user enters an integer that is negative (less than zero) or greater than the total number of games in the tournament. The loop terminates when the loop condition evaluates to False, that is when the user enters a non-negative number that is less than or equal to the total number of games in the tournament.<br><br>Note that the logical or operator is True if one or the other or both operands are True." ]
+    }, {
+      "id" : "9bd4931e-6329-4f74-8cb5-e204fad7b6a2",
+      "line" : {
+        "id" : "74254e0a-d099-4b64-88b8-f73838b22a62",
+        "number" : 11,
+        "content" : "ratio = wins / total_games",
+        "commentList" : [ "We need to calculate the percentage of game that the sports team won by dividing the number of games won by the total number of games in the tournament. We store the result of the division into variable ratio.<br><br>Note that since we want to keep the fractional part of the division result, we need to use the real division by using / operator." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We need to calculate the percentage of game that the sports team won by dividing the number of games won by the total number of games in the tournament. We store the result of the division into variable ratio.<br><br>Note that since we want to keep the fractional part of the division result, we need to use the real division by using / operator." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "25807050-bfdb-428b-9c59-db9770bbb8e9",
+    "name" : "Calculating the Winning Percentage of a Sports Team (Case 2) ",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_win_percentage",
+    "fileName" : "py_win_percentage_input.py",
+    "goalDescription" : "Construct a program that receives from the user the number of games in a tournament and the number of the games that a sports team won in the tournament, and calculates the winning percentage of that sports team. The program must ask the user for each of the two inputs until the user enters a valid number.",
+    "correctOutput" : "Enter the number of games in the tournament: \nEnter the number of games in the tournament: \nEnter the number of games in the tournament: \nEnter the number of games that the sports team won in the tournament: \nEnter the number of games that the sports team won in the tournament: \nEnter the number of games that the sports team won in the tournament: \nWinning percentage: 0.7",
+    "userInputList" : [ "-1", "0", "10", "-1", "11", "7" ],
+    "userInput" : "-1 0 10 -1 11 7",
+    "lineList" : [ {
+      "id" : "8228ecbd-33d9-4f0d-8a6a-88212527ea9e",
+      "number" : 1,
+      "content" : "#Step 1: Read the number of games in the tournament",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6c7fe3a0-d7b5-4fc0-b86d-dd7315cabbcd",
+      "number" : 2,
+      "content" : "text = input(\"Enter the number of games in the tournament: \")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the number of games in the tournament, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "63980b77-9ac9-40ff-a23e-0113770728f3",
+      "number" : 3,
+      "content" : "total_games = int(text)       ",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "abd87637-48fc-4e34-82a6-1e207a9f1dd7",
+      "number" : 4,
+      "content" : "#Step 2: Validate the user input for the number of games in the tournament, ask for a valid input as long as the user enters an invalid number; otherwise stop",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "412e01c1-2410-4235-b2f6-8fe0c4d35c54",
+      "number" : 5,
+      "content" : "while total_games <= 0 :",
+      "commentList" : [ "We need to validate the number that the user has entered and ask for a valid input as long as the user enters an invalid number. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the number that the user entered is an invalid number.<br><br>The input for the number of games in the tournament is an invalid number if it is outside the valid range. The number of games in the tournament must be greater than zero, therefore, the input is invalid if the user enters a number less than or equal to zero.", "The body of the while loop is repeated as long as the user enters a number that is less than or equal to zero. The loop terminates when the loop condition evaluates to False, that is when the user enters a number greater than zero." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9f5a4851-42ca-4398-a457-74ca0e4bc4d3",
+      "number" : 6,
+      "content" : "    text = input(\"Enter the number of games in the tournament: \")",
+      "commentList" : [ "We need to read and process the number of games in the tournament because the previous number was not a valid number. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the number of games in the tournament, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c0e345e8-4694-440d-b254-670a656ef8db",
+      "number" : 7,
+      "content" : "    total_games = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "03f8db40-45bb-48ee-bca8-9b0b0daa5843",
+      "number" : 8,
+      "content" : "#Step 3: Read the number of games that the sports team won in the tournament",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "91a5c9a3-2190-40c9-9768-28e49f006a14",
+      "number" : 9,
+      "content" : "text = input(\"Enter the number of games that the sports team won in the tournament: \")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the number of games that the sports team won in the tournament, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "72c5edce-bd5d-456e-b964-63a3b92fce01",
+      "number" : 10,
+      "content" : "wins = int(text)      ",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b208bf40-ab16-4f31-ae60-4f78d69c848c",
+      "number" : 11,
+      "content" : "#Step 4: Validate the user input for the number of games that the sports team won in the tournament, ask for a valid input as long as the user enters an invalid number; otherwise stop",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c927b73f-a6a5-423b-a967-e72ad41e0ff5",
+      "number" : 12,
+      "content" : "while wins < 0 or wins > total_games :",
+      "commentList" : [ "We need to validate the number that the user has entered and ask for a valid input as long as the user enters an invalid number. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the number that the user entered is an invalid number.<br><br>The input for the number of games that the sports team won is an invalid number if it is outside the valid range, that is when the number that the user enters is negative or greater than the total number of games in the tournament.", "The body of the while loop is repeated as long as the user enters an integer that is negative (less than zero) or greater than the total number of games in the tournament. The loop terminates when the loop condition evaluates to False, that is when the user enters a non-negative number that is less than or equal to the total number of games in the tournament.<br><br>Note that the logical or operator is True if one or the other or both operands are True." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "3db5da09-0080-48a7-aa5b-7ee37be36ccf",
+      "number" : 13,
+      "content" : "    text = input(\"Enter the number of games that the sports team won in the tournament: \")",
+      "commentList" : [ "We prompt the user to enter the number of games that the sports team won because the previous number was not a valid number.To read the input value from the user, we need to use the input() function.<br><br>This statement prompts the user to enter the number of games that the sports team won in the tournament, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "6856841c-a4a1-4619-a361-4554861953fe",
+      "number" : 14,
+      "content" : "    wins = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "628eb9b5-4269-4ffa-be4c-e5bee6141791",
+      "number" : 15,
+      "content" : "#Step 5: Calculate and print the percentage of games won by a team",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "29e1e928-533e-45b7-9ac6-eac6ae26d403",
+      "number" : 16,
+      "content" : "ratio = wins / total_games",
+      "commentList" : [ "We need to calculate the percentage of game that the sports team won by dividing the number of games won by the total number of games in the tournament. We store the result of the division into variable ratio.<br><br>Note that since we want to keep the fractional part of the division result, we need to use the real division by using / operator." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "09075228-31e7-4b64-9e00-97bfff1e04d0",
+      "number" : 17,
+      "content" : "print(\"Winning percentage:\", ratio)",
+      "commentList" : [ "This statement prints to the default standard output stream the text \"Winning percentage:\" and the value of variable ratio.<br>The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "9c24817a-0694-4ba3-9970-ce67d0ba1b89",
+      "line" : {
+        "id" : "95b05268-730f-4ec4-9934-20ccef60cd01",
+        "number" : 0,
+        "content" : "while total_games >= 0 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "0a34b371-6120-4e4d-b491-7fadd33fa135",
+      "line" : {
+        "id" : "f26caa32-43e2-49e7-b977-55805a10404c",
+        "number" : 0,
+        "content" : "if total_games < 0 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "c9e8cb0a-c8a5-4f2d-b2c5-67c64fe60ea6",
+      "line" : {
+        "id" : "2605fcdc-fe52-4c0c-94a0-832634f03c51",
+        "number" : 0,
+        "content" : "if total_games > 0 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "bd950ab6-a8db-4600-887e-52bfdd59037f",
+      "line" : {
+        "id" : "c912d00e-fad9-49cd-85ff-d89ada2bb701",
+        "number" : 0,
+        "content" : "while total_games < wins :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "8e508647-4059-477f-b8b9-5170f4e6f553",
+      "line" : {
+        "id" : "46356d69-aefb-4c72-961b-452f77731b62",
+        "number" : 0,
+        "content" : "if total_games < wins :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "c2a2442a-85e8-4564-8299-88f80cb8124b",
+      "line" : {
+        "id" : "412e01c1-2410-4235-b2f6-8fe0c4d35c54",
+        "number" : 5,
+        "content" : "while total_games <= 0 :",
+        "commentList" : [ "We need to validate the number that the user has entered and ask for a valid input as long as the user enters an invalid number. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the number that the user entered is an invalid number.<br><br>The input for the number of games in the tournament is an invalid number if it is outside the valid range. The number of games in the tournament must be greater than zero, therefore, the input is invalid if the user enters a number less than or equal to zero.", "The body of the while loop is repeated as long as the user enters a number that is less than or equal to zero. The loop terminates when the loop condition evaluates to False, that is when the user enters a number greater than zero." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We need to validate the number that the user has entered and ask for a valid input as long as the user enters an invalid number. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the number that the user entered is an invalid number.<br><br>The input for the number of games in the tournament is an invalid number if it is outside the valid range. The number of games in the tournament must be greater than zero, therefore, the input is invalid if the user enters a number less than or equal to zero.", "The body of the while loop is repeated as long as the user enters a number that is less than or equal to zero. The loop terminates when the loop condition evaluates to False, that is when the user enters a number greater than zero." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "1241cfa1-8220-4cc8-ab19-a9931589478c",
+      "alternativeTileIds" : "c912d00e-fad9-49cd-85ff-d89ada2bb701",
+      "output" : null,
+      "userInput" : "-1 0 10 -1 11 7"
+    }, {
+      "id" : "25b1e5ea-a9db-4860-9822-7436d327ebdc",
+      "alternativeTileIds" : "95b05268-730f-4ec4-9934-20ccef60cd01",
+      "output" : null,
+      "userInput" : "-1 0 10 -1 11 7"
+    }, {
+      "id" : "9007a81f-c487-4bd4-ade3-4931705f91d9",
+      "alternativeTileIds" : "46356d69-aefb-4c72-961b-452f77731b62",
+      "output" : null,
+      "userInput" : "-1 0 10 -1 11 7"
+    }, {
+      "id" : "3f487484-b657-4573-a649-bd63353c1d27",
+      "alternativeTileIds" : "2605fcdc-fe52-4c0c-94a0-832634f03c51",
+      "output" : null,
+      "userInput" : "-1 0 10 -1 11 7"
+    }, {
+      "id" : "87718f2f-5b37-40a9-8e3f-ba7fec1980d3",
+      "alternativeTileIds" : "f26caa32-43e2-49e7-b977-55805a10404c",
+      "output" : null,
+      "userInput" : "-1 0 10 -1 11 7"
+    } ],
+    "fullyWorkedOut" : false
+  }, {
+    "id" : "a1e0d836-8487-4be5-a9d4-b0a9d64c3a62",
+    "name" : "Calculating the Winning Percentage of a Sports Team (Case 3)",
+    "order" : 2,
+    "language" : "PYTHON",
+    "activityName" : "py_win_percentage",
+    "fileName" : "py_win_percentage_won_equal.py",
+    "goalDescription" : "Construct a program that receives from the user the number of games that a sports team won and tied in a tournament of 12 games and calculates the winning percentage of the sports team, counting ties as half wins. The program must ask the user for each of the two inputs until the user enters a valid number.",
+    "correctOutput" : "Enter the number of games that the sports team won in the tournament: \nEnter the number of games that the sports team won in the tournament: \nEnter the number of games that the sports team won in the tournament: \nEnter the number of games that the sports team won in the tournament: \nEnter the number of games tied: \nEnter the number of games tied: \nWinning percentage: 0.6666666666666666",
+    "userInputList" : [ "-1", "13", "15", "5", "8", "6" ],
+    "userInput" : "-1 13 15 5 8 6",
+    "lineList" : [ {
+      "id" : "f0ee0063-6e1a-4d68-9e12-c13accf807dd",
+      "number" : 1,
+      "content" : "#Step 1: Assign initial values to the variables which we need for this program",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "005d68f5-58ab-41a0-b1c7-3d53728b68d2",
+      "number" : 2,
+      "content" : "total_games = 12",
+      "commentList" : [ "We need variable total_games to store the total number of games in the tournament. This is required for calculating the percentage of the games that the sports team won. We initialize it to 12 because we have 12 games in the tournament." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "3eb490c3-05fd-4ea4-85ba-c46b20765d50",
+      "number" : 3,
+      "content" : "#Step 2: Read the number of games that the sports team won in the tournament",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6794a895-688a-4a8f-867d-34f4b4fff48d",
+      "number" : 4,
+      "content" : "text = input(\"Enter the number of games that the sports team won in the tournament: \")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the number of games that the sports team won in the tournament, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "7952c697-1210-4880-9b8a-058c2e9a6941",
+      "number" : 5,
+      "content" : "wins = int(text)      ",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "527d2e50-e5ad-4b5b-9fd7-be9f5ee81859",
+      "number" : 6,
+      "content" : "#Step 3: Validate the user input for the number of wins, ask for a valid input as long as the user enters an invalid number; otherwise stop",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "68a87db6-76d1-4587-84c7-6151a853aad1",
+      "number" : 7,
+      "content" : "while wins < 0 or wins > total_games :",
+      "commentList" : [ "We need to validate the number that the user has entered and ask for a valid input as long as the user enters an invalid number. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the number that the user entered is an invalid number.<br><br>The input is an invalid number if it is outside the valid range, that is when the number that the user enters is negative or greater than the total number of games in the tournament.", "The body of the while loop is repeated as long as the user enters an integer that is negative (less than zero) or greater than the total number of games in the tournament. The loop terminates when the loop condition evaluates to False, that is when the user enters a non-negative number that is less than or equal to the total number of games in the tournament.<br><br>Note that the logical or operator is True if one or the other or both operands are True." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "36754f16-a799-4b66-bee5-7ee908d14bec",
+      "number" : 8,
+      "content" : "    text = input(\"Enter the number of games that the sports team won in the tournament: \")",
+      "commentList" : [ "We prompt the user to enter the number of games that the sports team won because the previous number was not a valid number.To read the input value from the user, we need to use the input() function.<br><br>This statement prompts the user to enter the number of games that the sports team won in the tournament, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "366b90dd-2bbf-4db8-ae19-d5c3ba267210",
+      "number" : 9,
+      "content" : "    wins = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "f1355718-c78a-4443-87a6-8c2cfad7ec83",
+      "number" : 10,
+      "content" : "#Step 4: Read the number of games that the sports team tied in the tournament",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "55818667-da7a-4432-91d5-2cb828041e82",
+      "number" : 11,
+      "content" : "text = input(\"Enter the number of games tied: \")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the number of games that the sports team tied in the tournament, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2d55d9ae-1fea-4fd6-aa70-0b38a6c73b8d",
+      "number" : 12,
+      "content" : "ties = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c7d264b2-c069-47c3-8faf-a0cda7a1b9ec",
+      "number" : 13,
+      "content" : "#Step 5: Validate the user input for the number of ties, ask for a valid input as long as the user enters an invalid number; otherwise stop",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "4900d1f7-33d5-461d-8271-7ef5b4cfd21f",
+      "number" : 14,
+      "content" : "while ties < 0 or total_games < (ties + wins) :",
+      "commentList" : [ "We need to validate the number that the user has entered and ask for a valid input as long as the user enters an invalid number. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the number that the user entered is an invalid number.<br><br>The input is an invalid number if it is outside the valid range, that is when the number of games tied is negative or the total number of games is less than the number of games won and tied put together.", "The body of the while loop is repeated as long as the user enters an integer that is negative (less than zero) or when the total number of games is less than the number of games won and tied put together. The loop terminates when the loop condition evaluates to False, that is when the user enters a non-negative number such that total number of games is greater than or equal to the ties and wins put together.<br><br>Note that the logical or operator is True if one or the other or both operands are True." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6edc53e7-1cbc-45b5-b77f-8d0215ecb770",
+      "number" : 15,
+      "content" : "    text = input(\"Enter the number of games tied: \")",
+      "commentList" : [ "We need to read the number of games tied because the previous number that the user entered was not a valid number. To read the input value from the user, we need to use the input() function. <br><br>This statement prompts the user to enter the number of games that the sports team tied in the tournament, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "910fae24-4dcf-4105-9003-e6b31210a72b",
+      "number" : 16,
+      "content" : "    ties = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "9c44969d-7714-4e9e-a8ae-f1eb9b5add69",
+      "number" : 17,
+      "content" : "#Step 6: Calculate and print the percentage of games won by a team, counting ties as half wins",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ca7db16d-9b25-4d37-b7af-4ef916a81c0e",
+      "number" : 18,
+      "content" : "ratio = ( wins + ties // 2) / total_games",
+      "commentList" : [ "We need to calculate the winning percentage by taking into account both ties and wins. Ties are counted as half wins. Therefore, we need to divide the sum of the number of games won and ties halved by the total number of games played. We store the result of the division into variable ratio.<br><br>Notice that we need to perform a floor division to obtain the value of ties halved (by using // operator). On the other hand, when we divide the sum of wins and ties halved by total games we need to perform a real division (by using / operator).", "Notice that ties // 2 results in an int because // operator truncates the fractional part of the result, if there is any." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "3edd1d21-401a-42c2-a73d-607ad1a198aa",
+      "number" : 19,
+      "content" : "print(\"Winning percentage:\", ratio)",
+      "commentList" : [ "This statement prints to the default standard output stream the text \"Winning percentage:\" and the value of variable ratio.<br>The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "2b1589b8-805c-40fa-aed8-ef2ebde697fa",
+      "line" : {
+        "id" : "17446456-034b-4fa0-8925-acb1162ef033",
+        "number" : 0,
+        "content" : "ratio = ( wins + ties ) / total_games",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "d650c7b5-ffc4-40f2-9267-b3223704c063",
+      "line" : {
+        "id" : "8d7d7f6c-e250-45ca-b476-54c748307918",
+        "number" : 0,
+        "content" : "ratio = ( wins + ties / 2) / total_games",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "9df5b0dc-ba09-4d3b-974a-a19ca747574c",
+      "line" : {
+        "id" : "cef96708-fea5-4f22-ab6e-6e0eb49a16c4",
+        "number" : 0,
+        "content" : "while ties <= 0 or ties >= total_games :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "99e87d75-05cd-4387-bfa4-cfce6ed91aa5",
+      "line" : {
+        "id" : "e29af309-48b0-483f-b38b-a9a883d92c2e",
+        "number" : 0,
+        "content" : "while ties <= 0 or ties >= win or ties >= total_games :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "d1274559-8636-4721-ace3-18f05713a8e5",
+      "line" : {
+        "id" : "4900d1f7-33d5-461d-8271-7ef5b4cfd21f",
+        "number" : 14,
+        "content" : "while ties < 0 or total_games < (ties + wins) :",
+        "commentList" : [ "We need to validate the number that the user has entered and ask for a valid input as long as the user enters an invalid number. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the number that the user entered is an invalid number.<br><br>The input is an invalid number if it is outside the valid range, that is when the number of games tied is negative or the total number of games is less than the number of games won and tied put together.", "The body of the while loop is repeated as long as the user enters an integer that is negative (less than zero) or when the total number of games is less than the number of games won and tied put together. The loop terminates when the loop condition evaluates to False, that is when the user enters a non-negative number such that total number of games is greater than or equal to the ties and wins put together.<br><br>Note that the logical or operator is True if one or the other or both operands are True." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We need to validate the number that the user has entered and ask for a valid input as long as the user enters an invalid number. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the number that the user entered is an invalid number.<br><br>The input is an invalid number if it is outside the valid range, that is when the number of games tied is negative or the total number of games is less than the number of games won and tied put together.", "The body of the while loop is repeated as long as the user enters an integer that is negative (less than zero) or when the total number of games is less than the number of games won and tied put together. The loop terminates when the loop condition evaluates to False, that is when the user enters a non-negative number such that total number of games is greater than or equal to the ties and wins put together.<br><br>Note that the logical or operator is True if one or the other or both operands are True." ]
+    }, {
+      "id" : "5b139082-1362-43ba-b1b9-a691acf781fe",
+      "line" : {
+        "id" : "ca7db16d-9b25-4d37-b7af-4ef916a81c0e",
+        "number" : 18,
+        "content" : "ratio = ( wins + ties // 2) / total_games",
+        "commentList" : [ "We need to calculate the winning percentage by taking into account both ties and wins. Ties are counted as half wins. Therefore, we need to divide the sum of the number of games won and ties halved by the total number of games played. We store the result of the division into variable ratio.<br><br>Notice that we need to perform a floor division to obtain the value of ties halved (by using // operator). On the other hand, when we divide the sum of wins and ties halved by total games we need to perform a real division (by using / operator).", "Notice that ties // 2 results in an int because // operator truncates the fractional part of the result, if there is any." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We need to calculate the winning percentage by taking into account both ties and wins. Ties are counted as half wins. Therefore, we need to divide the sum of the number of games won and ties halved by the total number of games played. We store the result of the division into variable ratio.<br><br>Notice that we need to perform a floor division to obtain the value of ties halved (by using // operator). On the other hand, when we divide the sum of wins and ties halved by total games we need to perform a real division (by using / operator).", "Notice that ties // 2 results in an int because // operator truncates the fractional part of the result, if there is any." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "912f431f-05cf-448c-b6d9-c4d60fca76d6",
+      "alternativeTileIds" : "17446456-034b-4fa0-8925-acb1162ef033,4900d1f7-33d5-461d-8271-7ef5b4cfd21f",
+      "output" : null,
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "0b13ff60-b38c-44d9-8d4d-b148b406ab19",
+      "alternativeTileIds" : "4900d1f7-33d5-461d-8271-7ef5b4cfd21f,17446456-034b-4fa0-8925-acb1162ef033",
+      "output" : null,
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "fad9377e-d076-47bb-a958-3e20d6081527",
+      "alternativeTileIds" : "17446456-034b-4fa0-8925-acb1162ef033,e29af309-48b0-483f-b38b-a9a883d92c2e",
+      "output" : null,
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "3473423e-127e-4d5e-8b5c-2e502c92291d",
+      "alternativeTileIds" : "e29af309-48b0-483f-b38b-a9a883d92c2e,17446456-034b-4fa0-8925-acb1162ef033",
+      "output" : null,
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "e39e2a12-1bd1-4664-84e9-7c55d5834d69",
+      "alternativeTileIds" : "4900d1f7-33d5-461d-8271-7ef5b4cfd21f,e29af309-48b0-483f-b38b-a9a883d92c2e",
+      "output" : null,
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "b4bf3a1d-2271-4b32-8af9-9a2d64466162",
+      "alternativeTileIds" : "e29af309-48b0-483f-b38b-a9a883d92c2e,4900d1f7-33d5-461d-8271-7ef5b4cfd21f",
+      "output" : null,
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "fca782d7-7a7e-4e78-89db-a3add6b1d244",
+      "alternativeTileIds" : "17446456-034b-4fa0-8925-acb1162ef033,cef96708-fea5-4f22-ab6e-6e0eb49a16c4",
+      "output" : null,
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "f10dceaa-0692-4d37-bd9b-50160c3fa043",
+      "alternativeTileIds" : "cef96708-fea5-4f22-ab6e-6e0eb49a16c4,17446456-034b-4fa0-8925-acb1162ef033",
+      "output" : null,
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "f1d4ca59-f261-49ef-bdb2-f366ea37c59a",
+      "alternativeTileIds" : "4900d1f7-33d5-461d-8271-7ef5b4cfd21f,cef96708-fea5-4f22-ab6e-6e0eb49a16c4",
+      "output" : null,
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "dea89310-29ca-4f93-ac7f-6b30f8712d63",
+      "alternativeTileIds" : "cef96708-fea5-4f22-ab6e-6e0eb49a16c4,4900d1f7-33d5-461d-8271-7ef5b4cfd21f",
+      "output" : null,
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "34bd3723-1e79-4908-8ae6-48077189c7d0",
+      "alternativeTileIds" : "e29af309-48b0-483f-b38b-a9a883d92c2e,cef96708-fea5-4f22-ab6e-6e0eb49a16c4",
+      "output" : null,
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "c68c3fdc-5121-429e-80fd-17d9ffb813dd",
+      "alternativeTileIds" : "cef96708-fea5-4f22-ab6e-6e0eb49a16c4,e29af309-48b0-483f-b38b-a9a883d92c2e",
+      "output" : null,
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "c13cb6dd-946a-4933-81e8-018d3940fb30",
+      "alternativeTileIds" : "17446456-034b-4fa0-8925-acb1162ef033,ca7db16d-9b25-4d37-b7af-4ef916a81c0e",
+      "output" : null,
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "858aa3fd-a9ed-4e58-99ad-dc91b07e74f4",
+      "alternativeTileIds" : "ca7db16d-9b25-4d37-b7af-4ef916a81c0e,17446456-034b-4fa0-8925-acb1162ef033",
+      "output" : null,
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "2dfbb230-cced-4b4f-b145-567ec7812b57",
+      "alternativeTileIds" : "ca7db16d-9b25-4d37-b7af-4ef916a81c0e,4900d1f7-33d5-461d-8271-7ef5b4cfd21f",
+      "output" : "  File \"<string>\", line 15\n    text = input('Enter the number of games tied: \\n')\n    ^\nIndentationError: unexpected indent",
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "00edadcd-3fa0-4119-bec3-0679a74124f7",
+      "alternativeTileIds" : "e29af309-48b0-483f-b38b-a9a883d92c2e,ca7db16d-9b25-4d37-b7af-4ef916a81c0e",
+      "output" : null,
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "2415c4b7-cb70-422b-9715-e6ae342a7d92",
+      "alternativeTileIds" : "ca7db16d-9b25-4d37-b7af-4ef916a81c0e,e29af309-48b0-483f-b38b-a9a883d92c2e",
+      "output" : null,
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "a7ecb208-0ff5-4645-8c35-f13e4c0f3364",
+      "alternativeTileIds" : "cef96708-fea5-4f22-ab6e-6e0eb49a16c4,ca7db16d-9b25-4d37-b7af-4ef916a81c0e",
+      "output" : null,
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "e853eefa-9757-43ec-8a24-357ca01a1292",
+      "alternativeTileIds" : "ca7db16d-9b25-4d37-b7af-4ef916a81c0e,cef96708-fea5-4f22-ab6e-6e0eb49a16c4",
+      "output" : null,
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "349bdc22-bacb-478d-b1b6-de0b97482c3f",
+      "alternativeTileIds" : "17446456-034b-4fa0-8925-acb1162ef033,8d7d7f6c-e250-45ca-b476-54c748307918",
+      "output" : null,
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "b7a6b1f1-1254-442d-9ec3-8b2db9cd9177",
+      "alternativeTileIds" : "8d7d7f6c-e250-45ca-b476-54c748307918,17446456-034b-4fa0-8925-acb1162ef033",
+      "output" : null,
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "d8f94fb8-58c1-4a04-b73c-dcaf5299ee51",
+      "alternativeTileIds" : "4900d1f7-33d5-461d-8271-7ef5b4cfd21f,8d7d7f6c-e250-45ca-b476-54c748307918",
+      "output" : null,
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "1c27d53c-0089-4e67-bc7f-9f036b320a31",
+      "alternativeTileIds" : "8d7d7f6c-e250-45ca-b476-54c748307918,4900d1f7-33d5-461d-8271-7ef5b4cfd21f",
+      "output" : null,
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "bec9df4a-69d7-4975-8df0-07b0d2f73885",
+      "alternativeTileIds" : "e29af309-48b0-483f-b38b-a9a883d92c2e,8d7d7f6c-e250-45ca-b476-54c748307918",
+      "output" : null,
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "71576901-1d13-4b33-bad8-cd3793ed8327",
+      "alternativeTileIds" : "8d7d7f6c-e250-45ca-b476-54c748307918,e29af309-48b0-483f-b38b-a9a883d92c2e",
+      "output" : null,
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "0da26469-dd09-420c-aca8-aa4eb353be04",
+      "alternativeTileIds" : "cef96708-fea5-4f22-ab6e-6e0eb49a16c4,8d7d7f6c-e250-45ca-b476-54c748307918",
+      "output" : null,
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "3bb0b6c5-c437-4826-b120-d35992a3259d",
+      "alternativeTileIds" : "8d7d7f6c-e250-45ca-b476-54c748307918,cef96708-fea5-4f22-ab6e-6e0eb49a16c4",
+      "output" : null,
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "b6199b13-29fc-45e6-ae65-3c7dc0c34269",
+      "alternativeTileIds" : "ca7db16d-9b25-4d37-b7af-4ef916a81c0e,8d7d7f6c-e250-45ca-b476-54c748307918",
+      "output" : null,
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "a9e4963f-b31e-49c4-a586-620797f3e02e",
+      "alternativeTileIds" : "8d7d7f6c-e250-45ca-b476-54c748307918,ca7db16d-9b25-4d37-b7af-4ef916a81c0e",
+      "output" : null,
+      "userInput" : "-1 13 15 5 8 6"
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

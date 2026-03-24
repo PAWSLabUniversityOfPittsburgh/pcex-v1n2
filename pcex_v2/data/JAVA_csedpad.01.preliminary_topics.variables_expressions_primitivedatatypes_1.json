@@ -1,0 +1,124 @@
+{
+  "id" : "f0d2b9e5-b9fd-4b7c-8e5d-6f579792ef3b",
+  "language" : "JAVA",
+  "activityName" : "csedpad.01.preliminary_topics.variables_expressions_primitivedatatypes_1",
+  "activityGoals" : [ {
+    "id" : "3cd4af08-12b8-4ca2-b139-62764a860ce5",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.01.preliminary_topics.variables_expressions_primitivedatatypes_1",
+    "fileName" : "Student.java",
+    "goalDescription" : "This program displays a student' s profile within a university.",
+    "correctOutput" : "/Student.java:12: error: cannot find symbol\n    System.out.println(\"Age is :\" + Age);\n                                    ^\n  symbol:   variable Age\n  location: class Student\n1 error\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "d3af12e2-e0c1-4f7f-ae40-fa639dda3111",
+      "number" : 1,
+      "content" : "public class Student {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f2eacdbe-89aa-4252-8717-a22326272f05",
+      "number" : 2,
+      "content" : "  public static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "279a82cf-9ff7-43a4-a83e-fe7d37a68abd",
+      "number" : 3,
+      "content" : "//Declare the variables needed to store a student profile.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "27c100f1-8107-4570-a220-69bccc78e45e",
+      "number" : 4,
+      "content" : "    String firstName = \"Sarah\";    ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2b943f10-cf61-4bb1-a6df-eb8ea4b69f69",
+      "number" : 5,
+      "content" : "    String lastName = \"Lee\";  ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4da20d8c-48a4-42b7-996e-8b6d2b41f4a5",
+      "number" : 6,
+      "content" : "    int age = 24; ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3627a803-c7c6-4e52-aaa9-e956c280c94f",
+      "number" : 7,
+      "content" : "    double GPA = 3.5;    ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7e990e48-625d-4dc2-97fc-03aea67a6a26",
+      "number" : 8,
+      "content" : "    String address = \"530 S Highland\";   ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6ad51afd-198d-4f37-8e36-e31df44dfb4c",
+      "number" : 9,
+      "content" : "    boolean isGraduate = true;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3251ff0c-58b8-4a44-9715-52e45ceb1620",
+      "number" : 10,
+      "content" : "    System.out.println(\"First name is:\" + firstName);",
+      "commentList" : [ "The following block displays the profile of the student question_1: what is the displayed value of firstName variable? answer_1: \"Sarah\" question_2: what is the displayed value of lastName variable? answer2: \"Lee\" question_3: what is the displayed value of age variable? answer2: 24 question_4: what is the displayed value of GPA variable? answer4: 3.5 question_5: what is the displayed value of address variable? answer5: \"530 S Highland\" question_6: what is the displayed value of  isGraduate variable? answer6: true" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4f6bf880-971b-4bbd-84d9-ef3d463255ca",
+      "number" : 11,
+      "content" : "    System.out.println(\"Last name is:\" + lastName);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f8aa6443-724b-4de4-8253-c615ee5d37e6",
+      "number" : 12,
+      "content" : "    System.out.println(\"Age is :\" + Age);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0f1a1063-6133-40a3-bdbd-ee6353a34b11",
+      "number" : 13,
+      "content" : "    System.out.println(\"GPA is : \" + GPA);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "dabfd210-8b20-4536-b855-8b28dd4aba17",
+      "number" : 14,
+      "content" : "    System.out.println(\"Address: \" + address);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "85bc8be6-ec25-49ee-b411-734287bc6baf",
+      "number" : 15,
+      "content" : "    System.out.println(\"Is he/she a graduate student?\" + isGraduate);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b327411f-e7d1-4cac-91c8-66c5054c344c",
+      "number" : 16,
+      "content" : "  }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "be5134ed-bd2e-434c-9e4c-2f77efde99bc",
+      "number" : 17,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

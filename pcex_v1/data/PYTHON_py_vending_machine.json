@@ -1,0 +1,567 @@
+{
+  "id" : "833b3364-4904-4151-9ca2-f23acb1fad1b",
+  "language" : "PYTHON",
+  "activityName" : "py_vending_machine",
+  "activityGoals" : [ {
+    "id" : "39e8115d-d5f3-4d12-abd2-874fe1ecdc24",
+    "name" : "Vending Machine With Dollars and Quarters",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_vending_machine",
+    "fileName" : "py_vending_machine1.py",
+    "goalDescription" : "Suppose we have a vending machine that gives change. A customer selects an item for purchase and inserts a bill into the vending machine. The vending machine dispenses the purchased item and gives change. We will assume that all item prices are multiples of 25 cents, and the machine gives all change in dollar and quarters. Construct a program that computes how many dollars and quarters to return to the customer.",
+    "correctOutput" : "Enter bill value in dollars (1 = $1 bill, 5 = $5 bill, etc.): \nEnter item price in pennies: \nYour change consists of:\n2 dollars\n3 quarters",
+    "userInputList" : [ "5", "225" ],
+    "userInput" : "5 225",
+    "lineList" : [ {
+      "id" : "91dd4366-2070-462f-bd76-64c596edd7a2",
+      "number" : 1,
+      "content" : "#Step 1: Assign initial values to the variables which we need for this program",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "130810cb-e43a-483c-9727-6430bd50fb57",
+      "number" : 2,
+      "content" : "pennies_per_dollar = 100",
+      "commentList" : [ "The pennies_per_dollar, we set it to 100 because there are 100 pennies in a dollar." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ca3e39f4-e491-41f0-80ab-91c38b376b6f",
+      "number" : 3,
+      "content" : "pennies_per_quarter = 25",
+      "commentList" : [ "The pennies_per_quarter, we set it to 25 because there are 25 pennies in a quarter." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "8e767c8f-dadd-4ccb-a4cb-c9259e77bddb",
+      "number" : 4,
+      "content" : "#Step 2: Read the bill value and item price",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f013870a-085b-48bd-ad9c-a6d61a6b2577",
+      "number" : 5,
+      "content" : "text = input(\"Enter bill value in dollars (1 = $1 bill, 5 = $5 bill, etc.): \")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the bill value in dollars, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "59a53e06-97ec-45b6-9afd-27f1a3b36d6c",
+      "number" : 6,
+      "content" : "bill_value = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9e7b74b3-6581-4929-8b2f-6cb6ce798f08",
+      "number" : 7,
+      "content" : "text = input(\"Enter item price in pennies: \")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the item price in pennies, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b540975f-2b65-4ecc-a425-fdf72aefd20d",
+      "number" : 8,
+      "content" : "item_price = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "5919445f-34ab-4703-93b3-d7aa672a3569",
+      "number" : 9,
+      "content" : "#Step 3: Compute the change due",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "4d5ff8eb-70f0-4d38-b161-527173c55f81",
+      "number" : 10,
+      "content" : "change_due = pennies_per_dollar * bill_value - item_price",
+      "commentList" : [ "To compute the change due, we need to obtain the pennies in the bill value and then subtract the item price from that. Note that the precedence rules dictate that the multiplication happens before the subtraction in this expression.", "We obtain pennies in the bill value by multiplying the number of pennies in a dollar (stored in the variable pennies_per_dollar) by the bill value." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "56e4ef8e-6fcc-4527-b68d-8e64bd75e5e2",
+      "number" : 11,
+      "content" : "#Step 4: Compute the number of dollars and update the change due after taking away the dollars",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f0f09293-0c25-4639-ae8a-4e3f91bb1ae5",
+      "number" : 12,
+      "content" : "dollars = change_due // pennies_per_dollar",
+      "commentList" : [ "To obtain the dollars, we divide the change due by the number of pennies per dollar. Note that we want to truncate the fractional part of the result, if there is any. Therefore, we need to use the floor division by using // operator.", "Note that the number of pennies per dollar is stored in the variable pennies_per_dollar." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "eaa79114-025e-4efb-9ba8-3abbcdda112c",
+      "number" : 13,
+      "content" : "change_due = change_due % pennies_per_dollar",
+      "commentList" : [ "To obtain the remaining change due after taking away the dollars, we have to take the remainder of the change due divided by pennies per dollar. The % operator returns the remainder of the division.", "Note that the number of pennies per dollar is stored in the variable pennies_per_dollar." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "44601e16-3ef8-4de7-b598-ab699e9c6f8a",
+      "number" : 14,
+      "content" : "#Step 5: Compute the number of quarters in the remaining change due",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "68f8ea2e-7cf8-48cf-90e0-36f1aca8cd15",
+      "number" : 15,
+      "content" : "quarters = change_due // pennies_per_quarter",
+      "commentList" : [ "To obtain the quarters in the remaining change due, we have to divide the change due by pennies per quarter. Note that we want to truncate the fractional part of the result, if there is any. Therefore, we need to use the floor division by using // operator.", "Note that the number of pennies per quarter is stored in the variable pennies_per_quarters." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c5f67905-2458-4336-afec-86245d0d6591",
+      "number" : 16,
+      "content" : "#Step 6: Display the result",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "26f96db6-632b-4e8d-9c27-1a7cc5a72f87",
+      "number" : 17,
+      "content" : "print(\"Your change consists of:\") ",
+      "commentList" : [ "This statement prints to the default standard output stream the text in the double quotes. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "af9031ce-92b2-4bc3-8492-9b762a1d70c6",
+      "number" : 18,
+      "content" : "print(dollars, \"dollars\")",
+      "commentList" : [ "This statement prints to the default standard output stream the value of variable dollars and the text \"dollars\".<br>The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9da10086-704f-4e84-82fb-fbf138af5f47",
+      "number" : 19,
+      "content" : "print(quarters, \"quarters\")",
+      "commentList" : [ "This statement prints to the default standard output stream the value of variable quarters and the text \"quarters\".<br>The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "42178c85-3f74-499b-a745-bfb976359311",
+      "line" : {
+        "id" : "2550188a-c138-4d7a-8746-6d4556a6ecfb",
+        "number" : 0,
+        "content" : "change_due - pennies_per_dollar = change_due",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "9666da0a-be08-4f09-8e59-66ae6977b4f6",
+      "line" : {
+        "id" : "59322326-e56f-432a-ad51-f6b82bccf943",
+        "number" : 0,
+        "content" : "change_due = change_due -  change_due // pennies_per_dollar",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "f8aa4e4e-2939-4328-b787-8ed311403fea",
+      "line" : {
+        "id" : "060f5c5f-009c-4ef2-984c-f5817e5349b7",
+        "number" : 0,
+        "content" : "quarters = change_due // pennies_per_dollar",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "d3fee97e-8f4e-4e47-bd07-8cb2885b71f0",
+      "line" : {
+        "id" : "ade39ef3-1ed4-48e7-b25a-fc0d6797c2a9",
+        "number" : 0,
+        "content" : "quarters = change_due % pennies_per_quarter",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "a44b2ec0-b573-4779-9881-75d52f910e29",
+      "line" : {
+        "id" : "eaa79114-025e-4efb-9ba8-3abbcdda112c",
+        "number" : 13,
+        "content" : "change_due = change_due % pennies_per_dollar",
+        "commentList" : [ "To obtain the remaining change due after taking away the dollars, we have to take the remainder of the change due divided by pennies per dollar. The % operator returns the remainder of the division.", "Note that the number of pennies per dollar is stored in the variable pennies_per_dollar." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "To obtain the remaining change due after taking away the dollars, we have to take the remainder of the change due divided by pennies per dollar. The % operator returns the remainder of the division.", "Note that the number of pennies per dollar is stored in the variable pennies_per_dollar." ]
+    }, {
+      "id" : "c1d1e6ce-93f4-48b4-831e-51ae9cf9dfb0",
+      "line" : {
+        "id" : "68f8ea2e-7cf8-48cf-90e0-36f1aca8cd15",
+        "number" : 15,
+        "content" : "quarters = change_due // pennies_per_quarter",
+        "commentList" : [ "To obtain the quarters in the remaining change due, we have to divide the change due by pennies per quarter. Note that we want to truncate the fractional part of the result, if there is any. Therefore, we need to use the floor division by using // operator.", "Note that the number of pennies per quarter is stored in the variable pennies_per_quarters." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "To obtain the quarters in the remaining change due, we have to divide the change due by pennies per quarter. Note that we want to truncate the fractional part of the result, if there is any. Therefore, we need to use the floor division by using // operator.", "Note that the number of pennies per quarter is stored in the variable pennies_per_quarters." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "a31dd92d-e718-4c04-81bf-6a320a44e58f",
+    "name" : "Vending Machine With Quarters, Dimes, and Nickels",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_vending_machine",
+    "fileName" : "py_vending_machine2.py",
+    "goalDescription" : "Suppose we have a vending machine that gives change. A customer selects an item for purchase and inserts a bill into the vending machine. The vending machine dispenses the purchased item and gives change. We will assume that all item prices are multiples of 5 cents, and the machine gives all change in quarters, dimes, and nickels. Construct a program that computes how many quarters, dimes, and nickels to return to the customer.",
+    "correctOutput" : "Enter bill value in dollars (1 = $1 bill, 5 = $5 bill, etc.): \nEnter item price in pennies: \nYour change consists of:\n14 quarters\n1 dimes\n1 nickels",
+    "userInputList" : [ "5", "135" ],
+    "userInput" : "5 135",
+    "lineList" : [ {
+      "id" : "ed2921a2-915b-45ca-810b-ca0d5485709e",
+      "number" : 1,
+      "content" : "#Step 1: Assign initial values to the variables which we need for this program",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "493536cd-19a0-460b-b912-7d17ab4692b1",
+      "number" : 2,
+      "content" : "pennies_per_dollar = 100",
+      "commentList" : [ "The pennies_per_dollar, we set it to 100 because there are 100 pennies in a dollar." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9b0a3dcf-1c0f-4ea9-8752-d0c78864fc93",
+      "number" : 3,
+      "content" : "pennies_per_quarter = 25",
+      "commentList" : [ "The pennies_per_quarter, we set it to 25 because there are 25 pennies in a quarter." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "28fd3f42-b426-4625-b9aa-af980ef922bc",
+      "number" : 4,
+      "content" : "pennies_per_dime = 10",
+      "commentList" : [ "The pennies_per_dime, we set it to 10 because there are 10 pennies in a dime." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a82bc289-b3af-4c4b-9261-b566f5fda698",
+      "number" : 5,
+      "content" : "pennies_per_nickel = 5",
+      "commentList" : [ "The pennies_per_nickel, we set it to 5 because there are 5 pennies in a nickel." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "8f50cf18-5e6e-4cc2-a15e-0e73aa4ae564",
+      "number" : 6,
+      "content" : "#Step 2: Read the bill value and item price",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "134e2c71-d27c-4533-9e84-655700269b01",
+      "number" : 7,
+      "content" : "text = input(\"Enter bill value in dollars (1 = $1 bill, 5 = $5 bill, etc.): \")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the bill value in dollars, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0f96c092-8d15-4bc0-9006-df974f39aaca",
+      "number" : 8,
+      "content" : "bill_value = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a6df07c6-ce1c-454e-b774-9dba47c04850",
+      "number" : 9,
+      "content" : "text = input(\"Enter item price in pennies: \")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the item price in pennies, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "09789f46-1a9d-41fc-ad54-ef62256757bb",
+      "number" : 10,
+      "content" : "itemPrice = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "793d84ba-0495-40c4-ae69-6f87d73c063a",
+      "number" : 11,
+      "content" : "#Step 3: Compute the change due",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "38189e61-02e3-4033-9f2c-f247a47727fb",
+      "number" : 12,
+      "content" : "change_due = pennies_per_dollar * bill_value - itemPrice",
+      "commentList" : [ "To compute the change due, we need to obtain the pennies in the bill value and then subtract the item price from that. Note that the precedence rules dictate that the multiplication happens before the subtraction in this expression.", "We obtain pennies in the bill value by multiplying the number of pennies in a dollar (stored in the variable pennies_per_dollar) by the bill value." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2dd9e6ee-7ab2-4788-b0d4-bc2c7e3b56ad",
+      "number" : 13,
+      "content" : "#Step 4: Compute the number of quarters in the change due and update the change due after taking away the quarters",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "83b650d5-ee71-45ff-8b4b-56316cc969aa",
+      "number" : 14,
+      "content" : "quarters = change_due // pennies_per_quarter",
+      "commentList" : [ "To obtain the quarters, we divide the change due by the number of pennies per quarter. Note that we want to truncate the fractional part of the result, if there is any. Therefore, we need to use the floor division by using // operator.", "Note that the number of pennies per quarter is stored in the variable pennies_per_quarters." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2f0c552a-3b00-481d-aee0-1b9d0884d52e",
+      "number" : 15,
+      "content" : "change_due = change_due % pennies_per_quarter",
+      "commentList" : [ "To obtain the remaining change due after taking away the quarters, we have to take the remainder of the change due divided by pennies per quarter. The % operator returns the remainder of the division.", "Note that the number of pennies per quarter is stored in the variable pennies_per_quarter." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "bb87b19f-1e75-4fb6-ae2b-7cf31bba4910",
+      "number" : 16,
+      "content" : "#Step 5: Compute the number of dimes in the remaining change due and update the change due after taking away the dimes",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f84cece5-7479-4f6b-a6c0-61094183154d",
+      "number" : 17,
+      "content" : "dimes = change_due // pennies_per_dime",
+      "commentList" : [ "To obtain the dimes in the remaining change due, we have to divide the change due by pennies per dime. Note that we want to truncate the fractional part of the result, if there is any. Therefore, we need to use the floor division by using // operator.", "Note that the number of pennies per dime is stored in the variable pennies_per_dime." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "07bc42f8-b0b3-48d6-8b25-2435b6dc8bab",
+      "number" : 18,
+      "content" : "change_due = change_due % pennies_per_dime",
+      "commentList" : [ "To obtain the remaining change due after taking away the dimes, we have to take the remainder of the change due divided by pennies per dime. The % operator returns the remainder of the division.", "Note that the number of pennies per dime is stored in the variable pennies_per_dime." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a03e84b0-355b-42ce-8456-d0764d1c2399",
+      "number" : 19,
+      "content" : "#Step 6: Compute the number of nickels in the remaining change due",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2bc6bd4e-5f75-48e8-a225-96a578c8e794",
+      "number" : 20,
+      "content" : "nickels = change_due // pennies_per_nickel",
+      "commentList" : [ "To obtain the nickels in the remaining change due, we have to divide the change due by pennies per nickels. Note that we want to truncate the fractional part of the result, if there is any. Therefore, we need to use the floor division by using // operator.", "Note that the number of pennies per nickels is stored in the variable pennies_per_nickel." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "04856389-b6ef-4b89-bce5-d35abf143c92",
+      "number" : 21,
+      "content" : "#Step 7: Display the result",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f3da2c2b-e438-4ea5-9556-14631e0f687a",
+      "number" : 22,
+      "content" : "print(\"Your change consists of:\") ",
+      "commentList" : [ "This statement prints to the default standard output stream the text in the double quotes. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f6bec79b-85fe-4080-8c3c-310b56303da8",
+      "number" : 23,
+      "content" : "print(quarters, \"quarters\")",
+      "commentList" : [ "This statement prints to the default standard output stream the value of variable quarters and the text \"quarters\".<br>The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "edf4c9bc-3b4a-48b4-9cf6-da4f273d136a",
+      "number" : 24,
+      "content" : "print(dimes, \"dimes\") ",
+      "commentList" : [ "This statement prints to the default standard output stream the value of variable dimes and the text \"dimes\".<br>The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "fec3673e-917a-4691-8d74-c6f70f9a8c4e",
+      "number" : 25,
+      "content" : "print(nickels, \"nickels\")",
+      "commentList" : [ "This statement prints to the default standard output stream the value of variable nickels and the text \"nickels\".<br>The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "e255e378-259a-4119-95e6-587ad7326c6a",
+      "line" : {
+        "id" : "1cf42724-ff62-4908-bf85-bc8420a18090",
+        "number" : 0,
+        "content" : "dimes = change_due % pennies_per_nickel",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "0db9fcc1-88f3-4cab-bef7-ae995b362922",
+      "line" : {
+        "id" : "78b5c206-66c3-4d7b-a13b-c88f39bf82fc",
+        "number" : 0,
+        "content" : "dimes = change_due % pennies_per_dime",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "f7829fe4-9a25-423e-a215-141ac93aa027",
+      "line" : {
+        "id" : "4de10325-95ab-4961-ac3d-50b6e967961b",
+        "number" : 0,
+        "content" : "change_due = change_due // pennies_per_dime",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "492a1c95-a968-41f3-acf9-4c3a1c913345",
+      "line" : {
+        "id" : "2a23b1c5-cb2b-400a-9c1e-f449de06216a",
+        "number" : 0,
+        "content" : "change_due = change_due - change_due // pennies_per_dime",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "5642409f-794b-4711-a2ea-a776bb421383",
+      "line" : {
+        "id" : "f84cece5-7479-4f6b-a6c0-61094183154d",
+        "number" : 17,
+        "content" : "dimes = change_due // pennies_per_dime",
+        "commentList" : [ "To obtain the dimes in the remaining change due, we have to divide the change due by pennies per dime. Note that we want to truncate the fractional part of the result, if there is any. Therefore, we need to use the floor division by using // operator.", "Note that the number of pennies per dime is stored in the variable pennies_per_dime." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "To obtain the dimes in the remaining change due, we have to divide the change due by pennies per dime. Note that we want to truncate the fractional part of the result, if there is any. Therefore, we need to use the floor division by using // operator.", "Note that the number of pennies per dime is stored in the variable pennies_per_dime." ]
+    }, {
+      "id" : "5f9af8b8-f7fd-4f6f-8e31-6d4397b29a16",
+      "line" : {
+        "id" : "07bc42f8-b0b3-48d6-8b25-2435b6dc8bab",
+        "number" : 18,
+        "content" : "change_due = change_due % pennies_per_dime",
+        "commentList" : [ "To obtain the remaining change due after taking away the dimes, we have to take the remainder of the change due divided by pennies per dime. The % operator returns the remainder of the division.", "Note that the number of pennies per dime is stored in the variable pennies_per_dime." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "To obtain the remaining change due after taking away the dimes, we have to take the remainder of the change due divided by pennies per dime. The % operator returns the remainder of the division.", "Note that the number of pennies per dime is stored in the variable pennies_per_dime." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "73abe048-5a69-4076-a757-6b0aca40ebab",
+      "alternativeTileIds" : "4de10325-95ab-4961-ac3d-50b6e967961b,2a23b1c5-cb2b-400a-9c1e-f449de06216a",
+      "output" : null,
+      "userInput" : "5 135"
+    }, {
+      "id" : "736843d0-2869-410a-901a-a9862217e9b7",
+      "alternativeTileIds" : "2a23b1c5-cb2b-400a-9c1e-f449de06216a,4de10325-95ab-4961-ac3d-50b6e967961b",
+      "output" : null,
+      "userInput" : "5 135"
+    }, {
+      "id" : "70ac4f9a-31ba-460c-be7b-0a68bd4a23ee",
+      "alternativeTileIds" : "4de10325-95ab-4961-ac3d-50b6e967961b,1cf42724-ff62-4908-bf85-bc8420a18090",
+      "output" : null,
+      "userInput" : "5 135"
+    }, {
+      "id" : "0a2a1789-0564-4c67-a918-4d987d2b739a",
+      "alternativeTileIds" : "1cf42724-ff62-4908-bf85-bc8420a18090,4de10325-95ab-4961-ac3d-50b6e967961b",
+      "output" : null,
+      "userInput" : "5 135"
+    }, {
+      "id" : "08664b85-9677-4d99-b45f-83fd572aefc1",
+      "alternativeTileIds" : "2a23b1c5-cb2b-400a-9c1e-f449de06216a,1cf42724-ff62-4908-bf85-bc8420a18090",
+      "output" : null,
+      "userInput" : "5 135"
+    }, {
+      "id" : "6f811683-5060-4082-8a7d-d834162073a0",
+      "alternativeTileIds" : "1cf42724-ff62-4908-bf85-bc8420a18090,2a23b1c5-cb2b-400a-9c1e-f449de06216a",
+      "output" : null,
+      "userInput" : "5 135"
+    }, {
+      "id" : "5a5ba527-2055-486b-9750-4c5fec140420",
+      "alternativeTileIds" : "4de10325-95ab-4961-ac3d-50b6e967961b,07bc42f8-b0b3-48d6-8b25-2435b6dc8bab",
+      "output" : null,
+      "userInput" : "5 135"
+    }, {
+      "id" : "d2a43d6a-c4ea-43ff-b172-082e20fb0c0a",
+      "alternativeTileIds" : "07bc42f8-b0b3-48d6-8b25-2435b6dc8bab,4de10325-95ab-4961-ac3d-50b6e967961b",
+      "output" : null,
+      "userInput" : "5 135"
+    }, {
+      "id" : "ea7d8d60-4a76-4c99-bfa6-4abc1e82c887",
+      "alternativeTileIds" : "2a23b1c5-cb2b-400a-9c1e-f449de06216a,07bc42f8-b0b3-48d6-8b25-2435b6dc8bab",
+      "output" : null,
+      "userInput" : "5 135"
+    }, {
+      "id" : "1390f233-e401-4868-bdfe-8ab81be37738",
+      "alternativeTileIds" : "07bc42f8-b0b3-48d6-8b25-2435b6dc8bab,2a23b1c5-cb2b-400a-9c1e-f449de06216a",
+      "output" : null,
+      "userInput" : "5 135"
+    }, {
+      "id" : "1ee7238c-991d-4d76-9f2f-e0d6f2db8d65",
+      "alternativeTileIds" : "1cf42724-ff62-4908-bf85-bc8420a18090,07bc42f8-b0b3-48d6-8b25-2435b6dc8bab",
+      "output" : null,
+      "userInput" : "5 135"
+    }, {
+      "id" : "d2145cc1-bde6-4df1-a3e5-a90d73150352",
+      "alternativeTileIds" : "07bc42f8-b0b3-48d6-8b25-2435b6dc8bab,1cf42724-ff62-4908-bf85-bc8420a18090",
+      "output" : null,
+      "userInput" : "5 135"
+    }, {
+      "id" : "1e089833-f09e-4e05-b522-0fa1ca66d867",
+      "alternativeTileIds" : "4de10325-95ab-4961-ac3d-50b6e967961b,f84cece5-7479-4f6b-a6c0-61094183154d",
+      "output" : null,
+      "userInput" : "5 135"
+    }, {
+      "id" : "33e06507-6bb7-417f-9218-55744504c519",
+      "alternativeTileIds" : "f84cece5-7479-4f6b-a6c0-61094183154d,4de10325-95ab-4961-ac3d-50b6e967961b",
+      "output" : null,
+      "userInput" : "5 135"
+    }, {
+      "id" : "a15dea68-faeb-4fc2-bb34-f90a2e39a50e",
+      "alternativeTileIds" : "2a23b1c5-cb2b-400a-9c1e-f449de06216a,f84cece5-7479-4f6b-a6c0-61094183154d",
+      "output" : null,
+      "userInput" : "5 135"
+    }, {
+      "id" : "e90ca7c6-f493-4e66-aafc-06ce10f1f7f9",
+      "alternativeTileIds" : "f84cece5-7479-4f6b-a6c0-61094183154d,2a23b1c5-cb2b-400a-9c1e-f449de06216a",
+      "output" : null,
+      "userInput" : "5 135"
+    }, {
+      "id" : "ed1be09a-1a96-4147-ac4d-fb165ed3981b",
+      "alternativeTileIds" : "1cf42724-ff62-4908-bf85-bc8420a18090,f84cece5-7479-4f6b-a6c0-61094183154d",
+      "output" : null,
+      "userInput" : "5 135"
+    }, {
+      "id" : "4b42235c-d0c8-4d66-8732-86a960a098e4",
+      "alternativeTileIds" : "f84cece5-7479-4f6b-a6c0-61094183154d,1cf42724-ff62-4908-bf85-bc8420a18090",
+      "output" : null,
+      "userInput" : "5 135"
+    }, {
+      "id" : "b7fb8900-c4f6-4f6d-8618-6201ca5828fc",
+      "alternativeTileIds" : "07bc42f8-b0b3-48d6-8b25-2435b6dc8bab,f84cece5-7479-4f6b-a6c0-61094183154d",
+      "output" : "Enter bill value in dollars (1 = $1 bill, 5 = $5 bill, etc.): \nEnter item price in pennies: \nYour change consists of:\n14 quarters\n0 dimes\n1 nickels",
+      "userInput" : "5 135"
+    }, {
+      "id" : "fff85d5d-3635-4b7b-9d35-d403b687aa02",
+      "alternativeTileIds" : "4de10325-95ab-4961-ac3d-50b6e967961b,78b5c206-66c3-4d7b-a13b-c88f39bf82fc",
+      "output" : null,
+      "userInput" : "5 135"
+    }, {
+      "id" : "802ed1a6-70af-4f2d-a5cd-c51c7575d5f3",
+      "alternativeTileIds" : "78b5c206-66c3-4d7b-a13b-c88f39bf82fc,4de10325-95ab-4961-ac3d-50b6e967961b",
+      "output" : null,
+      "userInput" : "5 135"
+    }, {
+      "id" : "ff3681fc-0f87-42b3-bf0d-4f16a7652446",
+      "alternativeTileIds" : "2a23b1c5-cb2b-400a-9c1e-f449de06216a,78b5c206-66c3-4d7b-a13b-c88f39bf82fc",
+      "output" : null,
+      "userInput" : "5 135"
+    }, {
+      "id" : "dbfa6524-d239-42b3-b96f-c7fe03b693fe",
+      "alternativeTileIds" : "78b5c206-66c3-4d7b-a13b-c88f39bf82fc,2a23b1c5-cb2b-400a-9c1e-f449de06216a",
+      "output" : null,
+      "userInput" : "5 135"
+    }, {
+      "id" : "ad223767-46bf-43fe-9a8a-9e0c885dd366",
+      "alternativeTileIds" : "1cf42724-ff62-4908-bf85-bc8420a18090,78b5c206-66c3-4d7b-a13b-c88f39bf82fc",
+      "output" : null,
+      "userInput" : "5 135"
+    }, {
+      "id" : "81ec6cfc-0d24-49d9-9f3f-cf7d8d03494f",
+      "alternativeTileIds" : "78b5c206-66c3-4d7b-a13b-c88f39bf82fc,1cf42724-ff62-4908-bf85-bc8420a18090",
+      "output" : null,
+      "userInput" : "5 135"
+    }, {
+      "id" : "b14c9363-5705-42c5-b7e8-3766cce4834a",
+      "alternativeTileIds" : "07bc42f8-b0b3-48d6-8b25-2435b6dc8bab,78b5c206-66c3-4d7b-a13b-c88f39bf82fc",
+      "output" : null,
+      "userInput" : "5 135"
+    }, {
+      "id" : "a4b5bafe-c050-4e19-90b8-2130ddd9566a",
+      "alternativeTileIds" : "78b5c206-66c3-4d7b-a13b-c88f39bf82fc,07bc42f8-b0b3-48d6-8b25-2435b6dc8bab",
+      "output" : null,
+      "userInput" : "5 135"
+    }, {
+      "id" : "aadf9ef0-d2c1-43e0-bedb-531cb4f524f6",
+      "alternativeTileIds" : "f84cece5-7479-4f6b-a6c0-61094183154d,78b5c206-66c3-4d7b-a13b-c88f39bf82fc",
+      "output" : null,
+      "userInput" : "5 135"
+    }, {
+      "id" : "0cebe2ca-b77c-441c-991f-0b2970461341",
+      "alternativeTileIds" : "78b5c206-66c3-4d7b-a13b-c88f39bf82fc,f84cece5-7479-4f6b-a6c0-61094183154d",
+      "output" : null,
+      "userInput" : "5 135"
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

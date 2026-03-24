@@ -1,0 +1,665 @@
+{
+  "id" : "4d73a988-756a-4249-a904-8e1cbd20025e",
+  "language" : "JAVA",
+  "activityName" : "ifelse.if_else_wage",
+  "activityGoals" : [ {
+    "id" : "f925b13e-88d8-418d-b047-5fc72022fbd1",
+    "name" : "Calculating the Employee's Wage Based on the Hours That the Employee Has Worked and an Hourly Pay Rate",
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "ifelse.if_else_wage",
+    "fileName" : "JIfElseWages1.java",
+    "goalDescription" : "Construct a program for the payment department of a company to calculate the wage of an employee based on the number of hours that the employee has worked. If an employee works over 40 hours in a week, the payment amount should take into account the overtime hours. The overtime hours are paid at a rate one and a half times the regular pay rate.",
+    "correctOutput" : "Enter the number of hours that the employee has worked: \nWage: $342.38\n",
+    "userInputList" : [ "41" ],
+    "userInput" : "41",
+    "lineList" : [ {
+      "id" : "fd96d00c-0b38-4834-a2bf-3042738214f6",
+      "number" : 1,
+      "content" : "import java.text.NumberFormat;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "eb49acaa-8a8c-4ab1-a2c6-109c18599b6b",
+      "number" : 2,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b42cf668-1ae0-434a-b179-8bf2f5898460",
+      "number" : 3,
+      "content" : "public class JIfElseWages1",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "8a122952-ef61-4d55-9b28-a3947f95e8b0",
+      "number" : 4,
+      "content" : "{",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "4b48326c-de4a-44f8-a557-5cec561b2861",
+      "number" : 5,
+      "content" : "\tpublic static void main (String[] args)",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "5fcc4454-4a3c-4032-9c0d-53122c7f184d",
+      "number" : 6,
+      "content" : "\t{",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d33163a7-9176-4bbe-9aff-3492882013ca",
+      "number" : 7,
+      "content" : "\t\t//Step 1: Define the variables that we need for this program",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7704c7fe-2ed9-408c-be0f-2f790396e6b7",
+      "number" : 8,
+      "content" : "\t\tfinal double RATE = 8.25; ",
+      "commentList" : [ "The constant RATE is the regular hourly pay rate.", "Note that constants hold a particular value for the duration of their existence and their value cannot be changed after initialization. By convention, uppercase letters are used when naming constants." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f4cd3185-4ccb-49a3-b6e9-89d408258832",
+      "number" : 9,
+      "content" : "\t\tfinal int STANDARD = 40; ",
+      "commentList" : [ "The constant STANDARD is the standard hours in a work week.", "Note that constants hold a particular value for the duration of their existence and their value cannot be changed after initialization. By convention, uppercase letters are used when naming constants." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e912d99d-fc94-4c8a-beaf-168d77cfe2f8",
+      "number" : 10,
+      "content" : "\t\tdouble wage = 0.0;",
+      "commentList" : [ "The variable wage that we define as double because it could have a decimal point. We initialize it to 0." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5cce5fa2-a986-45cf-99c9-45a808d78bd9",
+      "number" : 11,
+      "content" : "\t\t//Step 2: Read the number of hours that the employee has worked",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f7e83916-9368-49fa-8c6a-657b2cb8a0fb",
+      "number" : 12,
+      "content" : "\t\tScanner scan = new Scanner (System.in);",
+      "commentList" : [ "We need to read and process the value that the user enters. To read the input values from the user, we need to define a Scanner object.", "We can create a Scanner object using the operator new, as shown in this statement. The System.in object represents the standard input stream, which by default is the keyboard. It tells the java compiler that the input will be provided through keyboard." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1c562a9a-170f-4f24-a4eb-a265501b14da",
+      "number" : 13,
+      "content" : "\t\tSystem.out.println(\"Enter the number of hours that the employee has worked: \");",
+      "commentList" : [ "We prompt the user to enter the number of hours that the employee has worked." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6b0dfe40-2778-4379-bf88-7bbe6eee848b",
+      "number" : 14,
+      "content" : "\t\tint hours = scan.nextInt();",
+      "commentList" : [ "We need to read the number of hours that the employee has worked and store it in a variable. We read the input integer by calling the nextInt() method because this input is an integer.", "Note that if the user provides a non-integer number, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., int." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d7a4be69-b1b6-486a-b027-e455cd94e5ea",
+      "number" : 15,
+      "content" : "\t\tscan.close();",
+      "commentList" : [ "We close the scanner as we do not want to process any input from the user in the rest of the program." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6e18d267-7d7c-45f3-bb89-d42c24fc3364",
+      "number" : 16,
+      "content" : "\t\t//Step 3: Pay overtime at \"time and a half\" of the regular rate of pay",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0c5ba411-d76f-45fd-b5ab-3f1a59877a6d",
+      "number" : 17,
+      "content" : "\t\tif (hours > STANDARD) {",
+      "commentList" : [ "To determine whether we should pay overtime to the employee, we need to test whether the employee has worked more than the standard hours in a work week. If the employee has worked more than the standard hours in a work week, then the payment should take into account the overtime hours and we need to pay overtime at \"time and a half\" of the regular rate of pay. Otherwise, we pay the employee based on the number of hours that the employee has worked and the regular pay rate.", "The if statement tests whether the number of hours entered by the user is greater than the standard hours in a work week. If the number of hours is greater than the standard hours in a work week, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c207b044-8644-464c-80eb-a6707453c95b",
+      "number" : 18,
+      "content" : "\t\t\twage = STANDARD * RATE + (hours-STANDARD) * (RATE * 1.5);",
+      "commentList" : [ "When the number of hours is greater than the standard hours in a work week, we need to pay the employee for the standard hours in a work week plus the overtime hours that the employee has worked.<br><br>The standard hours in a work week are paid at a regular pay rate. The overtime hours are paid at a rate one and a half times the regular pay rate. Therefore, the employee’s overtime rate of pay is the regular pay rate multiplied by 1.5." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "e9c70dc9-8f91-4d6b-b5f7-ee7e0bda71ab",
+      "number" : 19,
+      "content" : "\t\t} else {",
+      "commentList" : [ "If the above if test fails (i.e., when the employee has worked less than or equal to the standard hours in a work week), we should calculate the wage based on the number of hours that the employee has worked and the regular pay rate.", "The statement inside the body of this else statement is executed when the if condition is false, i.e., the number of hours is less than or equal to the standard hours in a work week. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a8e85cc4-211a-4864-83c5-4e2686bc82f5",
+      "number" : 20,
+      "content" : "\t\t\twage = hours * RATE;",
+      "commentList" : [ "When there are no overtime hours, the wage is calculated based on the number of hours that the employee has worked and the regular pay rate." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "de21b140-020d-4596-8deb-aa4549768d2c",
+      "number" : 21,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "057aaaa5-f730-4fa4-9659-02218753f4c8",
+      "number" : 22,
+      "content" : "\t\t//Step 4: Print the calculated wage",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "509ee2df-e08d-4609-8655-613a81ac0552",
+      "number" : 23,
+      "content" : "\t\tNumberFormat fmt = NumberFormat.getCurrencyInstance();",
+      "commentList" : [ "We want to print the monetary value stored in variable wage using the currency formatting. To do this, we request an object from getCurrencyInstance() method." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2ccc14a2-f6f2-4410-8c87-856dde66f324",
+      "number" : 24,
+      "content" : "\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));",
+      "commentList" : [ "This statement prints to the default standard output stream the text \"Wage: \", and the value of the formatted variable. The printed text is followed by the end-of-line character at the end.", "The expression in the argument of the println method returns a string that is obtained by concatenating the given string and value of the formatted variable." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1dbd2632-87f4-4ba8-ac43-161f2fe3a3aa",
+      "number" : 25,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "75d77afa-6f85-4169-ba0f-313c70a88343",
+      "number" : 26,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "20dfecf9-affa-46d7-832f-057458510704",
+      "line" : {
+        "id" : "6fb9a816-709d-4ab1-9e7b-d502ae8b69f4",
+        "number" : 0,
+        "content" : "if (hours < STANDARD) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "4b12fd69-2420-4057-8e38-681c4533003d",
+      "line" : {
+        "id" : "b18e391c-f006-4b0f-a7ef-f439050a7c80",
+        "number" : 0,
+        "content" : "if (hours <= STANDARD) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "cda78f43-6116-49a2-911e-cd4bc80cf8b1",
+      "line" : {
+        "id" : "4ceebdbc-1b9a-4730-ac2e-ce97c7be8cab",
+        "number" : 0,
+        "content" : "if (!(hours > STANDARD)) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "e77df072-24b1-4ab0-b847-27090c3164a6",
+      "line" : {
+        "id" : "ae363bea-d384-463d-8a17-7503455bfa46",
+        "number" : 0,
+        "content" : "if ( hours-STANDARD < 0 ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "330e8352-5b27-4b15-bff4-3bb5e5f47ca6",
+      "line" : {
+        "id" : "0c5ba411-d76f-45fd-b5ab-3f1a59877a6d",
+        "number" : 17,
+        "content" : "\t\tif (hours > STANDARD) {",
+        "commentList" : [ "To determine whether we should pay overtime to the employee, we need to test whether the employee has worked more than the standard hours in a work week. If the employee has worked more than the standard hours in a work week, then the payment should take into account the overtime hours and we need to pay overtime at \"time and a half\" of the regular rate of pay. Otherwise, we pay the employee based on the number of hours that the employee has worked and the regular pay rate.", "The if statement tests whether the number of hours entered by the user is greater than the standard hours in a work week. If the number of hours is greater than the standard hours in a work week, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "To determine whether we should pay overtime to the employee, we need to test whether the employee has worked more than the standard hours in a work week. If the employee has worked more than the standard hours in a work week, then the payment should take into account the overtime hours and we need to pay overtime at \"time and a half\" of the regular rate of pay. Otherwise, we pay the employee based on the number of hours that the employee has worked and the regular pay rate.", "The if statement tests whether the number of hours entered by the user is greater than the standard hours in a work week. If the number of hours is greater than the standard hours in a work week, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "2f156645-50ef-40e7-b684-6a909f5d5685",
+    "name" : "Calculating the Wage of an Employee at the Customer Service Call Center",
+    "order" : 1,
+    "language" : "JAVA",
+    "activityName" : "ifelse.if_else_wage",
+    "fileName" : "JIfElseWages2.java",
+    "goalDescription" : "Construct a program for the payment department of a company to calculate the wage of an employee who works at the customer service call center. Like other employees in the company, the employees at the customer service call center are paid based on the hours that they work. If they work over 40 hours in a week, the payment amount should take into account the overtime hours. The overtime hours are paid at a rate one and a half times the regular pay rate.\\nThe company's policy is to pay more to those employees at the customer service call center who work during weekends. Therefore, the minimum extra pay that the employees could receive for each day of work during weekends is $30. The extra pay increases to the maximum of $50 for the employees who have at least 5 days of work during weekends.",
+    "correctOutput" : "Enter the number of hours that the employee has worked: \nEnter the number of days that the employee has worked during weekends: \nWage: $580.00\n",
+    "userInputList" : [ "40", "5" ],
+    "userInput" : "40 5",
+    "lineList" : [ {
+      "id" : "8cd99e10-20eb-4f5b-a21c-3619a8feb84e",
+      "number" : 1,
+      "content" : "import java.text.NumberFormat;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "8a8fa036-c358-411b-b79a-716d40f11e97",
+      "number" : 2,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "bb99b9e3-8409-4390-a6ac-aca6c1975069",
+      "number" : 3,
+      "content" : "public class JIfElseWages2",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "280a5f00-6736-4f77-a244-92be39b2c523",
+      "number" : 4,
+      "content" : "{",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0e2cbe33-775b-422d-a0fa-d011c5e53ac5",
+      "number" : 5,
+      "content" : "\tpublic static void main (String[] args)",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "5e6452fb-b8ae-4790-9301-3113f02488b6",
+      "number" : 6,
+      "content" : "\t{",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d042ffdb-425f-438d-aa8d-11bac9710870",
+      "number" : 7,
+      "content" : "\t\t//Step 1: Define the variables that we need for this program",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6e376f3d-08e1-4fb0-a8b3-f66c884e24b9",
+      "number" : 8,
+      "content" : "\t\tfinal double RATE = 8.25; ",
+      "commentList" : [ "The constant RATE is the regular pay rate.", "Note that constants hold a particular value for the duration of their existence and their value cannot be changed after initialization. By convention, uppercase letters are used when naming constants." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a843df09-0349-45b7-a6fb-ded3b6b51e09",
+      "number" : 9,
+      "content" : "\t\tfinal int STANDARD = 40; ",
+      "commentList" : [ "The constant STANDARD is the standard hours in a work week.", "Note that constants hold a particular value for the duration of their existence and their value cannot be changed after initialization. By convention, uppercase letters are used when naming constants." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c95ececd-83f3-4fb8-bfc7-940abd2bbf31",
+      "number" : 10,
+      "content" : "\t\tfinal int WEEKEND_PAY_MIN = 30; ",
+      "commentList" : [ "The constant WEEKEND_PAY_MIN is the minimum extra pay for the work during the weekend days.", "Note that constants hold a particular value for the duration of their existence and their value cannot be changed after initialization. By convention, uppercase letters are used when naming constants." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ab0b3b9c-f3d4-4fba-b741-ff9f71ac52ea",
+      "number" : 11,
+      "content" : "\t\tfinal int WEEKEND_PAY_MAX = 50; ",
+      "commentList" : [ "The constant WEEKEND_PAY_MAX is the maximum extra pay for the work during the weekend days.", "Note that constants hold a particular value for the duration of their existence and their value cannot be changed after initialization. By convention, uppercase letters are used when naming constants." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a38ef8c6-3ffd-4db8-b88f-7a188ed5df69",
+      "number" : 12,
+      "content" : "\t\tdouble wage = 0.0;",
+      "commentList" : [ "The variable wage that we define as double because it could have a decimal point. We initialize it to 0." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "416f1773-208a-4b73-a887-b232459088d5",
+      "number" : 13,
+      "content" : "\t\t//Step 2: Read the input data",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "96af4d95-2bc4-4853-88df-82f8af23575a",
+      "number" : 14,
+      "content" : "\t\tScanner scan = new Scanner (System.in);",
+      "commentList" : [ "We need to read and process the values that the user enters. To read the input values from the user, we need to define a Scanner object.", "We can create a Scanner object using the operator new, as shown in this statement. The System.in object represents the standard input stream, which by default is the keyboard. It tells the java compiler that the input will be provided through keyboard." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6f2d1c97-49c7-4efb-b6fd-05ea41a4b704",
+      "number" : 15,
+      "content" : "\t\tSystem.out.println(\"Enter the number of hours that the employee has worked: \");",
+      "commentList" : [ "We prompt the user to enter the number of hours that the employee has worked." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ade5c5b2-1575-43e1-ac0d-9b30b192a03e",
+      "number" : 16,
+      "content" : "\t\tint hours = scan.nextInt();",
+      "commentList" : [ "We need to read the number of hours that the employee has worked and store it in a variable. We read the input integer by calling the nextInt() method because this input is an integer.", "Note that if the user provides a non-integer number, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., int." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b23316bb-2410-4388-86e5-336ebfd72138",
+      "number" : 17,
+      "content" : "\t\tSystem.out.println(\"Enter the number of days that the employee has worked during weekends: \");",
+      "commentList" : [ "We prompt the user to enter the number of days that the employee has worked during weekends." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9e5b44a3-caf7-4bb4-88b1-6467ac2b2c27",
+      "number" : 18,
+      "content" : "\t\tint noWeekendDays = scan.nextInt();",
+      "commentList" : [ "We need to read the number of days that the employee has worked during weekends and store it in a variable. We read the input integer by calling the nextInt() method because this input is an integer.", "Note that if the user provides a non-integer number, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., int." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "abf81d8a-dca0-4f26-ab7b-1a5b40a7d7ff",
+      "number" : 19,
+      "content" : "\t\tscan.close();",
+      "commentList" : [ "We close the scanner as we do not want to process any input from the user in the rest of the program." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "08308f1f-9288-4e7d-90c7-4c041c80100e",
+      "number" : 20,
+      "content" : "\t\t//Step 3: Pay overtime at \"time and a half\" of the regular rate of pay",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "100707f2-644a-47c9-af82-ef8ee26ea2da",
+      "number" : 21,
+      "content" : "\t\tif (hours > STANDARD) {",
+      "commentList" : [ "To determine whether we should pay overtime to the employee, we need to test whether the employee has worked more than the standard hours in a work week. If the employee has worked more than the standard hours in a work week, then the payment should take into account the overtime hours and we need to pay overtime at \"time and a half\" of the regular rate of pay. Otherwise, we pay the employee based on the number of hours that the employee has worked and the regular pay rate.", "The if statement tests whether the number of hours entered by the user is greater than the standard hours in a work week. If the number of hours is greater than the standard hours in a work week, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e1f4235f-02a8-4c6e-8d9b-640629354651",
+      "number" : 22,
+      "content" : "\t\t\twage = STANDARD * RATE + (hours-STANDARD) * (RATE * 1.5);",
+      "commentList" : [ "When the number of hours is greater than the standard hours in a work week, we need to pay the employee for the standard hours in a work week plus the overtime hours that the employee has worked.<br><br>The standard hours in a work week are paid at a regular pay rate. The overtime hours are paid at a rate one and a half times the regular pay rate. Therefore, the employee’s overtime rate of pay is the regular pay rate multiplied by 1.5." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "51ec4264-b441-4a2f-8096-db62fd4dbf9f",
+      "number" : 23,
+      "content" : "\t\t} else {",
+      "commentList" : [ "If the above if test fails (i.e., when the employee has worked less than or equal to the standard hours in a work week), we should calculate the wage based on the number of hours that the employee has worked and the regular pay rate.", "The statement inside the body of this else statement is executed when the if condition is false, i.e., the number of hours is less than or equal to the standard hours in a work week. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ede29797-563e-42a9-bc08-3d4035aebf69",
+      "number" : 24,
+      "content" : "\t\t\twage = hours * RATE;",
+      "commentList" : [ "When there are no overtime hours, the wage is calculated based on the number of hours that the employee has worked and the regular pay rate." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "c0033316-8f33-4451-aa91-ef3b7d37f37d",
+      "number" : 25,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "794a9fe3-e970-4f7b-9c88-46095a410f98",
+      "number" : 26,
+      "content" : "\t\t//Step 4: Take into account the extra pay for the work during weekends days",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "cc4b2788-604f-4712-a545-51978d66cd19",
+      "number" : 27,
+      "content" : "\t\tif (noWeekendDays < 5) {",
+      "commentList" : [ "The if statement tests whether the payment should take into account the minimum extra pay for working during weekend days. The payment should take into account the minimum extra pay when the employee has worked less than 5 days during weekend days.", "If the number of days that the employee has worked during weekends is less than 5, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6e97b0cb-e0be-4b0f-8ae2-80dc259e3378",
+      "number" : 28,
+      "content" : "\t\t\twage += (noWeekendDays * WEEKEND_PAY_MIN);",
+      "commentList" : [ "When the number of days that the employee has worked during weekends is less than five, the minimum extra pay (i.e., $30) will be added to the employee's wage for each day that the employee has worked during the weekend.", "The += operator adds the value on the right-hand side of the assignment operator to the current value of the variable on the left-hand side (i.e., value of variable wage) and the result is stored in the variable wage. Thus, this statement is equivalent to the statement wage = wage + (noWeekendDays * WEEKEND_PAY_MIN)." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "2ded6cd4-d026-4b86-8278-af019fa6651d",
+      "number" : 29,
+      "content" : "\t\t} else {",
+      "commentList" : [ "If the above if test fails (i.e., when the employee has worked at least 5 days during weekend days), the payment should take into account the maximum extra pay for work during weekend days.", "The statement inside the body of this else statement is executed when the if condition is false, i.e., when the employee has worked at least 5 days during weekend days. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "53457ca8-a734-489a-8374-6a100371d684",
+      "number" : 30,
+      "content" : "\t\t\twage += (noWeekendDays * WEEKEND_PAY_MAX);",
+      "commentList" : [ "When the number of days that the employee has worked during weekends is at least five, the maximum extra pay (i.e., $50) will be added to the employee's wage for each day that the employee has worked during the weekend.", "The += operator adds the value on the right-hand side of the assignment operator to the current value of the variable on the left-hand side (i.e., value of variable wage) and the result is stored in the variable wage. Thus, this statement is equivalent to the statement wage = wage + (noWeekendDays * WEEKEND_PAY_MAX)." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "51b960df-0296-4ece-bec7-3b0e14455429",
+      "number" : 31,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7e9778bb-6af8-4a40-a332-2503468bc3d0",
+      "number" : 32,
+      "content" : "\t\t//Step 5: Print the calculated wage",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b6e1b218-4ed2-4cb3-8dd8-3ccc120a9abc",
+      "number" : 33,
+      "content" : "\t\tNumberFormat fmt = NumberFormat.getCurrencyInstance();",
+      "commentList" : [ "We want to print the monetary value stored in variable wage using the currency formatting. To do this, we request an object from getCurrencyInstance() method." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7c649ec5-56a2-4eeb-a66e-a2c545fceaba",
+      "number" : 34,
+      "content" : "\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));",
+      "commentList" : [ "This statement prints to the default standard output stream the text \"Wage: \", and the value of the formatted variable. The printed text is followed by the end-of-line character at the end.", "The expression in the argument of the println method returns a string that is obtained by concatenating the given string and value of the formatted variable." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8bbcda93-346c-4c5b-91a0-8a011713544c",
+      "number" : 35,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "ae6de6fb-7bba-452f-9afc-f348d600e10b",
+      "number" : 36,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "af482289-5649-41a7-88d1-da445de02347",
+      "line" : {
+        "id" : "194b1bb0-ec83-4969-8bb9-e8b04dfe3ddc",
+        "number" : 0,
+        "content" : "if (noWeekendDays >= 5) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "f7eb96de-1096-4e71-9212-725e2795c836",
+      "line" : {
+        "id" : "e0867273-6b1b-47a6-b2da-73eb1ad20ad4",
+        "number" : 0,
+        "content" : "if (noWeekendDays == 5) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "59431232-596b-4129-857d-534aa045e882",
+      "line" : {
+        "id" : "4e0c1752-00c9-47c8-af60-92ef541e100e",
+        "number" : 0,
+        "content" : "wage = (noWeekendDays * WEEKEND_PAY_MAX);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "0de45020-a3aa-4706-bae7-ebc0c6b634d4",
+      "line" : {
+        "id" : "1980d2e6-cffd-4e36-b596-79502407e722",
+        "number" : 0,
+        "content" : "wage += WEEKEND_PAY_MAX;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "aa0077dc-a080-470a-afe8-3aff4536320d",
+      "line" : {
+        "id" : "cc4b2788-604f-4712-a545-51978d66cd19",
+        "number" : 27,
+        "content" : "\t\tif (noWeekendDays < 5) {",
+        "commentList" : [ "The if statement tests whether the payment should take into account the minimum extra pay for working during weekend days. The payment should take into account the minimum extra pay when the employee has worked less than 5 days during weekend days.", "If the number of days that the employee has worked during weekends is less than 5, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "The if statement tests whether the payment should take into account the minimum extra pay for working during weekend days. The payment should take into account the minimum extra pay when the employee has worked less than 5 days during weekend days.", "If the number of days that the employee has worked during weekends is less than 5, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ]
+    }, {
+      "id" : "fa0c9157-8734-4aca-81a3-f60fdd7a76f7",
+      "line" : {
+        "id" : "53457ca8-a734-489a-8374-6a100371d684",
+        "number" : 30,
+        "content" : "\t\t\twage += (noWeekendDays * WEEKEND_PAY_MAX);",
+        "commentList" : [ "When the number of days that the employee has worked during weekends is at least five, the maximum extra pay (i.e., $50) will be added to the employee's wage for each day that the employee has worked during the weekend.", "The += operator adds the value on the right-hand side of the assignment operator to the current value of the variable on the left-hand side (i.e., value of variable wage) and the result is stored in the variable wage. Thus, this statement is equivalent to the statement wage = wage + (noWeekendDays * WEEKEND_PAY_MAX)." ],
+        "indentLevel" : 3
+      },
+      "helpList" : [ "When the number of days that the employee has worked during weekends is at least five, the maximum extra pay (i.e., $50) will be added to the employee's wage for each day that the employee has worked during the weekend.", "The += operator adds the value on the right-hand side of the assignment operator to the current value of the variable on the left-hand side (i.e., value of variable wage) and the result is stored in the variable wage. Thus, this statement is equivalent to the statement wage = wage + (noWeekendDays * WEEKEND_PAY_MAX)." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "2f0ee261-61bd-4f3b-b7ab-734398f5b277",
+      "alternativeTileIds" : "cc4b2788-604f-4712-a545-51978d66cd19,4e0c1752-00c9-47c8-af60-92ef541e100e",
+      "output" : "Enter the number of hours that the employee has worked: \nEnter the number of days that the employee has worked during weekends: \nWage: $250.00\n",
+      "userInput" : "40 5"
+    }, {
+      "id" : "a4541d75-5ea6-4fe5-a50f-b5e1b77a959c",
+      "alternativeTileIds" : "4e0c1752-00c9-47c8-af60-92ef541e100e,cc4b2788-604f-4712-a545-51978d66cd19",
+      "output" : "/JIfElseWages2.java:29: error: illegal start of type\n\t\t} else {\n\t\t  ^\n/JIfElseWages2.java:29: error: ';' expected\n\t\t} else {\n\t\t      ^\n/JIfElseWages2.java:30: error: illegal start of type\n\t\tif (noWeekendDays < 5) {\n\t\t^\n/JIfElseWages2.java:30: error: <identifier> expected\n\t\tif (noWeekendDays < 5) {\n\t\t  ^\n/JIfElseWages2.java:30: error: ';' expected\n\t\tif (noWeekendDays < 5) {\n\t\t    ^\n/JIfElseWages2.java:30: error: <identifier> expected\n\t\tif (noWeekendDays < 5) {\n\t\t                   ^\n/JIfElseWages2.java:30: error: illegal start of type\n\t\tif (noWeekendDays < 5) {\n\t\t                     ^\n/JIfElseWages2.java:30: error: <identifier> expected\n\t\tif (noWeekendDays < 5) {\n\t\t                      ^\n/JIfElseWages2.java:31: error: '(' expected\n\t\t}\n\t\t^\n/JIfElseWages2.java:34: error: <identifier> expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                  ^\n/JIfElseWages2.java:34: error: illegal start of type\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                   ^\n/JIfElseWages2.java:34: error: ')' expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                           ^\n/JIfElseWages2.java:34: error: ';' expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                             ^\n/JIfElseWages2.java:34: error: illegal start of type\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                                 ^\n/JIfElseWages2.java:34: error: <identifier> expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                                             ^\n/JIfElseWages2.java:34: error: ';' expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                                              ^\n/JIfElseWages2.java:36: error: class, interface, or enum expected\n}\n^\n17 errors\n",
+      "userInput" : "40 5"
+    }, {
+      "id" : "46e04191-dabf-4bdf-b47c-4a7640e24f18",
+      "alternativeTileIds" : "53457ca8-a734-489a-8374-6a100371d684,cc4b2788-604f-4712-a545-51978d66cd19",
+      "output" : "/JIfElseWages2.java:29: error: illegal start of type\n\t\t} else {\n\t\t  ^\n/JIfElseWages2.java:29: error: ';' expected\n\t\t} else {\n\t\t      ^\n/JIfElseWages2.java:30: error: illegal start of type\n\t\tif (noWeekendDays < 5) {\n\t\t^\n/JIfElseWages2.java:30: error: <identifier> expected\n\t\tif (noWeekendDays < 5) {\n\t\t  ^\n/JIfElseWages2.java:30: error: ';' expected\n\t\tif (noWeekendDays < 5) {\n\t\t    ^\n/JIfElseWages2.java:30: error: <identifier> expected\n\t\tif (noWeekendDays < 5) {\n\t\t                   ^\n/JIfElseWages2.java:30: error: illegal start of type\n\t\tif (noWeekendDays < 5) {\n\t\t                     ^\n/JIfElseWages2.java:30: error: <identifier> expected\n\t\tif (noWeekendDays < 5) {\n\t\t                      ^\n/JIfElseWages2.java:31: error: '(' expected\n\t\t}\n\t\t^\n/JIfElseWages2.java:34: error: <identifier> expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                  ^\n/JIfElseWages2.java:34: error: illegal start of type\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                   ^\n/JIfElseWages2.java:34: error: ')' expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                           ^\n/JIfElseWages2.java:34: error: ';' expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                             ^\n/JIfElseWages2.java:34: error: illegal start of type\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                                 ^\n/JIfElseWages2.java:34: error: <identifier> expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                                             ^\n/JIfElseWages2.java:34: error: ';' expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                                              ^\n/JIfElseWages2.java:36: error: class, interface, or enum expected\n}\n^\n17 errors\n",
+      "userInput" : "40 5"
+    }, {
+      "id" : "d0c87be7-0cf3-4a52-80f8-1b0ac8ecfb23",
+      "alternativeTileIds" : "4e0c1752-00c9-47c8-af60-92ef541e100e,53457ca8-a734-489a-8374-6a100371d684",
+      "output" : "/JIfElseWages2.java:29: error: illegal start of type\n\t\t} else {\n\t\t  ^\n/JIfElseWages2.java:29: error: ';' expected\n\t\t} else {\n\t\t      ^\n/JIfElseWages2.java:30: error: <identifier> expected\n\t\t\twage += (noWeekendDays * WEEKEND_PAY_MAX);\n\t\t\t                                         ^\n/JIfElseWages2.java:33: error: class, interface, or enum expected\n\t\tNumberFormat fmt = NumberFormat.getCurrencyInstance();\n\t\t^\n/JIfElseWages2.java:34: error: class, interface, or enum expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t^\n/JIfElseWages2.java:35: error: class, interface, or enum expected\n\t}\n\t^\n6 errors\n",
+      "userInput" : "40 5"
+    }, {
+      "id" : "9fa70c54-d0b0-400c-9919-79a529a58016",
+      "alternativeTileIds" : "53457ca8-a734-489a-8374-6a100371d684,4e0c1752-00c9-47c8-af60-92ef541e100e",
+      "output" : "/JIfElseWages2.java:29: error: illegal start of type\n\t\t} else {\n\t\t  ^\n/JIfElseWages2.java:29: error: ';' expected\n\t\t} else {\n\t\t      ^\n/JIfElseWages2.java:30: error: <identifier> expected\nwage = (noWeekendDays * WEEKEND_PAY_MAX);\n    ^\n/JIfElseWages2.java:33: error: class, interface, or enum expected\n\t\tNumberFormat fmt = NumberFormat.getCurrencyInstance();\n\t\t^\n/JIfElseWages2.java:34: error: class, interface, or enum expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t^\n/JIfElseWages2.java:35: error: class, interface, or enum expected\n\t}\n\t^\n6 errors\n",
+      "userInput" : "40 5"
+    }, {
+      "id" : "d96c01be-2b3c-4c0f-ad19-c651abeddb46",
+      "alternativeTileIds" : "cc4b2788-604f-4712-a545-51978d66cd19,1980d2e6-cffd-4e36-b596-79502407e722",
+      "output" : "Enter the number of hours that the employee has worked: \nEnter the number of days that the employee has worked during weekends: \nWage: $380.00\n",
+      "userInput" : "40 5"
+    }, {
+      "id" : "27b284d6-e7e0-480f-9e16-977d15ad8e4b",
+      "alternativeTileIds" : "1980d2e6-cffd-4e36-b596-79502407e722,cc4b2788-604f-4712-a545-51978d66cd19",
+      "output" : "/JIfElseWages2.java:29: error: illegal start of type\n\t\t} else {\n\t\t  ^\n/JIfElseWages2.java:29: error: ';' expected\n\t\t} else {\n\t\t      ^\n/JIfElseWages2.java:30: error: illegal start of type\n\t\tif (noWeekendDays < 5) {\n\t\t^\n/JIfElseWages2.java:30: error: <identifier> expected\n\t\tif (noWeekendDays < 5) {\n\t\t  ^\n/JIfElseWages2.java:30: error: ';' expected\n\t\tif (noWeekendDays < 5) {\n\t\t    ^\n/JIfElseWages2.java:30: error: <identifier> expected\n\t\tif (noWeekendDays < 5) {\n\t\t                   ^\n/JIfElseWages2.java:30: error: illegal start of type\n\t\tif (noWeekendDays < 5) {\n\t\t                     ^\n/JIfElseWages2.java:30: error: <identifier> expected\n\t\tif (noWeekendDays < 5) {\n\t\t                      ^\n/JIfElseWages2.java:31: error: '(' expected\n\t\t}\n\t\t^\n/JIfElseWages2.java:34: error: <identifier> expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                  ^\n/JIfElseWages2.java:34: error: illegal start of type\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                   ^\n/JIfElseWages2.java:34: error: ')' expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                           ^\n/JIfElseWages2.java:34: error: ';' expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                             ^\n/JIfElseWages2.java:34: error: illegal start of type\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                                 ^\n/JIfElseWages2.java:34: error: <identifier> expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                                             ^\n/JIfElseWages2.java:34: error: ';' expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                                              ^\n/JIfElseWages2.java:36: error: class, interface, or enum expected\n}\n^\n17 errors\n",
+      "userInput" : "40 5"
+    }, {
+      "id" : "6e6768e0-88c6-45ea-b910-fdb2f07fd399",
+      "alternativeTileIds" : "4e0c1752-00c9-47c8-af60-92ef541e100e,1980d2e6-cffd-4e36-b596-79502407e722",
+      "output" : "/JIfElseWages2.java:29: error: illegal start of type\n\t\t} else {\n\t\t  ^\n/JIfElseWages2.java:29: error: ';' expected\n\t\t} else {\n\t\t      ^\n/JIfElseWages2.java:30: error: <identifier> expected\nwage += WEEKEND_PAY_MAX;\n                       ^\n/JIfElseWages2.java:33: error: class, interface, or enum expected\n\t\tNumberFormat fmt = NumberFormat.getCurrencyInstance();\n\t\t^\n/JIfElseWages2.java:34: error: class, interface, or enum expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t^\n/JIfElseWages2.java:35: error: class, interface, or enum expected\n\t}\n\t^\n6 errors\n",
+      "userInput" : "40 5"
+    }, {
+      "id" : "4b12cacc-5556-40c1-a09d-e9062ae5e1bc",
+      "alternativeTileIds" : "1980d2e6-cffd-4e36-b596-79502407e722,4e0c1752-00c9-47c8-af60-92ef541e100e",
+      "output" : "/JIfElseWages2.java:29: error: illegal start of type\n\t\t} else {\n\t\t  ^\n/JIfElseWages2.java:29: error: ';' expected\n\t\t} else {\n\t\t      ^\n/JIfElseWages2.java:30: error: <identifier> expected\nwage = (noWeekendDays * WEEKEND_PAY_MAX);\n    ^\n/JIfElseWages2.java:33: error: class, interface, or enum expected\n\t\tNumberFormat fmt = NumberFormat.getCurrencyInstance();\n\t\t^\n/JIfElseWages2.java:34: error: class, interface, or enum expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t^\n/JIfElseWages2.java:35: error: class, interface, or enum expected\n\t}\n\t^\n6 errors\n",
+      "userInput" : "40 5"
+    }, {
+      "id" : "d86c9731-66fe-4551-b972-d9b21e422ad7",
+      "alternativeTileIds" : "53457ca8-a734-489a-8374-6a100371d684,1980d2e6-cffd-4e36-b596-79502407e722",
+      "output" : "/JIfElseWages2.java:29: error: illegal start of type\n\t\t} else {\n\t\t  ^\n/JIfElseWages2.java:29: error: ';' expected\n\t\t} else {\n\t\t      ^\n/JIfElseWages2.java:30: error: <identifier> expected\nwage += WEEKEND_PAY_MAX;\n                       ^\n/JIfElseWages2.java:33: error: class, interface, or enum expected\n\t\tNumberFormat fmt = NumberFormat.getCurrencyInstance();\n\t\t^\n/JIfElseWages2.java:34: error: class, interface, or enum expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t^\n/JIfElseWages2.java:35: error: class, interface, or enum expected\n\t}\n\t^\n6 errors\n",
+      "userInput" : "40 5"
+    }, {
+      "id" : "b0ade473-96a5-44de-9ec4-b614e40e0ac1",
+      "alternativeTileIds" : "1980d2e6-cffd-4e36-b596-79502407e722,53457ca8-a734-489a-8374-6a100371d684",
+      "output" : "/JIfElseWages2.java:29: error: illegal start of type\n\t\t} else {\n\t\t  ^\n/JIfElseWages2.java:29: error: ';' expected\n\t\t} else {\n\t\t      ^\n/JIfElseWages2.java:30: error: <identifier> expected\n\t\t\twage += (noWeekendDays * WEEKEND_PAY_MAX);\n\t\t\t                                         ^\n/JIfElseWages2.java:33: error: class, interface, or enum expected\n\t\tNumberFormat fmt = NumberFormat.getCurrencyInstance();\n\t\t^\n/JIfElseWages2.java:34: error: class, interface, or enum expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t^\n/JIfElseWages2.java:35: error: class, interface, or enum expected\n\t}\n\t^\n6 errors\n",
+      "userInput" : "40 5"
+    }, {
+      "id" : "6f9a3842-69e0-4038-adc0-ac36a140da01",
+      "alternativeTileIds" : "cc4b2788-604f-4712-a545-51978d66cd19,194b1bb0-ec83-4969-8bb9-e8b04dfe3ddc",
+      "output" : "/JIfElseWages2.java:36: error: reached end of file while parsing\n}\n ^\n1 error\n",
+      "userInput" : "40 5"
+    }, {
+      "id" : "d6cc6397-9225-4a00-935f-78e90841d8bc",
+      "alternativeTileIds" : "194b1bb0-ec83-4969-8bb9-e8b04dfe3ddc,cc4b2788-604f-4712-a545-51978d66cd19",
+      "output" : "/JIfElseWages2.java:36: error: reached end of file while parsing\n}\n ^\n1 error\n",
+      "userInput" : "40 5"
+    }, {
+      "id" : "491efe00-e87a-4b04-80dc-1e98439f8a1e",
+      "alternativeTileIds" : "4e0c1752-00c9-47c8-af60-92ef541e100e,194b1bb0-ec83-4969-8bb9-e8b04dfe3ddc",
+      "output" : "/JIfElseWages2.java:29: error: illegal start of type\n\t\t} else {\n\t\t  ^\n/JIfElseWages2.java:29: error: ';' expected\n\t\t} else {\n\t\t      ^\n/JIfElseWages2.java:30: error: illegal start of type\nif (noWeekendDays >= 5) {\n^\n/JIfElseWages2.java:30: error: <identifier> expected\nif (noWeekendDays >= 5) {\n  ^\n/JIfElseWages2.java:30: error: ';' expected\nif (noWeekendDays >= 5) {\n    ^\n/JIfElseWages2.java:30: error: illegal start of type\nif (noWeekendDays >= 5) {\n                  ^\n/JIfElseWages2.java:30: error: <identifier> expected\nif (noWeekendDays >= 5) {\n                    ^\n/JIfElseWages2.java:30: error: ';' expected\nif (noWeekendDays >= 5) {\n                      ^\n/JIfElseWages2.java:34: error: <identifier> expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                  ^\n/JIfElseWages2.java:34: error: illegal start of type\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                   ^\n/JIfElseWages2.java:34: error: ')' expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                           ^\n/JIfElseWages2.java:34: error: ';' expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                             ^\n/JIfElseWages2.java:34: error: illegal start of type\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                                 ^\n/JIfElseWages2.java:34: error: <identifier> expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                                             ^\n/JIfElseWages2.java:34: error: ';' expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                                              ^\n/JIfElseWages2.java:36: error: class, interface, or enum expected\n}\n^\n16 errors\n",
+      "userInput" : "40 5"
+    }, {
+      "id" : "ac2511a5-5fd5-456b-8d28-42ba2bb2ab73",
+      "alternativeTileIds" : "194b1bb0-ec83-4969-8bb9-e8b04dfe3ddc,4e0c1752-00c9-47c8-af60-92ef541e100e",
+      "output" : "Enter the number of hours that the employee has worked: \nEnter the number of days that the employee has worked during weekends: \nWage: $480.00\n",
+      "userInput" : "40 5"
+    }, {
+      "id" : "c0edd88b-764d-444b-95e1-3e784495d896",
+      "alternativeTileIds" : "53457ca8-a734-489a-8374-6a100371d684,194b1bb0-ec83-4969-8bb9-e8b04dfe3ddc",
+      "output" : "/JIfElseWages2.java:29: error: illegal start of type\n\t\t} else {\n\t\t  ^\n/JIfElseWages2.java:29: error: ';' expected\n\t\t} else {\n\t\t      ^\n/JIfElseWages2.java:30: error: illegal start of type\nif (noWeekendDays >= 5) {\n^\n/JIfElseWages2.java:30: error: <identifier> expected\nif (noWeekendDays >= 5) {\n  ^\n/JIfElseWages2.java:30: error: ';' expected\nif (noWeekendDays >= 5) {\n    ^\n/JIfElseWages2.java:30: error: illegal start of type\nif (noWeekendDays >= 5) {\n                  ^\n/JIfElseWages2.java:30: error: <identifier> expected\nif (noWeekendDays >= 5) {\n                    ^\n/JIfElseWages2.java:30: error: ';' expected\nif (noWeekendDays >= 5) {\n                      ^\n/JIfElseWages2.java:34: error: <identifier> expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                  ^\n/JIfElseWages2.java:34: error: illegal start of type\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                   ^\n/JIfElseWages2.java:34: error: ')' expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                           ^\n/JIfElseWages2.java:34: error: ';' expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                             ^\n/JIfElseWages2.java:34: error: illegal start of type\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                                 ^\n/JIfElseWages2.java:34: error: <identifier> expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                                             ^\n/JIfElseWages2.java:34: error: ';' expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                                              ^\n/JIfElseWages2.java:36: error: class, interface, or enum expected\n}\n^\n16 errors\n",
+      "userInput" : "40 5"
+    }, {
+      "id" : "4bdd6aba-c9e6-4c72-ac4c-32ee6a3d9d63",
+      "alternativeTileIds" : "194b1bb0-ec83-4969-8bb9-e8b04dfe3ddc,53457ca8-a734-489a-8374-6a100371d684",
+      "output" : "Enter the number of hours that the employee has worked: \nEnter the number of days that the employee has worked during weekends: \nWage: $480.00\n",
+      "userInput" : "40 5"
+    }, {
+      "id" : "1a7eda03-948f-4437-a46c-1bd05612f671",
+      "alternativeTileIds" : "1980d2e6-cffd-4e36-b596-79502407e722,194b1bb0-ec83-4969-8bb9-e8b04dfe3ddc",
+      "output" : "/JIfElseWages2.java:29: error: illegal start of type\n\t\t} else {\n\t\t  ^\n/JIfElseWages2.java:29: error: ';' expected\n\t\t} else {\n\t\t      ^\n/JIfElseWages2.java:30: error: illegal start of type\nif (noWeekendDays >= 5) {\n^\n/JIfElseWages2.java:30: error: <identifier> expected\nif (noWeekendDays >= 5) {\n  ^\n/JIfElseWages2.java:30: error: ';' expected\nif (noWeekendDays >= 5) {\n    ^\n/JIfElseWages2.java:30: error: illegal start of type\nif (noWeekendDays >= 5) {\n                  ^\n/JIfElseWages2.java:30: error: <identifier> expected\nif (noWeekendDays >= 5) {\n                    ^\n/JIfElseWages2.java:30: error: ';' expected\nif (noWeekendDays >= 5) {\n                      ^\n/JIfElseWages2.java:34: error: <identifier> expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                  ^\n/JIfElseWages2.java:34: error: illegal start of type\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                   ^\n/JIfElseWages2.java:34: error: ')' expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                           ^\n/JIfElseWages2.java:34: error: ';' expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                             ^\n/JIfElseWages2.java:34: error: illegal start of type\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                                 ^\n/JIfElseWages2.java:34: error: <identifier> expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                                             ^\n/JIfElseWages2.java:34: error: ';' expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                                              ^\n/JIfElseWages2.java:36: error: class, interface, or enum expected\n}\n^\n16 errors\n",
+      "userInput" : "40 5"
+    }, {
+      "id" : "e6d1c134-1067-46e4-bf41-e78dd4511b34",
+      "alternativeTileIds" : "194b1bb0-ec83-4969-8bb9-e8b04dfe3ddc,1980d2e6-cffd-4e36-b596-79502407e722",
+      "output" : "Enter the number of hours that the employee has worked: \nEnter the number of days that the employee has worked during weekends: \nWage: $480.00\n",
+      "userInput" : "40 5"
+    }, {
+      "id" : "9aff95f5-cca4-4167-931c-cc4a3dc680e4",
+      "alternativeTileIds" : "cc4b2788-604f-4712-a545-51978d66cd19,e0867273-6b1b-47a6-b2da-73eb1ad20ad4",
+      "output" : "/JIfElseWages2.java:36: error: reached end of file while parsing\n}\n ^\n1 error\n",
+      "userInput" : "40 5"
+    }, {
+      "id" : "5e1c94b7-cfab-423c-acfe-44df005fbfc1",
+      "alternativeTileIds" : "e0867273-6b1b-47a6-b2da-73eb1ad20ad4,cc4b2788-604f-4712-a545-51978d66cd19",
+      "output" : "/JIfElseWages2.java:36: error: reached end of file while parsing\n}\n ^\n1 error\n",
+      "userInput" : "40 5"
+    }, {
+      "id" : "3cfd3a57-ee50-4856-b4c5-c4fa9b8d0010",
+      "alternativeTileIds" : "4e0c1752-00c9-47c8-af60-92ef541e100e,e0867273-6b1b-47a6-b2da-73eb1ad20ad4",
+      "output" : "/JIfElseWages2.java:29: error: illegal start of type\n\t\t} else {\n\t\t  ^\n/JIfElseWages2.java:29: error: ';' expected\n\t\t} else {\n\t\t      ^\n/JIfElseWages2.java:30: error: illegal start of type\nif (noWeekendDays == 5) {\n^\n/JIfElseWages2.java:30: error: <identifier> expected\nif (noWeekendDays == 5) {\n  ^\n/JIfElseWages2.java:30: error: ';' expected\nif (noWeekendDays == 5) {\n    ^\n/JIfElseWages2.java:30: error: illegal start of type\nif (noWeekendDays == 5) {\n                  ^\n/JIfElseWages2.java:30: error: <identifier> expected\nif (noWeekendDays == 5) {\n                    ^\n/JIfElseWages2.java:30: error: ';' expected\nif (noWeekendDays == 5) {\n                      ^\n/JIfElseWages2.java:34: error: <identifier> expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                  ^\n/JIfElseWages2.java:34: error: illegal start of type\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                   ^\n/JIfElseWages2.java:34: error: ')' expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                           ^\n/JIfElseWages2.java:34: error: ';' expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                             ^\n/JIfElseWages2.java:34: error: illegal start of type\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                                 ^\n/JIfElseWages2.java:34: error: <identifier> expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                                             ^\n/JIfElseWages2.java:34: error: ';' expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                                              ^\n/JIfElseWages2.java:36: error: class, interface, or enum expected\n}\n^\n16 errors\n",
+      "userInput" : "40 5"
+    }, {
+      "id" : "ab8a6487-7fe5-4e00-b16e-e7411cee1283",
+      "alternativeTileIds" : "e0867273-6b1b-47a6-b2da-73eb1ad20ad4,4e0c1752-00c9-47c8-af60-92ef541e100e",
+      "output" : "Enter the number of hours that the employee has worked: \nEnter the number of days that the employee has worked during weekends: \nWage: $480.00\n",
+      "userInput" : "40 5"
+    }, {
+      "id" : "ba424c88-2d5b-4d66-909e-1b397bd0136e",
+      "alternativeTileIds" : "53457ca8-a734-489a-8374-6a100371d684,e0867273-6b1b-47a6-b2da-73eb1ad20ad4",
+      "output" : "/JIfElseWages2.java:29: error: illegal start of type\n\t\t} else {\n\t\t  ^\n/JIfElseWages2.java:29: error: ';' expected\n\t\t} else {\n\t\t      ^\n/JIfElseWages2.java:30: error: illegal start of type\nif (noWeekendDays == 5) {\n^\n/JIfElseWages2.java:30: error: <identifier> expected\nif (noWeekendDays == 5) {\n  ^\n/JIfElseWages2.java:30: error: ';' expected\nif (noWeekendDays == 5) {\n    ^\n/JIfElseWages2.java:30: error: illegal start of type\nif (noWeekendDays == 5) {\n                  ^\n/JIfElseWages2.java:30: error: <identifier> expected\nif (noWeekendDays == 5) {\n                    ^\n/JIfElseWages2.java:30: error: ';' expected\nif (noWeekendDays == 5) {\n                      ^\n/JIfElseWages2.java:34: error: <identifier> expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                  ^\n/JIfElseWages2.java:34: error: illegal start of type\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                   ^\n/JIfElseWages2.java:34: error: ')' expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                           ^\n/JIfElseWages2.java:34: error: ';' expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                             ^\n/JIfElseWages2.java:34: error: illegal start of type\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                                 ^\n/JIfElseWages2.java:34: error: <identifier> expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                                             ^\n/JIfElseWages2.java:34: error: ';' expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                                              ^\n/JIfElseWages2.java:36: error: class, interface, or enum expected\n}\n^\n16 errors\n",
+      "userInput" : "40 5"
+    }, {
+      "id" : "053e706a-58dd-4473-8b8c-bf647e693fa5",
+      "alternativeTileIds" : "e0867273-6b1b-47a6-b2da-73eb1ad20ad4,53457ca8-a734-489a-8374-6a100371d684",
+      "output" : "Enter the number of hours that the employee has worked: \nEnter the number of days that the employee has worked during weekends: \nWage: $480.00\n",
+      "userInput" : "40 5"
+    }, {
+      "id" : "50500119-5005-4515-a520-f6db28fd475e",
+      "alternativeTileIds" : "1980d2e6-cffd-4e36-b596-79502407e722,e0867273-6b1b-47a6-b2da-73eb1ad20ad4",
+      "output" : "/JIfElseWages2.java:29: error: illegal start of type\n\t\t} else {\n\t\t  ^\n/JIfElseWages2.java:29: error: ';' expected\n\t\t} else {\n\t\t      ^\n/JIfElseWages2.java:30: error: illegal start of type\nif (noWeekendDays == 5) {\n^\n/JIfElseWages2.java:30: error: <identifier> expected\nif (noWeekendDays == 5) {\n  ^\n/JIfElseWages2.java:30: error: ';' expected\nif (noWeekendDays == 5) {\n    ^\n/JIfElseWages2.java:30: error: illegal start of type\nif (noWeekendDays == 5) {\n                  ^\n/JIfElseWages2.java:30: error: <identifier> expected\nif (noWeekendDays == 5) {\n                    ^\n/JIfElseWages2.java:30: error: ';' expected\nif (noWeekendDays == 5) {\n                      ^\n/JIfElseWages2.java:34: error: <identifier> expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                  ^\n/JIfElseWages2.java:34: error: illegal start of type\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                   ^\n/JIfElseWages2.java:34: error: ')' expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                           ^\n/JIfElseWages2.java:34: error: ';' expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                             ^\n/JIfElseWages2.java:34: error: illegal start of type\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                                 ^\n/JIfElseWages2.java:34: error: <identifier> expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                                             ^\n/JIfElseWages2.java:34: error: ';' expected\n\t\tSystem.out.println(\"Wage: \" + fmt.format(wage));\n\t\t                                              ^\n/JIfElseWages2.java:36: error: class, interface, or enum expected\n}\n^\n16 errors\n",
+      "userInput" : "40 5"
+    }, {
+      "id" : "d8167822-13c9-4007-87c0-e961dfbc1f5e",
+      "alternativeTileIds" : "e0867273-6b1b-47a6-b2da-73eb1ad20ad4,1980d2e6-cffd-4e36-b596-79502407e722",
+      "output" : "Enter the number of hours that the employee has worked: \nEnter the number of days that the employee has worked during weekends: \nWage: $480.00\n",
+      "userInput" : "40 5"
+    }, {
+      "id" : "9535bbeb-cd10-4301-a07e-9743c5fed17a",
+      "alternativeTileIds" : "194b1bb0-ec83-4969-8bb9-e8b04dfe3ddc,e0867273-6b1b-47a6-b2da-73eb1ad20ad4",
+      "output" : "/JIfElseWages2.java:36: error: reached end of file while parsing\n}\n ^\n1 error\n",
+      "userInput" : "40 5"
+    }, {
+      "id" : "d0578ddb-d2d6-4a93-a01f-6baaf6009bf8",
+      "alternativeTileIds" : "e0867273-6b1b-47a6-b2da-73eb1ad20ad4,194b1bb0-ec83-4969-8bb9-e8b04dfe3ddc",
+      "output" : "/JIfElseWages2.java:36: error: reached end of file while parsing\n}\n ^\n1 error\n",
+      "userInput" : "40 5"
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

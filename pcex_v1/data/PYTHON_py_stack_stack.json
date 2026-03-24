@@ -1,0 +1,553 @@
+{
+  "id" : "fe127f55-a982-43e5-b7e7-1d137514cf25",
+  "language" : "PYTHON",
+  "activityName" : "py_stack_stack",
+  "activityGoals" : [ {
+    "id" : "7693d100-dccc-4472-b5b1-1400d70ae4da",
+    "name" : "Stack",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_stack_stack",
+    "fileName" : "stack.py",
+    "goalDescription" : "Implementing Stack. Using Class to construct a Stack structure.",
+    "correctOutput" : "True\ndog\n3\nFalse\n8.4\nTrue\n2",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "6102509f-4022-482f-94aa-d19f992bbb84",
+      "number" : 1,
+      "content" : "# Define a Stack Class",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "dbed1cd8-a50d-4386-a9a3-f6bd176de75f",
+      "number" : 2,
+      "content" : "class Stack:",
+      "commentList" : [ "We define the class named Stack to represent a Stack structure." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d4e0aed2-14a3-487e-86d7-6206b30a648b",
+      "number" : 3,
+      "content" : "    # Initializing the stack",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "3033a261-684f-4900-95f9-b065243e5709",
+      "number" : 4,
+      "content" : "    def __init__(self):",
+      "commentList" : [ "We want to initialize the Stack. We do this by defining an __init__ method, which is run automatically by Python each time an instance is created. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "554c6ffe-6ebf-4ebc-b52a-0ee88e424aa7",
+      "number" : 5,
+      "content" : "        self.items = []",
+      "commentList" : [ "This statement initiates an empty list. self is the instance of the class and self.items created an empty list." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6f0ca3e1-839c-4bae-a6ae-850e955c4ed3",
+      "number" : 6,
+      "content" : "    # Checking if the stack is empty",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c408625a-e99f-4af2-aecb-ceffb2cd3449",
+      "number" : 7,
+      "content" : "    def is_empty(self):",
+      "commentList" : [ "This method checks If the list is empty. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "96c36573-eddc-402e-9820-e95942152db8",
+      "number" : 8,
+      "content" : "        return len(self.items) == 0",
+      "commentList" : [ "This statement checks if the list is empty. It uses the built-in function len() to evaluate if there are any elements in the list and will return a Boolean value. If there are elements in the list, it will return False. If the list is empty, it will return True.", "Note that the function len(lst) returns the number of the values in the list." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "773f6323-c3f5-4e48-9463-22c00ee8e72e",
+      "number" : 9,
+      "content" : "    # Adding elements to the stack",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "0e2220e9-426a-489d-9f55-ae874c1b15de",
+      "number" : 10,
+      "content" : "    def push(self, item):",
+      "commentList" : [ "This method adds a new element to the list (item) that is specified as the method's parameter. The first argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", " Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, only the last parameter (item) must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "ae4df7c5-1691-4434-8b18-c03415f90c97",
+      "number" : 11,
+      "content" : "        self.items.append(item)",
+      "commentList" : [ " This statement uses the built-in function append() to add the last parameter (item) to the initialized list." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8fa232f7-8c37-45a6-bf52-88d58cf65d2b",
+      "number" : 12,
+      "content" : "    # Removing the elements from the stack",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "3fe06526-a8f8-4647-9c75-1dd80a56a7f0",
+      "number" : 13,
+      "content" : "    def pop(self):",
+      "commentList" : [ "This method pops the last element out of the list. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "1b3e5efe-671b-4eec-b5b5-886ac2620681",
+      "number" : 14,
+      "content" : "        return self.items.pop()",
+      "commentList" : [ " This statement returns the popped-out element by using the built-in function pop(). By default, pop() function pops the last element in the list." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9a05803b-8274-4dbc-8acb-a76da26a9343",
+      "number" : 15,
+      "content" : "    # Checking the element in the stack",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e683b479-8f49-4ba8-b828-f9b02d1f653e",
+      "number" : 16,
+      "content" : "    def peek(self):",
+      "commentList" : [ "This method checks the last element in the list. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "29bcad98-9aee-49b4-a3e6-b401a28f3687",
+      "number" : 17,
+      "content" : "        if not self.is_empty():",
+      "commentList" : [ "We need to perform a test to check whether the list is empty, before accessing the last element in the list.", "The if not statement tests whether the list is empty by calling is_empty() function that returns a Boolean value. If not false yields a True, then the body of this if statement gets executed. Otherwise, if not true, the body of this if not statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8638c349-4e1e-43ef-8ece-eb906e122805",
+      "number" : 18,
+      "content" : "            return self.items[len(self.items) - 1]",
+      "commentList" : [ "This statement returns the last elements of the list by using the built-in function len().", "Note that the function len(lst) returns the number of the values in the list." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "45e07576-8b78-4667-a364-db0c6a89429c",
+      "number" : 19,
+      "content" : "    # Checking the size of the stack",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b5f7a991-3de0-48a2-90a0-7fe958025364",
+      "number" : 20,
+      "content" : "    def size(self):",
+      "commentList" : [ "This method checks the size of the list. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "8fabc765-cece-476c-a115-8e9538048f04",
+      "number" : 21,
+      "content" : "        return len(self.items)",
+      "commentList" : [ "This statement returns the size of the list by using the built-in function len().", "Note that the function len(lst) returns the number of the values in the list." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7396e352-c91c-47a1-8300-05cd2ecaebfe",
+      "number" : 22,
+      "content" : "s=Stack()",
+      "commentList" : [ "We create an instance of the class Stack to demonstrate the creation and use of Stack instances.", "This statement creates a Stack instance. The variable s holds a reference to a Stack instance." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b40ef279-fe86-4e0b-99c4-e9f78d187929",
+      "number" : 23,
+      "content" : "print(s.is_empty())",
+      "commentList" : [ "This statement checks if the current list is empty. To test if the current list is empty, we invoke the method is_empty() of s. Note that we do not necessarily have to store the returned value of this method in a variable. We could use the returned value directly in the print statement." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f9c2bab7-159c-4694-a26c-d77350c4ef0c",
+      "number" : 24,
+      "content" : "s.push(4)",
+      "commentList" : [ "This statement invokes the method push() of s to pass the parameter 4 and add it to the list. Note that s is the implied subject (instance) passed to self." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "39a3f421-5504-4b95-963e-d4cc169ff7e6",
+      "number" : 25,
+      "content" : "s.push('dog')",
+      "commentList" : [ "This statement invokes the method push() of s to pass the parameter ‘dog’ and add it to the list. Note that s is the implied subject (instance) passed to self." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d491097f-1296-4744-a86e-2dd4b8245b00",
+      "number" : 26,
+      "content" : "print(s.peek())",
+      "commentList" : [ "This statement prints the current last element of the list. To get the last element, we invoke the method peek() of s. Note that we do not necessarily have to store the returned value of this method in a variable. We could use the returned value directly in the print statement." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ed9d193d-50d0-4018-b4a9-70de4d529e95",
+      "number" : 27,
+      "content" : "s.push(True)",
+      "commentList" : [ "This statement invokes the method push() of s to pass the parameter True and add it to the list. Note that s is the implied subject (instance) passed to self." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b3712e44-ec00-4973-acfe-aab3d4c2c23e",
+      "number" : 28,
+      "content" : "print(s.size())",
+      "commentList" : [ "This statement prints the current size of the list. To get the current list size, we invoke the method size() of s. Note that we do not necessarily have to store the returned value of this method in a variable. We could use the returned value directly in the print statement." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e670eb3e-2d32-4b58-bd21-de82d18f2a25",
+      "number" : 29,
+      "content" : "print(s.is_empty())",
+      "commentList" : [ "This statement checks if the current list is empty. To test if the current list is empty, we invoke the method is_empty() of s. Note that we do not necessarily have to store the returned value of this method in a variable. We could use the returned value directly in the print statement." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c14c895d-2fee-4290-a67d-b58bb81bab71",
+      "number" : 30,
+      "content" : "s.push(8.4)",
+      "commentList" : [ "This statement invokes the method push() of s to pass the parameter 8.4 and add it to the list. Note that s is the implied subject (instance) passed to self." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "011eb0b8-ef38-4967-a02b-6bb62984eb30",
+      "number" : 31,
+      "content" : "print(s.pop())",
+      "commentList" : [ "This statement checks the first popped element of the list. To get the popped element in the list, we invoke the method pop() of s. Note that we do not necessarily have to store the returned value of this method in a variable. We could use the returned value directly in the print statement." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "eb08d72b-ab9e-4b8a-93f5-8953a5b11ab9",
+      "number" : 32,
+      "content" : "print(s.pop())",
+      "commentList" : [ "This statement checks the second popped element of the list. To get the popped element in the list, we invoke the method pop() of s. Note that we do not necessarily have to store the returned value of this method in a variable. We could use the returned value directly in the print statement." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "fb0be259-ecd2-47e0-9ca9-a158c5691014",
+      "number" : 33,
+      "content" : "print(s.size())",
+      "commentList" : [ " This statement prints the current size of the list. To get the current list size, we invoke the method size() of s. Note that we do not necessarily have to store the returned value of this method in a variable. We could use the returned value directly in the print statement." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "96715d92-9d9d-4343-a2a6-f01e291a43ea",
+    "name" : "Stack",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_stack_stack",
+    "fileName" : "stack_ch.py",
+    "goalDescription" : " Implementing Stack. Using Class to construct a Stack. Implement a function to determine if all the given brackets are paired.\\nFor example:\\n       paired brackets list:['[','{','(','{','}',')','}',']’] ; unpaired brackets list:['{',']','(','{','}',')','}',']']",
+    "correctOutput" : "True\nFalse",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "ef945fd8-a11c-4bf0-a655-cb44daf90ba7",
+      "number" : 1,
+      "content" : "# Define a Stack Class",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d38388c3-9c66-40de-abb3-e8d552ec2fe9",
+      "number" : 2,
+      "content" : "class Stack:",
+      "commentList" : [ "We define the class named Stack to represent a Stack structure." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e3ecbc68-af39-4c70-aa78-715f874244e2",
+      "number" : 3,
+      "content" : "# Initializing the stack",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "3e2fe0e9-6978-47e8-be54-f679f1b8a474",
+      "number" : 4,
+      "content" : "    def __init__(self):",
+      "commentList" : [ "We want to initialize the Stack. We do this by defining an __init__ method, which is run automatically by Python each time an instance is created. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "8af60e2b-3bcb-4925-a28e-dbe8a75a6071",
+      "number" : 5,
+      "content" : "        self.items = []",
+      "commentList" : [ "This statement initiates an empty list. self is the instance of the class and self.items created an empty list." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "eab570c5-5324-42a4-bb85-4ee1915e78e8",
+      "number" : 6,
+      "content" : "    # Checking if the stack is empty",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b191a7ae-1e32-43f1-939a-67e80d54f66a",
+      "number" : 7,
+      "content" : "    def is_empty(self):",
+      "commentList" : [ "This method checks If the list is empty. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "29c04b50-4e6d-40f6-92fe-185f17ec5d6b",
+      "number" : 8,
+      "content" : "        return len(self.items) == 0",
+      "commentList" : [ "This statement checks if the list is empty. It uses the built-in function len() to evaluate if there are any elements in the list and will return a Boolean value. If there are elements in the list, it will return False. If the list is empty, it will return True.", "Note that the function len(lst) returns the number of the values in the list." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "440d60e2-6b34-474b-bcf4-984f82e5a10c",
+      "number" : 9,
+      "content" : "    # Adding elements to the stack",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "3227216f-e16d-4106-ac1e-d18a508eb2c7",
+      "number" : 10,
+      "content" : "    def push(self, item):",
+      "commentList" : [ "This method adds a new element to the list (item) that is specified as the method's parameter. The first argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, only the last parameter (item) must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "8ba4bf69-1a7d-4b16-932f-8e3317245425",
+      "number" : 11,
+      "content" : "        self.items.append(item)",
+      "commentList" : [ "This statement uses the built-in function append() to add the last parameter (item) to the initialized list." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8b5fb7e3-0f37-4e23-a308-edec7e4e6481",
+      "number" : 12,
+      "content" : "    # Removing the elements from the stack",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "bda4979e-4eed-4a39-9db9-49689dd8547e",
+      "number" : 13,
+      "content" : "    def pop(self):",
+      "commentList" : [ " This method pops the last element out of the list. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "f80c8852-cf80-4582-a5e6-8ef1e0e8e931",
+      "number" : 14,
+      "content" : "        return self.items.pop()",
+      "commentList" : [ "This statement return the popped-out element by using the built-in function pop(). By default, pop() function pops the last element in the list." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2e794933-afe8-488d-87dc-c4c91f6c5db1",
+      "number" : 15,
+      "content" : "    # Checking the element in the stack",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "0e6e4659-e7c3-42ab-aaad-976d9199d9b2",
+      "number" : 16,
+      "content" : "    def peek(self):",
+      "commentList" : [ "This method checks the last element in the list. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "9fb557c4-6610-4895-b26b-d9567fa6b50e",
+      "number" : 17,
+      "content" : "        return self.items[- 1]",
+      "commentList" : [ "This statement returns the last elements of the list." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c45cfa59-36de-46f0-a346-0050e9fb319a",
+      "number" : 18,
+      "content" : "# Checking the if the brackets are matched",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "49a58b55-d08c-4849-a1cb-3883af8f764e",
+      "number" : 19,
+      "content" : "def match(bracket):",
+      "commentList" : [ "We need to first declare the function so that we can call it later. The following lines declare the function match that uses Stack to check if the given bracket lists are paired. The method pushes left bracket in the stack, then compare if the right bracket matches the left one. If they are matched, the method pops out the left bracket. At the end, if the stack is empty, then every bracket has a proper match and the function returns true; if the stack is not empty, then there are brackets that do not have a pair and the function returns false.", "Note that all statements following the header line are indented." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "5339e199-d3e6-41ee-9ce3-05653bc19ad0",
+      "number" : 20,
+      "content" : "    left =['(','[','{']",
+      "commentList" : [ "This statement initiates a list with three kinds of left brackets." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "28088ff4-a6a4-4581-9608-9171417c8ca9",
+      "number" : 21,
+      "content" : "    right={')',']','}'}",
+      "commentList" : [ "This statement initiates a list with three kinds of right brackets." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c2f27f2c-ce38-48e2-9230-1b6d2cfb93e7",
+      "number" : 22,
+      "content" : "    s=Stack()",
+      "commentList" : [ "We create an instance of the class Stack to demonstrate the creation and use of Stack instances.", "This statement creates a Stack instance. The variable s holds a reference to a Stack instance." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d859722e-1bdd-461d-9eb6-40f60964112f",
+      "number" : 23,
+      "content" : "    for brackets in bracket:",
+      "commentList" : [ "We need to repeat the same process of push the left bracket into the stack and compare the right bracket with the left one." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "02d9b436-ebb2-4e4f-9814-df73c18f1a51",
+      "number" : 24,
+      "content" : "        if brackets in left:",
+      "commentList" : [ "This statement first checks if the current bracket is a left one. If it is, we store it in the stack.", "The if statement tests whether the current bracket is a left one. If the bracket is in the left list, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped and elif statement is invoked." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ab70110a-3f86-4a81-8c90-f42cd45ff838",
+      "number" : 25,
+      "content" : "            # We try to store the current bracket in the stack if it is the left one",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "0ad2d2eb-42d3-4dce-9d37-02504b433df5",
+      "number" : 26,
+      "content" : "            s.push(brackets)",
+      "commentList" : [ "This statement invokes the method push() of s to pass the current bracket and add it to the list. Note that s is the implied subject (instance) passed to self." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "1fdfeaa2-f884-4d58-a331-11e0dcd9e9bd",
+      "number" : 27,
+      "content" : "        elif brackets in right:",
+      "commentList" : [ "When the current bracket is not a left one, this elif statement is invoked to check if the current bracket is in the right list." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0ae80de2-4a8a-4e06-a11d-82b44c83fea9",
+      "number" : 28,
+      "content" : "            if s.is_empty():",
+      "commentList" : [ "This statement is to check when the stack is empty.", "The if statement tests whether the current stack is empty. If the stack is empty, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped and the next if statement is invoked." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "7913f0fa-796f-4219-bd5a-d1bf3fd8cd6b",
+      "number" : 29,
+      "content" : "                return False",
+      "commentList" : [ "If the current bracket is a right bracket and the stack is empty, then return false." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "12e8abb4-3705-4c01-afb7-0ca2c2430ef7",
+      "number" : 30,
+      "content" : "            if 1 <= ord(brackets) - ord(s.peek()) <= 2:",
+      "commentList" : [ "This statement is to compare if the current right bracket pairs with the left bracket (the last element) in the stack. To get the last element in the stack, we invoke the method peek() of s. Here we use the built-in function ord() to compare the two brackets. The ord() function converts a character into its Unicode code value. If the current right bracket matches the last left bracket in the stack, we pop out the matched left bracket out of the stack.", "The if statement tests whether the current right bracket matches the left bracket. If they match, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "026e5814-def3-4e13-a120-91c9dec145bc",
+      "number" : 31,
+      "content" : "                # We try to empty the stack if any right bracket matches a left bracket in the stack.",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "4aedf44e-1708-4bba-b35a-160c47ba784f",
+      "number" : 32,
+      "content" : "                s.pop()",
+      "commentList" : [ "We invoke the method pop() of s to pop out the last elements in the stack." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "ee50b186-f5f5-451d-988d-3fe7e23b3faf",
+      "number" : 33,
+      "content" : "    return s.is_empty()",
+      "commentList" : [ "Last, we need to check if the stack is empty. If the stack is empty, all brackets are matched, and it returns True. If the stack is not empty, there are some brackets that do not have pair, and it returns False." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "6732086c-8bb3-491f-af44-d67784d6a040",
+      "number" : 34,
+      "content" : "expr1=['[','{','(','{','}',')','}',']']",
+      "commentList" : [ "  This statement initiates a list (expr1) containing different brackets." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "17d58540-4ea4-4243-a5ca-e15b70afb281",
+      "number" : 35,
+      "content" : "expr2=['{','[','}','(',')']",
+      "commentList" : [ "This statement initiates a list (expr2) containing different brackets." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "7e0bb365-a7f6-40a7-94e3-d706436ac90d",
+      "number" : 36,
+      "content" : "print(match(expr1))",
+      "commentList" : [ "This statement prints the match result of expr1. To get the result, we invoke the method match(). Note that we do not necessarily have to store the returned value of this method in a variable. We could use the returned value directly in the print statement." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ea2827fe-7505-4b06-95d2-07287cf2a4b7",
+      "number" : 37,
+      "content" : "print(match(expr2))",
+      "commentList" : [ " This statement prints the match result of expr2. To get the result, we invoke the method match(). Note that we do not necessarily have to store the returned value of this method in a variable. We could use the returned value directly in the print statement." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "a02618c2-86f5-44af-994f-974437b8bd2b",
+      "line" : {
+        "id" : "73366e0c-0913-4b76-b7ce-5c073f656e34",
+        "number" : 0,
+        "content" : "s.pop(brackets)",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "a7543726-6a41-487c-a48a-b77a9444fe33",
+      "line" : {
+        "id" : "98b28bc4-aba1-4d49-bb19-21f28dfb7637",
+        "number" : 0,
+        "content" : "s.push()",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "5b8456bb-62ec-4a7d-83f9-91cb673e0db6",
+      "line" : {
+        "id" : "0ad2d2eb-42d3-4dce-9d37-02504b433df5",
+        "number" : 26,
+        "content" : "            s.push(brackets)",
+        "commentList" : [ "This statement invokes the method push() of s to pass the current bracket and add it to the list. Note that s is the implied subject (instance) passed to self." ],
+        "indentLevel" : 3
+      },
+      "helpList" : [ "This statement invokes the method push() of s to pass the current bracket and add it to the list. Note that s is the implied subject (instance) passed to self." ]
+    }, {
+      "id" : "1eeedd98-3331-4fe4-bbf9-b110f361da6d",
+      "line" : {
+        "id" : "4aedf44e-1708-4bba-b35a-160c47ba784f",
+        "number" : 32,
+        "content" : "                s.pop()",
+        "commentList" : [ "We invoke the method pop() of s to pop out the last elements in the stack." ],
+        "indentLevel" : 4
+      },
+      "helpList" : [ "We invoke the method pop() of s to pop out the last elements in the stack." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "1d955b55-4577-429d-a9c1-075c22d7934f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "272854ce-a56c-4bb2-b0b4-c76a47dc6a60",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8c319b81-1b0b-4ffd-92b6-9261e9476260",
+      "alternativeTileIds" : "4aedf44e-1708-4bba-b35a-160c47ba784f,0ad2d2eb-42d3-4dce-9d37-02504b433df5",
+      "output" : "  File \"<string>\", line 32\n    s.push(brackets)\n    ^\nIndentationError: expected an indented block",
+      "userInput" : ""
+    }, {
+      "id" : "c73e52ab-d216-4fc7-b9e5-93314e783353",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a267b0a4-bb36-4c70-8159-0be6a87f4d34",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0d11dc0c-9c30-4d9e-9c4e-cf59b3b65e5f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a4a3f9de-a99d-4be8-9c68-9af2b5764810",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0d0d5b61-3cb6-4699-a3ed-339a1be2db04",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e54a461e-4079-433f-b823-13acb5343a3d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "41360290-652b-4d10-9995-e17a06e1c911",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ae8a09b0-033e-4875-a5d2-819e34f9bfcf",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

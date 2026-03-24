@@ -1,0 +1,82 @@
+{
+  "id" : "2ccbe3c8-a0a6-4da0-b6ae-52ceaafbb3f0",
+  "language" : "JAVA",
+  "activityName" : "csedpad.11.ForLoops.no_topic",
+  "activityGoals" : [ {
+    "id" : "09358548-fdff-457b-b4b4-7cc510853dbe",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.11.ForLoops.no_topic",
+    "fileName" : "MultiplicationTable.java",
+    "goalDescription" : "This program displays the multiplication table of 6.",
+    "correctOutput" : " 6 * 1 = 6 \n 6 * 2 = 12 \n 6 * 3 = 18 \n 6 * 4 = 24 \n 6 * 5 = 30 \n 6 * 6 = 36 \n 6 * 7 = 42 \n 6 * 8 = 48 \n 6 * 9 = 54 \n 6 * 10 = 60 \n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "357eb25e-7eaf-4a38-83cd-2e9f85616c78",
+      "number" : 1,
+      "content" : "public class MultiplicationTable {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9951606a-1eaa-45fc-b02a-96385dddb849",
+      "number" : 2,
+      "content" : "\tpublic static void main(String args[]){",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "aea201b0-5459-4bfa-a641-6014e53156fe",
+      "number" : 3,
+      "content" : "//Specify a number whose multiplication table is to be displayed",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4c4d5668-7998-47e3-ae1f-559ed642e434",
+      "number" : 4,
+      "content" : "\t\tint var=6;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ad9a7b45-82dd-463a-9dd7-4412b7688a35",
+      "number" : 5,
+      "content" : "//Display the multiplication table of the number var",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7fa01755-5cc1-44ab-9791-a99e6b7a7bb0",
+      "number" : 6,
+      "content" : "\t\tfor(int i=1;i<=10;i++){",
+      "commentList" : [ "the for loop has the initial value of iterator i as 1, the increment operator increase the value of i by 1 in each iteration. In the body of the for loop we display the multiplication of 6 with varying value of i each iteration. the loop continues till loop termination criteria is set to true i.e the value of is greater than or equal to 10. question_1: Please explain what the following for loop does? answer_1: the for loop has the initial value of iterator i as 1, the increment operator increase the value of i by 1 in each iteration. In the body of the for loop we display the multiplication of 6 with varying value of i each iteration. the loop continues till loop termination criteria is set to true i.e the value of is greater than or equal to 10." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a233a1ac-6817-49cc-b99a-5f9f82061877",
+      "number" : 7,
+      "content" : "\t\t\tSystem.out.println(\" \" + var + \" * \" + i + \" = \" + var * i + \" \");",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "116f1aec-c8c9-4558-ae8c-aac92fe79504",
+      "number" : 8,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0360d616-3fbe-49b3-8530-70faac51256e",
+      "number" : 9,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "385c527b-2ed1-4738-b0ba-0ebd2c588ce0",
+      "number" : 10,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

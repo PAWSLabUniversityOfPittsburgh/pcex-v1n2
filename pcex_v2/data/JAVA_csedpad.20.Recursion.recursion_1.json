@@ -1,0 +1,348 @@
+{
+  "id" : "028dd744-9353-4e38-96a8-75caf3b458cc",
+  "language" : "JAVA",
+  "activityName" : "csedpad.20.Recursion.recursion_1",
+  "activityGoals" : [ {
+    "id" : "fc13e93d-d7ee-4fb4-b17f-4d93d2ef5ce8",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.20.Recursion.recursion_1",
+    "fileName" : "StringLength.java",
+    "goalDescription" : "This program recursively generates the length of a given student first name.",
+    "correctOutput" : "7\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "24e73e22-83a2-4ebc-b3ec-10b0fa3ebdc5",
+      "number" : 1,
+      "content" : "import java.util.*; ",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b167e584-52c2-4455-a72a-e5f135070db3",
+      "number" : 2,
+      "content" : "public class StringLength{ ",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0fbdb26d-f85a-4bff-92d9-1c3cd1fae8ea",
+      "number" : 3,
+      "content" : "    private static int recLen(String str)  ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "eb808d06-03f7-493f-a535-8c81774f614b",
+      "number" : 4,
+      "content" : "    { ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "f231c7e3-4389-460d-b17e-e8609c6f655b",
+      "number" : 5,
+      "content" : "//When the first name is empty the result is 0 without calling the recursion. When the name is not empty the lengh is computed recursively.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "46d9459c-8e5a-4f0a-8fd3-8c424d7ff4cd",
+      "number" : 6,
+      "content" : "        if (str.equals(\"\")) ",
+      "commentList" : [ "The length of the given name defines which block is executed" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5ac82fbd-ca2f-429d-9215-2955c4b9654b",
+      "number" : 7,
+      "content" : "          return 0;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f3bd5971-d6a4-4b44-9063-fd887aa192e2",
+      "number" : 8,
+      "content" : "        else",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c4009c78-0dfe-4aea-8c13-68bf154b6d24",
+      "number" : 9,
+      "content" : "            return recLen(str.substring(1)) + 1; ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1c56ff91-926e-414c-8a83-758d7ef112b3",
+      "number" : 10,
+      "content" : "    } ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "bdd8a0cc-dde0-45e3-aa00-200716981162",
+      "number" : 11,
+      "content" : "    public static void main(String[] args)  ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "1e7a54ba-047f-4442-b8be-62c0a9c86048",
+      "number" : 12,
+      "content" : "    { ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "2036cffb-05cb-44db-99aa-52640925b507",
+      "number" : 13,
+      "content" : "        String str =\"NISRINE\";    ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "616c190b-fe06-4122-9f66-bc6837db75a6",
+      "number" : 14,
+      "content" : "        System.out.println(recLen(str)); ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "15b3d09b-4188-4515-8d0d-759d0d2511e4",
+      "number" : 15,
+      "content" : "    } ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "3e6f2948-4ba8-4e1e-aedf-b1473a9049cd",
+      "number" : 16,
+      "content" : "} ",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "3473f142-2ec2-4441-be1e-72374590c295",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.20.Recursion.recursion_1",
+    "fileName" : "Factorial.java",
+    "goalDescription" : "This program desrcibes how many different ways we can arrange  n T-Shirts.",
+    "correctOutput" : "/Factorial.java:13: error: cannot find symbol\n      n = input.nextInt();\n      ^\n  symbol:   variable n\n  location: class Factorial\n/Factorial.java:13: error: cannot find symbol\n      n = input.nextInt();\n          ^\n  symbol:   variable input\n  location: class Factorial\n/Factorial.java:14: error: cannot find symbol\n      System.out.println(\"Factorial of n is: \"+factorial(n));  \n                                                         ^\n  symbol:   variable n\n  location: class Factorial\n3 errors\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "bde383a3-f32f-47a5-ba13-f2a117e06890",
+      "number" : 1,
+      "content" : "public class Factorial {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "948a390f-ffa4-441c-9d75-0fc6aa13f891",
+      "number" : 2,
+      "content" : "    static int factorial(int n){   ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e275d867-6aa6-4a7a-8a7d-1bd9fade6f54",
+      "number" : 3,
+      "content" : "//Given one T-shirt, there is one way to arrange it. When there are n T-shirts, there are n! different ways to arrange them.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "dfbc82b9-ec44-4d86-bae5-6de3eb43d81a",
+      "number" : 4,
+      "content" : "          if (n==1){ ",
+      "commentList" : [ "Making the user define the number of t-shirts will define the number of different ways to arrange them question_1: why the number of t-shirts is important? answer_1: the number of t-shirts triggers the execution of one the following blocks." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "362d7ff6-c483-402c-a8aa-2976981ae590",
+      "number" : 5,
+      "content" : "            return 1; ",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "2de35527-382d-4560-9c08-8bfdc7d9a175",
+      "number" : 6,
+      "content" : "           }        ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4bf4e652-636f-4d1a-8d4b-41bcfc5bbad5",
+      "number" : 7,
+      "content" : "          else  { ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0f2c43f9-4919-4b4a-a75f-9c35c5db6d7c",
+      "number" : 8,
+      "content" : "            return(n * factorial(n-1));",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "aa1e6bdb-5336-4633-8b57-678e087cb9d7",
+      "number" : 9,
+      "content" : "          }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4004eda3-80e4-4231-985a-aaa4c9604bfe",
+      "number" : 10,
+      "content" : "    }      ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c4af8fab-0d8c-4c96-b899-c524b6f2a7c1",
+      "number" : 11,
+      "content" : "    public static void main(String[] args) {  ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d748b945-a37a-4e50-8ee2-55394dbaa794",
+      "number" : 12,
+      "content" : "      System.out.print(\"\\nEnter the numner of t-shirts: \");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "bdd2789b-7878-46dd-afed-9bb3d0564f33",
+      "number" : 13,
+      "content" : "      n = input.nextInt();",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5e17ddd1-4a60-424c-a992-6e7391fa2e84",
+      "number" : 14,
+      "content" : "      System.out.println(\"Factorial of n is: \"+factorial(n));  ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "dce1b7e9-4254-4073-9c94-41d0641b6512",
+      "number" : 15,
+      "content" : "  }  ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "02610eef-1623-44f1-b302-366fa0e44f54",
+      "number" : 16,
+      "content" : "}  ",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "203f95e7-e633-435b-ab18-4c97ed8169b1",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.20.Recursion.recursion_1",
+    "fileName" : "RecursiveFibonacci.java",
+    "goalDescription" : "This program computes Fibonacci numbers using a recursive method.",
+    "correctOutput" : "/RecursiveFibonacci.java:8: error: ')' expected\n      System.out.println(\"fib(\"+ i \") = \" + f);\n                                  ^\n/RecursiveFibonacci.java:8: error: not a statement\n      System.out.println(\"fib(\"+ i \") = \" + f);\n                                            ^\n/RecursiveFibonacci.java:8: error: ';' expected\n      System.out.println(\"fib(\"+ i \") = \" + f);\n                                             ^\n3 errors\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "c74458ab-b8ff-4301-9651-8c81b945ae17",
+      "number" : 1,
+      "content" : "public class RecursiveFibonacci{",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a34870e4-6f39-4fe3-85ed-3f3b97e36db1",
+      "number" : 2,
+      "content" : "  public static void main(String[] args){",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "1cb697f6-723c-4aea-8bd6-82d3f9c51116",
+      "number" : 3,
+      "content" : "    Scanner in = new Scanner(System.in);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "98f6395f-ea3b-4cd5-82ef-3efc1047370c",
+      "number" : 4,
+      "content" : "    System.out.print(\"Enter n: \");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3746c3e3-29e5-4196-b766-9eab79259dfe",
+      "number" : 5,
+      "content" : "    int n = in.nextInt();",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8b07dd82-c491-4ce0-a0b5-9b01c6462460",
+      "number" : 6,
+      "content" : "    for(int i=1; i<=n; i++){",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "02ecc853-0a0a-4990-8b20-72045a17c8ec",
+      "number" : 7,
+      "content" : "      long f = fib(i);",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "1d697d0a-7981-42b6-9978-e0a8c7b780b7",
+      "number" : 8,
+      "content" : "      System.out.println(\"fib(\"+ i \") = \" + f);",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "d2d2186b-765c-441b-aec5-b09c08cb3d32",
+      "number" : 9,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "fc28a87e-5cf2-4204-9750-203606b04b7a",
+      "number" : 10,
+      "content" : "  }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "88d1c287-d48e-4174-9918-e8a77538fd04",
+      "number" : 11,
+      "content" : "  public static long fib(int n){",
+      "commentList" : [ "Define a function that computes a Fibonacci number by taking an integer param n and returning the nth Fibonacci number" ],
+      "indentLevel" : 1
+    }, {
+      "id" : "72a11b8b-0746-456f-aae7-e1e3d2eac5cb",
+      "number" : 12,
+      "content" : "//The recursion base case is whenever n is either 1 or 2, where the result of fib() is 1. This is the returned value of the function.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6bce658c-9804-4622-ba3d-f17473b46e0e",
+      "number" : 13,
+      "content" : "    if(n<=2) return 1;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "65658198-83a3-43ea-8185-9e82155aa5df",
+      "number" : 14,
+      "content" : "//Whenever n is greater than 2, recursively call fib() of n-1 and fib() of n-2 in order to return the sum of both values.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1530cc05-6362-4f79-b0f6-1474c83d311d",
+      "number" : 15,
+      "content" : "    else return fib(n-1) + fib(n-2);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "40c19249-e693-4cbb-9138-5e728f6c14ad",
+      "number" : 16,
+      "content" : "  }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "22489831-1ccb-436c-ab45-d8367d2a2a8c",
+      "number" : 17,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

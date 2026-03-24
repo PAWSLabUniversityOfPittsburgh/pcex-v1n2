@@ -1,0 +1,558 @@
+{
+  "id" : "a1126ff4-c416-4a96-9e3e-0cf12ba91417",
+  "language" : "JAVA",
+  "activityName" : "csedpad.17.ClassesObjects.objects_1",
+  "activityGoals" : [ {
+    "id" : "28f6c8bb-3f38-45cc-b2cb-59eb4e66672c",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.17.ClassesObjects.objects_1",
+    "fileName" : "Rectangle.java",
+    "goalDescription" : "This program creates a rectangle object and calculates its area.",
+    "correctOutput" : "Area : 10.0\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "3176f77e-bdba-40a3-bb36-1dc92b69ec82",
+      "number" : 1,
+      "content" : "public class Rectangle {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f05e0902-d590-44c4-8f61-7d3b8b192218",
+      "number" : 2,
+      "content" : "//Declare the variables needed to store the height and width of a Rectangle.",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "85d33e65-9935-4707-b60b-5d51c3ca90f6",
+      "number" : 3,
+      "content" : "    private float height;",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "92c0b79c-e7ba-4edc-ad27-56a1404ebc32",
+      "number" : 4,
+      "content" : "    private float width;",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "5e2bf8ac-8905-45fd-a7c2-0c87d31b620a",
+      "number" : 5,
+      "content" : "//Defines a constructor method",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "f8c36b94-99a9-4cf3-a175-25886a213b4f",
+      "number" : 6,
+      "content" : "    public Rectangle(float height, float width) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "9dc8d45d-de5e-42a6-adfe-c4e99591ec20",
+      "number" : 7,
+      "content" : "        this.height = height;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "61d4ee88-0009-4721-be92-6fe6167f021e",
+      "number" : 8,
+      "content" : "        this.width = width;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2b264926-bf3c-4c99-a27c-c90e11f9d7c8",
+      "number" : 9,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "90d9d18d-9559-4303-a15e-77a0c53bfc5f",
+      "number" : 10,
+      "content" : "//Define getter methods for height and width.",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "8a924fab-642a-475f-8ebb-031dfd421670",
+      "number" : 11,
+      "content" : "    public float getHeight() {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "2a7daa54-5970-4337-9054-492e3c708de0",
+      "number" : 12,
+      "content" : "        return height;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0e6c02bc-74ee-47f6-9a6f-2cd0cc5aaccb",
+      "number" : 13,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "699fc0bb-23f1-4a39-8485-864086ea32e4",
+      "number" : 14,
+      "content" : "    public float getWidth() {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a69bee24-b7fd-4649-a0b6-5ebb0615a5e6",
+      "number" : 15,
+      "content" : "        return width;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e94a46da-bed8-4b77-89a9-f536f4041786",
+      "number" : 16,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "6bbdd256-c089-4f0e-98f0-c4bd0d103f66",
+      "number" : 17,
+      "content" : "//Difines method to caculate area of rectangle.",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "0d82fb92-2ce1-401f-8d5d-a0860da45fe2",
+      "number" : 18,
+      "content" : "    public float calculateArea() {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "88b344f6-9270-422b-937c-8b78c9a0201c",
+      "number" : 19,
+      "content" : "        float area = this.height * this.width;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ac9b0ebb-122a-498d-856e-2f1547bf3819",
+      "number" : 20,
+      "content" : "        return area;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9dc2123e-c3c9-4ea4-98e1-11f9a96dad48",
+      "number" : 21,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a925114e-33b7-4998-832b-3e0c2d516cb7",
+      "number" : 22,
+      "content" : "    public static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "df1cab26-68d9-40f2-8b2e-ffd7a28ccd0a",
+      "number" : 23,
+      "content" : "//Create a Rectangle object.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c3c427b2-b7fd-439b-9e83-bd153a197c25",
+      "number" : 24,
+      "content" : "        Rectangle myBox = new Rectangle(2, 5);",
+      "commentList" : [ "declares object myBox and invokes constructors with values of 2 and 5. question_1: What is declared by the following statement? answer_1: The statement declares object myBox. question_2: What value are passed to constructor? answer_2: 2,5" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "02d02957-c51e-426b-9cbd-d43fb7f55e39",
+      "number" : 25,
+      "content" : "//Calculate the area of current rectangle object and print the value of area.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b3ac27e7-3fa1-4269-8e05-8f3b11db48d8",
+      "number" : 26,
+      "content" : "        float area = myBox.calculateArea();",
+      "commentList" : [ "Call method calculateArea question_1: What does the following statment do? answer_1:  Call method calculateArea" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3dfd04d9-5315-4149-8674-2080be01bdd8",
+      "number" : 27,
+      "content" : "        System.out.println(\"Area : \" + area);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d1907dca-f1b1-48c9-9dd8-95ef8e5644aa",
+      "number" : 28,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e78d9aae-6e59-4fec-8be6-fbb5e76e49a0",
+      "number" : 29,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "458c2ac1-84e3-4908-97ad-e8ba70c2db8c",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.17.ClassesObjects.objects_1",
+    "fileName" : "Student.java",
+    "goalDescription" : "Create a Student object, stores Student's name and mark inforamtion, and display those information.",
+    "correctOutput" : "Student name : Zak\nStudent Marks : 98.0",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "ba083a73-5bf7-4f96-b49e-3778aac1b180",
+      "number" : 1,
+      "content" : "public class Student {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a84991a9-f56e-4d34-aafb-8058c66b0ee9",
+      "number" : 2,
+      "content" : "//Declare the variables needed to store name and marks of student.",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a3e092cc-edac-4963-ae33-95e7f5cf4eac",
+      "number" : 3,
+      "content" : "    String name;",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "474db23b-4d0e-4f16-bff7-c5e115536b33",
+      "number" : 4,
+      "content" : "    float marks;",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "dd853625-674b-45a5-bafa-16652beb5eaa",
+      "number" : 5,
+      "content" : "//Defines getter and setter methods.",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "bd44ddbd-5415-4a30-b069-0bc32754b04d",
+      "number" : 6,
+      "content" : "    public void setName(String name) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c4bab7af-d676-42ba-beac-b41c06718bee",
+      "number" : 7,
+      "content" : "        this.name = name;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8c9822ea-7064-4c58-a62d-879253e9fcde",
+      "number" : 8,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c6bd8c68-8f51-43eb-ade8-66de364433cb",
+      "number" : 9,
+      "content" : "    public String getName() {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "abf21c44-8277-4254-9e5f-c20d00ed58b2",
+      "number" : 10,
+      "content" : "        return this.name;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "781f7a46-e6c3-409b-8d04-08789209f620",
+      "number" : 11,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "14523b36-d9a2-4981-87bb-62cdd580f767",
+      "number" : 12,
+      "content" : "    public void setMarks(float marks) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "561fd5da-9096-4de7-9006-48e431c9c957",
+      "number" : 13,
+      "content" : "        this.marks = marks;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "036cf76d-b207-4d48-b7b1-6bdbc85fd827",
+      "number" : 14,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "2b28fb51-76cf-49a6-ac90-4cd47f817373",
+      "number" : 15,
+      "content" : "    public float getMarks() {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "9c4ca95d-3422-47f6-a24d-4b1f07b45406",
+      "number" : 16,
+      "content" : "        return this.marks;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a312a26e-9062-46ea-ad8f-d4ab316edc91",
+      "number" : 17,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "34ac9eb3-5d75-43de-9b48-6898cce550ae",
+      "number" : 18,
+      "content" : "    public static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "71736605-bb1a-420e-9076-deb34c3418a2",
+      "number" : 19,
+      "content" : "//Create a Student object to hold name and marks inforamtion for student.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b1d07e13-a8db-4f5f-8685-f58cdd456606",
+      "number" : 20,
+      "content" : "        Student student1 = new Student();",
+      "commentList" : [ "Creates an object named \"student1\" question_1: What does the next statement do? answer_1: Creates an object named \"student1\"" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9b1d3d60-5c53-427a-9753-c60249565e64",
+      "number" : 21,
+      "content" : "        student1.setName(\"Zak\");",
+      "commentList" : [ "Set name field of stuent1 object to zak question_1: What does the next statement do? answer_1: Set name field of stuent1 object to zak" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d23d4a2c-dc55-4eba-ba61-ad318d4955be",
+      "number" : 22,
+      "content" : "        student1.setMarks(98);",
+      "commentList" : [ "Set marks property of student object with setter method setMarks question_1: What does the next statement do? answer_1: Set makrs field of stuent1 object to 98" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "164698e1-71e1-4e0b-8620-12273a01823b",
+      "number" : 23,
+      "content" : "//Get the student object inforamtion and prints their value.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "fc6f370a-eea9-4d27-abbe-cbde3edea3d5",
+      "number" : 24,
+      "content" : "        System.out.println(\"Student name : \" + student1.getName());",
+      "commentList" : [ "Access the value of name feild of object student1. question_1:  What does the next statement do?? answer_1: Access the value of name feild of object student1." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6154bd0c-61e8-4fcb-9e0d-130dda537cc3",
+      "number" : 25,
+      "content" : "        System.out.print(\"Student Marks : \" + student1.getMarks());",
+      "commentList" : [ "Access the value of marks feild of object student1. question_1:  What does the next statement do?? answer_1: Access the value of mark feild of object student1." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1707fab2-e194-4638-abd9-91d6fd56856d",
+      "number" : 26,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "fc34e437-ad98-4de0-91b1-54760ec71f25",
+      "number" : 27,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "b5673e38-6f15-469b-89a1-398420c6a87b",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.17.ClassesObjects.objects_1",
+    "fileName" : "Car.java",
+    "goalDescription" : "This program checks if the current speed of car is the max speed of car or not.",
+    "correctOutput" : "The car is not at max speed\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "37f3ace3-d1d0-49e7-9b51-0f64591c20c8",
+      "number" : 1,
+      "content" : "public class Car {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2b21332f-9c73-42d1-99fe-482753bcf8b9",
+      "number" : 2,
+      "content" : "//Declare variables currentSpeed and maxSpeed.",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "3f0b02d0-0e0d-4197-94b5-44409a5cde11",
+      "number" : 3,
+      "content" : "    private float currentSpeed;",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b623770c-2baa-46c5-acb3-de423484161b",
+      "number" : 4,
+      "content" : "    private float maxSpeed;",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "0894c468-8046-4290-b16f-541caef16f26",
+      "number" : 5,
+      "content" : "//Define setter methods for setting variables currentSpeed and maxSpeed.",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "9ddadc48-b156-44ff-9651-160f6f3356a1",
+      "number" : 6,
+      "content" : "    public void setCurrentSpeed(float currentSpeed) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "abb85c65-9aa9-4ae7-91cc-638450150c88",
+      "number" : 7,
+      "content" : "        this.currentSpeed = currentSpeed;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8bdc36ba-6a6c-4c73-9c4c-b940898f71c0",
+      "number" : 8,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b86e29b7-e863-4d8e-aeab-06eabcd6eac1",
+      "number" : 9,
+      "content" : "    public void setMaxSpeed(float maxSpeed) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "907ffdfb-9b4a-431f-8625-05b66e5c6936",
+      "number" : 10,
+      "content" : "        this.maxSpeed = maxSpeed;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7e3d6c6b-4ea0-475c-a1d3-aa3d03a25003",
+      "number" : 11,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "741eb4c9-5641-477c-a6ef-fcd21d97fa32",
+      "number" : 12,
+      "content" : "//Declare the method checkSpeed to check if the currentSpeed is same as maxSpeed or not.",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "79f7e264-71fc-4f09-b78c-7d1afcec20b2",
+      "number" : 13,
+      "content" : "    public void checkSpeed() {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "bda0bdfa-c89f-4cdc-80a0-562d53c20e8e",
+      "number" : 14,
+      "content" : "    if (this.currentSpeed == this.maxSpeed) {",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a16d067f-d53b-496a-a12e-7546c27e3289",
+      "number" : 15,
+      "content" : "        System.out.println(\"The car is at max speed\");",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "1bf3df83-dc36-443d-b262-b93d15032fb2",
+      "number" : 16,
+      "content" : "    } else {",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "00e147b9-dfea-46dc-b6a2-28e7432639d9",
+      "number" : 17,
+      "content" : "        System.out.println(\"The car is not at max speed\");",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "224279cd-2fad-44d7-934f-f074d6309244",
+      "number" : 18,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "497265b5-753e-472a-bdc5-4f90de5d9fce",
+      "number" : 19,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "05e20456-6f37-488d-9751-b4e7d40d910f",
+      "number" : 20,
+      "content" : "    public static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "f49cec75-4eee-45f5-8cd8-f55095a09864",
+      "number" : 21,
+      "content" : "//Create an Object car by instantiating class Car. Set values for currentSpeed and  maxSpeed variables.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "83a4494a-ddf5-436f-a7b0-f2fdc8e3ab99",
+      "number" : 22,
+      "content" : "        Car car = new Car();",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9cc0c808-8f43-4a86-a307-66ae3f03fa85",
+      "number" : 23,
+      "content" : "        car.setCurrentSpeed(60);",
+      "commentList" : [ "This statement invokes the method setCurrentSpeed to set value of currentSpeed variables values to 60" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6ee9e0ee-a731-4b5e-86ff-9b44ef4aa032",
+      "number" : 24,
+      "content" : "        car.setMaxSpeed(100);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a721e580-e236-4068-b132-15a8e68fc5e9",
+      "number" : 25,
+      "content" : "//Call the method for checking if the currentSpeed is max speed of car or not.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c7acdea2-b1c8-499e-be4f-a2d5ee66f04a",
+      "number" : 26,
+      "content" : "        car.checkSpeed();",
+      "commentList" : [ "calls the method checkSpeed of the car object." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "480acf2f-4723-4799-a55a-e58d58627a15",
+      "number" : 27,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "2342dd0c-d457-4ef5-8bb5-acf549fe25d3",
+      "number" : 28,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

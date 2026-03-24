@@ -1,0 +1,438 @@
+{
+  "id" : "f2d4dd8d-43be-4af5-ab2c-8de2aacc3155",
+  "language" : "JAVA",
+  "activityName" : "csedpad.14.TwoDimensionalArrays.no_topic_1",
+  "activityGoals" : [ {
+    "id" : "1a4138ae-bcee-483c-8adf-0a50e552e6e6",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.14.TwoDimensionalArrays.no_topic_1",
+    "fileName" : "TotalCostCalculation.java",
+    "goalDescription" : "this program calculates the total cost of different items by multiplying unit cost of an item with count of items",
+    "correctOutput" : "16    19    \n36    43    \n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "980ed7e5-4121-460b-ae12-be0262515f27",
+      "number" : 1,
+      "content" : "public class TotalCostCalculation {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c3f5e2c2-c504-4018-92a3-0253d218a3f7",
+      "number" : 2,
+      "content" : "    public static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b7cdcca4-49f7-4129-b3ca-5b76b8ccfa00",
+      "number" : 3,
+      "content" : "//Specify the unit cost and number of items",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2c8f737a-8ae0-4830-9357-1aaebb5bdc80",
+      "number" : 4,
+      "content" : "        int r1 = 2, c1 = 2;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "42d638de-b0cd-4033-adcf-0cc9ec2e4a26",
+      "number" : 5,
+      "content" : "        int r2 = 2, c2 = 2;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3e578e7d-702c-4062-b56d-03ebbd1b67a3",
+      "number" : 6,
+      "content" : "        int[][] unitCost = { {1,2},{3,4} };",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "fd20ebbb-18d2-4e94-af2d-0345224679a4",
+      "number" : 7,
+      "content" : "        int[][] itemCount = { {4,5}, {6,7} };",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "654002ab-606e-42eb-8712-317cdc5ecf8b",
+      "number" : 8,
+      "content" : "        int[][] totalCost = new int[r1][c2];",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b318604e-6340-404d-9c2a-42aa422133b5",
+      "number" : 9,
+      "content" : "//Multiply the unit cost with total item count to find the total cost",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "92e15c75-1282-4e66-b644-33b31fc88b60",
+      "number" : 10,
+      "content" : "        for(int i = 0; i < r1; i++) {",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7707d566-ad27-43d9-9e40-9a367c8706ba",
+      "number" : 11,
+      "content" : "            for (int j = 0; j < c2; j++) {",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "271af5e9-756f-4d89-b671-0a3d965e7834",
+      "number" : 12,
+      "content" : "                for (int k = 0; k < c1; k++) {",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "bbe3e3fb-91a5-4600-a7e9-2453a15ee030",
+      "number" : 13,
+      "content" : "                    totalCost[i][j] += unitCost[i][k] * itemCount[k][j];",
+      "commentList" : [ "In the code below each element of itemCount is multiplied with the corresponding element of totalcost. and the value after multiplication is stored in total cost.the index operator [] is used to access the elements of two dimensional array question_1: Please explain, what the following statement does? answer: In the code below each element of itemCount is multiplied with the corresponding element of totalcost. and the value after multiplication is stored in total cost.the index operator [] is used to access the elements of two dimensional array" ],
+      "indentLevel" : 5
+    }, {
+      "id" : "ce96b030-44b6-4fb4-9508-7670ac5197e8",
+      "number" : 14,
+      "content" : "                }",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "3dcf0d29-acf3-4512-8c17-21896c4deb9a",
+      "number" : 15,
+      "content" : "            }",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "a66385a8-da47-4154-882a-1b907c1924d8",
+      "number" : 16,
+      "content" : "        }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4736e0c9-d648-4979-a0c1-9d1a7963c61d",
+      "number" : 17,
+      "content" : "//Display the value of total cost",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "95af0028-9ee9-4767-b8f9-72e6f64b7f8a",
+      "number" : 18,
+      "content" : "        for(int[] row : totalCost) {",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b80e6450-4405-4504-9466-498bdf888b8c",
+      "number" : 19,
+      "content" : "            for (int column : row) {",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "8ad9a729-996d-40d3-90f5-7208a3ea6c98",
+      "number" : 20,
+      "content" : "                System.out.print(column + \"    \");",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "f7cffd83-9ce8-46b1-885b-20ad835ab545",
+      "number" : 21,
+      "content" : "            }",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "53a94f29-ad14-4857-af81-6b7494ff3a73",
+      "number" : 22,
+      "content" : "            System.out.println();",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "cfc5a13c-ee15-47cd-9025-126c02bfa405",
+      "number" : 23,
+      "content" : "        }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "57af16b6-96e3-49bd-81f3-4ec453654416",
+      "number" : 24,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "bc75d36a-bb0e-4fc8-8067-ab2dfc3ef496",
+      "number" : 25,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "882d5d83-46bb-4e02-be19-5ac5323633c0",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.14.TwoDimensionalArrays.no_topic_1",
+    "fileName" : "TicTacToe.java",
+    "goalDescription" : "This program generates a tictac toe board by using a two dimensional array.",
+    "correctOutput" : "------------\nO | X | O | \n------------\nX | X | O | \n------------\nO | O | X | \n------------\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "9b843cc5-803f-4456-8e3f-0c2e12699116",
+      "number" : 1,
+      "content" : "public class TicTacToe {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c3a6d163-7884-48d1-976f-97d71f29771e",
+      "number" : 2,
+      "content" : "    public static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "920d5a47-7960-4514-bd39-0d6edcd83dd7",
+      "number" : 3,
+      "content" : "//Create a variable to store the Noughts 'O' and  Crosses 'X' in various positions of a tic tac toe board.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d2c0e966-2e72-4a32-927f-888a3f654224",
+      "number" : 4,
+      "content" : "        char[][] a = {",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "215953d9-f352-417b-a8d1-7f31d6e70ea9",
+      "number" : 5,
+      "content" : "                {'O','X','O'},",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "0a0f805c-c42f-45a9-ae19-07781a6e0dae",
+      "number" : 6,
+      "content" : "                {'X','X','O'},",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "920c3acf-68fc-4b26-b0bd-76c0762047dd",
+      "number" : 7,
+      "content" : "                {'O','O','X'}",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "b4097c3f-c5e3-489d-9f05-4682e2b7f446",
+      "number" : 8,
+      "content" : "        };",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "08a52f43-9eb8-45d0-85f0-80b3488b4e4f",
+      "number" : 9,
+      "content" : "//Display the board.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c31b635a-369f-4121-8aa6-f296a66be0e1",
+      "number" : 10,
+      "content" : "        System.out.println(\"------------\");",
+      "commentList" : [ "each element of the array is accessed by using a nested for loop. the first loop gets the character arrays of a, the nested loop iterates through each character, one array at a time . question_1: Please explain what does the following for loop does ? answer_1: ach element of the array is accessed by using a nested for loop. the first loop gets the character arrays of a, the nested loop iterates through each character, one array at a time ." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ad486d66-be4b-4a65-ac7c-9afebf1899cb",
+      "number" : 11,
+      "content" : "        for (char[] innerArray: a) {",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "42e0ffb3-593e-44fa-85ff-91fe86be2768",
+      "number" : 12,
+      "content" : "            for(char data: innerArray) {",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "a0df7b5a-6417-4f69-b20a-cd0b858ad7fa",
+      "number" : 13,
+      "content" : "                System.out.print(data+\" | \");",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "25b7f3e9-9da9-4dce-90bb-f5b3dfa31e56",
+      "number" : 14,
+      "content" : "            }",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "32f341e2-f1aa-4987-9061-72e610351d7b",
+      "number" : 15,
+      "content" : "            System.out.println();",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "61e7d00e-80c9-475b-b4dd-e75d9df6c0fd",
+      "number" : 16,
+      "content" : "            System.out.println(\"------------\");",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "1e08c18c-38e2-426a-931c-3b3a3c1928c5",
+      "number" : 17,
+      "content" : "        }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "cc39daf7-88ca-45bb-9c9c-c6f152354538",
+      "number" : 18,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "f3465ec3-b2fc-4ea1-ba16-379d108df42d",
+      "number" : 19,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "924da5c9-3c93-425c-813c-b434092d4551",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.14.TwoDimensionalArrays.no_topic_1",
+    "fileName" : "MovieRating.java",
+    "goalDescription" : "This program stores the ratings for 4 different movies and finds the average rating for the third  movie.",
+    "correctOutput" : "Average rating: 3.4\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "f6cf22f0-d459-4bca-8db6-3150ed832234",
+      "number" : 1,
+      "content" : "public class MovieRating {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c8be575a-a709-40a3-ad1f-085829c2c0c7",
+      "number" : 2,
+      "content" : "    public static void main(String[] args){",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "4882a760-90ed-4258-946c-ac02bdca38ab",
+      "number" : 3,
+      "content" : "//specify the ratings for 4 different movie.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "47ee5e9e-ebbd-4010-9275-2d5f3ce5b5c3",
+      "number" : 4,
+      "content" : "        int[][] movieRate = {",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "da6a8a03-1bb1-4be3-8de9-e7c2a6f31824",
+      "number" : 5,
+      "content" : "                {4, 4, 5,3,4},",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "3c39193b-049a-4ccd-a5cb-558d7db12ea3",
+      "number" : 6,
+      "content" : "                {3, 4, 4,2,3},",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "e23035e7-9baf-4e03-b858-271c343e4a1a",
+      "number" : 7,
+      "content" : "                {3, 4, 4,3,3},",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "faa84333-e067-4a30-a008-1f27afc6f115",
+      "number" : 8,
+      "content" : "                {4, 4, 4,4,3}",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "6f0838cd-3f29-46c6-8a2b-072f3538123d",
+      "number" : 9,
+      "content" : "        };",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d8e7dc96-09d2-40a3-a7d1-81140006fd45",
+      "number" : 10,
+      "content" : "//Calculate the sum of the movie ratings for third movie .",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4a386ec6-5f10-4ced-a3a8-5e25633b6d97",
+      "number" : 11,
+      "content" : "        int sum=0;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "dc754d44-cbbd-4512-ba15-4a5fe94f9586",
+      "number" : 12,
+      "content" : "        for(int i=0; i<movieRate[2].length;i++){",
+      "commentList" : [ "movierate[2] specfies all the movie rating for the third movie. movieRate[2].length specifies the size of ratings stored in 3rd movie. Since there are 5 movies, the for-loop iterates 5 times . question_1: Please explain what does the following for loop does? answer_1:movierate[2] specfies all the movie rating for the third movie. movieRate[2].length specifies the size of ratings stored in 3rd movie. Since there are 5 movies, the for-loop iterates 5 times ." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7adab8e3-06af-43c4-afed-9287737e004f",
+      "number" : 13,
+      "content" : "            sum=sum+movieRate[2][i];",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "72f706ba-e645-4d01-9db2-4061cb792213",
+      "number" : 14,
+      "content" : "        }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a138c82d-7caa-481e-97c9-1ab768ef296b",
+      "number" : 15,
+      "content" : "//Calculate and display the average rating for the  movie.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b73f22fa-2d53-481e-9c0c-a19ff85104da",
+      "number" : 16,
+      "content" : "        float avg =0;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ae5e78ec-3f66-4a3e-8620-1d43f5c05308",
+      "number" : 17,
+      "content" : "        avg=(float)sum/movieRate[2].length;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "03b96b6c-24d0-49f3-ba07-e9b160147db9",
+      "number" : 18,
+      "content" : "        System.out.println(\"Average rating: \" + avg);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ef2cf64a-af73-4d8a-8c02-6f93036822be",
+      "number" : 19,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "fe3c55d1-377c-4b41-9c69-45824d7d4067",
+      "number" : 20,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

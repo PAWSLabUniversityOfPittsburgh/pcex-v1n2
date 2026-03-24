@@ -1,0 +1,375 @@
+{
+  "id" : "9f3cd757-4702-4444-9416-4f0160a017b0",
+  "language" : "PYTHON",
+  "activityName" : "py_concat_char_two_str",
+  "activityGoals" : [ {
+    "id" : "8407f2bf-147b-4943-a1a9-75591a25190d",
+    "name" : "Concatenating Characters of Two Strings (Case 1)",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_concat_char_two_str",
+    "fileName" : "py_concat_char_two_str1.py",
+    "goalDescription" : "Construct a program that has a function that receives two strings and returns a string formed from the given strings such that the first character of each string is omitted.\\nFor example, the new string that will be formed from the strings 'abc' and 'xyz' is 'bcyz'.\\nAssume that both strings have at least one character.",
+    "correctOutput" : "ellohere",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "8c796857-2455-4131-8d12-5a0c44cf6640",
+      "number" : 1,
+      "content" : "#Step 1: Define the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ffb72ca0-7203-48c0-a0ba-161dbbad04db",
+      "number" : 2,
+      "content" : "def concat_chars(a, b):",
+      "commentList" : [ "We need to first declare the function so that we can call it later. The following lines declare the function concat_chars that receives two strings and returns a string formed from the given strings such that the first character of each string is omitted. The 1st string is referred by variable a and the 2nd string is referred by variable b.<br><br>Note that all statements following the header line are indented." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "902559dc-5dfb-4cd9-8eec-50ff25c0fb9a",
+      "number" : 3,
+      "content" : "    return a[1:] + b[1:]",
+      "commentList" : [ "This statements returns the result of the concatenation of the string values stored in variables a and b without including their first characters.<br><br>a[1:] and b[1:] fetch all characters beyond the first character in the 1st and 2nd string, respectively.<br><br>In both a[1:] and b[1:] the upper bound, which is not specified, defaults to the length of the string.", "Note that we can get ranges of characters in a string by slicing, that is by providing a pair of offsets separated by a colon in square brackets after the string (e.g., s[1:3]). The left offset is taken to be the lower bound (inclusive), and the right is the upper bound (non-inclusive). That is, Python fetches all characters from the lower bound up to but not including the upper bound. If omitted, the left bound defaults to 0 and the right bound defaults to the length of the string that we are slicing.", "The return statement, when reached, ends the function call and sends the result back to the caller." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "8f507083-989e-4360-8764-98cc1ae643cf",
+      "number" : 4,
+      "content" : "#Step 2: Call the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a77013af-fb00-4282-af96-e1318d1c859a",
+      "number" : 5,
+      "content" : "print(concat_chars(\"Hello\", \"There\"))",
+      "commentList" : [ "This statement prints to the default standard output stream the string returned from the function call. Note that we do not necessarily have to store the returned string from the function call in a variable. We could use the string returned from the function call directly in the print function.", "Note that the function call must be done after the function is declared." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "b99eca39-89fd-43e3-a578-cceb52199ee2",
+      "line" : {
+        "id" : "504505a7-6d4f-4aff-a4fe-3eea79bcfb8f",
+        "number" : 0,
+        "content" : "a[2:] + b[2:]",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "55a00b8e-4ad8-446e-9e13-f9e0d37ffc68",
+      "line" : {
+        "id" : "ba180cb4-ee9e-4100-b362-eb9dfad7c643",
+        "number" : 0,
+        "content" : "a[1] + b[1]",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "c356f9ec-adb1-44b5-a7db-9fadcebe890a",
+      "line" : {
+        "id" : "1760d5e6-3e01-4dcc-ab69-e9a00dea7e43",
+        "number" : 0,
+        "content" : "a[2] + b[2]",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "5626b657-106f-4ac6-86d1-1920fe7654ea",
+      "line" : {
+        "id" : "83d27fb4-dc87-4e38-b213-3b91f4258b95",
+        "number" : 0,
+        "content" : "a[:2] + b[:2]",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "f438d7a8-0232-4e8a-8400-ebfd014e269d",
+      "line" : {
+        "id" : "9e398e32-2314-4f68-b505-4a2e3bdc9ed3",
+        "number" : 0,
+        "content" : "a[-1:] + b[-1:]",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "39ad2d6b-700e-40da-8b4e-4f565fb88182",
+      "line" : {
+        "id" : "902559dc-5dfb-4cd9-8eec-50ff25c0fb9a",
+        "number" : 3,
+        "content" : "    return a[1:] + b[1:]",
+        "commentList" : [ "This statements returns the result of the concatenation of the string values stored in variables a and b without including their first characters.<br><br>a[1:] and b[1:] fetch all characters beyond the first character in the 1st and 2nd string, respectively.<br><br>In both a[1:] and b[1:] the upper bound, which is not specified, defaults to the length of the string.", "Note that we can get ranges of characters in a string by slicing, that is by providing a pair of offsets separated by a colon in square brackets after the string (e.g., s[1:3]). The left offset is taken to be the lower bound (inclusive), and the right is the upper bound (non-inclusive). That is, Python fetches all characters from the lower bound up to but not including the upper bound. If omitted, the left bound defaults to 0 and the right bound defaults to the length of the string that we are slicing.", "The return statement, when reached, ends the function call and sends the result back to the caller." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "This statements returns the result of the concatenation of the string values stored in variables a and b without including their first characters.<br><br>a[1:] and b[1:] fetch all characters beyond the first character in the 1st and 2nd string, respectively.<br><br>In both a[1:] and b[1:] the upper bound, which is not specified, defaults to the length of the string.", "Note that we can get ranges of characters in a string by slicing, that is by providing a pair of offsets separated by a colon in square brackets after the string (e.g., s[1:3]). The left offset is taken to be the lower bound (inclusive), and the right is the upper bound (non-inclusive). That is, Python fetches all characters from the lower bound up to but not including the upper bound. If omitted, the left bound defaults to 0 and the right bound defaults to the length of the string that we are slicing.", "The return statement, when reached, ends the function call and sends the result back to the caller." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "728c2c43-0fa9-4438-a2f7-8e358d7594d2",
+    "name" : "Concatenating Characters of Two Strings (Case 2)",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_concat_char_two_str",
+    "fileName" : "py_concat_char_two_str2.py",
+    "goalDescription" : "Construct a program that has a function that receives two strings and returns a string formed from the given strings separated by a space character such that the first two characters of the given strings are swapped.\\nFor example, the new string that will be formed from the strings 'abc' and 'xyz' is 'xyc abz'.\\nAssume that both strings have at least two characters.",
+    "correctOutput" : "Thllo Heere",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "cb3f0fc5-c890-4291-922f-72c693de0cee",
+      "number" : 1,
+      "content" : "#Step 1: Define the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "3b0b76ae-e026-4262-9827-c7c96a0893a5",
+      "number" : 2,
+      "content" : "def concat_chars(a, b):",
+      "commentList" : [ "We need to first declare the function so that we can call it later. The following lines declare the function concat_chars that receives two strings and returns a string formed from the given strings separated by a space character such that the first two characters of the given strings are swapped. The 1st string is referred by variable a and the 2nd string is referred by variable b.<br><br>Note that all statements following the header line are indented." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "825e7652-2567-48c7-8aba-73adac8ae47d",
+      "number" : 3,
+      "content" : "    new_a = b[:2] + a[2:]",
+      "commentList" : [ "This statements sets variable new_a to the string that is formed from the first two characters of the 2nd string followed by the 1st string without its first two characters.<br><br>b[:2] fetches the first two characters of the 2nd string.<br>a[2:] fetches all characters beyond the second character in the 1st string.", "Note that we can get ranges of characters in a string by slicing, that is by providing a pair of offsets separated by a colon in square brackets after the string (e.g., s[1:3]). The left offset is taken to be the lower bound (inclusive), and the right is the upper bound (non-inclusive). That is, Python fetches all characters from the lower bound up to but not including the upper bound. If omitted, the left bound defaults to 0 and the right bound defaults to the length of the string that we are slicing." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "3146ecf3-b2d0-4bb8-add6-ac3598a29cd5",
+      "number" : 4,
+      "content" : "    new_b = a[:2] + b[2:]",
+      "commentList" : [ "This statements sets variable new_b to the string that is formed from the first two characters of the 1st string followed by the 2nd string without its first two characters.<br><br>a[:2] fetches the first two characters of the 1st string.<br>b[2:] fetches all characters beyond the second character in the 2nd string.", "Note that we can get ranges of characters in a string by slicing, that is by providing a pair of offsets separated by a colon in square brackets after the string (e.g., s[1:3]). The left offset is taken to be the lower bound (inclusive), and the right is the upper bound (non-inclusive). That is, Python fetches all characters from the lower bound up to but not including the upper bound. If omitted, the left bound defaults to 0 and the right bound defaults to the length of the string that we are slicing." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "7a977467-f0dd-42c4-b8ca-6ea5505f1e21",
+      "number" : 5,
+      "content" : "    return (new_a + \" \" + new_b)",
+      "commentList" : [ "This statement returns the result of the concatenation of the string values stored in variables new_a and new_b sepeated by a space character.", "The return statement, when reached, ends the function call and sends the result back to the caller." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "101fb48c-a8a9-45c9-9011-a08edf6b92ba",
+      "number" : 6,
+      "content" : "#Step 2: Call the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "35fb17cb-da90-42c9-be63-147350eba148",
+      "number" : 7,
+      "content" : "print(concat_chars(\"Hello\", \"There\"))",
+      "commentList" : [ "This statement prints to the default standard output stream the string returned from the function call. Note that we do not necessarily have to store the returned string from the function call in a variable. We could use the string returned from the function call directly in the print function.", "Note that the function call must be done after the function is declared." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "bbe906b6-18b7-44a4-8b96-4991b7ebb237",
+      "line" : {
+        "id" : "277e9325-4cbd-4b26-b51a-77a5014dffa9",
+        "number" : 0,
+        "content" : "new_a = a[:2] + b[2:]",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "3206554d-c9a8-4728-8c50-7eb31ea29bce",
+      "line" : {
+        "id" : "a0cac869-9caf-41de-b25b-2e54e43955d2",
+        "number" : 0,
+        "content" : "new_b = b[:2] + a[2:]",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "8fc4a2cd-2b48-46a5-ad02-a7b1608f0294",
+      "line" : {
+        "id" : "402e74c1-8a0c-4057-b0a1-87b986d63657",
+        "number" : 0,
+        "content" : "new_b = a[2:] + b[:2]",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "576af0a1-9d4f-42e2-8c1b-5088902739a3",
+      "line" : {
+        "id" : "6912b0ec-4f2a-46f0-a7ac-2b0f1d397734",
+        "number" : 0,
+        "content" : "new_a = b[2:] + a[:2]",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "00dcf94b-6118-41ff-b64f-fa20dcd87c71",
+      "line" : {
+        "id" : "825e7652-2567-48c7-8aba-73adac8ae47d",
+        "number" : 3,
+        "content" : "    new_a = b[:2] + a[2:]",
+        "commentList" : [ "This statements sets variable new_a to the string that is formed from the first two characters of the 2nd string followed by the 1st string without its first two characters.<br><br>b[:2] fetches the first two characters of the 2nd string.<br>a[2:] fetches all characters beyond the second character in the 1st string.", "Note that we can get ranges of characters in a string by slicing, that is by providing a pair of offsets separated by a colon in square brackets after the string (e.g., s[1:3]). The left offset is taken to be the lower bound (inclusive), and the right is the upper bound (non-inclusive). That is, Python fetches all characters from the lower bound up to but not including the upper bound. If omitted, the left bound defaults to 0 and the right bound defaults to the length of the string that we are slicing." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "This statements sets variable new_a to the string that is formed from the first two characters of the 2nd string followed by the 1st string without its first two characters.<br><br>b[:2] fetches the first two characters of the 2nd string.<br>a[2:] fetches all characters beyond the second character in the 1st string.", "Note that we can get ranges of characters in a string by slicing, that is by providing a pair of offsets separated by a colon in square brackets after the string (e.g., s[1:3]). The left offset is taken to be the lower bound (inclusive), and the right is the upper bound (non-inclusive). That is, Python fetches all characters from the lower bound up to but not including the upper bound. If omitted, the left bound defaults to 0 and the right bound defaults to the length of the string that we are slicing." ]
+    }, {
+      "id" : "d4050f4c-1422-4b56-9909-3e49ffce007d",
+      "line" : {
+        "id" : "3146ecf3-b2d0-4bb8-add6-ac3598a29cd5",
+        "number" : 4,
+        "content" : "    new_b = a[:2] + b[2:]",
+        "commentList" : [ "This statements sets variable new_b to the string that is formed from the first two characters of the 1st string followed by the 2nd string without its first two characters.<br><br>a[:2] fetches the first two characters of the 1st string.<br>b[2:] fetches all characters beyond the second character in the 2nd string.", "Note that we can get ranges of characters in a string by slicing, that is by providing a pair of offsets separated by a colon in square brackets after the string (e.g., s[1:3]). The left offset is taken to be the lower bound (inclusive), and the right is the upper bound (non-inclusive). That is, Python fetches all characters from the lower bound up to but not including the upper bound. If omitted, the left bound defaults to 0 and the right bound defaults to the length of the string that we are slicing." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "This statements sets variable new_b to the string that is formed from the first two characters of the 1st string followed by the 2nd string without its first two characters.<br><br>a[:2] fetches the first two characters of the 1st string.<br>b[2:] fetches all characters beyond the second character in the 2nd string.", "Note that we can get ranges of characters in a string by slicing, that is by providing a pair of offsets separated by a colon in square brackets after the string (e.g., s[1:3]). The left offset is taken to be the lower bound (inclusive), and the right is the upper bound (non-inclusive). That is, Python fetches all characters from the lower bound up to but not including the upper bound. If omitted, the left bound defaults to 0 and the right bound defaults to the length of the string that we are slicing." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "793a2ca4-72be-48bb-bffd-adc87308bc9c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4dccd5bb-6fd5-4429-a838-03cb5c9dc582",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a5514cc2-823a-4cd9-8f70-a114b30093d1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2caa3cd1-d1b7-4b6f-9680-2795eaf46ad1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ca57a614-d150-4b81-a6c2-30a45dd2a1a0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ee1d5d3c-0a66-43e0-b590-2309922346fa",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1c568ca9-380f-4f75-bf7d-852a473b0923",
+      "alternativeTileIds" : "3146ecf3-b2d0-4bb8-add6-ac3598a29cd5,825e7652-2567-48c7-8aba-73adac8ae47d",
+      "output" : "Thllo Heere",
+      "userInput" : ""
+    }, {
+      "id" : "51fd91be-7abe-4116-b49b-c29cfa8efa67",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e96d87c1-583a-446a-af03-8ad6e5225b34",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2f5262a7-8be9-4640-b874-d2e4b144376f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6d0836a6-a5fa-4516-a188-f316afe24bbc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c1871c18-1b84-4e9e-83f4-7cc3299b3c8d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "93fb6371-67a5-48cd-89c8-d069b2ac72de",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "004a0c40-1f1a-4753-b333-2fbd327ca3cc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7b26f3a4-4d6e-497a-a575-cd41e5c241f4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7f0fd02f-7583-4b19-af49-7c0602058c75",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "594c57ad-a13e-47bd-a486-cb78b3cb8153",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5e6250a3-38ba-410f-9164-4224c95d44d8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "bbce9607-9ede-4451-bbe9-726aca9d9146",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6c54bf6d-b81c-4e89-8550-fe17a5fa3ecb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ef317599-eb8a-42a3-a860-603e100a8de9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "84d2c906-8090-4243-aba2-6e46403b61b7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ae777d95-f669-4051-b938-5edfd3a43a2d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "dcaaa4ac-dee2-445d-9b70-1a950bc08ad2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "cd47afa4-e021-4e5b-96d0-f0c35224869f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "01b9615e-db2a-4fb5-9eb3-0a5ee4911e5d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4e53cbeb-b89e-4b5d-a910-7bd9d58f85f3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b8bb053b-d508-4ad6-8b9e-24ea707b2ba4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "edc59bb9-3b79-49a5-aab4-ad7ded57869c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

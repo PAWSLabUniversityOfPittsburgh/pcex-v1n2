@@ -1,0 +1,408 @@
+{
+  "id" : "422f4a2c-c019-4b10-b717-de185567f7cb",
+  "language" : "PYTHON",
+  "activityName" : "py_nested_if_min_max",
+  "activityGoals" : [ {
+    "id" : "b350805a-87fd-47f2-940c-29cdcc111d1a",
+    "name" : "Determining the Smallest of the Three Integers",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_nested_if_min_max",
+    "fileName" : "py_nested_if_min_of_three.py",
+    "goalDescription" : "Construct a program that determines the smallest of the three integer values entered by the user.",
+    "correctOutput" : "Enter the first integer: \nEnter the second integer: \nEnter the third integer: \nMinimum value: 26",
+    "userInputList" : [ "43", "26", "69" ],
+    "userInput" : "43 26 69",
+    "lineList" : [ {
+      "id" : "3e3d74fb-5740-47c6-8703-4879258155fa",
+      "number" : 1,
+      "content" : "#Step 1: Read the three integers ",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ff52ae66-e2cb-47bf-8744-0c374de77649",
+      "number" : 2,
+      "content" : "text = input(\"Enter the first integer: \")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the first integer, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "34f35f57-30fc-45eb-8ae8-2aef0d1f7847",
+      "number" : 3,
+      "content" : "num1 = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c05d41a6-ec74-4c62-a185-2aca424218b9",
+      "number" : 4,
+      "content" : "text = input(\"Enter the second integer: \")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the second integer, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "67fb196e-3aec-4653-abaf-0153cfbe7509",
+      "number" : 5,
+      "content" : "num2 = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "02379988-f1dc-4f1a-b050-34e7a0357d1b",
+      "number" : 6,
+      "content" : "text = input(\"Enter the third integer: \")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the third integer, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2a7fa17d-c4a6-40dc-96ba-139f22c8449a",
+      "number" : 7,
+      "content" : "num3 = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "4ec3d47f-c51f-4b9a-972e-e0d38d088628",
+      "number" : 8,
+      "content" : "#Step 2: Determine the minimum integer",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e057ef13-3742-426d-8364-6c8e5e1672a0",
+      "number" : 9,
+      "content" : "if num1 < num2 : ",
+      "commentList" : [ "We find the minimum by finding the smallest of the first two integers and then comparing the smallest value with the third integer. Here, we perform the first test (finding smallest of the first two integers) by comparing num1 and num2.", "If num1 is the smallest, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "83785f12-96cd-4f2e-9329-749879064c97",
+      "number" : 10,
+      "content" : "    if num1 < num3 :",
+      "commentList" : [ "When num1 is the smallest of num1 and num2, we need to compare num1 (smallest of the first two integers) with the third integer.", "If num1 (smallest of the first two integers) is also smaller than num3, then the body of this if statement gets executed and num1 is the minimum. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c24e61c9-03d1-49af-a100-66265a2ebb8d",
+      "number" : 11,
+      "content" : "        min_num = num1",
+      "commentList" : [ "When num1 (smallest of the first two numbers) is also smaller than the third number, num1 is the minimum of the three integers and we assign it to variable min_num." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c9073ca7-eaac-4b53-8df5-2317f71de76b",
+      "number" : 12,
+      "content" : "    else :",
+      "commentList" : [ "When num1 (smallest of the first two integers) is not smaller than num3, then we could conclude that num3 is the minimum", "The statement inside the body of this else statement gets executed when the if condition is False, i.e., when num1 (smallest of the first two integers) is not smaller than num3. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c5ddf36a-a9fe-4612-916c-1b22000250d5",
+      "number" : 13,
+      "content" : "        min_num = num3",
+      "commentList" : [ "When num3 is smaller than num1 (smallest of the first two integers), num3 is the minimum of the three integers and we assign it to variable min_num." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "44a825a1-63ed-43b0-b491-14ba26825535",
+      "number" : 14,
+      "content" : "else :",
+      "commentList" : [ "We need an else statement to process the case that num1 is the not the smallest of the first two integers.", "The statement inside the body of this else statement gets executed when num2 is the smallest of the first two integers. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b3adcec2-c91b-4a18-a2cc-6045490005d2",
+      "number" : 15,
+      "content" : "    if num2 < num3 :",
+      "commentList" : [ "When num2 is the smallest of num1 and num2, we need to compare num2 (smallest of the first two integers) with the third integer that is num3.", "If num2 (smallest of the first two integers) is also smaller than num3, then the body of this if statement gets executed and we could conclude that num2 is the minimum. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d99c63a2-2121-48e5-81d7-a5f6ece2cdde",
+      "number" : 16,
+      "content" : "        min_num = num2",
+      "commentList" : [ "When num2 (smallest of the first two numbers) is also smaller than the third number, then we could conclude that num2 is the minimum of the three integers and we assign it to variable min_num." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "564ca542-4173-4adf-9720-369a96ff340d",
+      "number" : 17,
+      "content" : "    else :",
+      "commentList" : [ "When num2 (smallest of the first two integers) is not smaller than num3, then we could conclude that num3 is the minimum. ", "The statement inside the body of this else statement gets executed when num3 is the smallest integer. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a0057e95-6b47-432d-97d7-56052f365e05",
+      "number" : 18,
+      "content" : "        min_num = num3",
+      "commentList" : [ "When num3 is smaller than num2 (smallest of the first two integers), then we could conclude that num3 is the minimum and we assign it to variable min_num." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9725c99a-78b3-45b9-9975-1930be9a11e1",
+      "number" : 19,
+      "content" : "#Step 3: Print the minimum integer",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "adfaeb67-b476-4d0a-acdc-c34fd82d85dc",
+      "number" : 20,
+      "content" : "print(\"Minimum value:\", min_num)",
+      "commentList" : [ "This statement prints to the default standard output stream the text \"Minimum value =\" and the value of variable min_num.<br>The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "01baec8c-0d15-4867-9111-7c959c05ab58",
+      "line" : {
+        "id" : "ddb58233-871b-4343-b2df-eee6533a6d74",
+        "number" : 0,
+        "content" : "elif num1 < num3 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "5d98cbf5-8169-40ce-bfaf-35734075555c",
+      "line" : {
+        "id" : "cb7e24ae-15eb-40df-908e-3d89e7113918",
+        "number" : 0,
+        "content" : "elif num1 > num3 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "b292c962-9126-4253-88f2-83161a3c99f4",
+      "line" : {
+        "id" : "204ea02f-a58c-4d06-81a3-958a469527d1",
+        "number" : 0,
+        "content" : "if num3 < num1 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "5225b322-29ec-4cc2-b2ca-f1fe2e3ede5a",
+      "line" : {
+        "id" : "7c712fbb-88cd-47dc-9cdb-239e3067ea53",
+        "number" : 0,
+        "content" : "if num2 > num1 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "de585568-212e-4de9-9488-5928138bd22b",
+      "line" : {
+        "id" : "44a825a1-63ed-43b0-b491-14ba26825535",
+        "number" : 14,
+        "content" : "else :",
+        "commentList" : [ "We need an else statement to process the case that num1 is the not the smallest of the first two integers.", "The statement inside the body of this else statement gets executed when num2 is the smallest of the first two integers. Otherwise, the body of this else statement is skipped." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We need an else statement to process the case that num1 is the not the smallest of the first two integers.", "The statement inside the body of this else statement gets executed when num2 is the smallest of the first two integers. Otherwise, the body of this else statement is skipped." ]
+    }, {
+      "id" : "dfabe4bd-fd02-428b-ad06-b639ca35d7a0",
+      "line" : {
+        "id" : "b3adcec2-c91b-4a18-a2cc-6045490005d2",
+        "number" : 15,
+        "content" : "    if num2 < num3 :",
+        "commentList" : [ "When num2 is the smallest of num1 and num2, we need to compare num2 (smallest of the first two integers) with the third integer that is num3.", "If num2 (smallest of the first two integers) is also smaller than num3, then the body of this if statement gets executed and we could conclude that num2 is the minimum. Otherwise, the body of this if statement is skipped." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "When num2 is the smallest of num1 and num2, we need to compare num2 (smallest of the first two integers) with the third integer that is num3.", "If num2 (smallest of the first two integers) is also smaller than num3, then the body of this if statement gets executed and we could conclude that num2 is the minimum. Otherwise, the body of this if statement is skipped." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "81ce856d-66ea-4e52-921f-6a8c79e629d2",
+    "name" : "Determining the Largest of the Three Integers",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_nested_if_min_max",
+    "fileName" : "py_nested_if_max_of_three.py",
+    "goalDescription" : "Construct a program that determines the largest of the three integer values entered by the user.",
+    "correctOutput" : "Enter the first integer: \nEnter the second integer: \nEnter the third integer: \nMaximum value: 69",
+    "userInputList" : [ "43", "69", "26" ],
+    "userInput" : "43 69 26",
+    "lineList" : [ {
+      "id" : "de792cc7-4e5c-4ff5-9fba-f6d76c84dc29",
+      "number" : 1,
+      "content" : "#Step 1: Read the three integers ",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "029f825a-a7fe-4a08-b658-788866da4b73",
+      "number" : 2,
+      "content" : "text = input(\"Enter the first integer: \")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the first integer, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d48931b5-7d98-421e-8a14-9dc5495d1f8e",
+      "number" : 3,
+      "content" : "num1 = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "3b1589db-6f34-43fd-9531-a507f89f96f6",
+      "number" : 4,
+      "content" : "text = input(\"Enter the second integer: \")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the second integer, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e923f815-0a6f-4262-8333-3d8869c76a9a",
+      "number" : 5,
+      "content" : "num2 = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d0c912b0-208d-44c1-84fd-377ba6c37960",
+      "number" : 6,
+      "content" : "text = input(\"Enter the third integer: \")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the third integer, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "825ff404-72b3-4f59-b4f0-c1fb1f5ee72c",
+      "number" : 7,
+      "content" : "num3 = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "99abed6f-7c2b-44c3-80e3-bd677bb4a9cf",
+      "number" : 8,
+      "content" : "#Step 2: Determine the maximum integer",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "62dbac67-85fd-44e0-a313-51a6ebe9ee24",
+      "number" : 9,
+      "content" : "if num1 > num2 :",
+      "commentList" : [ "We find the maximum by finding the largest of the first two integers and then comparing the largest value with the third integer. Here, we perform the first test (finding largest of the first two integers) by comparing num1 and num2.", "If num1 is the largest, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "4d879aab-e141-4189-bbad-9c6adc93b546",
+      "number" : 10,
+      "content" : "    if num1 > num3 :",
+      "commentList" : [ "When num1 is the largest of num1 and num2, then we need to compare num1 (largest of the first two integers) with the third integer.", "If num1 (largest of the first two integers) is also larger than num3, then the body of this if statement gets executed and num1 is the maximum. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "f7333e17-c874-43d0-918d-c3f9518bd34f",
+      "number" : 11,
+      "content" : "        max_num = num1",
+      "commentList" : [ "When num1 (largest of the first two numbers) is also larger than the third number, num1 is the maximum of the three integers and we assign it to variable max_num." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9a975805-95b4-4414-bbad-f78eaa1074cb",
+      "number" : 12,
+      "content" : "    else :",
+      "commentList" : [ "When num1 (largest of the first two integers) is not larger than num3, then we could conclude that num3 is the maximum", "The statement inside the body of this else statement gets executed when the if condition is False, i.e., when num1 (largest of the first two integers) is not larger than num3. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "2da99684-c729-49c9-b464-22921df773ac",
+      "number" : 13,
+      "content" : "        max_num = num3",
+      "commentList" : [ "When num3 is larger than num1 (largest of the first two integers), num3 is the maximum of the three integers and we assign it to variable max_num." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3c1b5b60-5bf5-446e-a233-67510c5a27f3",
+      "number" : 14,
+      "content" : "else :",
+      "commentList" : [ "We need an else statement to process the case that num1 is the not the largest of the first two integers.", "The statement inside the body of this else statement gets executed when num2 is the largest of the first two integers. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "910d72e6-0633-4aa1-b755-6a5318e43985",
+      "number" : 15,
+      "content" : "    if num2 > num3 :",
+      "commentList" : [ "When num2 is the largest of num1 and num2, we need to compare num2 (largest of the first two integers) with the third integer that is num3.", "If num2 (largest of the first two integers) is also larger than num3, then the body of this if statement gets executed and we could conclude that num2 is the maximum. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "3eaef835-3c18-4b52-8d77-a0bc3e7daa45",
+      "number" : 16,
+      "content" : "        max_num = num2",
+      "commentList" : [ "When num2 (largest of the first two numbers) is also larger than the third number, then we could conclude that num2 is the maximum of the three integers and we assign it to variable max_num." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c518edba-a3e6-4490-9b1b-3edeed6f1c2e",
+      "number" : 17,
+      "content" : "    else :",
+      "commentList" : [ "When num2 (largest of the first two integers) is not larger than num3, then we could conclude that num3 is the maximum. ", "The statement inside the body of this else statement gets executed when num3 is the largest integer. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "6d7bd7f9-e007-42cc-a83e-05e0686e0f30",
+      "number" : 18,
+      "content" : "        max_num = num3",
+      "commentList" : [ "When num3 is larger than num2 (largest of the first two integers), then we could conclude that num3 is the maximum and we assign it to variable max_num." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9874c5cb-c7fc-4b24-afae-852e55793547",
+      "number" : 19,
+      "content" : "#Step 3: Print the maximum integer",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "bfa93ba2-d2c2-4a64-95af-1fd77ef15234",
+      "number" : 20,
+      "content" : "print(\"Maximum value:\", max_num)",
+      "commentList" : [ "This statement prints to the default standard output stream the text \"Maximum value =\" and the value of variable max_num.<br>The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "9e0dacb0-6546-4df3-bf6e-8865d2af50e7",
+      "line" : {
+        "id" : "2817d331-30a0-464c-b79b-3ebc10ddf4fb",
+        "number" : 0,
+        "content" : "if num1 < num2 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "6a02dcc8-3bc7-49e9-8741-f8cabca578b6",
+      "line" : {
+        "id" : "16630bf2-e873-48e7-83f5-6a1ec36f38c3",
+        "number" : 0,
+        "content" : "if num1 > num3 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "771a2871-7f6c-4468-8096-81f2fd204385",
+      "line" : {
+        "id" : "dd7e714e-cc13-4e8f-bf08-c927dbcce62c",
+        "number" : 0,
+        "content" : "if num1 != num3 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "2c772b35-69b4-456d-a264-89ffe601f487",
+      "line" : {
+        "id" : "74a8ce7f-b3ae-45aa-bfe2-039a31b484f8",
+        "number" : 0,
+        "content" : "if num2 != num3 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "17755d17-c10e-40ed-b44d-e2a8be234a43",
+      "line" : {
+        "id" : "62dbac67-85fd-44e0-a313-51a6ebe9ee24",
+        "number" : 9,
+        "content" : "if num1 > num2 :",
+        "commentList" : [ "We find the maximum by finding the largest of the first two integers and then comparing the largest value with the third integer. Here, we perform the first test (finding largest of the first two integers) by comparing num1 and num2.", "If num1 is the largest, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We find the maximum by finding the largest of the first two integers and then comparing the largest value with the third integer. Here, we perform the first test (finding largest of the first two integers) by comparing num1 and num2.", "If num1 is the largest, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "33a03811-e67e-43c1-b584-09fe91c678fc",
+      "alternativeTileIds" : "16630bf2-e873-48e7-83f5-6a1ec36f38c3",
+      "output" : null,
+      "userInput" : "43 69 26"
+    }, {
+      "id" : "1a530bc6-fa59-4092-884c-7db9842f7691",
+      "alternativeTileIds" : "2817d331-30a0-464c-b79b-3ebc10ddf4fb",
+      "output" : null,
+      "userInput" : "43 69 26"
+    }, {
+      "id" : "5b75ffe6-8b6c-4cb6-91c3-3d49a55e6fb1",
+      "alternativeTileIds" : "74a8ce7f-b3ae-45aa-bfe2-039a31b484f8",
+      "output" : null,
+      "userInput" : "43 69 26"
+    }, {
+      "id" : "061dfc80-bc78-41d8-b60c-d5824e455308",
+      "alternativeTileIds" : "dd7e714e-cc13-4e8f-bf08-c927dbcce62c",
+      "output" : null,
+      "userInput" : "43 69 26"
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

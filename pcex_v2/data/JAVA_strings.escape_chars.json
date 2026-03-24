@@ -1,0 +1,565 @@
+{
+  "id" : "ca35e981-4ec4-4652-bcc6-0ad20189a317",
+  "language" : "JAVA",
+  "activityName" : "strings.escape_chars",
+  "activityGoals" : [ {
+    "id" : "614f6dd6-1802-4398-b550-a7fdca881311",
+    "name" : "String With Escape Characters (Case 1)",
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "strings.escape_chars",
+    "fileName" : "JEscapeChar1.java",
+    "goalDescription" : "Construct a program that prints the following output:\\n\"Quotes\"\\nSlashes\\n\\//\\nHow '\"confounding' \"\\\" it is!",
+    "correctOutput" : "\"Quotes\"\nSlashes\n\\//\nHow '\"confounding' \"\\\" it is!",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "53e0c7a8-9169-465d-8341-a267ca91ff05",
+      "number" : 1,
+      "content" : "public class JEscapeChar1",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "64265b05-f3dc-416f-a6da-c0241f6ac980",
+      "number" : 2,
+      "content" : "{",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2366d0a2-fde4-4d17-9b0d-9312a9c75671",
+      "number" : 3,
+      "content" : "\tpublic static void main (String[] args)",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "077823dc-907b-4d9c-9bc1-7dc64f6d6b0c",
+      "number" : 4,
+      "content" : "\t{",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "fca76c07-a5f8-4325-9165-bf38a58d5fbc",
+      "number" : 5,
+      "content" : "\t\t//Step 1: Print the first three lines",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3d39e822-ced2-45d2-b80e-e34791f2d392",
+      "number" : 6,
+      "content" : "\t\tSystem.out.println(\"\\\"Quotes\\\"\\nSlashes\\n\\\\//\");",
+      "commentList" : [ "We print the string that gives us the first three lines of the output. We use \\\" escape sequence to include quotation marks, \\\\ escape sequence to include a backslash, and \\n escape sequence to embed new line characters in the string.<br>This string gets printed followed by the end-of-line character at the end.", "Note that we can produce more than one line of output with a single println statement when we use \\n escape sequence in a string." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5b9e2ccb-fd10-4593-a8fc-901d6c71b782",
+      "number" : 7,
+      "content" : "\t\t//Step 2: Print the last line",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1a5ac775-d212-49b0-8cbe-d7d2f86bac0d",
+      "number" : 8,
+      "content" : "\t\tSystem.out.print(\"How '\\\"confounding' \\\"\\\\\\\" it is!\");",
+      "commentList" : [ "We print the string that gives us the last line of the output. We use \\\" escape sequence to include quotation marks and \\\\ escape sequence to include a backslash in the string that gets printed." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "58acb30e-0968-49b1-aad6-7aa9ff7c9657",
+      "number" : 9,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "f1d6dba2-b123-4cd4-a316-8bd2837336e9",
+      "number" : 10,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "d3e61e41-53ab-45e8-b176-895e26edd4bc",
+      "line" : {
+        "id" : "dbd696ce-b07c-4d95-bf33-effb5cee5853",
+        "number" : 0,
+        "content" : "System.out.println(\"\\\"Quotes\\\"Slashes\\n\\\\//\");",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "22b01263-d898-43c5-8904-e5792a40d11b",
+      "line" : {
+        "id" : "2631af69-e149-44ed-bf4b-5470c33aba4f",
+        "number" : 0,
+        "content" : "System.out.println(\"'Quotes'Slashes\\n\\\\//\");",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "42946c63-7501-49c0-b7c6-15823df2c301",
+      "line" : {
+        "id" : "ea47561b-8796-4256-ae5f-fee5a18cadfd",
+        "number" : 0,
+        "content" : "System.out.println(\"\\\"\\\"Quotes\\\"Slashes\\n\\\\\\\\//\");",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "d4d385aa-55a5-4759-ac6d-4fc6aad0c9e5",
+      "line" : {
+        "id" : "4d1d860b-93e6-4c8c-a030-cebcc69db918",
+        "number" : 0,
+        "content" : "System.out.println(\"\\\"Quotes\\\"\\nSlashes\\n\\\\/\");",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "46f4eccc-ef8d-4fd6-be73-1e98a0b70964",
+      "line" : {
+        "id" : "3d39e822-ced2-45d2-b80e-e34791f2d392",
+        "number" : 6,
+        "content" : "\t\tSystem.out.println(\"\\\"Quotes\\\"\\nSlashes\\n\\\\//\");",
+        "commentList" : [ "We print the string that gives us the first three lines of the output. We use \\\" escape sequence to include quotation marks, \\\\ escape sequence to include a backslash, and \\n escape sequence to embed new line characters in the string.<br>This string gets printed followed by the end-of-line character at the end.", "Note that we can produce more than one line of output with a single println statement when we use \\n escape sequence in a string." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We print the string that gives us the first three lines of the output. We use \\\" escape sequence to include quotation marks, \\\\ escape sequence to include a backslash, and \\n escape sequence to embed new line characters in the string.<br>This string gets printed followed by the end-of-line character at the end.", "Note that we can produce more than one line of output with a single println statement when we use \\n escape sequence in a string." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "bd5ae7e2-3c20-47eb-baa4-0e447db36231",
+    "name" : "String With Escape Characters (Case 2)",
+    "order" : 1,
+    "language" : "JAVA",
+    "activityName" : "strings.escape_chars",
+    "fileName" : "JEscapeChar2.java",
+    "goalDescription" : "Construct a program that prints the following output:\\n\"\"Two Double Quotes\"\"\\n        Slashes \\//\\nHow '\"confounding' \"\\\" it is!",
+    "correctOutput" : "\"\"Two Double Quotes\"\"\n\tSlashes \\//\nHow '\"confounding' \"\\\" it is!",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "7a0d8d5e-818d-4ac2-99fc-0142d9d1020e",
+      "number" : 1,
+      "content" : "public class JEscapeChar2",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "31aa7cb9-6b2d-45c7-8c45-ce1ef8c937fa",
+      "number" : 2,
+      "content" : "{",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "77bfcf51-510f-4590-bec5-1f94968f105d",
+      "number" : 3,
+      "content" : "\tpublic static void main (String[] args)",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "8582ac1a-4f36-4329-ac6d-9d72b7f8f3b6",
+      "number" : 4,
+      "content" : "\t{",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "0c808d39-9895-4da7-857e-10ecc849ae8e",
+      "number" : 5,
+      "content" : "\t\t//Step 1: Print the first two lines",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "21e4b691-a340-475c-8d66-be54db9d20d1",
+      "number" : 6,
+      "content" : "\t\tSystem.out.println(\"\\\"\\\"Two Double Quotes\\\"\\\"\\n\\tSlashes \\\\//\");",
+      "commentList" : [ "We print the string that gives us the first two lines of the output. We use \\\" escape sequence to include quotation marks, \\\\ escape sequence to include a backslash, \\t escape sequence to include a tab character, and \\n escape sequence to embed new line characters in the string.<br>This string gets printed followed by the end-of-line character at the end.", "Note that we can produce more than one line of output with a single println statement when we use \\n escape sequence in a string." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "dc2aeb45-9995-4b39-80fc-8c819ac2c1f9",
+      "number" : 7,
+      "content" : "\t\t//Step 2: Print the last line",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c4bdc72e-cd85-4d10-9b1e-e2aa2471d8e9",
+      "number" : 8,
+      "content" : "\t\tSystem.out.print(\"How '\\\"confounding' \\\"\\\\\\\" it is!\");",
+      "commentList" : [ "We print the string that gives us the last line of the output. We use \\\" escape sequence to include quotation marks and \\\\ escape sequence to include a backslash in the string that gets printed." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3a84dfe5-8998-453b-bfb1-4e0e3680feab",
+      "number" : 9,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e3a8ea65-0bdd-4d17-898b-dca80bce02a9",
+      "number" : 10,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "d05e35b6-55f9-4f13-a23b-304814ed007c",
+      "line" : {
+        "id" : "2b0232f2-3984-4d77-863c-c8bd16c5e83e",
+        "number" : 0,
+        "content" : "System.out.println(\"\\\"\\\"Two Double Quotes\\\"\\\"\\n\\nSlashes \\\\//\");",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "fa097bca-25a5-46a7-90bf-82c5e0a5d4a1",
+      "line" : {
+        "id" : "9ff32177-0364-4c01-884a-0ad44785fd3c",
+        "number" : 0,
+        "content" : "System.out.println(\"\\\"\\\"Two Double Quotes\\\"\\\"\\tSlashes \\\\//\");",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "4b10aeeb-340d-48a1-81c1-cce37a4d1058",
+      "line" : {
+        "id" : "c8b0dd00-074d-4043-acc6-d4ca3dbe88d3",
+        "number" : 0,
+        "content" : "System.out.println(\"\\\"'Two Double Quotes'\\\"\\tSlashes \\\\//\");",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "7aca39d5-2459-47dc-807d-5bcc2cb03376",
+      "line" : {
+        "id" : "f46e53a5-95bb-4a2d-9a41-a5eca4ceee22",
+        "number" : 0,
+        "content" : "System.out.println(\"\\\\\\\"\\\"Two Double Quotes\\\"\\\\\\\"\\tSlashes \\\\//\");",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "9f7b477d-a175-4f8d-b071-ff6f335e9e71",
+      "line" : {
+        "id" : "21e4b691-a340-475c-8d66-be54db9d20d1",
+        "number" : 6,
+        "content" : "\t\tSystem.out.println(\"\\\"\\\"Two Double Quotes\\\"\\\"\\n\\tSlashes \\\\//\");",
+        "commentList" : [ "We print the string that gives us the first two lines of the output. We use \\\" escape sequence to include quotation marks, \\\\ escape sequence to include a backslash, \\t escape sequence to include a tab character, and \\n escape sequence to embed new line characters in the string.<br>This string gets printed followed by the end-of-line character at the end.", "Note that we can produce more than one line of output with a single println statement when we use \\n escape sequence in a string." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We print the string that gives us the first two lines of the output. We use \\\" escape sequence to include quotation marks, \\\\ escape sequence to include a backslash, \\t escape sequence to include a tab character, and \\n escape sequence to embed new line characters in the string.<br>This string gets printed followed by the end-of-line character at the end.", "Note that we can produce more than one line of output with a single println statement when we use \\n escape sequence in a string." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "f4eb07d5-7d0f-46f5-880e-9cdf563484b5",
+      "alternativeTileIds" : "c8b0dd00-074d-4043-acc6-d4ca3dbe88d3",
+      "output" : "\"'Two Double Quotes'\"\tSlashes \\//\nHow '\"confounding' \"\\\" it is!",
+      "userInput" : ""
+    }, {
+      "id" : "31f2aeed-0755-43b8-9bc5-29c1066d618c",
+      "alternativeTileIds" : "9ff32177-0364-4c01-884a-0ad44785fd3c",
+      "output" : "\"\"Two Double Quotes\"\"\tSlashes \\//\nHow '\"confounding' \"\\\" it is!",
+      "userInput" : ""
+    }, {
+      "id" : "6b81a5ce-9b87-4ed1-a7ce-096c4922cb11",
+      "alternativeTileIds" : "f46e53a5-95bb-4a2d-9a41-a5eca4ceee22",
+      "output" : "\\\"\"Two Double Quotes\"\\\"\tSlashes \\//\nHow '\"confounding' \"\\\" it is!",
+      "userInput" : ""
+    }, {
+      "id" : "04eb84a5-fd65-42ea-808f-155c69fe1ca6",
+      "alternativeTileIds" : "2b0232f2-3984-4d77-863c-c8bd16c5e83e",
+      "output" : "\"\"Two Double Quotes\"\"\n\nSlashes \\//\nHow '\"confounding' \"\\\" it is!",
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  }, {
+    "id" : "39cbb806-ae8d-4c34-a650-f3abdf338264",
+    "name" : "String With Escape Characters (Case 3)",
+    "order" : 2,
+    "language" : "JAVA",
+    "activityName" : "strings.escape_chars",
+    "fileName" : "JEscapeChar3.java",
+    "goalDescription" : "Construct a program that prints the following output:\\n\"Slashes\"\\\\//\\n         \\\\//\\nHow '\"confounding' \"\\\" it is!",
+    "correctOutput" : "\"Slashes\"\\\\//\n\t \\\\//\nHow '\"confounding' \"\\\" it is!",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "3c850f7b-b6cf-4841-93d8-7c2c0ea94a8c",
+      "number" : 1,
+      "content" : "public class JEscapeChar3",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "fb938991-0619-4e6a-bb56-3348a9029134",
+      "number" : 2,
+      "content" : "{",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "678a2f42-de42-41dd-90fe-ed128f6df35c",
+      "number" : 3,
+      "content" : "\tpublic static void main (String[] args)",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "017184f7-6723-4b17-89e4-df890577d255",
+      "number" : 4,
+      "content" : "\t{",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "3cb0d281-cc9e-49d9-831b-89576166aa13",
+      "number" : 5,
+      "content" : "\t\t//Step 1: Print the first two lines",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6aaa9b3d-49d4-42da-9d69-0b8296dd511d",
+      "number" : 6,
+      "content" : "\t\tSystem.out.print(\"\\\"Slashes\\\"\\\\\\\\//\");",
+      "commentList" : [ "We print the string that gives us the first line of the output. We use \\\" escape sequence to include quotation marks and \\\\ escape sequence to include a backslash in the string. Note that the print statement prints this string but does not start a new line." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "41f01a2d-c13c-4f16-81b2-fcc161496952",
+      "number" : 7,
+      "content" : "\t\tSystem.out.println(\"\\n\\t \\\\\\\\//\");",
+      "commentList" : [ "We print the string that gives us the second line of the output. We use \\\\ escape sequence to include a backslash, \\t escape sequence to embed a tab character in the string, and \\n escape sequence to embed new line characters in the string.<br> The println statement prints this string and starts a new line.", "Note that the \\n in the beginning of this string starts a new line after the previous output. Without \\n, this string would be appended to the previous output rather than being printed in the new line. " ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2efdc8e7-6af5-4e66-8993-57f5b6e0833f",
+      "number" : 8,
+      "content" : "\t\t//Step 2: Print the last line",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9ffc6c6c-bf62-4a97-a1ae-c659cd34ef2d",
+      "number" : 9,
+      "content" : "\t\tSystem.out.print(\"How '\\\"confounding' \\\"\\\\\\\" it is!\");",
+      "commentList" : [ "We print the string that gives us the last line of the output. We use \\\" escape sequence to include quotation marks and \\\\ escape sequence to include a backslash in the string that gets printed." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e8925950-abfe-4640-82ff-b4f6d07be8ec",
+      "number" : 10,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "36cc5247-cb46-42b9-8413-c87c788e4acb",
+      "number" : 11,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "cec4acac-26a5-4141-ac62-6cd185759f1f",
+      "line" : {
+        "id" : "65cec46a-d97d-49a7-88a8-000e7281c67d",
+        "number" : 0,
+        "content" : "System.out.print(\"\\n\\t \\\\\\\\//\");",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "11062a16-16d2-4c7b-af5e-f827a7bf37b3",
+      "line" : {
+        "id" : "8eee309a-47ef-4659-9917-d851d0d46348",
+        "number" : 0,
+        "content" : "System.out.println(\"\\t \\\\\\\\//\");",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "1a0c5b8f-3742-42b0-8d5b-e366d1f6bdfe",
+      "line" : {
+        "id" : "cefde536-5486-4d7a-970e-aadb19e44158",
+        "number" : 0,
+        "content" : "System.out.print(\"Slashes\\\"\\\\\\\\//\");",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "6dc169d0-0673-40d9-bb59-41824ba77590",
+      "line" : {
+        "id" : "1502918e-af21-48c9-a92d-b45aae29b65d",
+        "number" : 0,
+        "content" : "System.out.print(\"\\\"Slashes\\\"\\\\//\");",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "2ced3c70-9545-4e09-8d26-561a5a3e1051",
+      "line" : {
+        "id" : "6aaa9b3d-49d4-42da-9d69-0b8296dd511d",
+        "number" : 6,
+        "content" : "\t\tSystem.out.print(\"\\\"Slashes\\\"\\\\\\\\//\");",
+        "commentList" : [ "We print the string that gives us the first line of the output. We use \\\" escape sequence to include quotation marks and \\\\ escape sequence to include a backslash in the string. Note that the print statement prints this string but does not start a new line." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We print the string that gives us the first line of the output. We use \\\" escape sequence to include quotation marks and \\\\ escape sequence to include a backslash in the string. Note that the print statement prints this string but does not start a new line." ]
+    }, {
+      "id" : "01761497-0393-48bb-89c5-051770dc0753",
+      "line" : {
+        "id" : "41f01a2d-c13c-4f16-81b2-fcc161496952",
+        "number" : 7,
+        "content" : "\t\tSystem.out.println(\"\\n\\t \\\\\\\\//\");",
+        "commentList" : [ "We print the string that gives us the second line of the output. We use \\\\ escape sequence to include a backslash, \\t escape sequence to embed a tab character in the string, and \\n escape sequence to embed new line characters in the string.<br> The println statement prints this string and starts a new line.", "Note that the \\n in the beginning of this string starts a new line after the previous output. Without \\n, this string would be appended to the previous output rather than being printed in the new line. " ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We print the string that gives us the second line of the output. We use \\\\ escape sequence to include a backslash, \\t escape sequence to embed a tab character in the string, and \\n escape sequence to embed new line characters in the string.<br> The println statement prints this string and starts a new line.", "Note that the \\n in the beginning of this string starts a new line after the previous output. Without \\n, this string would be appended to the previous output rather than being printed in the new line. " ]
+    } ],
+    "alternatives" : [ {
+      "id" : "be75a3ac-031e-4164-95c9-788ce5e8c550",
+      "alternativeTileIds" : "41f01a2d-c13c-4f16-81b2-fcc161496952,6aaa9b3d-49d4-42da-9d69-0b8296dd511d",
+      "output" : "\n\t \\\\//\n\"Slashes\"\\\\//How '\"confounding' \"\\\" it is!",
+      "userInput" : ""
+    }, {
+      "id" : "975a8f59-242b-495e-bac8-e9c197b4134f",
+      "alternativeTileIds" : "41f01a2d-c13c-4f16-81b2-fcc161496952,65cec46a-d97d-49a7-88a8-000e7281c67d",
+      "output" : "\n\t \\\\//\n\n\t \\\\//How '\"confounding' \"\\\" it is!",
+      "userInput" : ""
+    }, {
+      "id" : "f0f84988-0d1c-4b2d-882e-306c380166a1",
+      "alternativeTileIds" : "65cec46a-d97d-49a7-88a8-000e7281c67d,41f01a2d-c13c-4f16-81b2-fcc161496952",
+      "output" : "\n\t \\\\//\n\t \\\\//\nHow '\"confounding' \"\\\" it is!",
+      "userInput" : ""
+    }, {
+      "id" : "e8f4caa6-f4b2-42a3-b546-c18e705082de",
+      "alternativeTileIds" : "6aaa9b3d-49d4-42da-9d69-0b8296dd511d,65cec46a-d97d-49a7-88a8-000e7281c67d",
+      "output" : "\"Slashes\"\\\\//\n\t \\\\//How '\"confounding' \"\\\" it is!",
+      "userInput" : ""
+    }, {
+      "id" : "46fef5f0-1cb5-44d7-bce6-684e20df97a4",
+      "alternativeTileIds" : "65cec46a-d97d-49a7-88a8-000e7281c67d,6aaa9b3d-49d4-42da-9d69-0b8296dd511d",
+      "output" : "\n\t \\\\//\"Slashes\"\\\\//How '\"confounding' \"\\\" it is!",
+      "userInput" : ""
+    }, {
+      "id" : "c5e516f7-ddbd-460a-844f-81790703787a",
+      "alternativeTileIds" : "41f01a2d-c13c-4f16-81b2-fcc161496952,cefde536-5486-4d7a-970e-aadb19e44158",
+      "output" : "\n\t \\\\//\nSlashes\"\\\\//How '\"confounding' \"\\\" it is!",
+      "userInput" : ""
+    }, {
+      "id" : "8d94613a-d780-4ec2-a2b5-e5aff2056c9e",
+      "alternativeTileIds" : "cefde536-5486-4d7a-970e-aadb19e44158,41f01a2d-c13c-4f16-81b2-fcc161496952",
+      "output" : "Slashes\"\\\\//\n\t \\\\//\nHow '\"confounding' \"\\\" it is!",
+      "userInput" : ""
+    }, {
+      "id" : "722d66fb-cdfb-4283-b6f1-81aff19fa3ea",
+      "alternativeTileIds" : "6aaa9b3d-49d4-42da-9d69-0b8296dd511d,cefde536-5486-4d7a-970e-aadb19e44158",
+      "output" : "\"Slashes\"\\\\//Slashes\"\\\\//How '\"confounding' \"\\\" it is!",
+      "userInput" : ""
+    }, {
+      "id" : "57211087-2f13-4220-90bd-8fe43ff1aa77",
+      "alternativeTileIds" : "cefde536-5486-4d7a-970e-aadb19e44158,6aaa9b3d-49d4-42da-9d69-0b8296dd511d",
+      "output" : "Slashes\"\\\\//\"Slashes\"\\\\//How '\"confounding' \"\\\" it is!",
+      "userInput" : ""
+    }, {
+      "id" : "7d5f2db5-ef26-442f-a87d-e87c6b791a57",
+      "alternativeTileIds" : "65cec46a-d97d-49a7-88a8-000e7281c67d,cefde536-5486-4d7a-970e-aadb19e44158",
+      "output" : "\n\t \\\\//Slashes\"\\\\//How '\"confounding' \"\\\" it is!",
+      "userInput" : ""
+    }, {
+      "id" : "74d74521-6c0b-4a4d-88f0-d68f242d5a45",
+      "alternativeTileIds" : "cefde536-5486-4d7a-970e-aadb19e44158,65cec46a-d97d-49a7-88a8-000e7281c67d",
+      "output" : "Slashes\"\\\\//\n\t \\\\//How '\"confounding' \"\\\" it is!",
+      "userInput" : ""
+    }, {
+      "id" : "7e37a055-4cb1-40c2-b2f6-bba2ce699942",
+      "alternativeTileIds" : "41f01a2d-c13c-4f16-81b2-fcc161496952,8eee309a-47ef-4659-9917-d851d0d46348",
+      "output" : "\n\t \\\\//\n\t \\\\//\nHow '\"confounding' \"\\\" it is!",
+      "userInput" : ""
+    }, {
+      "id" : "44b653af-e9cc-476d-ad63-52fef8387c5b",
+      "alternativeTileIds" : "8eee309a-47ef-4659-9917-d851d0d46348,41f01a2d-c13c-4f16-81b2-fcc161496952",
+      "output" : "\t \\\\//\n\n\t \\\\//\nHow '\"confounding' \"\\\" it is!",
+      "userInput" : ""
+    }, {
+      "id" : "59a2db05-ca84-4f42-8c23-85010ad6f368",
+      "alternativeTileIds" : "6aaa9b3d-49d4-42da-9d69-0b8296dd511d,8eee309a-47ef-4659-9917-d851d0d46348",
+      "output" : "\"Slashes\"\\\\//\t \\\\//\nHow '\"confounding' \"\\\" it is!",
+      "userInput" : ""
+    }, {
+      "id" : "0f9d427e-9290-4eb4-9953-487b617ed3b3",
+      "alternativeTileIds" : "8eee309a-47ef-4659-9917-d851d0d46348,6aaa9b3d-49d4-42da-9d69-0b8296dd511d",
+      "output" : "\t \\\\//\n\"Slashes\"\\\\//How '\"confounding' \"\\\" it is!",
+      "userInput" : ""
+    }, {
+      "id" : "2be29560-1c3b-4ffd-b28b-576f6ae44f5d",
+      "alternativeTileIds" : "65cec46a-d97d-49a7-88a8-000e7281c67d,8eee309a-47ef-4659-9917-d851d0d46348",
+      "output" : "\n\t \\\\//\t \\\\//\nHow '\"confounding' \"\\\" it is!",
+      "userInput" : ""
+    }, {
+      "id" : "c2505702-f9c3-4704-b944-b1261954a586",
+      "alternativeTileIds" : "8eee309a-47ef-4659-9917-d851d0d46348,65cec46a-d97d-49a7-88a8-000e7281c67d",
+      "output" : "\t \\\\//\n\n\t \\\\//How '\"confounding' \"\\\" it is!",
+      "userInput" : ""
+    }, {
+      "id" : "c793a3df-82d5-4d93-b366-9a3deb0de2d1",
+      "alternativeTileIds" : "cefde536-5486-4d7a-970e-aadb19e44158,8eee309a-47ef-4659-9917-d851d0d46348",
+      "output" : "Slashes\"\\\\//\t \\\\//\nHow '\"confounding' \"\\\" it is!",
+      "userInput" : ""
+    }, {
+      "id" : "f47d999a-00d7-48c6-bba3-de5cf1c79bfe",
+      "alternativeTileIds" : "8eee309a-47ef-4659-9917-d851d0d46348,cefde536-5486-4d7a-970e-aadb19e44158",
+      "output" : "\t \\\\//\nSlashes\"\\\\//How '\"confounding' \"\\\" it is!",
+      "userInput" : ""
+    }, {
+      "id" : "06f76d11-4d62-43dd-8792-601290a4e24c",
+      "alternativeTileIds" : "41f01a2d-c13c-4f16-81b2-fcc161496952,1502918e-af21-48c9-a92d-b45aae29b65d",
+      "output" : "\n\t \\\\//\n\"Slashes\"\\//How '\"confounding' \"\\\" it is!",
+      "userInput" : ""
+    }, {
+      "id" : "c20fbcab-6933-43c6-b1a3-34c3effa3086",
+      "alternativeTileIds" : "1502918e-af21-48c9-a92d-b45aae29b65d,41f01a2d-c13c-4f16-81b2-fcc161496952",
+      "output" : "\"Slashes\"\\//\n\t \\\\//\nHow '\"confounding' \"\\\" it is!",
+      "userInput" : ""
+    }, {
+      "id" : "ec0f56c9-c4d4-4f38-8818-3ed7ec9c706c",
+      "alternativeTileIds" : "6aaa9b3d-49d4-42da-9d69-0b8296dd511d,1502918e-af21-48c9-a92d-b45aae29b65d",
+      "output" : "\"Slashes\"\\\\//\"Slashes\"\\//How '\"confounding' \"\\\" it is!",
+      "userInput" : ""
+    }, {
+      "id" : "56ac0396-3060-4633-88c6-5db22ee87f42",
+      "alternativeTileIds" : "1502918e-af21-48c9-a92d-b45aae29b65d,6aaa9b3d-49d4-42da-9d69-0b8296dd511d",
+      "output" : "\"Slashes\"\\//\"Slashes\"\\\\//How '\"confounding' \"\\\" it is!",
+      "userInput" : ""
+    }, {
+      "id" : "af589df9-2493-45f9-8d19-7cbb31df9902",
+      "alternativeTileIds" : "65cec46a-d97d-49a7-88a8-000e7281c67d,1502918e-af21-48c9-a92d-b45aae29b65d",
+      "output" : "\n\t \\\\//\"Slashes\"\\//How '\"confounding' \"\\\" it is!",
+      "userInput" : ""
+    }, {
+      "id" : "b8ac03b5-bd2d-4b1e-ad2a-0e9d59682a0d",
+      "alternativeTileIds" : "1502918e-af21-48c9-a92d-b45aae29b65d,65cec46a-d97d-49a7-88a8-000e7281c67d",
+      "output" : "\"Slashes\"\\//\n\t \\\\//How '\"confounding' \"\\\" it is!",
+      "userInput" : ""
+    }, {
+      "id" : "99f66fdd-9306-4670-bc2e-d6ae6d62d08b",
+      "alternativeTileIds" : "cefde536-5486-4d7a-970e-aadb19e44158,1502918e-af21-48c9-a92d-b45aae29b65d",
+      "output" : "Slashes\"\\\\//\"Slashes\"\\//How '\"confounding' \"\\\" it is!",
+      "userInput" : ""
+    }, {
+      "id" : "3d967421-32e0-4853-809a-024d54cfd29d",
+      "alternativeTileIds" : "1502918e-af21-48c9-a92d-b45aae29b65d,cefde536-5486-4d7a-970e-aadb19e44158",
+      "output" : "\"Slashes\"\\//Slashes\"\\\\//How '\"confounding' \"\\\" it is!",
+      "userInput" : ""
+    }, {
+      "id" : "a590852b-4578-4dba-ad26-fb0963a1bfde",
+      "alternativeTileIds" : "8eee309a-47ef-4659-9917-d851d0d46348,1502918e-af21-48c9-a92d-b45aae29b65d",
+      "output" : "\t \\\\//\n\"Slashes\"\\//How '\"confounding' \"\\\" it is!",
+      "userInput" : ""
+    }, {
+      "id" : "c043b1df-8c5a-489c-94a8-df8e1cff007a",
+      "alternativeTileIds" : "1502918e-af21-48c9-a92d-b45aae29b65d,8eee309a-47ef-4659-9917-d851d0d46348",
+      "output" : "\"Slashes\"\\//\t \\\\//\nHow '\"confounding' \"\\\" it is!",
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

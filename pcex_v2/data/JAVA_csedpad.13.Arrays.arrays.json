@@ -1,0 +1,154 @@
+{
+  "id" : "2333b7ed-b2ed-4e9c-9dcf-0b23c81526ed",
+  "language" : "JAVA",
+  "activityName" : "csedpad.13.Arrays.arrays",
+  "activityGoals" : [ {
+    "id" : "bdda2d79-241a-4b24-b199-f4c25931a8ff",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.13.Arrays.arrays",
+    "fileName" : "GradeScores.java",
+    "goalDescription" : "This program calculates the highest and lowest grade scores among 10 student grade scores. Once found, it displays the highest and lowest grade scores.",
+    "correctOutput" : "Highest score is 90\nThe lowest score is:4\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "f842a49b-1981-4e8a-b67b-ad9476ea6518",
+      "number" : 1,
+      "content" : "public class GradeScores {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9e1885b4-baa6-4f93-8e40-a96d3e6afde0",
+      "number" : 2,
+      "content" : "    public static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "761b3a33-ad12-4066-a8d4-4687f46d6cae",
+      "number" : 3,
+      "content" : "//Declare the variables needed to store 10 grades corresponding to 10 students.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f46eea3c-a908-42e3-b726-efd99984d0ea",
+      "number" : 4,
+      "content" : "        int[] scores= {10,19,12,14,90,4,5,20,14,15};",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "20b11c60-5c16-4771-bd4b-d547028b5f24",
+      "number" : 5,
+      "content" : "        int max=scores[0];       ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "824be365-de2e-43d8-80cd-699dbb20107b",
+      "number" : 6,
+      "content" : "        int min=scores[0];",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "06d2441f-55f1-46fd-94c9-2cbfc2953e46",
+      "number" : 7,
+      "content" : "//Compute the highest value in the scores array and store it in the variable max.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c0b15651-27f4-49d4-8466-4ca0665b0dc1",
+      "number" : 8,
+      "content" : "         for (int i = 0; i < scores.length; i++) {",
+      "commentList" : [ "the following loop calculates the highest score. question_1:When the for loop ends? answer_1: The for loop ends when there is no score to include in the calculations." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "108acb73-81e6-4166-8a67-74c5611f14a9",
+      "number" : 9,
+      "content" : "            if (scores[i]> max) {",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "accded8b-8ca4-4b0b-980a-0fe52f8c8735",
+      "number" : 10,
+      "content" : "               max=scores[i];",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "4798abd1-839d-49ba-8b20-0a4318356f25",
+      "number" : 11,
+      "content" : "            }",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "04de7c7e-0dd2-4679-ab9f-40462ddaa11d",
+      "number" : 12,
+      "content" : "        }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "aa0e202f-8a0a-41b8-b085-1d02b4637417",
+      "number" : 13,
+      "content" : "//Compute the lowest value in the scores array and store it in the variable min.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "eaa565d7-3b3c-45da-b36d-22e023f86bdf",
+      "number" : 14,
+      "content" : "        for (int i = 0; i < scores.length; i++) {",
+      "commentList" : [ "the following loop calculates the lowest score. question_1:When the for loop ends? answer_1: The for loop ends when there is no score to include in the calculations." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b01bb11a-d9ec-4db1-94e7-23df84f38956",
+      "number" : 15,
+      "content" : "            if (scores[i]< min)  {",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "9b08179f-699e-4e4c-9949-481d9c6ac9dd",
+      "number" : 16,
+      "content" : "                  min=scores[i];",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "ee1dcb2a-ca69-45f4-b567-fbc7395235da",
+      "number" : 17,
+      "content" : "            }",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "0ce5a16c-4ced-4c58-b528-cfa6530e8f96",
+      "number" : 18,
+      "content" : "        }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ea9c26c6-19ed-4db2-9ba8-01a172eb9420",
+      "number" : 19,
+      "content" : "//Display the highest and lowest grades in scores array.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c3be2e79-f222-422d-8f21-bb7d1fb7d050",
+      "number" : 20,
+      "content" : "        System.out.println(\"Highest score is \" + max+ \"\\nThe lowest score is:\"+min);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a56168e2-966d-45e6-ae40-6c13ca2bd27b",
+      "number" : 21,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e0900c39-5e83-4180-aa77-9fc12100ef8b",
+      "number" : 22,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

@@ -1,0 +1,112 @@
+{
+  "id" : "efeb01ed-6459-4daa-b785-d83dcb14d708",
+  "language" : "JAVA",
+  "activityName" : "csedpad.17.ClassesObjects.ClassExample2.classesandobjects",
+  "activityGoals" : [ {
+    "id" : "c0974818-d61b-460c-95ae-b840eb918307",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.17.ClassesObjects.ClassExample2.classesandobjects",
+    "fileName" : "Groceries.java",
+    "goalDescription" : "This program calls a static and instance method from Groceries and prints out what is needed for getting groceries in different ways",
+    "correctOutput" : "/Groceries.java:6: error: illegal start of expression\n\tpublic void otherGroceries() {\n\t^\n1 error\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "b3dc4d65-cd4e-4bec-9dec-f4df448a8ec1",
+      "number" : 1,
+      "content" : "public class Groceries {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "82b68967-8c9b-4352-aa68-e8e2b9d0c7cc",
+      "number" : 2,
+      "content" : "//Create static method.",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b75ed30d-6459-4bd1-b5df-94d1379d1df9",
+      "number" : 3,
+      "content" : "\tstatic void onlineGroceries() {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "7fff304b-a7ba-4d58-8a9c-7f0958aac108",
+      "number" : 4,
+      "content" : "\t\tSystem.out.println(\"There are numerous online sites and third parties you can use where you just need to order and pay for the groceries online and will show up at your door step without needing to head out for it.\");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "bbc241cf-74b0-42f5-96fd-383b9540c188",
+      "number" : 5,
+      "content" : "//Create instance method.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "94de9c9a-e7ed-4bc0-8e10-4f91bde50f7a",
+      "number" : 6,
+      "content" : "\tpublic void otherGroceries() {",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "bf7363aa-6689-4e99-8a38-ece12e83103e",
+      "number" : 7,
+      "content" : "\t\tSystem.out.println(\"The other way around is by your car or a Cab or Uber and oicking up the groceries by yourself or the other easy way is you can schedule a pickup for that. So, the extra thing here is you need to get to the store for the groceries.\");",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "f063094a-be07-4c33-89c6-f7687ec409fa",
+      "number" : 8,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ec924a89-cf60-474c-8a0a-6585ba185b6e",
+      "number" : 9,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2cfab0f3-a585-4b83-86c2-1879b46523df",
+      "number" : 10,
+      "content" : "\t\tonlineGroceries();",
+      "commentList" : [ "Calls the static method question_1: Why it doesnot need an object of the class to access the static method? answer_1: Static method do not depend on the need to create and object of the class." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "be7840a2-557b-4beb-8703-90c005cfc50f",
+      "number" : 11,
+      "content" : "//Create an object \"alternateGroceries\" of the class Groceries.",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "bdd95349-056f-4184-8c79-485bfa727f4b",
+      "number" : 12,
+      "content" : "\t    Groceries alternateGroceries = new Groceries(); ",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "6b3b5dc9-8d67-4492-a14a-71657d60d7a0",
+      "number" : 13,
+      "content" : "\t    alternateGroceries.otherGroceries(); ",
+      "commentList" : [ "Calls the instance method question_1: Why it needs an object of the class to access the instance method? answer_1: To call the instance method it requires an object of the class to access it." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "b7ea28d7-892c-45d9-b7d3-b7fca766e131",
+      "number" : 14,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3fbfdf83-34e2-476a-ae17-3d536b16c845",
+      "number" : 15,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

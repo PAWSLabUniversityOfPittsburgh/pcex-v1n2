@@ -1,0 +1,380 @@
+{
+  "id" : "4df7df05-f601-4ddf-bea3-a1f1c41e11c0",
+  "language" : "PYTHON",
+  "activityName" : "py_nested_if_temperature",
+  "activityGoals" : [ {
+    "id" : "24c838f8-be23-4ee0-9db3-76ea0e2240e7",
+    "name" : "Warning the User about the Changes in the Temperature",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_nested_if_temperature",
+    "fileName" : "py_nested_if_temperature1.py",
+    "goalDescription" : "Construct a program that receives the temperature for today and yesterday and warns the user when it is getting colder or warmer or neither. The temperature values could have a decimal point.",
+    "correctOutput" : "Enter the yesterday's temperature: \nEnter the today's temperature: \nIt is getting colder!",
+    "userInputList" : [ "83.2", "79.0" ],
+    "userInput" : "83.2 79.0",
+    "lineList" : [ {
+      "id" : "eaf7b2bc-8f3c-4238-9cef-8279df1c14e2",
+      "number" : 1,
+      "content" : "#Step 1: Read the temperature for today and yesterday",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a20a0c5f-068f-4b0f-aae0-0afe10228a29",
+      "number" : 2,
+      "content" : "text = input(\"Enter the yesterday's temperature: \")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the yesterday's temperature, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6cf18737-f0f4-4039-92ba-9f7161a18c17",
+      "number" : 3,
+      "content" : "yesterday = float(text)",
+      "commentList" : [ "We need to convert the input text to its float representation because temperature could have a decimal point. For this purpose, we use the conversion function float().", "Note that this can only be done if user input could be translated into a valid floating-point value." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "62934069-f58d-4d72-8f73-69c9781dee52",
+      "number" : 4,
+      "content" : "text = input(\"Enter the today's temperature: \")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the today's temperature, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "184c4daa-976e-4e30-8b78-0ed28b2418fb",
+      "number" : 5,
+      "content" : "today = float(text)  ",
+      "commentList" : [ "We need to convert the input text to its float representation because temperature could have a decimal point. For this purpose, we use the conversion function float().", "Note that this can only be done if user input could be translated into a valid floating-point value." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "70431bbb-8197-4927-8fb0-4f8264b4468d",
+      "number" : 6,
+      "content" : "#Step 2: Warn the user about the changes in the temperature",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "8111613f-dcbe-4f36-95c9-ee1cf6dd71e6",
+      "number" : 7,
+      "content" : "if  today < yesterday :",
+      "commentList" : [ "There are three possible ways the temperature could change: it could get colder, warmer, or it could stay the same. We could determine how the temperature is changing by comparing the today's temperature with yesterday's temperature.<br>One way that we could compare these two temperatures is to first check if today's temperature is less than yesterday's temperature. If it is, then it's getting colder. If it is not, we could perform another test to check if today's temperature is greater than yesterday's temperature. If it, then it's getting warmer. If it is not, then we could conclude that today's temperature is the same as yesterday's temperature.<br><br>The conditions that we want to use to compare the temperatures are mutually exclusive (i.e., one and only one of the conditions can be True) therefore, their order does not matter. Also, it is better to use if-else statements instead of sequential if statements because the temperature could change in only one way and once one of the tests evaluates to True, we don't need to perform more tests.", "We start by checking whether the today's temperature is less than yesterday's temperature. If it is, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "496b9727-c415-417c-afe3-81fb0cb6d163",
+      "number" : 8,
+      "content" : "    print(\"It is getting colder!\")",
+      "commentList" : [ "This statement prints that it's getting colder. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "8b971465-b0c6-4156-b7fc-0004603b3d31",
+      "number" : 9,
+      "content" : "else :",
+      "commentList" : [ "The statement inside the body of the else statement gets executed when the if condition evaluates to False, i.e., when today's temperature is not less than yesterday's temperature. Otherwise, the body of the else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "5f861fc7-87bc-4e4b-bfec-151e4a41b5bc",
+      "number" : 10,
+      "content" : "    if  today > yesterday :",
+      "commentList" : [ "If the first test fails (i.e., when today's temperature is not less than yesterday's temperature), we need to test if today's temperature is greater than yesterday's temperature.", "If the first test fails (i.e., when today's temperature is not less than yesterday's temperature), the body of the previous if statement will not be executed, instead the program reaches this if statement, where we test whether the today's temperature is greater than yesterday's temperature.<br><br>If today's temperature is greater than yesterday's temperature, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "9b1c9dba-d540-4332-896a-4b254679c123",
+      "number" : 11,
+      "content" : "        print(\"It is getting warmer!\")",
+      "commentList" : [ "This statement prints that it's getting warmer. The printed text is followed by the end-of-line character at the end. " ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c06c2eb7-ec05-4d4a-a686-6238458ece79",
+      "number" : 12,
+      "content" : "    else :",
+      "commentList" : [ "The statement inside the body of the else statement gets executed when all of the previous if conditions evaluates to False, i.e., when today's temperature is the same as yesterday's temperature. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a21f5457-c28e-4962-90cf-2f77fa074146",
+      "number" : 13,
+      "content" : "        print(\"Temperature is the same as yesterday!\")",
+      "commentList" : [ "This statement prints that today's temperature is the same as yesterday's temperature. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 2
+    } ],
+    "distractorList" : [ {
+      "id" : "f27860fb-2597-4528-9743-b6863147ecee",
+      "line" : {
+        "id" : "02b9dbce-f4d2-46c4-be75-0c6070a340c9",
+        "number" : 0,
+        "content" : "if yesterday < today :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "459311d0-71bc-45ef-ab0c-cedbce07cd2d",
+      "line" : {
+        "id" : "bcd161fc-3dac-4405-a911-5267b39b60e7",
+        "number" : 0,
+        "content" : "if today < yesterday :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "6067cb47-b51a-4f61-b995-9df2728983b1",
+      "line" : {
+        "id" : "ca778a34-3405-48cc-ac15-1592ac506348",
+        "number" : 0,
+        "content" : "if yesterday == today :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "9cb470b4-3434-4211-b293-2896a420ddee",
+      "line" : {
+        "id" : "a583c158-709a-4423-8079-b94a8ae1cad5",
+        "number" : 0,
+        "content" : "if today - yesterday < 0 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "a2903a4d-ee0f-4407-8280-197a0ad0210f",
+      "line" : {
+        "id" : "8111613f-dcbe-4f36-95c9-ee1cf6dd71e6",
+        "number" : 7,
+        "content" : "if  today < yesterday :",
+        "commentList" : [ "There are three possible ways the temperature could change: it could get colder, warmer, or it could stay the same. We could determine how the temperature is changing by comparing the today's temperature with yesterday's temperature.<br>One way that we could compare these two temperatures is to first check if today's temperature is less than yesterday's temperature. If it is, then it's getting colder. If it is not, we could perform another test to check if today's temperature is greater than yesterday's temperature. If it, then it's getting warmer. If it is not, then we could conclude that today's temperature is the same as yesterday's temperature.<br><br>The conditions that we want to use to compare the temperatures are mutually exclusive (i.e., one and only one of the conditions can be True) therefore, their order does not matter. Also, it is better to use if-else statements instead of sequential if statements because the temperature could change in only one way and once one of the tests evaluates to True, we don't need to perform more tests.", "We start by checking whether the today's temperature is less than yesterday's temperature. If it is, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "There are three possible ways the temperature could change: it could get colder, warmer, or it could stay the same. We could determine how the temperature is changing by comparing the today's temperature with yesterday's temperature.<br>One way that we could compare these two temperatures is to first check if today's temperature is less than yesterday's temperature. If it is, then it's getting colder. If it is not, we could perform another test to check if today's temperature is greater than yesterday's temperature. If it, then it's getting warmer. If it is not, then we could conclude that today's temperature is the same as yesterday's temperature.<br><br>The conditions that we want to use to compare the temperatures are mutually exclusive (i.e., one and only one of the conditions can be True) therefore, their order does not matter. Also, it is better to use if-else statements instead of sequential if statements because the temperature could change in only one way and once one of the tests evaluates to True, we don't need to perform more tests.", "We start by checking whether the today's temperature is less than yesterday's temperature. If it is, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "81ab64d6-9bd5-46b7-98e3-95dc33053e18",
+    "name" : "Warning the User about the Changes in the Temperature and Humidity",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_nested_if_temperature",
+    "fileName" : "py_nested_if_temperature2.py",
+    "goalDescription" : "Construct a program that receives the temperature and humidity for today and yesterday and warns the user when it is getting colder or warmer or neither. When it is getting warmer, the program should also warn the user about the changes in humidity. In particular, it should warn the user when today's humidity is more, less, or has not changed compared to yesterday's humidity. Note that the temperature and humidity values could have a decimal point.",
+    "correctOutput" : "Enter the yesterday's temperature: \nEnter the today's temperature: \nEnter yesterday's humidity: \nEnter today's humidity: \nIt is getting warmer but less humid!",
+    "userInputList" : [ "60.2", "65.0", "74", "70" ],
+    "userInput" : "60.2 65.0 74 70",
+    "lineList" : [ {
+      "id" : "ea166b5d-abf0-4117-8a9a-f4782b394045",
+      "number" : 1,
+      "content" : "#Step 1: Read the temperature for today and yesterday",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "87ae17c8-4e1c-4c01-98fc-f652a4b6f9d0",
+      "number" : 2,
+      "content" : "text = input(\"Enter the yesterday's temperature: \")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the yesterday's temperature, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "4dcbff92-dde8-4db3-9fa8-3519ac81bfa7",
+      "number" : 3,
+      "content" : "yesterday = float(text)",
+      "commentList" : [ "We need to convert the input text to its float representation because temperature could have a decimal point. For this purpose, we use the conversion function float().", "Note that this can only be done if user input could be translated into a valid floating-point value." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "dc795b53-6513-4aa4-85da-258124e07c33",
+      "number" : 4,
+      "content" : "text = input(\"Enter the today's temperature: \")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the today's temperature, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "513e8449-b165-4b47-bfa6-c3f153b0af09",
+      "number" : 5,
+      "content" : "today = float(text)  ",
+      "commentList" : [ "We need to convert the input text to its float representation because temperature could have a decimal point. For this purpose, we use the conversion function float().", "Note that this can only be done if user input could be translated into a valid floating-point value." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "90b5ec38-091e-4123-b528-d3b3aabfb349",
+      "number" : 6,
+      "content" : "#Step 2: Read the humidity for today and yesterday",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b80bd2b8-5bf4-4e31-a5e6-6f4d7185d4d4",
+      "number" : 7,
+      "content" : "text = input(\"Enter yesterday's humidity: \")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the yesterday's humidity, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "1eb5fd2d-f650-4cc8-9f34-c60357ae9b8e",
+      "number" : 8,
+      "content" : "humidity_yesterday = float(text)",
+      "commentList" : [ "We need to convert the input text to its float representation because humidity could have a decimal point. For this purpose, we use the conversion function float().", "Note that this can only be done if user input could be translated into a valid floating-point value." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "08120be4-9960-4495-81ff-f77b6c8c040a",
+      "number" : 9,
+      "content" : "text = input(\"Enter today's humidity: \")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the today's humidity, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0fa426ac-090c-45d2-8e05-a75a97366173",
+      "number" : 10,
+      "content" : "humidity_today = float(text)",
+      "commentList" : [ "We need to convert the input text to its float representation because humidity could have a decimal point. For this purpose, we use the conversion function float().", "Note that this can only be done if user input could be translated into a valid floating-point value." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "7c976628-db1b-4562-ae2c-7cda695bc4c1",
+      "number" : 11,
+      "content" : "#Step 3: Warn the user about the changes in the temperature",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "1ce29a83-9ea9-484b-9514-c9f2ee8005b4",
+      "number" : 12,
+      "content" : "if today < yesterday :",
+      "commentList" : [ "There are three possible ways the temperature could change: it could get colder, warmer, or it could stay the same. We could determine how the temperature is changing by comparing the today's temperature with yesterday's temperature.<br>One way that we could compare these two temperatures is to first check if today's temperature is less than yesterday's temperature. If it is, then it's getting colder. If it is not, we could perform another test to check if today's temperature is greater than yesterday's temperature. If it, then it's getting warmer. If it is not, then we could conclude that today's temperature is the same as yesterday's temperature.<br><br>The conditions that we want to use to compare the temperatures are mutually exclusive (i.e., one and only one of the conditions can be True) therefore, their order does not matter. Also, it is better to use if-else statements instead of sequential if statements because the temperature could change in only one way and once one of the tests evaluates to True, we don't need to perform more tests.", "We start by checking whether the today's temperature is less than yesterday's temperature. If it is, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "38e77091-7b45-4798-8553-9838632732d4",
+      "number" : 13,
+      "content" : "    print(\"It is getting colder!\")",
+      "commentList" : [ "This statement prints that it's getting colder. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "f2dd93ae-6e24-4776-afd5-d9427ec5e040",
+      "number" : 14,
+      "content" : "else :",
+      "commentList" : [ "The statement inside the body of the else statement gets executed when the if condition evaluates to False, i.e., when today's temperature is not less than yesterday's temperature. Otherwise, the body of the else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "38c921cf-23f4-4746-aa88-b437f09adac5",
+      "number" : 15,
+      "content" : "    if today > yesterday :",
+      "commentList" : [ "If the first test fails (i.e., when today's temperature is not less than yesterday's temperature), we need to test if today's temperature is greater than yesterday's temperature.", "If the first test fails (i.e., when today's temperature is not less than yesterday's temperature), the body of the previous if statement will not be executed, instead the program reaches this if statement, where we test whether the today's temperature is greater than yesterday's temperature.", "If today's temperature is greater than yesterday's temperature, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "cc2adf0a-fa0f-4a1c-978f-00dcbbc9d6e6",
+      "number" : 16,
+      "content" : "        #Step 3.1: Determine and warn the user about the changes in humidity when it is getting warmer",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6f16cdfc-0255-41f5-b546-acbf82ad2db0",
+      "number" : 17,
+      "content" : "        if humidity_today < humidity_yesterday :",
+      "commentList" : [ "When it is getting warmer, we need to determine how humidity is changing. There are three possible ways that today's humidity could change compared to yesterday's humidity, it could get more humid, less humid, or the humidity could stay the same.<br>One way that we could compare the humidity values is to first check if today's humidity is less than yesterday's humidity. If it is, then it's getting less humid. If it is not, we could perform another test to check if today's humidity is greater than yesterday's humidity. If it is, then it's getting more humid. If it is not, then we could conclude that today's humidity is the same as yesterday's humidity.<br><br>The conditions that we want to use to compare the humidity values are mutually exclusive (i.e., one and only one of the conditions can be True) therefore, their order does not matter. Also, it is better to use if-else statements instead of sequential if statements because the humidity could change in only one way and once one of the tests evaluates to True, we don't need to perform more tests.", "We start by checking whether the today's humidity is less than yesterday's humidity. If it is, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a5c0e727-ac7c-4d12-88aa-2840f95a96b5",
+      "number" : 18,
+      "content" : "            print(\"It is getting warmer but less humid!\")",
+      "commentList" : [ "This statement prints that it's getting warmer but less humid. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "f31e253d-939c-4d4a-9a29-b31b7b5ec145",
+      "number" : 19,
+      "content" : "        elif humidity_today > humidity_yesterday :",
+      "commentList" : [ "If the first if test fails (i.e., when today's humidity is not less than yesterday's humidity), we need to test if today's humidity is greater than yesterday's humidity.", "If the first test fails (i.e., when today's humidity is not less than yesterday's humidity), the body of the previous if statement will not be executed, instead the program reaches this else if statement, where we test whether the today's humidity is greater than from yesterday's humidity.<br><br>If today's humidity is greater than yesterday's humidity, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e3d56099-dd04-4fa6-8432-abeac2ad7ec9",
+      "number" : 20,
+      "content" : "            print(\"It is getting warmer and more humid!\")",
+      "commentList" : [ "This statement prints that it's getting warmer and more humid. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "081d77a1-12b6-48e8-8db7-f5cefd7a8b25",
+      "number" : 21,
+      "content" : "        else :",
+      "commentList" : [ "The statement inside the body of the else statement gets executed only if none of the above two tests for humidity evaluates to True, i.e., when today's humidity is the same as yesterday's humidity. Otherwise, the body of this else statement is skipped.", "Note than when we end series of if-else if statements with an else statement, we make sure to execute the body of exactly one of those statements." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "691a3efe-9b26-4661-ba6e-31c018f04b97",
+      "number" : 22,
+      "content" : "            print(\"It is getting warmer but humidity has not changed!\")",
+      "commentList" : [ "This statement prints that it's getting warmer but the humidity has not changed. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "d39fa504-0b83-4926-9c37-1d03d509f927",
+      "number" : 23,
+      "content" : "    else :",
+      "commentList" : [ "The statement inside the body of the else statement gets executed when all of the previous if conditions evaluates to False, i.e., when today's temperature is the same as yesterday's temperature. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "8d47ae0f-fc07-48cf-83b4-016c59e091f5",
+      "number" : 24,
+      "content" : "        print(\"Temperature is the same as yesterday!\")",
+      "commentList" : [ "This statement prints that the today's temperature is the same as yesterday's temperature. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 2
+    } ],
+    "distractorList" : [ {
+      "id" : "3deddf6e-3ec6-4789-a285-57474b1ef045",
+      "line" : {
+        "id" : "3d926173-b4bc-4e61-9e56-3a4b2fa3287b",
+        "number" : 0,
+        "content" : "if humidity_today > humidity_yesterday :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "72431c37-3035-47b6-996e-fb4953f74a51",
+      "line" : {
+        "id" : "2892803e-e550-49fc-bf19-259d1e66898b",
+        "number" : 0,
+        "content" : "if humidity_today >= humidity_yesterday :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "4b5002e1-adbe-4211-8fc0-55020f712675",
+      "line" : {
+        "id" : "12bbfe66-d4a6-4dde-9939-9ed5c258445f",
+        "number" : 0,
+        "content" : "if humidity_today < yesterday :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "38326413-c230-489d-951e-510025c3102a",
+      "line" : {
+        "id" : "103cb120-0e43-469d-aa1c-5e911d3dbe1c",
+        "number" : 0,
+        "content" : "if humidity_today <= yesterday :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "2c46256b-6e87-44f6-88ad-6afe9e578135",
+      "line" : {
+        "id" : "6f16cdfc-0255-41f5-b546-acbf82ad2db0",
+        "number" : 17,
+        "content" : "        if humidity_today < humidity_yesterday :",
+        "commentList" : [ "When it is getting warmer, we need to determine how humidity is changing. There are three possible ways that today's humidity could change compared to yesterday's humidity, it could get more humid, less humid, or the humidity could stay the same.<br>One way that we could compare the humidity values is to first check if today's humidity is less than yesterday's humidity. If it is, then it's getting less humid. If it is not, we could perform another test to check if today's humidity is greater than yesterday's humidity. If it is, then it's getting more humid. If it is not, then we could conclude that today's humidity is the same as yesterday's humidity.<br><br>The conditions that we want to use to compare the humidity values are mutually exclusive (i.e., one and only one of the conditions can be True) therefore, their order does not matter. Also, it is better to use if-else statements instead of sequential if statements because the humidity could change in only one way and once one of the tests evaluates to True, we don't need to perform more tests.", "We start by checking whether the today's humidity is less than yesterday's humidity. If it is, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "When it is getting warmer, we need to determine how humidity is changing. There are three possible ways that today's humidity could change compared to yesterday's humidity, it could get more humid, less humid, or the humidity could stay the same.<br>One way that we could compare the humidity values is to first check if today's humidity is less than yesterday's humidity. If it is, then it's getting less humid. If it is not, we could perform another test to check if today's humidity is greater than yesterday's humidity. If it is, then it's getting more humid. If it is not, then we could conclude that today's humidity is the same as yesterday's humidity.<br><br>The conditions that we want to use to compare the humidity values are mutually exclusive (i.e., one and only one of the conditions can be True) therefore, their order does not matter. Also, it is better to use if-else statements instead of sequential if statements because the humidity could change in only one way and once one of the tests evaluates to True, we don't need to perform more tests.", "We start by checking whether the today's humidity is less than yesterday's humidity. If it is, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "48559941-8653-41c0-beb9-8b54e1045151",
+      "alternativeTileIds" : "2892803e-e550-49fc-bf19-259d1e66898b",
+      "output" : null,
+      "userInput" : "60.2 65.0 74 70"
+    }, {
+      "id" : "a72ab2f8-73ce-4482-80aa-198542932c16",
+      "alternativeTileIds" : "3d926173-b4bc-4e61-9e56-3a4b2fa3287b",
+      "output" : null,
+      "userInput" : "60.2 65.0 74 70"
+    }, {
+      "id" : "0a8bb0ba-2c91-4a88-b843-58bf6d08eff9",
+      "alternativeTileIds" : "103cb120-0e43-469d-aa1c-5e911d3dbe1c",
+      "output" : null,
+      "userInput" : "60.2 65.0 74 70"
+    }, {
+      "id" : "a1f5df0a-d529-44ec-9bcf-cd6f51d1e495",
+      "alternativeTileIds" : "12bbfe66-d4a6-4dde-9939-9ed5c258445f",
+      "output" : null,
+      "userInput" : "60.2 65.0 74 70"
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

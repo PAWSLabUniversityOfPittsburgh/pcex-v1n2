@@ -1,0 +1,561 @@
+{
+  "id" : "88b7245f-a58b-4308-8481-1474bf78579a",
+  "language" : "PYTHON",
+  "activityName" : "objects_classes_point",
+  "activityGoals" : [ {
+    "id" : "b321113c-eccd-4d26-9138-22ed0507d1d1",
+    "name" : "The Class for Representing a Point in the Euclidean Plane (Case 1)",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "objects_classes_point",
+    "fileName" : "py_point1.py",
+    "goalDescription" : "Construct a class that represents a point in the Euclidean plane. The class should contain data that represents the point’s integer coordinates (x,y). The point's coordinates could be accessed or changed only through the getter and setter methods. The class should also include a method to translate the point, i.e., shift the point's location by the specified amount.",
+    "correctOutput" : "p1 coordinates: (18, 8)",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "701552cf-88f8-42f7-9c6e-3d615729b2e7",
+      "number" : 1,
+      "content" : "#Step 1: Define the class",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "bd5adfaa-af35-4cfb-ade5-85f729ebcf87",
+      "number" : 2,
+      "content" : "class Point1 :",
+      "commentList" : [ "We define the class named Point1 to represent a point in the Euclidean plane." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "8998f169-ddf6-4e02-94f2-9463b3d0ca81",
+      "number" : 3,
+      "content" : "    #Step 1.1: Declare the method to shift the location of the point by the given amount",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "4b48e9a5-1483-4459-b0e1-bbf3582f1fe2",
+      "number" : 4,
+      "content" : "    def translate(self, dx, dy) :",
+      "commentList" : [ "This method shifts the coordinates of the point by a specific delta-x (dx) and delta-y (dy), which are passed as parameters. The first argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class. The second and third arguments are the amount that we want to shift the x-coordinate and y-coordinate of the point, respectively.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, only the last two parameters (dx and dy) must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "dbc2cc42-dcd4-4168-a8e0-a154155f5d2d",
+      "number" : 5,
+      "content" : "        self.__x += dx",
+      "commentList" : [ "To shift the x-coordinate of the point, we need to add dx to the x-coordinate of that point.<br>self is the instance of the class and self.__x is the x-coordinate of the instance. We start the attribute name by two underscore (self.__x) to prevent accessing the attribute directly from outside of the class.", "The += operator adds the value on the right-hand side of the assignment operator (i.e., value of variable dx) to the current value of the variable on the left-hand side (i.e., value of the instance attribute self.__x) and the result is stored in the instance attribute (self.__x). Thus, this statement is equivalent to the statement self.__x = self.__x + dx." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "bbff1ce6-fc81-49bd-a59b-ce3afd339600",
+      "number" : 6,
+      "content" : "        self.__y += dy",
+      "commentList" : [ "To shift the y-coordinate of the point, we need to add dy to the y-coordinate of that point.<br>self is the instance of the class and self.__y is the y-coordinate of the instance. We start the attribute name by two underscore (self.__y) to prevent accessing the attribute directly from outside of the class.", "The += operator adds the value on the right-hand side of the assignment operator (i.e., value of variable dy) to the current value of the variable on the left-hand side (i.e., value of the instance attribute self.__y) and the result is stored in the instance attribute (self.__y). Thus, this statement is equivalent to the statement self.__y = self.__y + dy." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0c7f2cae-5a4d-401d-ae43-ec106728e934",
+      "number" : 7,
+      "content" : "    #Step 1.2: Define the setter and getter methods for the x-coordinate of the point",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "cb7afa2d-1ced-46df-bab3-8192f61ee276",
+      "number" : 8,
+      "content" : "    def set_x(self, new_x) :",
+      "commentList" : [ "This method sets the x-coordinate of the point to the given value (new_x) that is specified as the method's parameter. The first argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, only the last parameter (new_x) must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d428423d-2ecc-4100-9b18-8178d7971b56",
+      "number" : 9,
+      "content" : "        self.__x = new_x",
+      "commentList" : [ "This statement sets the x-coordinate of the point to the given value (new_x).<br>self is the instance of the class and self.__x is the x-coordinate of the instance. We start the attribute name by two underscore (self.__x) to prevent accessing the attribute directly from outside of the class." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3bb4a0e1-7287-44ae-9e09-afaaa259cc8c",
+      "number" : 10,
+      "content" : "    def get_x(self) :",
+      "commentList" : [ "This method returns the x-coordinate of the point. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "cc43edb7-9438-46c6-bef5-8d04f0d8a659",
+      "number" : 11,
+      "content" : "        return self.__x",
+      "commentList" : [ "This statement returns the x-coordinate of the point.<br>self is the instance of the class and self.__x is the x-coordinate of the instance. We start the attribute name by two underscore (self.__x) to prevent accessing the attribute directly from outside of the class." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "db5d8785-418c-4086-964e-754dda95841a",
+      "number" : 12,
+      "content" : "    #Step 1.3: Define the setter and getter methods for the y-coordinate of the point",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "1d822d6f-8ccb-4ebf-980a-86d4e02e4e7c",
+      "number" : 13,
+      "content" : "    def set_y(self, new_y) :",
+      "commentList" : [ "This method sets the y-coordinate of the point to the given value (new_y) that is specified as the method's parameter. The first argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, only the last parameter (new_y) must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "4b7e231d-a13b-42df-81cc-2323bf424214",
+      "number" : 14,
+      "content" : "        self.__y = new_y",
+      "commentList" : [ "This statement sets the y-coordinate of the instance to the given value (new_y).<br>self is the instance of the class and self.__y is the y-coordinate of the instance. We start the attribute name by two underscore (self.__y) to prevent accessing the attribute directly from outside of the class." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "bae97668-cca5-4003-9de3-0616ca8528d8",
+      "number" : 15,
+      "content" : "    def get_y(self) :",
+      "commentList" : [ "This method returns the y-coordinate of the point. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "487c59af-4ab7-448e-b0c0-75ceff0f4fb4",
+      "number" : 16,
+      "content" : "        return self.__y",
+      "commentList" : [ "This statement returns the y-coordinate of the point.<br>self is the instance of the class and self.__y is the y-coordinate of the instance. We start the attribute name by two underscore (self.__y) to prevent accessing the attribute directly from outside of the class." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8e4566cb-1f59-4eb4-84a2-ffd9b2e57c83",
+      "number" : 17,
+      "content" : "#Step 2: Test the class",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c2d058d9-237b-4a22-be94-feff3bd3e030",
+      "number" : 18,
+      "content" : "p1 = Point1()",
+      "commentList" : [ "We create an instance of the class Point1 to demonstrate the creation and use of Point1 instances.", "This statement creates a Point1 instance. The variable p1 holds a reference to a Point1 instance." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "784a7dfb-1685-4fc7-b384-10da93da7c82",
+      "number" : 19,
+      "content" : "p1.set_x(7)",
+      "commentList" : [ "This statement invokes the method set_x of p1 to set its x-coordinate to 7. Note that p1 is the implied subject (instance) passed to self." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c34bc6a3-0299-4df3-a1c1-2897de38974b",
+      "number" : 20,
+      "content" : "p1.set_y(2)",
+      "commentList" : [ "This statement invokes the method set_y of p1 to set its y-coordinate to 2. Note that p1 is the implied subject (instance) passed to self." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0b34b3bd-fa62-42cc-9ae1-202ca4e6275d",
+      "number" : 21,
+      "content" : "p1.translate(11, 6)",
+      "commentList" : [ "This statement invokes the method translate of p1. The translate method receives two parameters. The first parameter specifies how much we want to shift the x-coordinate of p1. The second parameter specifies how much we want to shift the y-coordinate of p1. Also, p1 is the implied subject (instance) passed to self.<br>Note that this method must be called after the set_x and set_y methods are called.", "An error would occur if we call the translate method before we call the set_x and set_y methods. Because the class Point1 doesn't have a __init__() method that initialize the coordinates of the point. So by the time p1 is instantiated, the coordinates of p1 are not present. Therefore, We must first call the set_x and set_y methods to set the values of the coordinates." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "52c670fc-4184-4d3a-bb54-198e438e649a",
+      "number" : 22,
+      "content" : "print(\"p1 coordinates: (\" + str(p1.get_x()) + \", \" + str(p1.get_y()) + \")\") ",
+      "commentList" : [ "This statement concatenates the content of the given strings and variables to print the coordinates of p1. To get p1's coordinates, we invoke the method get_x and get_y of p1. Note that we do not necessarily have to store the returned value from each of these methods in a variable. We could use the returned value of them directly in the print statement.", "We concatenate the content of p1 coordinates with the other strings using the + operator. The coordinates of the point hold integer values and their values can be concatenated with strings only when they're explicitly converted to a string using the str function.", "Note that the concatenating and printing are done in the same line. That is, we don't have to store the concatenated string to a new variable at first and then print it in the next line.", "Note that the + operator creates a new string from the contents of its operands joined. This string will be printed by the print function and followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "1196fa87-37cf-49e4-a43c-e3055e005fc2",
+      "line" : {
+        "id" : "6a3c4d9c-c886-497f-b575-d685214125e3",
+        "number" : 0,
+        "content" : "def translate(dx, dy) :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "b1ae5aff-f5e5-4da3-ac32-3b45d9c1d9ef",
+      "line" : {
+        "id" : "adce5b3e-e58b-402c-82e8-6b42723c4521",
+        "number" : 0,
+        "content" : "def translate(dx, dy, self) :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "107dd3e2-252a-4f49-a5f5-5fd5a011ff16",
+      "line" : {
+        "id" : "281dbc0d-f7bb-4c36-861c-e7f8e91aa985",
+        "number" : 0,
+        "content" : "def translate(self) :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "2eb6956c-e446-4df5-aef9-ae3a840a0dcf",
+      "line" : {
+        "id" : "4b48e9a5-1483-4459-b0e1-bbf3582f1fe2",
+        "number" : 4,
+        "content" : "    def translate(self, dx, dy) :",
+        "commentList" : [ "This method shifts the coordinates of the point by a specific delta-x (dx) and delta-y (dy), which are passed as parameters. The first argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class. The second and third arguments are the amount that we want to shift the x-coordinate and y-coordinate of the point, respectively.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, only the last two parameters (dx and dy) must be passed to the method." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "This method shifts the coordinates of the point by a specific delta-x (dx) and delta-y (dy), which are passed as parameters. The first argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class. The second and third arguments are the amount that we want to shift the x-coordinate and y-coordinate of the point, respectively.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, only the last two parameters (dx and dy) must be passed to the method." ]
+    }, {
+      "id" : "77e87ffe-8fe6-4275-be25-28c4d74816fa",
+      "line" : {
+        "id" : "dbc2cc42-dcd4-4168-a8e0-a154155f5d2d",
+        "number" : 5,
+        "content" : "        self.__x += dx",
+        "commentList" : [ "To shift the x-coordinate of the point, we need to add dx to the x-coordinate of that point.<br>self is the instance of the class and self.__x is the x-coordinate of the instance. We start the attribute name by two underscore (self.__x) to prevent accessing the attribute directly from outside of the class.", "The += operator adds the value on the right-hand side of the assignment operator (i.e., value of variable dx) to the current value of the variable on the left-hand side (i.e., value of the instance attribute self.__x) and the result is stored in the instance attribute (self.__x). Thus, this statement is equivalent to the statement self.__x = self.__x + dx." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "To shift the x-coordinate of the point, we need to add dx to the x-coordinate of that point.<br>self is the instance of the class and self.__x is the x-coordinate of the instance. We start the attribute name by two underscore (self.__x) to prevent accessing the attribute directly from outside of the class.", "The += operator adds the value on the right-hand side of the assignment operator (i.e., value of variable dx) to the current value of the variable on the left-hand side (i.e., value of the instance attribute self.__x) and the result is stored in the instance attribute (self.__x). Thus, this statement is equivalent to the statement self.__x = self.__x + dx." ]
+    }, {
+      "id" : "922e7aed-52ee-447b-b756-86569ba9dca3",
+      "line" : {
+        "id" : "bbff1ce6-fc81-49bd-a59b-ce3afd339600",
+        "number" : 6,
+        "content" : "        self.__y += dy",
+        "commentList" : [ "To shift the y-coordinate of the point, we need to add dy to the y-coordinate of that point.<br>self is the instance of the class and self.__y is the y-coordinate of the instance. We start the attribute name by two underscore (self.__y) to prevent accessing the attribute directly from outside of the class.", "The += operator adds the value on the right-hand side of the assignment operator (i.e., value of variable dy) to the current value of the variable on the left-hand side (i.e., value of the instance attribute self.__y) and the result is stored in the instance attribute (self.__y). Thus, this statement is equivalent to the statement self.__y = self.__y + dy." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "To shift the y-coordinate of the point, we need to add dy to the y-coordinate of that point.<br>self is the instance of the class and self.__y is the y-coordinate of the instance. We start the attribute name by two underscore (self.__y) to prevent accessing the attribute directly from outside of the class.", "The += operator adds the value on the right-hand side of the assignment operator (i.e., value of variable dy) to the current value of the variable on the left-hand side (i.e., value of the instance attribute self.__y) and the result is stored in the instance attribute (self.__y). Thus, this statement is equivalent to the statement self.__y = self.__y + dy." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "fb650350-dc31-4f4c-af5b-536a1bd60226",
+    "name" : "The Class for Representing a Point in the Euclidean Plane (Case 2)",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "objects_classes_point",
+    "fileName" : "py_point2.py",
+    "goalDescription" : "Construct a class that represents a point in the Euclidean plane. The class should contain data that represents the point’s integer coordinates (x,y). The point's coordinates could be accessed or changed only through the getter and setter methods. The class should also include a method to calculate and return the point's distance from the origin (0,0).",
+    "correctOutput" : "p2 coordinates: (7, 2)\nDistance of p2 from origin = 7.280109889280518",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "a44adf16-bc15-46f1-ac47-fdbe4dfb14c2",
+      "number" : 1,
+      "content" : "#Step 1: Define the class",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "89c7fb02-9e68-439e-b8a6-cce236477a2a",
+      "number" : 2,
+      "content" : "class Point2 :",
+      "commentList" : [ "We define the class Point2 to represent a point in the Euclidean plane." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e6d181b7-2a06-43a4-8f65-ac4bc489accc",
+      "number" : 3,
+      "content" : "    #Step 1.1: Declare the method to calculate and return the point's distance from the origin",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "332b1fc6-1d95-4df6-ad68-d0d92c029d43",
+      "number" : 4,
+      "content" : "    def distance_from_origin(self) :",
+      "commentList" : [ "This method calculates and returns the distance of the point from the origin (0,0). The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.<br><br>This method does not have any other parameters because the only data that we need to use in this method are the attribute of the instance of the class (the coordinates of the point) and we can directly access the instance attributes from the methods that are inside the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "1989c95a-771e-4969-b6aa-a51dd594c9e6",
+      "number" : 5,
+      "content" : "        return (self.__x * self.__x + self.__y * self.__y) ** 0.5",
+      "commentList" : [ "This statement calculates and returns the distance of the point from the origin (0,0). To calculate the distance of the point from the origin (0,0), we need to use the Pythagorean Theorem, taking the square root of the sum of the squares of the x and y values.<br>self is the instance of the class, self.__x is the x-coordinate of the instance, and self.__y is the y-coordinate of the instance. We start the attribute names by two underscore (self.__x and self.__y) to prevent accessing the attributes directly from outside of the class.", "Note that we could take square root of a number by raising that number to the power of 0.5. The ** operator is the exponent operator. " ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2dabeb63-f784-437c-ba26-0bc7a3b9d702",
+      "number" : 6,
+      "content" : "    #Step 1.2: Define the setter and getter methods for the x-coordinate of the point",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "7a5d0403-c399-443d-88d7-de57c257cab2",
+      "number" : 7,
+      "content" : "    def set_x(self, new_x) :",
+      "commentList" : [ "This method set the x-coordinate of the point to the given value (new_x) that is specified as the method's parameter. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, only the last parameter (new_x) must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "5366866a-22a6-403e-85e7-0bc17747f275",
+      "number" : 8,
+      "content" : "        self.__x = new_x",
+      "commentList" : [ "This statement sets the x-coordinate of the point to the given value (new_x).<br>self is the instance of the class and self.__x is the x-coordinate of the instance. We start the attribute name by two underscore (self.__x) to prevent accessing the attribute directly from outside of the class." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2cd744c1-623e-48ef-9dc0-7dd4821c50f4",
+      "number" : 9,
+      "content" : "    def get_x(self) :",
+      "commentList" : [ "This method returns the x-coordinate of the point. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "33e9c2a7-3b55-47d9-98d3-d126eb5053c7",
+      "number" : 10,
+      "content" : "        return self.__x",
+      "commentList" : [ "This statement returns the x-coordinate of the point.<br>self is the instance of the class and self.__x is the x-coordinate of the instance. We start the attribute name by two underscore (self.__x) to prevent accessing the attribute directly from outside of the class." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c2ac77fd-0f0b-4c0f-95f9-030eca9e3498",
+      "number" : 11,
+      "content" : "    #Step 1.3: Define the setter and getter methods for the y-coordinate of the point",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "0267c338-8092-4501-8e00-e9461410be8a",
+      "number" : 12,
+      "content" : "    def set_y(self, new_y) :",
+      "commentList" : [ "This method set the y-coordinate of the point to the given value (new_y) that is specified as the method's parameter. The first argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, only the last parameter (new_y) must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "ea22b541-7012-4b15-887c-7bc4a203f625",
+      "number" : 13,
+      "content" : "        self.__y = new_y",
+      "commentList" : [ "This statement sets the y-coordinate of the instance to the given value (new_y).<br>self is the instance of the class and self.__y is the y-coordinate of the instance. We start the attribute name by two underscore (self.__y) to prevent accessing the attribute directly from outside of the class." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c7de94d4-8cda-4c52-a7ab-02446245a4dc",
+      "number" : 14,
+      "content" : "    def get_y(self) :",
+      "commentList" : [ "This method returns the y-coordinate of the point. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "74b9d6d7-cf70-41fc-92ee-5bff8bf7debe",
+      "number" : 15,
+      "content" : "        return self.__y",
+      "commentList" : [ "This statement returns the y-coordinate of the point.<br>self is the instance of the class and self.__y is the y-coordinate of the instance. We start the attribute name by two underscore (self.__y) to prevent accessing the attribute directly from outside of the class." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "27fe8d0c-e9c2-4546-8e47-769b5e9ce7d3",
+      "number" : 16,
+      "content" : "#Step 2: Test the class",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e6cd9776-5237-4779-8ee1-8c44bbe2e988",
+      "number" : 17,
+      "content" : "p2 = Point2()",
+      "commentList" : [ "We create an instance of the class Point2 to demonstrate the creation and use of Point2 instances.", "This statement creates a Point2 instance. The variable p2 holds a reference to a Point2 instance." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2b33dde1-d9a9-4be0-a7d0-77332eb92c7a",
+      "number" : 18,
+      "content" : "p2.set_x(7)",
+      "commentList" : [ "This statement invokes the method set_x of p2 to set its x-coordinate to 7. Note that p2 is the implied subject (instance) passed to self." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b4a940ea-a5d4-42f6-b62b-c6d9085af3ee",
+      "number" : 19,
+      "content" : "p2.set_y(2)",
+      "commentList" : [ "This statement invokes the method set_y of p2 to set its y-coordinate to 2. Note that p2 is the implied subject (instance) passed to self." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "559ab015-aeba-4d86-a3d0-9c39ad53d2e5",
+      "number" : 20,
+      "content" : "print(\"p2 coordinates: (\" + str(p2.get_x()) + \", \" + str(p2.get_y()) + \")\") ",
+      "commentList" : [ "This statement concatenates the content of the given strings and variables to print the coordinates of p2. To get p2's coordinates, we invoke the method get_x and get_y of p2. Note that we do not necessarily have to store the returned value from each of these methods in a variable. We could use the returned value of them directly in the print statement.", "We concatenate the content of p2 coordinates with the other strings using the + operator. The coordinates of the point hold integer values and their values can be concatenated with strings only when they're explicitly converted to a string using the str function.", "Note that the concatenating and printing are done in the same line. That is, we don't have to store the concatenated string to a new variable at first and then print it in the next line.", "Note that the + operator creates a new string from the contents of its operands joined. This string will be printed by the print function and followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0e1114df-9f0f-4f74-befd-e138e369e26f",
+      "number" : 21,
+      "content" : "print(\"Distance of p2 from origin = \" + str(p2.distance_from_origin()))",
+      "commentList" : [ "This statement prints the distance of p2 from the origin to the default standard output stream. To get the distance of p2 from the origin, we invoke the method distance_from_origin of p2. Note that p2 is the implied subject (instance) passed to self. Also, note that this method must be called after the set_x and set_y methods are called.", "An error would occur if we call the distance_from_origin method before we call the set_x and set_y methods. Because the class Point2 doesn't have a __init__() method that initialize the coordinates of the point. So by the time p2 is instantiated, the coordinates of p2 are not present. Therefore, We must first call the set_x and set_y methods to set the values of the coordinates.", "Note that We concatenate the content of p2 coordinates with the given string using the + operator. The distance from the origin is a number and can be concatenated with strings only when it's explicitly converted to a string using the str function.", "Note that we do not necessarily have to store the returned value from this method in a variable. We could use the returned value directly in the print statement.<br>Also, note that the concatenating and printing are done in the same line. That is, we don't have to store the concatenated string to a new variable at first and then print it in the next line.", "Note that the + operator creates a new string from the contents of its operands joined. This string will be printed by the print function and followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "98533a20-1de8-42b3-bea0-1ded74b63d35",
+      "line" : {
+        "id" : "3c9700e2-cbdc-4615-a6c1-3f29d2b1eb1b",
+        "number" : 0,
+        "content" : "def distance_from_origin(x, y) :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "e6c14564-1d2f-4292-ad8c-a25777eb8ed5",
+      "line" : {
+        "id" : "a1ab6103-6181-479e-9f10-519dc86ecafa",
+        "number" : 0,
+        "content" : "def distance_from_origin() :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "5add4f0b-9614-40d4-9971-aeb5ae9288a1",
+      "line" : {
+        "id" : "f8ce7b10-67e8-42c4-b4e6-9947eec26e64",
+        "number" : 0,
+        "content" : "distance = (self.__x * self.__x + self.__y * self.__y) ** 0.5",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "c3b63618-88d5-44e3-9b79-a36fd7f3067d",
+      "line" : {
+        "id" : "28dd753b-008c-47bc-b5a8-6cfc9b06d16c",
+        "number" : 0,
+        "content" : "return (self.__x * self.__x + self.__y * self.__y) * 0.5",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "c42fc561-5c80-4b8e-baf6-c8c48661fd26",
+      "line" : {
+        "id" : "332b1fc6-1d95-4df6-ad68-d0d92c029d43",
+        "number" : 4,
+        "content" : "    def distance_from_origin(self) :",
+        "commentList" : [ "This method calculates and returns the distance of the point from the origin (0,0). The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.<br><br>This method does not have any other parameters because the only data that we need to use in this method are the attribute of the instance of the class (the coordinates of the point) and we can directly access the instance attributes from the methods that are inside the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "This method calculates and returns the distance of the point from the origin (0,0). The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.<br><br>This method does not have any other parameters because the only data that we need to use in this method are the attribute of the instance of the class (the coordinates of the point) and we can directly access the instance attributes from the methods that are inside the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ]
+    }, {
+      "id" : "7076de86-01c0-4122-8be2-dfa5b6cfa753",
+      "line" : {
+        "id" : "1989c95a-771e-4969-b6aa-a51dd594c9e6",
+        "number" : 5,
+        "content" : "        return (self.__x * self.__x + self.__y * self.__y) ** 0.5",
+        "commentList" : [ "This statement calculates and returns the distance of the point from the origin (0,0). To calculate the distance of the point from the origin (0,0), we need to use the Pythagorean Theorem, taking the square root of the sum of the squares of the x and y values.<br>self is the instance of the class, self.__x is the x-coordinate of the instance, and self.__y is the y-coordinate of the instance. We start the attribute names by two underscore (self.__x and self.__y) to prevent accessing the attributes directly from outside of the class.", "Note that we could take square root of a number by raising that number to the power of 0.5. The ** operator is the exponent operator. " ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "This statement calculates and returns the distance of the point from the origin (0,0). To calculate the distance of the point from the origin (0,0), we need to use the Pythagorean Theorem, taking the square root of the sum of the squares of the x and y values.<br>self is the instance of the class, self.__x is the x-coordinate of the instance, and self.__y is the y-coordinate of the instance. We start the attribute names by two underscore (self.__x and self.__y) to prevent accessing the attributes directly from outside of the class.", "Note that we could take square root of a number by raising that number to the power of 0.5. The ** operator is the exponent operator. " ]
+    } ],
+    "alternatives" : [ {
+      "id" : "f7c7e0d0-c0b4-4ace-be3a-ecc37cd6d409",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7b172648-12e1-49f6-93ff-ecadf28486d4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5c7e3b82-9a6e-4d98-b681-f6c5c3ca538e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2bd348db-3cbb-4f90-95d6-74c11829d5da",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "46bfcb69-e565-46ab-8ff0-bcaacbb74a21",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9711b5c2-8341-48c3-965d-d0611256b7b2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "49428840-2442-48c8-9c59-a7a6a828af8f",
+      "alternativeTileIds" : "1989c95a-771e-4969-b6aa-a51dd594c9e6,332b1fc6-1d95-4df6-ad68-d0d92c029d43",
+      "output" : "  File \"<string>\", line 5\n    def distance_from_origin(self) :\n                                   ^\nIndentationError: unindent does not match any outer indentation level",
+      "userInput" : ""
+    }, {
+      "id" : "630244c4-8e91-471c-ba5a-2c6683a0128d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f02cf1b0-865c-4033-90b1-353499235650",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3a81fcac-6fb3-4d4f-8ed3-37bb5a0d1e21",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a80bd4c1-d3e0-4b09-96b0-60a7795c277a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b712f3ba-3df6-49b8-ac49-7c0fbcd6d13a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c9ee3c12-82b5-477b-85c2-2ed8afb34ba0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "20132779-998d-4bc2-961e-f3d0495e1f0c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "36dd2856-2301-4a8b-ba7c-83999cef7eda",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fa265ea4-30fd-427b-bcf3-98330b8f6eb1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a5df25dc-f194-4a22-a35b-d788df95c16e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1cc6a2a0-87e8-4e33-8296-910c0de4bd04",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5f1c0bc8-c639-41cf-9094-94f01ac41f56",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "82edd0f3-312d-4ddf-8c6a-abf124313f08",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6c3577d1-dab9-4ffc-b604-37239a1e5464",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fa15858a-244d-496f-8260-078a6982fa71",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fb1695d6-0e6d-4529-a45a-5c5bcdcded4a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "772183b9-f48c-46f0-8680-eab4d4623cd2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "43fab38c-8c75-4e91-9219-bcb8c6226b83",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ff2e1aa0-745f-458b-9769-b219f17ae61a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d5e8350f-2b62-434a-89e0-3df7109f44f9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c979e540-89bb-4a0b-9498-110410f04af5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9605e332-0a59-41ee-a81a-daec716358c9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

@@ -1,0 +1,447 @@
+{
+  "id" : "8286fb0a-2bff-4023-83d8-03bbedd62fba",
+  "language" : "JAVA",
+  "activityName" : "strings.addition",
+  "activityGoals" : [ {
+    "id" : "5f35d44d-786c-415c-97b5-b6934455dc4c",
+    "name" : "String Concatenation (Case 1)",
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "strings.addition",
+    "fileName" : "StringAddition1.java",
+    "goalDescription" : "Construct a program that prints the text \"24 and 45 concatenated: 2445\" and \"24 and 45 added: 69\".",
+    "correctOutput" : "24 and 45 concatenated: 2445\n24 and 45 added: 69\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "85a3d89e-6e46-4f96-abfa-5ea43ea20d51",
+      "number" : 1,
+      "content" : "public class StringAddition1",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e05e3aa8-50f5-48d2-962b-0720ce07d027",
+      "number" : 2,
+      "content" : "{",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "08b46424-59f1-4389-8a47-0efaf4577d06",
+      "number" : 3,
+      "content" : "\tpublic static void main (String[] args)",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "cbec58da-5520-468f-87ef-979fba08c76e",
+      "number" : 4,
+      "content" : "\t{",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "0bc985c1-5b38-4112-9052-ffd86870018d",
+      "number" : 5,
+      "content" : "\t\t//Step 1: Create and print the text \"24 and 45 concatenated: 2445\"",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8b065680-cd9c-4f0d-ac9e-bf068b1254ef",
+      "number" : 6,
+      "content" : "\t\tString str1 = \"24 and 45 concatenated: \" + 24 + 45;",
+      "commentList" : [ "We use the + operations to create the first string that we want to print. In this statement + operations perform string concatenation, because the operators are executed left to right. The first operator concatenates the string with the first number (24), creating a larger string. Then, that string is concatenated with the second number (45), creating an even larger string, which gets printed." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8d5e06be-1ab7-4bc5-8251-49b0d3198838",
+      "number" : 7,
+      "content" : "\t\tSystem.out.println(str1);",
+      "commentList" : [ "This statement prints the string str1 to the default standard output stream. The printed value is followed by the end-of-line character at the end." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "376fbacf-2745-4d07-899e-7938c0102593",
+      "number" : 8,
+      "content" : "\t\t//Step 2: Create and print the text \"24 and 45 added: 69\"",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6519491e-8258-4a8d-a4f1-304aba18cac8",
+      "number" : 9,
+      "content" : "\t\tString str2 = \"24 and 45 added: \" + (24 + 45);",
+      "commentList" : [ "In the second string that we want to print, we use parentheses to group the + operation with the two numeric operands. This forces that operation to happen first. Because both operands are numbers, the numbers are added in the arithmetic sense, producing the result 69. That number is then concatenated with the string, producing a larger string that gets printed." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2f741f5b-2041-4a74-a80c-e8278da31293",
+      "number" : 10,
+      "content" : "\t\tSystem.out.println(str2);",
+      "commentList" : [ "This statement prints the string str2 to the default standard output stream. The printed value is followed by the end-of-line character at the end." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "02d477d3-93b9-4e28-a9e7-060745ff9fe9",
+      "number" : 11,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b665798b-3a2e-41c2-875f-fb3fcada8962",
+      "number" : 12,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "05a945d2-fe37-43fb-880a-c9fb38526c8f",
+      "line" : {
+        "id" : "d3613fbc-f384-44db-bb6f-bbbfff2b6f93",
+        "number" : 0,
+        "content" : "String str1 = \"24 and 45 concatenated: \" + (24 + 45);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "78246ee6-ebc1-42a7-b1e4-4edb0ea347e0",
+      "line" : {
+        "id" : "bbd87545-a0da-4ebd-9051-68d3d6b1ee52",
+        "number" : 0,
+        "content" : "String str1 = \"24 and 45 concatenated: \" + \"24 + 45\";",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "f776ba63-6af5-48f4-ad65-e28668e745d8",
+      "line" : {
+        "id" : "72fc03d2-d732-4d19-a897-e39e8eda77a0",
+        "number" : 0,
+        "content" : "String str2 = \"24 and 45 added: \" + 24 + 45;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "36afa1e6-afd6-4214-9b65-59b49babde4f",
+      "line" : {
+        "id" : "f5924b97-ab81-42c9-9354-598f354815fb",
+        "number" : 0,
+        "content" : "String str2 = \"24 and 45 added: \" + \"24 + 45\";",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "6ec8d200-ee78-4842-a65b-05f9b4bcadb5",
+      "line" : {
+        "id" : "8b065680-cd9c-4f0d-ac9e-bf068b1254ef",
+        "number" : 6,
+        "content" : "\t\tString str1 = \"24 and 45 concatenated: \" + 24 + 45;",
+        "commentList" : [ "We use the + operations to create the first string that we want to print. In this statement + operations perform string concatenation, because the operators are executed left to right. The first operator concatenates the string with the first number (24), creating a larger string. Then, that string is concatenated with the second number (45), creating an even larger string, which gets printed." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We use the + operations to create the first string that we want to print. In this statement + operations perform string concatenation, because the operators are executed left to right. The first operator concatenates the string with the first number (24), creating a larger string. Then, that string is concatenated with the second number (45), creating an even larger string, which gets printed." ]
+    }, {
+      "id" : "61f6edfb-e2d0-4a3f-b78f-47814fc26f2c",
+      "line" : {
+        "id" : "6519491e-8258-4a8d-a4f1-304aba18cac8",
+        "number" : 9,
+        "content" : "\t\tString str2 = \"24 and 45 added: \" + (24 + 45);",
+        "commentList" : [ "In the second string that we want to print, we use parentheses to group the + operation with the two numeric operands. This forces that operation to happen first. Because both operands are numbers, the numbers are added in the arithmetic sense, producing the result 69. That number is then concatenated with the string, producing a larger string that gets printed." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "In the second string that we want to print, we use parentheses to group the + operation with the two numeric operands. This forces that operation to happen first. Because both operands are numbers, the numbers are added in the arithmetic sense, producing the result 69. That number is then concatenated with the string, producing a larger string that gets printed." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "9eac61be-c5a5-4a35-8b58-5914cf647984",
+    "name" : "String Concatenation (Case 2)",
+    "order" : 1,
+    "language" : "JAVA",
+    "activityName" : "strings.addition",
+    "fileName" : "StringAddition2.java",
+    "goalDescription" : "Construct a program that prints the text \"333\", \"63\", and \"36\".",
+    "correctOutput" : "333\n63\n36\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "b0ffd946-2c12-47f4-b758-96290a768ef7",
+      "number" : 1,
+      "content" : "public class StringAddition2",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2876eef4-f315-423c-a053-3729635407f9",
+      "number" : 2,
+      "content" : "{",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "bdddc92f-1473-4fd1-8f8c-489855a01d3b",
+      "number" : 3,
+      "content" : "\tpublic static void main (String[] args)",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "75ca5b68-1c89-4432-ba48-3dc7c92e75d2",
+      "number" : 4,
+      "content" : "\t{",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c284a02b-4eec-42fa-a3f5-4c7069aaea74",
+      "number" : 5,
+      "content" : "\t\t//Step 1:Print the text \"333\"",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f8ccb09d-cb14-4428-804c-0ac282ed812e",
+      "number" : 6,
+      "content" : "\t\tSystem.out.println(\"3\" + 3 + 3);",
+      "commentList" : [ "We could get the first string that we want to print by using the + operations to concatenate the string 3 with two integers (each with value 3). Since the first parameter is a string, everything rest will be a string concatenation.<br> The final string gets printed followed by the end-of-line character at the end." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3962246a-7636-4b96-a4ab-1fec02b6d094",
+      "number" : 7,
+      "content" : "\t\t//Step 2: Print the text \"63\"",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "bbc5c3e5-41e3-4a36-8736-30299bc2d8b7",
+      "number" : 8,
+      "content" : "\t\tSystem.out.println(3 + 3 + \"3\");",
+      "commentList" : [ "We could create the second string that we want to print by first adding the two integers (each with value 3) and then concatenating the result of numeric addition with the string 3. In this case, first left to right expression is evaluated (giving 3+3=6) and then string 3 is appended to result of that evaluation giving 63 as output.<br>The final string gets printed followed by the end-of-line character at the end." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2489cff5-de32-4b7a-a51f-236d5345a361",
+      "number" : 9,
+      "content" : "\t\t//Step 3: Print the text \"36\"",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c0841c46-a52f-48a9-b63c-3496c35e6b5f",
+      "number" : 10,
+      "content" : "\t\tSystem.out.println(\"3\" + (3 + 3));",
+      "commentList" : [ "We could create the third string that we want to print by concatenating the string 3 with the result returned by adding two integers (each with value 3). We use parentheses to group the + operation with the two numeric operands. This forces that operation to happen first. Because both operands are numbers, the numbers are added in the arithmetic sense, producing the result 6. The integer 6 is then concatenated with the string 3, producing a larger string.<br>The final string gets printed followed by the end-of-line character at the end." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "04ddd210-3d2d-4304-b804-1fffc18d7e0d",
+      "number" : 11,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "f08a3e65-9555-47bd-a302-42a22412eb0a",
+      "number" : 12,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "f52576e1-8850-4f8c-956c-ce213a0dfa9d",
+      "line" : {
+        "id" : "b2510c87-7099-4839-a409-d007e831dca5",
+        "number" : 0,
+        "content" : "System.out.println(\"6\" + 1 + 2);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "7b441fba-b3e8-494a-8411-be0cb00f34d8",
+      "line" : {
+        "id" : "42432950-f2cb-4089-bd03-899dd89cb877",
+        "number" : 0,
+        "content" : "System.out.println(\"\" + 60 + 3);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "94264c4d-5790-417e-b70a-9d337598abd3",
+      "line" : {
+        "id" : "e44c7ded-87a8-49f0-b468-79fefc09b345",
+        "number" : 0,
+        "content" : "System.out.println((\"3\" + 3) + 3);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "d569579b-76b3-4ec8-9c48-7a5752873983",
+      "line" : {
+        "id" : "ed0c7c80-6ac1-4000-a17d-a3e53f364b3b",
+        "number" : 0,
+        "content" : "System.out.println(3 + \"3\" + 3);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "ef0d1d8b-cfa1-4b8a-9e07-7ef0aa7d5c2b",
+      "line" : {
+        "id" : "bbc5c3e5-41e3-4a36-8736-30299bc2d8b7",
+        "number" : 8,
+        "content" : "\t\tSystem.out.println(3 + 3 + \"3\");",
+        "commentList" : [ "We could create the second string that we want to print by first adding the two integers (each with value 3) and then concatenating the result of numeric addition with the string 3. In this case, first left to right expression is evaluated (giving 3+3=6) and then string 3 is appended to result of that evaluation giving 63 as output.<br>The final string gets printed followed by the end-of-line character at the end." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We could create the second string that we want to print by first adding the two integers (each with value 3) and then concatenating the result of numeric addition with the string 3. In this case, first left to right expression is evaluated (giving 3+3=6) and then string 3 is appended to result of that evaluation giving 63 as output.<br>The final string gets printed followed by the end-of-line character at the end." ]
+    }, {
+      "id" : "3048a847-2651-4865-9326-e68fad6642f1",
+      "line" : {
+        "id" : "c0841c46-a52f-48a9-b63c-3496c35e6b5f",
+        "number" : 10,
+        "content" : "\t\tSystem.out.println(\"3\" + (3 + 3));",
+        "commentList" : [ "We could create the third string that we want to print by concatenating the string 3 with the result returned by adding two integers (each with value 3). We use parentheses to group the + operation with the two numeric operands. This forces that operation to happen first. Because both operands are numbers, the numbers are added in the arithmetic sense, producing the result 6. The integer 6 is then concatenated with the string 3, producing a larger string.<br>The final string gets printed followed by the end-of-line character at the end." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We could create the third string that we want to print by concatenating the string 3 with the result returned by adding two integers (each with value 3). We use parentheses to group the + operation with the two numeric operands. This forces that operation to happen first. Because both operands are numbers, the numbers are added in the arithmetic sense, producing the result 6. The integer 6 is then concatenated with the string 3, producing a larger string.<br>The final string gets printed followed by the end-of-line character at the end." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "20c48f29-f700-4b6b-b055-34ef1b262978",
+      "alternativeTileIds" : "ed0c7c80-6ac1-4000-a17d-a3e53f364b3b,e44c7ded-87a8-49f0-b468-79fefc09b345",
+      "output" : "333\n333\n333\n",
+      "userInput" : ""
+    }, {
+      "id" : "0607ebf9-ac22-4ec4-9933-128995ac9372",
+      "alternativeTileIds" : "e44c7ded-87a8-49f0-b468-79fefc09b345,ed0c7c80-6ac1-4000-a17d-a3e53f364b3b",
+      "output" : "333\n333\n333\n",
+      "userInput" : ""
+    }, {
+      "id" : "059edb0d-4760-46c5-a79e-e27cf02d141e",
+      "alternativeTileIds" : "ed0c7c80-6ac1-4000-a17d-a3e53f364b3b,bbc5c3e5-41e3-4a36-8736-30299bc2d8b7",
+      "output" : "333\n333\n63\n",
+      "userInput" : ""
+    }, {
+      "id" : "263f547c-ca5d-49f7-af54-af8e2d08d710",
+      "alternativeTileIds" : "bbc5c3e5-41e3-4a36-8736-30299bc2d8b7,ed0c7c80-6ac1-4000-a17d-a3e53f364b3b",
+      "output" : "333\n63\n333\n",
+      "userInput" : ""
+    }, {
+      "id" : "a20ec0f2-064c-42d2-b31a-139b7bddc3a7",
+      "alternativeTileIds" : "e44c7ded-87a8-49f0-b468-79fefc09b345,bbc5c3e5-41e3-4a36-8736-30299bc2d8b7",
+      "output" : "333\n333\n63\n",
+      "userInput" : ""
+    }, {
+      "id" : "b4a626ab-3d9c-4185-b3a7-10c9ed709df1",
+      "alternativeTileIds" : "bbc5c3e5-41e3-4a36-8736-30299bc2d8b7,e44c7ded-87a8-49f0-b468-79fefc09b345",
+      "output" : "333\n63\n333\n",
+      "userInput" : ""
+    }, {
+      "id" : "a2256954-8b1e-484c-8d8b-11649df32803",
+      "alternativeTileIds" : "ed0c7c80-6ac1-4000-a17d-a3e53f364b3b,c0841c46-a52f-48a9-b63c-3496c35e6b5f",
+      "output" : "333\n333\n36\n",
+      "userInput" : ""
+    }, {
+      "id" : "ec74e0d5-efc5-49e9-beae-0e7d2210631c",
+      "alternativeTileIds" : "c0841c46-a52f-48a9-b63c-3496c35e6b5f,ed0c7c80-6ac1-4000-a17d-a3e53f364b3b",
+      "output" : "333\n36\n333\n",
+      "userInput" : ""
+    }, {
+      "id" : "a7a28271-1b62-4f38-b694-b7269101f268",
+      "alternativeTileIds" : "e44c7ded-87a8-49f0-b468-79fefc09b345,c0841c46-a52f-48a9-b63c-3496c35e6b5f",
+      "output" : "333\n333\n36\n",
+      "userInput" : ""
+    }, {
+      "id" : "32d699e9-c96e-48e7-b39d-6102d6c6d526",
+      "alternativeTileIds" : "c0841c46-a52f-48a9-b63c-3496c35e6b5f,e44c7ded-87a8-49f0-b468-79fefc09b345",
+      "output" : "333\n36\n333\n",
+      "userInput" : ""
+    }, {
+      "id" : "e5aa5dba-2843-42f3-a12b-947c137a936b",
+      "alternativeTileIds" : "c0841c46-a52f-48a9-b63c-3496c35e6b5f,bbc5c3e5-41e3-4a36-8736-30299bc2d8b7",
+      "output" : "333\n36\n63\n",
+      "userInput" : ""
+    }, {
+      "id" : "4db2ede4-2705-4b71-909a-02c3042b5fad",
+      "alternativeTileIds" : "ed0c7c80-6ac1-4000-a17d-a3e53f364b3b,42432950-f2cb-4089-bd03-899dd89cb877",
+      "output" : "333\n333\n603\n",
+      "userInput" : ""
+    }, {
+      "id" : "3f4de82c-3c51-4658-ad25-8ca0d6766ba5",
+      "alternativeTileIds" : "42432950-f2cb-4089-bd03-899dd89cb877,ed0c7c80-6ac1-4000-a17d-a3e53f364b3b",
+      "output" : "333\n603\n333\n",
+      "userInput" : ""
+    }, {
+      "id" : "583869c8-3594-4a75-b4ff-1eb19d411ba5",
+      "alternativeTileIds" : "e44c7ded-87a8-49f0-b468-79fefc09b345,42432950-f2cb-4089-bd03-899dd89cb877",
+      "output" : "333\n333\n603\n",
+      "userInput" : ""
+    }, {
+      "id" : "6a765a8d-46a4-43e6-97ca-286f0e60fde6",
+      "alternativeTileIds" : "42432950-f2cb-4089-bd03-899dd89cb877,e44c7ded-87a8-49f0-b468-79fefc09b345",
+      "output" : "333\n603\n333\n",
+      "userInput" : ""
+    }, {
+      "id" : "43c86f87-a59b-4091-afd9-d987eebe8fcc",
+      "alternativeTileIds" : "bbc5c3e5-41e3-4a36-8736-30299bc2d8b7,42432950-f2cb-4089-bd03-899dd89cb877",
+      "output" : "333\n63\n603\n",
+      "userInput" : ""
+    }, {
+      "id" : "27acb1e2-9d23-443b-ad86-c2564b181812",
+      "alternativeTileIds" : "42432950-f2cb-4089-bd03-899dd89cb877,bbc5c3e5-41e3-4a36-8736-30299bc2d8b7",
+      "output" : "333\n603\n63\n",
+      "userInput" : ""
+    }, {
+      "id" : "3e21f948-88a6-479c-8c84-87b8c3efe8a1",
+      "alternativeTileIds" : "c0841c46-a52f-48a9-b63c-3496c35e6b5f,42432950-f2cb-4089-bd03-899dd89cb877",
+      "output" : "333\n36\n603\n",
+      "userInput" : ""
+    }, {
+      "id" : "4e703f29-bfdd-40dd-8315-1fedd2a2cdf2",
+      "alternativeTileIds" : "42432950-f2cb-4089-bd03-899dd89cb877,c0841c46-a52f-48a9-b63c-3496c35e6b5f",
+      "output" : "333\n603\n36\n",
+      "userInput" : ""
+    }, {
+      "id" : "fc786f06-9ba1-4a6a-a242-2d8d54d4446d",
+      "alternativeTileIds" : "ed0c7c80-6ac1-4000-a17d-a3e53f364b3b,b2510c87-7099-4839-a409-d007e831dca5",
+      "output" : "333\n333\n612\n",
+      "userInput" : ""
+    }, {
+      "id" : "12d09f8f-146c-46e0-82ba-b04badd31b02",
+      "alternativeTileIds" : "b2510c87-7099-4839-a409-d007e831dca5,ed0c7c80-6ac1-4000-a17d-a3e53f364b3b",
+      "output" : "333\n612\n333\n",
+      "userInput" : ""
+    }, {
+      "id" : "9bf81c53-88f8-458a-987b-17827a8648f5",
+      "alternativeTileIds" : "e44c7ded-87a8-49f0-b468-79fefc09b345,b2510c87-7099-4839-a409-d007e831dca5",
+      "output" : "333\n333\n612\n",
+      "userInput" : ""
+    }, {
+      "id" : "7b4e91f9-6892-4c95-bc1b-5581753236a8",
+      "alternativeTileIds" : "b2510c87-7099-4839-a409-d007e831dca5,e44c7ded-87a8-49f0-b468-79fefc09b345",
+      "output" : "333\n612\n333\n",
+      "userInput" : ""
+    }, {
+      "id" : "727064e7-cf40-4c8f-8bfa-add202034d39",
+      "alternativeTileIds" : "bbc5c3e5-41e3-4a36-8736-30299bc2d8b7,b2510c87-7099-4839-a409-d007e831dca5",
+      "output" : "333\n63\n612\n",
+      "userInput" : ""
+    }, {
+      "id" : "9a85946c-c26b-4124-9865-c4e80b465e8b",
+      "alternativeTileIds" : "b2510c87-7099-4839-a409-d007e831dca5,bbc5c3e5-41e3-4a36-8736-30299bc2d8b7",
+      "output" : "333\n612\n63\n",
+      "userInput" : ""
+    }, {
+      "id" : "1e41ab61-a1ae-43a9-85c7-c7a709be9fea",
+      "alternativeTileIds" : "c0841c46-a52f-48a9-b63c-3496c35e6b5f,b2510c87-7099-4839-a409-d007e831dca5",
+      "output" : "333\n36\n612\n",
+      "userInput" : ""
+    }, {
+      "id" : "fc956b8e-5daa-44ab-873b-5276d4f8e6ba",
+      "alternativeTileIds" : "b2510c87-7099-4839-a409-d007e831dca5,c0841c46-a52f-48a9-b63c-3496c35e6b5f",
+      "output" : "333\n612\n36\n",
+      "userInput" : ""
+    }, {
+      "id" : "ac68fcce-0a3e-4270-b276-00445856bd65",
+      "alternativeTileIds" : "42432950-f2cb-4089-bd03-899dd89cb877,b2510c87-7099-4839-a409-d007e831dca5",
+      "output" : "333\n603\n612\n",
+      "userInput" : ""
+    }, {
+      "id" : "ce462146-b721-432e-b593-2b0fda27cc5f",
+      "alternativeTileIds" : "b2510c87-7099-4839-a409-d007e831dca5,42432950-f2cb-4089-bd03-899dd89cb877",
+      "output" : "333\n612\n603\n",
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

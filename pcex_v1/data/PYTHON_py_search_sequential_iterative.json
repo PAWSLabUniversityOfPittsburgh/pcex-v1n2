@@ -1,0 +1,939 @@
+{
+  "id" : "ce4e4ead-5c06-49b9-b87b-1d39cfb175bc",
+  "language" : "PYTHON",
+  "activityName" : "py_search_sequential_iterative",
+  "activityGoals" : [ {
+    "id" : "a3820e8a-c3be-4330-b0f2-263e147b420d",
+    "name" : "Iterative Sequential Search",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_search_sequential_iterative",
+    "fileName" : "search_sequential_iterative.py",
+    "goalDescription" : "Construct a function that uses sequential search to find if a specific value is in a list (known as a \"key\"). Recall: Sequential search compares the key to each value in the list, in sequence, until a matching value is found. The function then returns the index of the matching value in the original list. If no matching value is found, -1 is returned.",
+    "correctOutput" : "7",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "77e58641-39e4-4711-90c5-64c51f0b2029",
+      "number" : 1,
+      "content" : "# Step 1: Define the sequential search function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ab1e318c-e48b-48c3-87bf-4cd45fb7c79a",
+      "number" : 2,
+      "content" : "def sequential_search(data, key):",
+      "commentList" : [ "sequential_search function is defined, and two objects are passed in. \"data\" is the list of data to be searched, and \"key\" is the value you want to find the index of in \"data\"." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "60f104e1-bf19-41d9-a413-bc2371c97c36",
+      "number" : 3,
+      "content" : "    # Step 1.1: Set default values",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b2195133-55dc-407c-b082-0fa9abc054eb",
+      "number" : 4,
+      "content" : "    found = False",
+      "commentList" : [ "\"found\" is initially set to False because we have not searched through the data yet. If we find the key in the data, \"found\" is changed to \"True\".", "\"index\" is set to 0 because we start searching the data from the beginning." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b6450b58-9bf1-471d-bc84-badceee9e613",
+      "number" : 5,
+      "content" : "    index = 0",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "f70440b0-8446-487c-a227-5217185c3124",
+      "number" : 6,
+      "content" : "    # Step 1.2: Iterate through data until key is found",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "7c541e48-e131-4623-9e51-fd5a90cbb55f",
+      "number" : 7,
+      "content" : "    while(not found and index < len(data)):",
+      "commentList" : [ "A while loop is used to iterate through the data until a value in \"data\" matches the value of \"key\", or until the end of the list \"data\" is reached.", "Index is incremented by 1 for each iteration of the while loop while the key is not found. When the key is found, the index is is that of the key in the data list." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "3c17f9e4-146a-4570-b9f6-3a2dc9dcd922",
+      "number" : 8,
+      "content" : "        if (key == data[index]):",
+      "commentList" : [ "Every value in \"data\" is compared to \"key\". At any point the value in \"data\" matches \"key\", \"found\" is changed to \"True\"." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "28d2c04b-6c53-4d0a-80df-ec878651fb01",
+      "number" : 9,
+      "content" : "            found = True",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "c81e7576-a946-4308-a3ce-db1ecf32cdc3",
+      "number" : 10,
+      "content" : "        else:",
+      "commentList" : [ "If the value in \"data\" does not match \"key\", index is incremented by 1." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "cd33ab9e-a563-4587-b1d5-0c266646da26",
+      "number" : 11,
+      "content" : "            index = index + 1",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "55fa045a-f4dd-470f-9126-1d681b5018b5",
+      "number" : 12,
+      "content" : "    # Step 1.3: Consider other possibilities",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e0d39ebc-d55b-4616-abb3-7b9c9c6fb946",
+      "number" : 13,
+      "content" : "    if not found:",
+      "commentList" : [ "If the key is not found in \"data\", -1 is returned as a convention.", "\"index\" will equal the length of the data list if the key is not found in \"data\", so the while loop stops. -1 is returned as a convention when a value is not found." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "7898341d-b6da-47fa-a729-d969e326b5b1",
+      "number" : 14,
+      "content" : "        index = -1",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2aabee0a-ac77-4e12-8c42-ffe3576da6da",
+      "number" : 15,
+      "content" : "    return index",
+      "commentList" : [ "\"index\" represents the index of the \"key\" in the list \"data\". If \"key\" is not found in \"data\", -1 is returned." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "fa588733-6746-4c7d-a204-52dae77d12c6",
+      "number" : 16,
+      "content" : "# Step 2: Test the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b40b0e17-aace-41d1-9d80-bd2871e59461",
+      "number" : 17,
+      "content" : "numbers = [10, 25, 30, 50, 55, 60, 70, 75, 80, 95]",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "57175839-82eb-4d86-b60d-b5d2d73a373a",
+      "number" : 18,
+      "content" : "print(sequential_search(numbers,75))",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "abdc80e2-c4bc-4acd-a52e-b8e9030b6145",
+      "line" : {
+        "id" : "695ca742-21fd-4dd4-9be7-e10b4f811dd1",
+        "number" : 0,
+        "content" : "",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "53f9b367-b8f3-4fd9-9168-950e1abdc54e",
+      "line" : {
+        "id" : "9a58056f-a44b-489c-96e0-bd025d3bb56c",
+        "number" : 0,
+        "content" : "",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "06536be8-c721-42f5-b923-524e358d8468",
+      "line" : {
+        "id" : "bfee7885-ac8c-4020-b907-18be44177b57",
+        "number" : 0,
+        "content" : "",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "6bddbf66-718c-41bf-ac1b-c759733c2caf",
+    "name" : "Iterative Sequential Search",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_search_sequential_iterative",
+    "fileName" : "search_sequential_iterative_challenge.py",
+    "goalDescription" : "Construct a function that uses sequential search to find if a specific value is in a list (known as a \"key\"). Recall: Sequential search compares the key to each value in the list in sequence until it finds a matching value. The function then returns the index of the matching value in the list. If no matching value is found, -1 is returned.",
+    "correctOutput" : "  File \"<string>\", line 17\n    stations = [\\'WEM\\',\\'Southgate\\',\\'Clareview\\',\\'Stadium\\',\\'Millwoods\\',\\'Strathcona\\']\n                                                                                            ^\nSyntaxError: unexpected character after line continuation character",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "5a089d9a-c98e-4891-b181-e21a6ee503d9",
+      "number" : 1,
+      "content" : "# Step 1: Define the sequential search function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "cd463d8e-653f-4b10-88a0-0011b7b9ff8f",
+      "number" : 2,
+      "content" : "def sequential_search(data, key):",
+      "commentList" : [ "sequential_search function is defined, and two objects are passed in. \"data\" is the list of data to be searched, and \"key\" is the value you want to find the index of in \"data\"." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "730a6715-0f7a-46e3-8a6b-35642a4a6171",
+      "number" : 3,
+      "content" : "    # Step 1.1: Set default values",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "91970c8b-66a2-4078-818f-7f651364e443",
+      "number" : 4,
+      "content" : "    found = False",
+      "commentList" : [ "\"found\" is initially set to False because we have not searched through the data yet. If we find the key in the data, \"found\" is changed to \"True\".", "\"index\" is set to 0 because we start searching the data from the beginning." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "94a9293e-6b21-4c67-b298-ee510a615cae",
+      "number" : 5,
+      "content" : "    index = 0",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "99e9960f-7e51-4186-b607-13cc52894e0a",
+      "number" : 6,
+      "content" : "    # Step 1.2: Iterate through data until key is found",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "4d6f89aa-6f9c-4019-a773-ed299737fb71",
+      "number" : 7,
+      "content" : "    while(not found and index < len(data)):",
+      "commentList" : [ "A while loop is used to iterate through the data until a value in \"data\" matches the value of \"key\", or until the end of the list \"data\" is reached.", "Index is incremented by 1 for each iteration of the while loop while the key is not found. When the key is found, the index is is that of the key in the data list." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "639ad68b-0807-4e73-a70b-a229138dc428",
+      "number" : 8,
+      "content" : "        if (key == data[index]):",
+      "commentList" : [ "Every value in \"data\" is compared to \"key\". At any point the value in \"data\" matches \"key\", \"found\" is changed to \"True\"." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d893d981-412e-4c1c-abf7-1f9debe3140e",
+      "number" : 9,
+      "content" : "            found = True",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "e78dd08d-66c0-4a53-be57-845e08e656b7",
+      "number" : 10,
+      "content" : "        else:",
+      "commentList" : [ "If the value in \"data\" does not match \"key\", index is incremented by 1." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "cf9d15db-9d73-4b0e-8ff1-9adccbdef675",
+      "number" : 11,
+      "content" : "            index = index + 1",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "e309caed-4703-443b-acc9-3eac4ab9a365",
+      "number" : 12,
+      "content" : "    # Step 1.3: Consider other possibilities",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "19d778f4-b378-468a-86f1-90da9dda7dd6",
+      "number" : 13,
+      "content" : "    if not found:",
+      "commentList" : [ "If the key is not found in \"data\", -1 is returned as a convention.", "\"index\" will equal the length of the data list if the key is not found in \"data\", so the while loop stops. -1 is returned as a convention when a value is not found." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "5e6b96f4-3144-4b15-9efe-278ffeaeb8ab",
+      "number" : 14,
+      "content" : "        index = -1",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "46f9d776-8783-4aa1-93ce-442d0f61d9cb",
+      "number" : 15,
+      "content" : "    return index",
+      "commentList" : [ "\"index\" represents the index of the \"key\" in the list \"data\". If \"key\" is not found in \"data\", -1 is returned." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "efbda739-0bef-4829-9911-3b64a6e33751",
+      "number" : 16,
+      "content" : "# Step 2: Test the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "98a69645-5760-4728-8f36-1c1125bab03f",
+      "number" : 17,
+      "content" : "stations = ['WEM','Southgate','Clareview','Stadium','Millwoods','Strathcona']",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6d501d38-0072-44df-8136-9e37bc375956",
+      "number" : 18,
+      "content" : "print(sequential_search(stations,'Westmount'))",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "00fb35cf-25f6-4f4f-b5ed-ac78c9a272ae",
+      "line" : {
+        "id" : "0154b615-0a4f-458e-a5e1-c96ec345cd7b",
+        "number" : 0,
+        "content" : "if (key == data):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "20892e19-4fc4-4668-87e1-607b8be68cf4",
+      "line" : {
+        "id" : "1810c837-7ef8-41b4-a91a-57f28e3aa9a6",
+        "number" : 0,
+        "content" : "while(not found and index <= len(data)):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "2d0dc6dd-b6f1-42c9-9bc5-4c605ad0f292",
+      "line" : {
+        "id" : "077b51ad-b97d-4ef5-8f91-79910ef219c6",
+        "number" : 0,
+        "content" : "return index+1",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "2566a1ba-456a-4637-94c5-5e20a2637b49",
+      "line" : {
+        "id" : "4d6f89aa-6f9c-4019-a773-ed299737fb71",
+        "number" : 7,
+        "content" : "    while(not found and index < len(data)):",
+        "commentList" : [ "A while loop is used to iterate through the data until a value in \"data\" matches the value of \"key\", or until the end of the list \"data\" is reached.", "Index is incremented by 1 for each iteration of the while loop while the key is not found. When the key is found, the index is is that of the key in the data list." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "A while loop is used to iterate through the data until a value in \"data\" matches the value of \"key\", or until the end of the list \"data\" is reached.", "Index is incremented by 1 for each iteration of the while loop while the key is not found. When the key is found, the index is is that of the key in the data list." ]
+    }, {
+      "id" : "dea9ddd9-fbe0-4e56-964e-d417ccef6ac8",
+      "line" : {
+        "id" : "639ad68b-0807-4e73-a70b-a229138dc428",
+        "number" : 8,
+        "content" : "        if (key == data[index]):",
+        "commentList" : [ "Every value in \"data\" is compared to \"key\". At any point the value in \"data\" matches \"key\", \"found\" is changed to \"True\"." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "Every value in \"data\" is compared to \"key\". At any point the value in \"data\" matches \"key\", \"found\" is changed to \"True\"." ]
+    }, {
+      "id" : "27644a61-3adb-4bf2-88e7-3683e2522934",
+      "line" : {
+        "id" : "46f9d776-8783-4aa1-93ce-442d0f61d9cb",
+        "number" : 15,
+        "content" : "    return index",
+        "commentList" : [ "\"index\" represents the index of the \"key\" in the list \"data\". If \"key\" is not found in \"data\", -1 is returned." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "\"index\" represents the index of the \"key\" in the list \"data\". If \"key\" is not found in \"data\", -1 is returned." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "f089f3af-562a-4523-92af-80dd6ea463f7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2ac0d478-909d-4bd3-b8c4-53286ff0b0b1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b9027099-8c25-4796-be5c-f8cb8a4a5c0a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9ad48402-ee7e-4992-af9d-0dcc35aae2fa",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "447116a8-bdac-4855-88e6-471032d090e8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8089c363-baa6-4427-b90c-4c01235d3271",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c137ab79-8590-4ed8-9aa2-d1396cdf86c3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0b5fd13a-acc6-4587-b902-9c0082fe3932",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a7f79671-9038-41d4-befb-cbf38a6d9cff",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1a8951b7-fec1-41c5-956c-76692459cc42",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4d6de2c7-9a11-4e81-9fc0-1b4d7220f62c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f5be3368-d74a-4dd0-b3f1-328b1da4210c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e14352d7-7545-4595-ada6-5af874abc880",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f92b2e03-97c4-4332-b57e-95ce071d1a90",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "dd88cf39-2c01-4f4e-bfd8-bc38d8f35b6a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9b98d14e-dfd3-4277-b01e-a88567c65b1b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c851ab8e-e839-4282-9a3d-3b05aa6916ea",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ba8c2ced-05c5-456c-ab7a-8c531803573e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0c6c6f89-29ac-496a-bf2d-7b85b488ccf6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "dfa1f857-7943-4f45-add6-18eff8a14e1b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a25469c3-9520-4a49-96ab-9cd9b041c0e4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6f4db487-de8b-4f7e-879a-2ac9dd639bed",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6951b4b7-3787-4fe8-b04f-38849e84de84",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0a6d2220-4c96-443b-904e-e14dad07cf18",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "87cb9b48-3969-4ec6-a4ed-625d33fb2d27",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e3192565-0704-4802-9978-6bb9ea8ae9c4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "97e70ad1-e97d-47eb-888e-02cbaf541ece",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2073312f-a035-4d36-b960-b1a603638168",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "030bea76-7972-487e-85aa-f6134ef39f92",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b145ebf6-2c7c-46c0-97bc-4ec2876aa25d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "07d02c5a-da1c-4613-ac1c-eed144a73085",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c29ba0fe-439d-42d0-bc11-820705148df6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0d779128-60ed-45cc-92b5-aae077ce04fc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d5ac472e-bd7a-4226-b8c0-3819530a8e59",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "dea69f98-5df5-4af0-91a1-4315236ed857",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "540eb579-b523-4de8-93cd-c83d47173930",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c2588181-4579-4b5a-8db8-4bae89ee94e3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f92ea573-9a9a-48dd-b00b-1d62126de577",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ac7500da-879e-4166-a57e-874c6ce4e114",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "aea8692f-3640-4edf-b258-5dc57fa88986",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "88b093dd-eecc-42db-88a6-afd9ba189a6b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ab5ce9e7-4761-4cbd-bf6c-8c4629a30f91",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4331ded6-0009-45ef-b35a-f641f036503b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2ef1a078-ac28-41c2-b922-b1e16608cee0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3eb65eb2-da2a-4d60-8aac-bb5516c35a87",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "14b8866f-6471-4bfb-9183-4781107132dc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e419c871-13dc-4111-8c6f-2acaf97cb449",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b92b2818-fb04-45d4-97a7-7a39abe271f9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5f8f353a-de68-4b18-bac0-70d070dd087e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6551edb1-7bab-44d4-9473-a58931db9815",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6c8d794e-1e78-45f0-8f01-fe91ae8ffaad",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fef9d398-22f8-435b-ae63-79f86a359c15",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f8b1c4c7-699f-4ea1-a694-6758a8bc2656",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "cd9fad6c-db41-487d-b564-373873ed35b0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "92a2eb0e-5d86-4870-ba8a-14b7829d55f9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "af2e69c6-6f79-4e13-b9db-0a3f60fcf5bb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "06cc4444-f3e2-44a5-b14c-54201b145ac8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "603fc812-06e3-4139-b077-f6989e704cc0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "661d90cd-d3ba-4ba1-803e-89d5a05f822d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b94b6536-1c67-4f5d-a365-778544fc73af",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "311435f8-95c3-4a84-954d-dd337745fc22",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a9d67f47-8e59-4e62-8b06-f4a8bac5288c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "deb7dc65-2573-41ed-b0ac-866d48e4aa00",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f6752253-89c5-4953-b238-70cdcd878621",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "bf37cc6c-3c96-487e-9ed1-cfc11f9937e7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1e135af3-8fe5-4e27-9e5c-0ffeca138203",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "06e165e1-f663-4c45-8aec-536673e9c532",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1de3d5a0-28a8-46c1-ab91-e32a2f19ee1d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b2f616a9-9e3a-4798-ac1e-6e4eb27944e6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3a3fea71-c652-4ae6-be2b-32d80d77defd",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b1ddf05d-2073-4544-8295-44a9262da4c3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "785614b9-8d8a-4033-9682-a29991d864fb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "203c78a2-679d-408d-ae41-2e7ebd35a0fe",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ea477c8a-5d8d-419a-ab55-218d281ecd1d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b88c47da-d746-47d4-bbb5-6998e5b75758",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b8c8db05-9e3c-42eb-8070-81e9bb4e8168",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "436408cf-19fe-4605-9d45-a60cdf95eca7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "bd94c135-b643-4d7a-a537-5824148f2fcd",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f9adaec5-cb89-48e0-abd7-10dc2722b9e0",
+      "alternativeTileIds" : "46f9d776-8783-4aa1-93ce-442d0f61d9cb,639ad68b-0807-4e73-a70b-a229138dc428,4d6f89aa-6f9c-4019-a773-ed299737fb71",
+      "output" : "  File \"<string>\", line 8\n    if (key == data[index]):\n    ^\nIndentationError: unexpected indent",
+      "userInput" : ""
+    }, {
+      "id" : "ff25d77d-b1fa-4676-962c-b3980f64fa79",
+      "alternativeTileIds" : "46f9d776-8783-4aa1-93ce-442d0f61d9cb,4d6f89aa-6f9c-4019-a773-ed299737fb71,639ad68b-0807-4e73-a70b-a229138dc428",
+      "output" : "  File \"<string>\", line 10\n    else:\n        ^\nIndentationError: unindent does not match any outer indentation level",
+      "userInput" : ""
+    }, {
+      "id" : "e04c979f-e5ec-4463-99ea-88d66e5b8eec",
+      "alternativeTileIds" : "4d6f89aa-6f9c-4019-a773-ed299737fb71,46f9d776-8783-4aa1-93ce-442d0f61d9cb,639ad68b-0807-4e73-a70b-a229138dc428",
+      "output" : "  File \"<string>\", line 8\n    return index\n         ^\nIndentationError: expected an indented block",
+      "userInput" : ""
+    }, {
+      "id" : "bc65b45b-3129-4085-b65c-d90218b6d986",
+      "alternativeTileIds" : "639ad68b-0807-4e73-a70b-a229138dc428,4d6f89aa-6f9c-4019-a773-ed299737fb71,46f9d776-8783-4aa1-93ce-442d0f61d9cb",
+      "output" : "  File \"<string>\", line 7\n    if (key == data[index]):\n    ^\nIndentationError: unexpected indent",
+      "userInput" : ""
+    }, {
+      "id" : "1b86e04a-18f5-4a4c-b03f-c72954b19ab7",
+      "alternativeTileIds" : "639ad68b-0807-4e73-a70b-a229138dc428,46f9d776-8783-4aa1-93ce-442d0f61d9cb,4d6f89aa-6f9c-4019-a773-ed299737fb71",
+      "output" : "  File \"<string>\", line 7\n    if (key == data[index]):\n    ^\nIndentationError: unexpected indent",
+      "userInput" : ""
+    }, {
+      "id" : "65d19581-cd73-410f-b6f6-b9f5168697b8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "16bde5e1-af80-463c-b9bb-723f8f77dfd1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7e495134-ad3e-4621-b91d-8538340b857a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d8ecf444-34e2-44c4-85dc-2c750d579f9d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "143e3223-4f46-45ce-86d8-450615542ba1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c6e992cd-2f90-4f4c-b08a-0c5ecfad5db3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3531968d-0987-419d-b2d8-5f7c1d1d7655",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d7c164de-eb78-4416-9231-79f5a63d5ec9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d6d2c38a-6397-4f4f-86eb-736f9625bfed",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d44e6163-c1ed-46fd-92c6-bd196b0584be",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9a779780-3f18-419c-b0f0-33bb8539261d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "001f7a33-0c76-4c02-8e21-c82209023795",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "682294ca-eb76-44b8-a89c-5516e984f182",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d6d6cbe3-201e-4cf1-b99f-0ad7c3dc5ef5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "efc8e94b-5684-4060-a90b-a6d95b6256b6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "578efaf7-fe18-48cf-9340-f00384183bda",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "352c984e-54d5-4b4a-b7fc-335283fb4d8d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8a2804aa-5edf-4ab4-a618-43995c602cd3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "40a852ec-edb1-4ab5-9964-2c228abf6557",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "466d6d55-d3b9-4661-abe5-b712a58e23b5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3714e130-7225-44de-844b-e6bd7a10c146",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c3954e77-1aa4-4774-b630-15819da97f4e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c0abd286-15a5-4c10-8080-c0fc9b51935a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e79b2ff4-4b99-450d-b0d0-ebb2f89d5867",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8bff5926-32ed-49d5-abe6-4c74a095df38",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f23f05c1-0f46-4bc2-b41b-5e1b5e1f3dda",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e1d0edf3-7591-4c57-a872-d5004807465c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "beeab65a-3d2f-487c-8f6f-38c70cf93e23",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2a265bd3-90f2-44d7-8ff6-6852ed818f6b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "79b4c7e0-b997-4236-adfd-a769d4ad31b0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "573878ac-8954-4d25-8ad9-590a4843130e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7cfae072-2e71-498a-ac61-0a9c2fd287e0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9f17da35-5ec1-4d5d-a1e1-2acce8d8b3e2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4b97670c-2f8e-456f-8f80-f023e259a1f2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7225328d-a721-4d4e-ad04-f0295fe660da",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "016047e8-6020-4226-a6b6-afe3410542dd",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

@@ -1,0 +1,443 @@
+{
+  "id" : "7076a74a-47f8-4d48-9552-b2dbffe1c6c1",
+  "language" : "JAVA",
+  "activityName" : "strings.equals",
+  "activityGoals" : [ {
+    "id" : "394ae187-5e5c-432c-b27f-f39f2ce1bce8",
+    "name" : "String Comparison (Case 1)",
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "strings.equals",
+    "fileName" : "JStringEqual1.java",
+    "goalDescription" : "Construct the program that first checks the equality of the strings \"HELLO WORLD!\" and \"hello world!\" and then modifies the string \"HELLO WORLD!\" so that it matches the string \"Hello Dave!\".",
+    "correctOutput" : "false\ntrue\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "f41e85a6-0cf6-44f2-9218-9b2ec2c6ec8d",
+      "number" : 1,
+      "content" : "public class JStringEqual1 {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6ade7289-e841-4aa9-ad68-1430c83df300",
+      "number" : 2,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "0a138fca-82eb-4eea-aba5-4f5a5dcc9c0c",
+      "number" : 3,
+      "content" : "\t\t//Step 1: Define the strings",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3a3ba19e-11e1-48f1-b407-507538482ca1",
+      "number" : 4,
+      "content" : "\t\tString str1 = \"HELLO WORLD!\";",
+      "commentList" : [ "The first string variable." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d1df9e8d-484e-4851-afe1-d1225a2e67e8",
+      "number" : 5,
+      "content" : "\t\tString str2 = \"hello world!\";",
+      "commentList" : [ "The second string variable." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0f787261-38d1-430a-8c51-2416bf471080",
+      "number" : 6,
+      "content" : "\t\t//Step 2: Compare the strings \"HELLO WORLD!\" and \"hello world!\" and print the result",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "bcddf989-c4a1-4777-ae7a-864c01e6949a",
+      "number" : 7,
+      "content" : "\t\tSystem.out.println(str1.equals(str2));",
+      "commentList" : [ "We compare the two strings using equals method. This statement prints true if string str1 contains the same characters as string str2 (including case) and false otherwise." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c5bbe1fb-3e18-42c5-9265-3adb5ece2c6a",
+      "number" : 8,
+      "content" : "\t\t//Step 3: Modify the string \"HELLO WORLD!\" to match the string \"Hello Dave!\"",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9165f593-95fa-4a74-8e91-7fb9cb4c0979",
+      "number" : 9,
+      "content" : "\t\tString str3 = \"Hello Dave!\";",
+      "commentList" : [ "The third string variable." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b82f7cce-9ca2-4f43-8373-916d3157b81d",
+      "number" : 10,
+      "content" : "\t\tstr1 = str1.replace(\"HELLO\", \"Hello\");",
+      "commentList" : [ "We need to replace the first word in string \"HELLO WORLD!\" (stored in string str1) with the first word in the string \"Hello Dave!\". The replace method returns a new string that is identical with string str1 except that every occurrence of HELLO is replaced by Hello. Since we want to see this effect in string str1, we need to assign the string returned from the replace method to the string str1.", "Note that the String class is immutable, meaning that all of its methods return a new string and never modify the original string in-place, so the result of invoking a method (including the replace method) in an instance of String must be assigned to a variable or used immediately for the change to take effect." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d75172e6-b9e0-4190-b2cb-58d6dfbb013a",
+      "number" : 11,
+      "content" : "\t\tstr1 = str1.replace(\"WORLD\", \"Dave\");",
+      "commentList" : [ "We need to replace the second word in string \"Hello WORLD!\" (stored in string str1) with the second word in the string \"Hello Dave!\". The replace method returns a new string that is identical with string str1 except that every occurrence of WORLD is replaced by Dave. Since we want to see this effect in string str1, we need to assign the string returned from the replace method to the string str1.", "Note that the String class is immutable, meaning that all of its methods return a new string and never modify the original string in-place, so the result of invoking a method (including the replace method) in an instance of String must be assigned to a variable or used immediately for the change to take effect." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d2def467-209a-4ccb-af3c-387a727c6f33",
+      "number" : 12,
+      "content" : "\t\t//Step 4: Compare the modified string with the string \"Hello Dave!\" and print the result",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "11f11023-41e7-4a0d-bdc6-0eb03e2f2899",
+      "number" : 13,
+      "content" : "\t\tSystem.out.println(str1.equals(str3));",
+      "commentList" : [ "We compare two strings using the equals method. This statement prints true if string str1 contains the same characters as string str3 (including case) and false otherwise. The printed value is followed by the end-of-line character at the end." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1522f888-ecb3-4643-ac24-1d2ac13fdb2e",
+      "number" : 14,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "312bbc51-fe53-43a5-ac9b-4c4e989238ce",
+      "number" : 15,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "32bc94d0-009d-404c-948e-84119ed0dfb1",
+      "line" : {
+        "id" : "b4663b03-bde9-4ae3-a178-5c87608aa110",
+        "number" : 0,
+        "content" : "str1 = str1.replace(\"HELLO\", \"hello\");",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "ee536597-1ac2-4689-a444-b1bc8ce61a57",
+      "line" : {
+        "id" : "a02335c6-cd3b-4182-886e-aaa5dd95ffe2",
+        "number" : 0,
+        "content" : "str1 = str1.replace(\"Hello\", \"HELLO\");",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "4ddaba37-fcb9-41c7-87b6-c8d32e394117",
+      "line" : {
+        "id" : "bd6ad65b-28f9-4d2d-a9d5-88caca470462",
+        "number" : 0,
+        "content" : "str1 = str1.replace(\"Dave\", \"WORLD\");",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "e2385ee0-80e2-41bc-84bb-7f5187f5b1c7",
+      "line" : {
+        "id" : "644a9d2f-9e22-4897-af41-4b9c28f37192",
+        "number" : 0,
+        "content" : "str1 = str1.replace(\"World\", \"Dave\");",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "b4c4045a-7923-4b46-9609-24626745286f",
+      "line" : {
+        "id" : "b82f7cce-9ca2-4f43-8373-916d3157b81d",
+        "number" : 10,
+        "content" : "\t\tstr1 = str1.replace(\"HELLO\", \"Hello\");",
+        "commentList" : [ "We need to replace the first word in string \"HELLO WORLD!\" (stored in string str1) with the first word in the string \"Hello Dave!\". The replace method returns a new string that is identical with string str1 except that every occurrence of HELLO is replaced by Hello. Since we want to see this effect in string str1, we need to assign the string returned from the replace method to the string str1.", "Note that the String class is immutable, meaning that all of its methods return a new string and never modify the original string in-place, so the result of invoking a method (including the replace method) in an instance of String must be assigned to a variable or used immediately for the change to take effect." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need to replace the first word in string \"HELLO WORLD!\" (stored in string str1) with the first word in the string \"Hello Dave!\". The replace method returns a new string that is identical with string str1 except that every occurrence of HELLO is replaced by Hello. Since we want to see this effect in string str1, we need to assign the string returned from the replace method to the string str1.", "Note that the String class is immutable, meaning that all of its methods return a new string and never modify the original string in-place, so the result of invoking a method (including the replace method) in an instance of String must be assigned to a variable or used immediately for the change to take effect." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "1e491b3a-b16c-4bec-8207-a4bc91ddc0c9",
+    "name" : "String Comparison (Case 2)",
+    "order" : 1,
+    "language" : "JAVA",
+    "activityName" : "strings.equals",
+    "fileName" : "JStringEqual2.java",
+    "goalDescription" : "Construct the program that modifies the string \"hexxo worxd!\" so that it matches (ignoring case) the string \"HELLO WORLD!\".",
+    "correctOutput" : "true\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "b58a4827-1402-4713-9af4-20a7ac647e2d",
+      "number" : 1,
+      "content" : "public class JStringEqual2 {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "1e8f6a31-6fa2-4d14-8bed-8c141913f174",
+      "number" : 2,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "488e845f-4d74-42ec-b205-89e2859de21d",
+      "number" : 3,
+      "content" : "\t\t//Step 1: Define the strings",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "420f6764-8d5b-495e-a907-eb60d6a477fe",
+      "number" : 4,
+      "content" : "\t\tString str1 = \"HELLO WORLD!\";",
+      "commentList" : [ "The first string variable." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a8dde72a-0cee-4312-bd0a-10fdccf8907a",
+      "number" : 5,
+      "content" : "\t\tString str2 = \"hexxo worxd!\";",
+      "commentList" : [ "The second string variable." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ec32c2e2-8774-44ed-8bfb-0352618159c5",
+      "number" : 6,
+      "content" : "\t\t//Step 2: Modify the string \"hexxo worxd!\" to match (ignoring case) the string \"HELLO WORLD!\"",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8f694765-dbe7-4294-83ce-edfacbc839cc",
+      "number" : 7,
+      "content" : "\t\tstr2 = str2.replace(\"x\",\"l\");",
+      "commentList" : [ "We need to replace the letter x in the string \"hexxo worxd!\" (stored in string str2) with the letter l to obtain a string that matches (ignoring case) the string \"HELLO WORLD!\". The replace method returns a new string that is identical with string str2 except that every occurrence of x is replaced by l. Since we want to see the effect in string str2, we need to assign the string returned from the replace method to the string str2.", "Note that the String class is immutable, meaning that all of its methods return a new string and never modify the original string in-place, so the result of invoking a method (including the replace method) in an instance of String must be assigned to a variable or used immediately for the change to take effect." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ba82d1aa-e615-446c-81f9-39122091e29f",
+      "number" : 8,
+      "content" : "\t\tSystem.out.println(str2.equalsIgnoreCase(str1));",
+      "commentList" : [ "We compare two strings using the equalsIgnoreCase method. This statement prints true if string str2 contains the same characters as string str1 (not including case) and false otherwise.", "Note that we cannot use the equals() method because the equals() method is case-sensitive and we want the string comparison to be case-insensitive." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b3c00ba7-15d5-4f65-8d59-ee52a2489a81",
+      "number" : 9,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a3e75a37-7f35-444f-a900-7e20dbaf227d",
+      "number" : 10,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "ac5ff3e3-92e1-4749-9c74-9993f064168b",
+      "line" : {
+        "id" : "e5c93a37-fd82-4ee3-ac88-a5c25b7bc19b",
+        "number" : 0,
+        "content" : "str2 = str2.replace(\"xx\",\"l\");",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "98b44041-76e8-4ac4-9886-59b31d5c4219",
+      "line" : {
+        "id" : "7e1dde1c-e769-488f-b3ac-4535892c5d77",
+        "number" : 0,
+        "content" : "str2 = str2.replace(\"l\", \"x\");",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "87282a51-3c3c-4d2a-94f8-3bc272226d54",
+      "line" : {
+        "id" : "9c169090-4631-4281-95f8-3499e6c09ad0",
+        "number" : 0,
+        "content" : "System.out.println(str2.equals(str1));",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "d8346cde-186e-41f4-8722-8cb9661854d1",
+      "line" : {
+        "id" : "b44bd146-9caa-4eb8-a79a-1a499436b44a",
+        "number" : 0,
+        "content" : "System.out.println(str2 == str1);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "587b1f3a-9c7d-4502-8331-4fd2d185d8d1",
+      "line" : {
+        "id" : "8f694765-dbe7-4294-83ce-edfacbc839cc",
+        "number" : 7,
+        "content" : "\t\tstr2 = str2.replace(\"x\",\"l\");",
+        "commentList" : [ "We need to replace the letter x in the string \"hexxo worxd!\" (stored in string str2) with the letter l to obtain a string that matches (ignoring case) the string \"HELLO WORLD!\". The replace method returns a new string that is identical with string str2 except that every occurrence of x is replaced by l. Since we want to see the effect in string str2, we need to assign the string returned from the replace method to the string str2.", "Note that the String class is immutable, meaning that all of its methods return a new string and never modify the original string in-place, so the result of invoking a method (including the replace method) in an instance of String must be assigned to a variable or used immediately for the change to take effect." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need to replace the letter x in the string \"hexxo worxd!\" (stored in string str2) with the letter l to obtain a string that matches (ignoring case) the string \"HELLO WORLD!\". The replace method returns a new string that is identical with string str2 except that every occurrence of x is replaced by l. Since we want to see the effect in string str2, we need to assign the string returned from the replace method to the string str2.", "Note that the String class is immutable, meaning that all of its methods return a new string and never modify the original string in-place, so the result of invoking a method (including the replace method) in an instance of String must be assigned to a variable or used immediately for the change to take effect." ]
+    }, {
+      "id" : "5c1d6f80-eda0-4d00-bcbd-5cd95d133c5a",
+      "line" : {
+        "id" : "ba82d1aa-e615-446c-81f9-39122091e29f",
+        "number" : 8,
+        "content" : "\t\tSystem.out.println(str2.equalsIgnoreCase(str1));",
+        "commentList" : [ "We compare two strings using the equalsIgnoreCase method. This statement prints true if string str2 contains the same characters as string str1 (not including case) and false otherwise.", "Note that we cannot use the equals() method because the equals() method is case-sensitive and we want the string comparison to be case-insensitive." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We compare two strings using the equalsIgnoreCase method. This statement prints true if string str2 contains the same characters as string str1 (not including case) and false otherwise.", "Note that we cannot use the equals() method because the equals() method is case-sensitive and we want the string comparison to be case-insensitive." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "5fac758c-e124-4713-8868-2fe19054b29e",
+      "alternativeTileIds" : "b44bd146-9caa-4eb8-a79a-1a499436b44a,7e1dde1c-e769-488f-b3ac-4535892c5d77",
+      "output" : "false\n",
+      "userInput" : ""
+    }, {
+      "id" : "e784a363-4161-43d3-891a-db869b131c3d",
+      "alternativeTileIds" : "7e1dde1c-e769-488f-b3ac-4535892c5d77,b44bd146-9caa-4eb8-a79a-1a499436b44a",
+      "output" : "false\n",
+      "userInput" : ""
+    }, {
+      "id" : "ed41d712-2dd8-4c39-90d0-7bf0dce80284",
+      "alternativeTileIds" : "b44bd146-9caa-4eb8-a79a-1a499436b44a,ba82d1aa-e615-446c-81f9-39122091e29f",
+      "output" : "false\nfalse\n",
+      "userInput" : ""
+    }, {
+      "id" : "74bfa5c0-219f-4b1e-8ed8-db0bb6827181",
+      "alternativeTileIds" : "ba82d1aa-e615-446c-81f9-39122091e29f,b44bd146-9caa-4eb8-a79a-1a499436b44a",
+      "output" : "false\nfalse\n",
+      "userInput" : ""
+    }, {
+      "id" : "41aa5646-acc9-48dd-9770-8f41b216a6da",
+      "alternativeTileIds" : "7e1dde1c-e769-488f-b3ac-4535892c5d77,ba82d1aa-e615-446c-81f9-39122091e29f",
+      "output" : "false\n",
+      "userInput" : ""
+    }, {
+      "id" : "81988ea0-caf9-4691-88e3-c4677ea68db7",
+      "alternativeTileIds" : "ba82d1aa-e615-446c-81f9-39122091e29f,7e1dde1c-e769-488f-b3ac-4535892c5d77",
+      "output" : "false\n",
+      "userInput" : ""
+    }, {
+      "id" : "3eb3a670-639e-4632-b713-f9c532776829",
+      "alternativeTileIds" : "b44bd146-9caa-4eb8-a79a-1a499436b44a,e5c93a37-fd82-4ee3-ac88-a5c25b7bc19b",
+      "output" : "false\n",
+      "userInput" : ""
+    }, {
+      "id" : "a909d78c-14a2-4dfb-a14c-0dd5eb0a0f4d",
+      "alternativeTileIds" : "e5c93a37-fd82-4ee3-ac88-a5c25b7bc19b,b44bd146-9caa-4eb8-a79a-1a499436b44a",
+      "output" : "false\n",
+      "userInput" : ""
+    }, {
+      "id" : "b03c0f86-124f-48a9-9177-463806b797f5",
+      "alternativeTileIds" : "7e1dde1c-e769-488f-b3ac-4535892c5d77,e5c93a37-fd82-4ee3-ac88-a5c25b7bc19b",
+      "output" : "",
+      "userInput" : ""
+    }, {
+      "id" : "fbac2f4a-65a9-40a0-8487-7f25d24cb4ae",
+      "alternativeTileIds" : "e5c93a37-fd82-4ee3-ac88-a5c25b7bc19b,7e1dde1c-e769-488f-b3ac-4535892c5d77",
+      "output" : "",
+      "userInput" : ""
+    }, {
+      "id" : "a625cd5a-24c1-4614-b016-f438af9132bf",
+      "alternativeTileIds" : "ba82d1aa-e615-446c-81f9-39122091e29f,e5c93a37-fd82-4ee3-ac88-a5c25b7bc19b",
+      "output" : "false\n",
+      "userInput" : ""
+    }, {
+      "id" : "df0bea8f-7c0b-4897-b2de-935060c84b07",
+      "alternativeTileIds" : "e5c93a37-fd82-4ee3-ac88-a5c25b7bc19b,ba82d1aa-e615-446c-81f9-39122091e29f",
+      "output" : "false\n",
+      "userInput" : ""
+    }, {
+      "id" : "5fee74b2-2525-409e-8541-40d7bd6d1a5e",
+      "alternativeTileIds" : "b44bd146-9caa-4eb8-a79a-1a499436b44a,8f694765-dbe7-4294-83ce-edfacbc839cc",
+      "output" : "false\n",
+      "userInput" : ""
+    }, {
+      "id" : "8249b0f3-1278-4779-a516-7e9199e63c60",
+      "alternativeTileIds" : "8f694765-dbe7-4294-83ce-edfacbc839cc,b44bd146-9caa-4eb8-a79a-1a499436b44a",
+      "output" : "false\n",
+      "userInput" : ""
+    }, {
+      "id" : "110f1e2a-ae95-4aaf-81b3-4ce91a61169d",
+      "alternativeTileIds" : "7e1dde1c-e769-488f-b3ac-4535892c5d77,8f694765-dbe7-4294-83ce-edfacbc839cc",
+      "output" : "",
+      "userInput" : ""
+    }, {
+      "id" : "ef7cd272-3876-4972-b9d8-6baa46b8f475",
+      "alternativeTileIds" : "8f694765-dbe7-4294-83ce-edfacbc839cc,7e1dde1c-e769-488f-b3ac-4535892c5d77",
+      "output" : "",
+      "userInput" : ""
+    }, {
+      "id" : "d181b007-894d-498a-a5e4-56d5cfac6ce9",
+      "alternativeTileIds" : "ba82d1aa-e615-446c-81f9-39122091e29f,8f694765-dbe7-4294-83ce-edfacbc839cc",
+      "output" : "false\n",
+      "userInput" : ""
+    }, {
+      "id" : "55688cff-db31-4a7b-b00e-13a69cdb550e",
+      "alternativeTileIds" : "e5c93a37-fd82-4ee3-ac88-a5c25b7bc19b,8f694765-dbe7-4294-83ce-edfacbc839cc",
+      "output" : "",
+      "userInput" : ""
+    }, {
+      "id" : "d1582ef8-242c-49fd-a672-1ec76e6f4e4c",
+      "alternativeTileIds" : "8f694765-dbe7-4294-83ce-edfacbc839cc,e5c93a37-fd82-4ee3-ac88-a5c25b7bc19b",
+      "output" : "",
+      "userInput" : ""
+    }, {
+      "id" : "78a44204-fbc2-42df-86c2-db56fdfce400",
+      "alternativeTileIds" : "b44bd146-9caa-4eb8-a79a-1a499436b44a,9c169090-4631-4281-95f8-3499e6c09ad0",
+      "output" : "false\nfalse\n",
+      "userInput" : ""
+    }, {
+      "id" : "8c08219a-ef5e-48bd-ad27-23343aca4eec",
+      "alternativeTileIds" : "9c169090-4631-4281-95f8-3499e6c09ad0,b44bd146-9caa-4eb8-a79a-1a499436b44a",
+      "output" : "false\nfalse\n",
+      "userInput" : ""
+    }, {
+      "id" : "c85bc785-6138-421e-8b94-a1019669de97",
+      "alternativeTileIds" : "7e1dde1c-e769-488f-b3ac-4535892c5d77,9c169090-4631-4281-95f8-3499e6c09ad0",
+      "output" : "false\n",
+      "userInput" : ""
+    }, {
+      "id" : "58baccec-9884-4cb0-9350-286c1af5bbe6",
+      "alternativeTileIds" : "9c169090-4631-4281-95f8-3499e6c09ad0,7e1dde1c-e769-488f-b3ac-4535892c5d77",
+      "output" : "false\n",
+      "userInput" : ""
+    }, {
+      "id" : "0247e071-6d87-4bb9-b048-a4411e52def3",
+      "alternativeTileIds" : "ba82d1aa-e615-446c-81f9-39122091e29f,9c169090-4631-4281-95f8-3499e6c09ad0",
+      "output" : "false\nfalse\n",
+      "userInput" : ""
+    }, {
+      "id" : "f50be96d-73ba-47c4-9135-07359b2734c2",
+      "alternativeTileIds" : "9c169090-4631-4281-95f8-3499e6c09ad0,ba82d1aa-e615-446c-81f9-39122091e29f",
+      "output" : "false\nfalse\n",
+      "userInput" : ""
+    }, {
+      "id" : "a0ec66c0-f0f2-439f-b46f-2b433f391d91",
+      "alternativeTileIds" : "e5c93a37-fd82-4ee3-ac88-a5c25b7bc19b,9c169090-4631-4281-95f8-3499e6c09ad0",
+      "output" : "false\n",
+      "userInput" : ""
+    }, {
+      "id" : "701078bf-d34e-4793-8be9-1c03d3ddc60e",
+      "alternativeTileIds" : "9c169090-4631-4281-95f8-3499e6c09ad0,e5c93a37-fd82-4ee3-ac88-a5c25b7bc19b",
+      "output" : "false\n",
+      "userInput" : ""
+    }, {
+      "id" : "44349daf-568a-4f61-9fe1-8c48b9deb771",
+      "alternativeTileIds" : "8f694765-dbe7-4294-83ce-edfacbc839cc,9c169090-4631-4281-95f8-3499e6c09ad0",
+      "output" : "false\n",
+      "userInput" : ""
+    }, {
+      "id" : "46af7988-8673-4835-8e97-f4eb86cb7e0e",
+      "alternativeTileIds" : "9c169090-4631-4281-95f8-3499e6c09ad0,8f694765-dbe7-4294-83ce-edfacbc839cc",
+      "output" : "false\n",
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

@@ -1,0 +1,2119 @@
+{
+  "id" : "e847870c-8bc9-4f15-b38e-6745d6c1376a",
+  "language" : "PYTHON",
+  "activityName" : "py_student_score",
+  "activityGoals" : [ {
+    "id" : "9b5357f5-ee58-478a-a82b-be9bc57a9520",
+    "name" : "Creating a Dictionary of Student-Scores Pairs (Case 1) ",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_student_score",
+    "fileName" : "py_score_dict1.py",
+    "goalDescription" : "Assume we have a list of students and a list of their corresponding test scores. Construct a program that has a function which receives these two lists and returns a dictionary that maps each student to the scores of that student.\\nFor example, if the student list is ['Sam', 'Kim', 'Sam'] and the scores list is [15, 10, 14], the program creates the following dictionary:\\n{'Sam': [15, 14], 'Kim': [10]}",
+	"correctOutput" : "{'Joe': [10, 9], 'Tom': [23], 'Barbara': [13], 'Sue': [18, 15], 'Sally': [12]}",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "dae4b602-1ef6-4d96-b563-53f36248722d",
+      "number" : 1,
+      "content" : "#Step 1: Define the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e13a0c38-4706-4ebf-a33b-1577426f898b",
+      "number" : 2,
+      "content" : "def create_dictionary(std_lst, test_lst):",
+      "commentList" : [ "We need to first declare the function so that we can call it later. The following lines declare the function create_dictionary that takes a list of students (referred by variable std_lst) and a list of their corresponding test scores (referred by variable test_lst) and returns a dictionary that maps each student to the scores of that student.<br><br>Note that all statements following the header line are indented." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "3dd6ebec-f7fb-48f3-b50f-a5b09b80685f",
+      "number" : 3,
+      "content" : "    #Step 1.1: Create an empty dictionary",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "76aab1dd-da05-4275-882d-22d4d2081bc7",
+      "number" : 4,
+      "content" : "    res_dict={}",
+      "commentList" : [ "We first need to define a dictionary referred by variable res_dict for storing the scores of each student. We initialize it with an empty dictionary by setting it to a pair of braces {}.<br><br>We need this dictionary to store key-value pairs where each key represents a student and the value that is mapped to that key represents the list of the student's scores." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "f3f5da95-5a59-46da-be9b-9971ba78efcb",
+      "number" : 5,
+      "content" : "    #Step 1.2: Update the dictionary entries as we iterate through the indexes in the given lists",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a2705bde-8e48-4437-b3f0-a7d26c416209",
+      "number" : 6,
+      "content" : "    for i in range(len(std_lst)):",
+      "commentList" : [ "We need to get each student and corresponding test scores for that student. We can do this by iterating over the indexes in the given lists.<br><br>We need the list indexes to start at 0 with every integer number up to but not including the list length. We get this sequence by calling the range(len(std_lst)) function.", "Note that the function len(std_lst) returns the number of the values in the students list. Also note that we could use len(test_lst) in the range function as both lists have equal number of values.", "Note that all statements inside the loop need to be indented with respect to the loop header." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a75ca7ff-2206-4f5f-9fa6-fa7c6f48be02",
+      "number" : 7,
+      "content" : "        if std_lst[i]  in res_dict:",
+      "commentList" : [ "To determine if the student at index i of the students list already exists as the key in the dictionary, we employ the in operator to test membership. Because the in operator implicitly scans the keys in the dictionary looking for a match.", "std_lst[i] gives us the student at index i in the students list.", "If the student at index i of the students list already exists as the key in the dictionary, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e4d5903a-5407-4805-bce0-628b24c02457",
+      "number" : 8,
+      "content" : "            res_dict[ std_lst[i] ].append( test_lst[i] )",
+      "commentList" : [ "When the student at index i of the students list already exists as the key in the dictionary, we call the function append(test_lst[i]) to add the test score at index i of the score list to the end of the list that holds student's test scores." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "3613f2dc-1c7e-457d-93d7-1e5f1cc46926",
+      "number" : 9,
+      "content" : "        else:",
+      "commentList" : [ "When the student at index i of the students list does not exist as the key in the dictionary, we need to add a new entry to the dictionary for the student.", "The statement inside the body of this else statement is executed when the student at index i of the students list does not exist as the key in the dictionary. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "85b5152a-a5cf-4b4f-b574-cfe2e5b57414",
+      "number" : 10,
+      "content" : "            res_dict[ std_lst[i] ] = [ test_lst[i] ]",
+      "commentList" : [ "We need to add the student at index i in the students list as a new key to the dictionary. We need to initialize the value mapped to this key with a list that has the test score at index i of the scores list." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "5b432812-088a-4de6-a65d-5208e9f0e376",
+      "number" : 11,
+      "content" : "    return res_dict",
+      "commentList" : [ "Now that we created the dictionary, we need to return it.", "The return statement, when reached, ends the function call and sends the result back to the caller." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "06c4c444-f0ee-44c9-90f3-7be06c47a22f",
+      "number" : 12,
+      "content" : "#Step 2: Call the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0bb3e463-3544-4907-b842-58ffda904604",
+      "number" : 13,
+      "content" : "names = ['Joe', 'Tom', 'Barbara', 'Sue', 'Sally', 'Joe', 'Sue']",
+      "commentList" : [ "We define list referred by variable names to hold the students names. We initialize the list by separating elements with a comma and enclosing the collection in square brackets [ ]." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "cb5cc685-ef7d-4844-b51d-0128e674d20a",
+      "number" : 14,
+      "content" : "scores=[10, 23, 13, 18, 12, 9, 15]",
+      "commentList" : [ "We define list referred by variable scores to hold the test scores. We initialize the list by separating elements with a comma and enclosing the collection in square brackets [ ]." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "cd13d9b3-6300-49ed-a385-b4efcec2dd99",
+      "number" : 15,
+      "content" : "print(create_dictionary(names, scores))",
+      "commentList" : [ "This statement prints to the default standard output stream the content of the dictionary returned from the function call.", "Note that we do not necessarily have to store the returned dictionary from the function call in a variable. We could use the dictionary returned from the function call directly in the print function.", "Note that the function call must be done after the function is declared. Also note that we can see the content of the dictionary by calling the print function and passing the dictionary to that." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "1de4c75a-99c2-4a2f-b2f7-efb119ed47b1",
+      "line" : {
+        "id" : "1d80f995-cce8-471c-b0c7-d6578f0547f6",
+        "number" : 0,
+        "content" : "if test_lst[i]  in res_dict:",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "2f0eb19a-c275-489c-9a5c-58d8c04e044e",
+      "line" : {
+        "id" : "0ccaa4c6-260c-40fc-8c40-fc2b503e38ba",
+        "number" : 0,
+        "content" : "res_dict[ test_lst[i] ].append( std_lst[i] )",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "5c3f2dbd-1962-4104-87ce-2636e130f0d2",
+      "line" : {
+        "id" : "de6b0b82-c4de-4b0e-a709-fcf8a93255ff",
+        "number" : 0,
+        "content" : "res_dict[ i ].append( std_lst[i] )",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "053120b8-5997-45f4-9c38-05b9b5fa5af9",
+      "line" : {
+        "id" : "b7263b14-0bfd-4b86-a805-c23cc1b332b9",
+        "number" : 0,
+        "content" : "res_dict[ std_lst[i] ] = test_lst[i]",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "dff0bfb7-d0b6-4a87-8274-7ef6e4898479",
+      "line" : {
+        "id" : "a75ca7ff-2206-4f5f-9fa6-fa7c6f48be02",
+        "number" : 7,
+        "content" : "        if std_lst[i]  in res_dict:",
+        "commentList" : [ "To determine if the student at index i of the students list already exists as the key in the dictionary, we employ the in operator to test membership. Because the in operator implicitly scans the keys in the dictionary looking for a match.", "std_lst[i] gives us the student at index i in the students list.", "If the student at index i of the students list already exists as the key in the dictionary, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "To determine if the student at index i of the students list already exists as the key in the dictionary, we employ the in operator to test membership. Because the in operator implicitly scans the keys in the dictionary looking for a match.", "std_lst[i] gives us the student at index i in the students list.", "If the student at index i of the students list already exists as the key in the dictionary, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ]
+    }, {
+      "id" : "b6e19200-0dcf-4581-9e11-5b9b67d236d0",
+      "line" : {
+        "id" : "e4d5903a-5407-4805-bce0-628b24c02457",
+        "number" : 8,
+        "content" : "            res_dict[ std_lst[i] ].append( test_lst[i] )",
+        "commentList" : [ "When the student at index i of the students list already exists as the key in the dictionary, we call the function append(test_lst[i]) to add the test score at index i of the score list to the end of the list that holds student's test scores." ],
+        "indentLevel" : 3
+      },
+      "helpList" : [ "When the student at index i of the students list already exists as the key in the dictionary, we call the function append(test_lst[i]) to add the test score at index i of the score list to the end of the list that holds student's test scores." ]
+    }, {
+      "id" : "d31277ae-8493-4e74-9ff0-b89d19f2709f",
+      "line" : {
+        "id" : "3613f2dc-1c7e-457d-93d7-1e5f1cc46926",
+        "number" : 9,
+        "content" : "        else:",
+        "commentList" : [ "When the student at index i of the students list does not exist as the key in the dictionary, we need to add a new entry to the dictionary for the student.", "The statement inside the body of this else statement is executed when the student at index i of the students list does not exist as the key in the dictionary. Otherwise, the body of this else statement is skipped." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "When the student at index i of the students list does not exist as the key in the dictionary, we need to add a new entry to the dictionary for the student." ]
+    }, {
+      "id" : "4d37251d-7dbf-43f0-8264-5076d1d0ae76",
+      "line" : {
+        "id" : "85b5152a-a5cf-4b4f-b574-cfe2e5b57414",
+        "number" : 10,
+        "content" : "            res_dict[ std_lst[i] ] = [ test_lst[i] ]",
+        "commentList" : [ "We need to add the student at index i in the students list as a new key to the dictionary. We need to initialize the value mapped to this key with a list that has the test score at index i of the scores list." ],
+        "indentLevel" : 3
+      },
+      "helpList" : [ "We need to add the student at index i in the students list as a new key to the dictionary. We need to initialize the value mapped to this key with a list that has the test score at index i of the scores list." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "67da86f0-0a50-4525-9431-1dd6d58313cc",
+    "name" : "Creating a Dictionary of Student-Scores Pairs (Case 2)",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_student_score",
+    "fileName" : "py_score_dict2.py",
+    "goalDescription" : "Assume we have a list of students and a list of their corresponding test scores. Construct a program that has two functions:\\n- a function that receives these two lists and returns a dictionary that maps each student to the scores of that student, and \\n- a function that receives the dictionary created by the above function and calculates the average score of each student",
+	"correctOutput" : "Joe 9.5\nTom 23.0\nBarbara 13.0\nSue 16.5\nSally 12.0",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "30ae54d7-9e42-4ddb-a0c5-62755cc18e09",
+      "number" : 1,
+      "content" : "#Step 1: Define the function that creates the dictionary",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "fcac6d8f-2898-4a9f-92cb-da8966c253f5",
+      "number" : 2,
+      "content" : "def create_dictionary(std_lst, test_lst):",
+      "commentList" : [ "We need to first declare the function so that we can call it later. The following lines declare the function create_dictionary that takes a list of students (referred by variable std_lst) and a list of their corresponding test scores (referred by variable test_lst) and returns a dictionary that maps each student to the scores of that student.<br><br>Note that all statements following the header line are indented." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "50c97616-2d2b-4e8d-98fb-5a304f2e04ac",
+      "number" : 3,
+      "content" : "    #Step 1.1: Create an empty dictionary ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b11e92d0-4f43-47e3-a571-33824e644051",
+      "number" : 4,
+      "content" : "    res_dict={}",
+      "commentList" : [ "We first need to define a dictionary referred by variable res_dict for storing the scores of each student. We initialize it with an empty dictionary by setting it to a pair of braces {}.<br><br>We need need dictionary to store key-value pairs where each key represents a student and the value that is mapped to that key represents the list of the student's scores." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a47bd6a0-531c-48fe-b626-4115e227aff7",
+      "number" : 5,
+      "content" : "    #Step 1.2: Update the dictionary entries as we iterate through the indexes in the given lists",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "64f3d985-a4be-4947-bc88-567241e4a2be",
+      "number" : 6,
+      "content" : "    for i in range(len(std_lst)):",
+      "commentList" : [ "We need to get each student and corresponding test scores for that student. We can do this by iterating over the indexes in the given lists.<br><br>We need the list indexes to start at 0 with every integer number up to but not including the list length. We get this sequence by calling the range(len(std_lst)) function.", "Note that the function len(std_lst) returns the number of the values in the students list. Also note that we could use len(test_lst) in the range function as both lists have equal number of values.", "Note that all statements inside the loop need to be indented with respect to the loop header." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "13e988c1-32fa-4cce-934c-85e7061e4bec",
+      "number" : 7,
+      "content" : "        if std_lst[i]  in res_dict:",
+      "commentList" : [ "To determine if the student at index i of the students list already exists as the key in the dictionary, we employ the in operator to test membership. Because the in operator implicitly scans the keys in the dictionary looking for a match.", "std_lst[i] gives us the student at index i in the students list.", "If the student at index i of the students list already exists as the key in the dictionary, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a1247b75-e63c-4ef6-83f3-ca9e40d05d42",
+      "number" : 8,
+      "content" : "            res_dict[ std_lst[i] ].append( test_lst[i] )",
+      "commentList" : [ "When the student at index i of the students list already exists as the key in the dictionary, we call the function append(test_lst[i]) to add the test score at index i of the score list to the end of the list that holds student's test scores." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "cb71fc47-dda2-45eb-bbb6-a8510454a2cd",
+      "number" : 9,
+      "content" : "        else:",
+      "commentList" : [ "When the student at index i of the students list does not exist as the key in the dictionary, we need to add a new entry to the dictionary for the student.", "The statement inside the body of this else statement is executed when the student at index i of the students list does not exist as the key in the dictionary. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "40bc97b0-86c7-498f-83d1-06d9c9d0b231",
+      "number" : 10,
+      "content" : "            res_dict[ std_lst[i] ] = [ test_lst[i] ]",
+      "commentList" : [ "We need to add the student at index i in the students list as a new key to the dictionary. We need to initialize the value mapped to this key with a list that has the test score at index i of the scores list." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "8c64ee31-b635-402c-9ee5-eed0740111e7",
+      "number" : 11,
+      "content" : "    return res_dict",
+      "commentList" : [ "Now that we created the dictionary, we need to return it.", "The return statement, when reached, ends the function call and sends the result back to the caller." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "78d4f27d-c90e-402d-b39f-d134731a852e",
+      "number" : 12,
+      "content" : "#Step 2: Define the function that calculates the average of each student's scores",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "84c0a0ec-49ec-44a3-ba57-62ad5e8852c8",
+      "number" : 13,
+      "content" : "def average(new_dict):",
+      "commentList" : [ "We need to first declare the function so that we can call it later. The following lines declare the function average that takes a dictionary mapping students to their scores and calculates the average score of each student. The dictionary is referred by variable new_dict.<br><br>Note that all statements following the header line are indented." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a1033de1-3fa1-4a2c-bee8-8e5d3a5cf8ec",
+      "number" : 14,
+      "content" : "    #Step 2.1: Iterate through the students in the dictionary",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "f6de6bf1-f7ab-43ec-ab70-4d60f637cb24",
+      "number" : 15,
+      "content" : "    for std_name in new_dict :",
+      "commentList" : [ "We need to iterate over the students in the dictionary and calculate their average score. We can get the students by iterating through the keys in the dictionary using a for loop.", "This for loop assigns the name std_name to each of the keys in the dictionary in turn, from left to right, and then the statement in the loop body will be executed for each character.<br><br>Note that each key in the dictionary represents a student.", "Note that all statements inside the loop need to be indented with respect to the loop header." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "79d158e6-4f30-47da-b03f-380fedfd992c",
+      "number" : 16,
+      "content" : "        #Step 2.1.1: Iterate through the list of student's scores, add each score to the running total",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "08134a08-ce7b-4b8f-98b1-ded6571608e6",
+      "number" : 17,
+      "content" : "        total = 0;",
+      "commentList" : [ "We need variable total to maintain a running total, which means the sum of the student's scores. Of course, the total should be initialized with 0." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8b4e1d89-fefb-4faa-92ca-880ad1f29ad8",
+      "number" : 18,
+      "content" : "        for score in new_dict[std_name]:",
+      "commentList" : [ "To calculate the average score of each student, we need to iterate over the list of student's scores. We do this by using a for loop that iterates through the list of student's scores.", "This for loop assigns the name score to each of the values in the list of student's score in turn, from left to right, and then the statement in the loop body will be executed for each character.<br><br>Note that new_dict[std_name] returns the student's scores.", "Note that all statements inside the loop need to be indented with respect to the loop header." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "74c85293-6d96-4017-a3a8-6887e536e1e6",
+      "number" : 19,
+      "content" : "            total+= score",
+      "commentList" : [ "We need to add each student's score to the running total that is stored in variable total. So, in each iteration, we add the student's score to the variable total and store the result into the variable total.", "The += operator adds the value of variable score to the value of the variable total and the result is stored in the variable total. Thus, this statement is equivalent to the statement total = total + score." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "5e42ef2a-e588-46fb-aefd-87334cc458b2",
+      "number" : 20,
+      "content" : "        #Step 2.1.2: Calculate and print the average of student's scores",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8af5aac1-b43c-4410-9c81-8a0990752d81",
+      "number" : 21,
+      "content" : "        average = total/len(new_dict[std_name])",
+      "commentList" : [ "We calculate the average by dividing the sum of student's scores by the number of student's scores.<br><br>The function len(new_dict[std_name]) returns the number of the scores in the list that is mapped to the student.", "Note that since we want to keep the fractional part of the division result, we need to use the real division by using / operator." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e21094f5-c2c3-481f-ada0-16bf3507bff9",
+      "number" : 22,
+      "content" : "        print(std_name, average)",
+      "commentList" : [ "This statement prints to the default standard output stream the student's name followed by the average of the student's scores. The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "776947e1-ab4f-462a-be1c-7e9f2f894ece",
+      "number" : 23,
+      "content" : "#Step 3: Call the functions",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2da4be4d-f054-43c9-98c7-9fa0160395c2",
+      "number" : 24,
+      "content" : "names = ['Joe', 'Tom', 'Barbara', 'Sue', 'Sally', 'Joe', 'Sue']",
+      "commentList" : [ "We define list referred by variable names to hold the students names. We initialize the list by separating elements with a comma and enclosing the collection in square brackets [ ]." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ba9ff6d3-e8c2-497f-a1ca-f5deb6cb9968",
+      "number" : 25,
+      "content" : "scores=[10, 23, 13, 18, 12, 9, 15]",
+      "commentList" : [ "We define list referred by variable scores to hold the test scores. We initialize the list by separating elements with a comma and enclosing the collection in square brackets [ ]." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "fed09878-31cb-481b-9cc9-28a10893e3c0",
+      "number" : 26,
+      "content" : "average( create_dictionary(names, scores) )",
+      "commentList" : [ "This statement first calls the create_dictionary function and passes the names and scores lists as its arguments. Then, it calls the average function passing it the returned dictionary from the create_dictionary function.", "Note that we do not necessarily have to store the returned dictionary from the create_dictionary function call in a variable. We could use the dictionary returned from this function call directly in the average function.", "Note that the function call must be done after the function is declared." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "6b1e76f4-b14e-4c4d-bd1f-762da463e835",
+      "line" : {
+        "id" : "916a6ecf-0acb-4c0a-ba2b-6295c8946757",
+        "number" : 0,
+        "content" : "for i in range(new_dict) :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "dbc783b8-84af-4e8d-8ce8-48943bd4b6d1",
+      "line" : {
+        "id" : "dec1c295-671c-4323-9098-f9a38e23918c",
+        "number" : 0,
+        "content" : "for score in new_dict :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "9c0b85d4-ebf5-4efa-bbf6-871505537202",
+      "line" : {
+        "id" : "43292436-2e4c-4db6-98d8-6d1ec1a022ed",
+        "number" : 0,
+        "content" : "for std_name in new_dict[score]:",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "1ede48dd-dff8-4afd-a3e3-e952d6f638c4",
+      "line" : {
+        "id" : "7f2a5fc8-0fc4-4d14-9ec5-328e4156f43d",
+        "number" : 0,
+        "content" : "for score in new_dict:",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "0337d96a-82de-4ef7-b27f-2a59b301d2a6",
+      "line" : {
+        "id" : "ac347f1d-0b7f-4aa3-a5f4-c3dd7aa6b5a8",
+        "number" : 0,
+        "content" : "average = total/len(new_dict)",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "bc895d72-4931-4258-ad17-7f340537c74b",
+      "line" : {
+        "id" : "f6de6bf1-f7ab-43ec-ab70-4d60f637cb24",
+        "number" : 15,
+        "content" : "    for std_name in new_dict :",
+        "commentList" : [ "We need to iterate over the students in the dictionary and calculate their average score. We can get the students by iterating through the keys in the dictionary using a for loop.", "This for loop assigns the name std_name to each of the keys in the dictionary in turn, from left to right, and then the statement in the loop body will be executed for each character.<br><br>Note that each key in the dictionary represents a student.", "Note that all statements inside the loop need to be indented with respect to the loop header." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "We need to iterate over the students in the dictionary and calculate their average score. We can get the students by iterating through the keys in the dictionary using a for loop.", "This for loop assigns the name std_name to each of the keys in the dictionary in turn, from left to right, and then the statement in the loop body will be executed for each character.<br><br>Note that each key in the dictionary represents a student.", "Note that all statements inside the loop need to be indented with respect to the loop header." ]
+    }, {
+      "id" : "693e82fd-816d-4785-9c84-e2116c1ea752",
+      "line" : {
+        "id" : "8b4e1d89-fefb-4faa-92ca-880ad1f29ad8",
+        "number" : 18,
+        "content" : "        for score in new_dict[std_name]:",
+        "commentList" : [ "To calculate the average score of each student, we need to iterate over the list of student's scores. We do this by using a for loop that iterates through the list of student's scores.", "This for loop assigns the name score to each of the values in the list of student's score in turn, from left to right, and then the statement in the loop body will be executed for each character.<br><br>Note that new_dict[std_name] returns the student's scores.", "Note that all statements inside the loop need to be indented with respect to the loop header." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "To calculate the average score of each student, we need to iterate over the list of student's scores. We do this by using a for loop that iterates through the list of student's scores.", "This for loop assigns the name score to each of the values in the list of student's score in turn, from left to right, and then the statement in the loop body will be executed for each character.<br><br>Note that new_dict[std_name] returns the student's scores.", "Note that all statements inside the loop need to be indented with respect to the loop header." ]
+    }, {
+      "id" : "2bcdd850-a6c4-4f5f-bbaf-d6a51f2a5bd6",
+      "line" : {
+        "id" : "8af5aac1-b43c-4410-9c81-8a0990752d81",
+        "number" : 21,
+        "content" : "        average = total/len(new_dict[std_name])",
+        "commentList" : [ "We calculate the average by dividing the sum of student's scores by the number of student's scores.<br><br>The function len(new_dict[std_name]) returns the number of the scores in the list that is mapped to the student.", "Note that since we want to keep the fractional part of the division result, we need to use the real division by using / operator." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We calculate the average by dividing the sum of student's scores by the number of student's scores.<br><br>The function len(new_dict[std_name]) returns the number of the scores in the list that is mapped to the student.", "Note that since we want to keep the fractional part of the division result, we need to use the real division by using / operator." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "ee7f62dd-b14d-417e-b435-08c8cecd2ca0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f74d0728-c4c0-44db-a11a-daf928378fdb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6201cc8a-b6c2-4e70-aa04-4fd9b3e0b96b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ef98f893-0250-4e57-8e9a-34109894fc88",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c787f244-1c0b-47e7-9819-e88e1c51367b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "baab1ba4-96d4-46f2-9af5-00b1b0c944b7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "28f73ecc-b2b6-4cc8-8db6-6be93f3b9a27",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1e10c8c4-d9cc-425b-a1f7-719a9417653e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2ec45089-db1a-4862-9883-eacfc59f6be2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "08ab57cb-1ffb-4f1d-89c6-24e85680cd47",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "057e1148-e42c-482a-a2fc-765d7d497327",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9748e110-0a0c-4f8d-b037-2458902a07dd",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "db347a75-8e3b-4568-a3e1-03d1a7ed0ba7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9d059ad5-5696-432e-9461-7db7e55622ba",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e3b1541a-3cd5-4dd8-9dc8-8f53fecbd765",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "dcc133be-3561-4b3b-8163-ec7caf0f01cc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ebc6febb-6863-4d2c-83eb-15ea8c0af4f6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3ba32d62-49ab-4fac-b000-0aedf8c5d0a9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "45fd5669-2b68-403c-b050-6938b4a2eca0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9a107792-19b3-4a85-b59b-c9e8a05c3947",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8a3bcb90-2c9c-4330-bea9-09af96b87559",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c12c6f57-ad01-4745-a45e-548f49299467",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "56b0aa55-bbb9-49b3-8ba4-248f20b886ad",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9ac069d7-c31d-4a5a-b26e-29f267f266e4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1df6a23d-f5ba-459d-ac0c-f158f54242a4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "adbd7e4f-d16e-4c03-92c2-9d0df0307b79",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a1fde859-7e3c-4c3c-8d20-92a0d5b49119",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "83e20a74-e4a5-41c5-9d4f-15f40fc93cc4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "943e6dcb-9683-4424-93bf-318947b1cd30",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "dda565cd-5aab-4f12-90b0-2b5043c93a53",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "14a535da-f3e7-49b2-841b-60ab29cffb6d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "dc247e13-9ebd-4346-921b-ed7a8d5643d5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4c37be0c-79ff-4161-8834-da8e3ec59093",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3bf9c01d-5e03-47b8-afd4-798c23814206",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "abd9b559-bcb1-42c4-a9dc-06d4b4dc6251",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a5d17dc4-953f-448c-aba9-e3b95d95be5f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "cfc4315d-ba60-4fde-91f6-946d3ca53188",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "723fbf85-12ed-412d-823a-5dd8e821f499",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "46c38135-eb46-490e-8b2c-5117593bde64",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d9dae784-bfb6-4750-8933-72ed4971f3c8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "01854e5d-c030-4ae5-a67a-f494d49af1f6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8dfee4eb-6c50-4fee-96be-b6498d57e020",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e8ab87e8-0ed2-435a-a8eb-891c7520c156",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ac4aafc2-2a06-4731-b9a5-dd91d01761aa",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6b53df00-dbb4-4752-badf-f9b9f46596c3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "67550946-0187-459c-b366-5a9054af0da7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ed5789ad-1051-47c3-97f2-1ed5f1728822",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f950a2bd-5596-45fb-827d-9aa74db55ebe",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "becb3357-3429-4d79-bf22-92db5aa382eb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "771eac53-9958-47c8-a194-3617fe308818",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "50b47ceb-2d4a-49a0-b461-3f54be5fad29",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6003fae6-6ceb-46f6-9c1a-d643716a4a22",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5c10a437-1f79-4f81-9dfa-84342a6bef38",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "37941745-1978-4216-8d48-09d35f67b3c2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "05d81fe4-85e0-4e67-a5bf-1a30913d97d4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "dd2d4bc3-cb00-4e39-b20f-4b64a79a771e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "19f2b38d-4dac-428b-8bf8-5cc2e22b0caa",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "81dee155-da18-4dfb-8bb6-624b84b82f05",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4017df88-7da6-4158-bed2-e26caf34a4cc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7a8fb1e1-3b42-4748-ac4a-f1e021e91dcb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "38d02627-445b-4620-9612-dbafbe460c8e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "097c7eaf-8569-4ea1-8210-0e9e723d1d4e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5dce847a-e723-4a52-9c9b-5be1ddf7f0ef",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9f0d7c54-899c-474f-9427-69e8ba51b938",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "90fdefdb-11e7-44f7-a972-1c8dc56d3ce4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9705c64e-0438-4052-a1de-68e80a5b9d4b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6f6e283f-126c-47ae-a0b3-84a1a7c4ee22",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "390c0149-04bc-4772-a139-7811d180c215",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "53537a5e-4405-4d6b-83bc-d0884ef35caa",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "96d4e8b3-34ac-4d9b-ab8e-9bbd0e855804",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4391fcd1-a4df-43c5-ab15-8dd475240210",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "da15fcdd-7558-4f5e-8ebb-c667e67c1917",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2c841554-30e1-42b2-980a-a592a0d278f3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9daf1b09-98d5-4b0e-b5f8-bfd91e6e149e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c10fe2bf-4efe-4823-b61e-03b58a6c14c5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9037d643-fe7c-4957-938f-169d565d6993",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "414923c6-aa21-4a56-8642-55fdf45e1980",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "70b6dd2e-aaf0-4d32-8cba-7087eab326ed",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "83d7e4ce-7201-40ab-8bc3-754835f01a33",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f9396831-1ea5-4281-9175-efc7aa8a6034",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3cac2ad4-af96-4dbf-81e0-866f22f12f97",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "251c0c03-569f-44c9-812d-d732446adf52",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c3488ce3-88a4-43c2-aa81-7388090df5fd",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "bfdba841-b4a5-43c8-8b0c-284a6cb9f661",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4bd5f74d-3663-47fe-b2ec-317570aff061",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d0405620-027b-41ff-9059-530651e077be",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8f953460-39bd-4053-8ae2-c125a945e679",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "03ddac5a-7328-49fe-961e-66d158c8e753",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "53d2a510-152f-4079-aaca-14994215685b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5be2390f-a674-46fc-8310-21a17068481e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6ea62ad5-c7eb-4144-a80d-f48848cac8f9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a2332485-c7e9-47b9-9e1b-ca0cb69249e2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8f2fbc22-dd94-4afe-9277-6e3407661870",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0685ba7d-aa7e-4008-8e25-9a3ccd061b90",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c78df640-85d9-4bf1-a6a2-c9bf8448408a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e263942f-9024-4c68-9695-a3b8f9e4c064",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "945505ee-aef4-4270-950b-5ad0fe4b8e09",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c2d65a2d-4eae-4314-b8bc-6b4e0c751ece",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "af9ab39b-28b6-44e4-b7b9-a31e0dbfe7f7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "cdec2ba4-2028-4fa3-93cc-e0a7aed77f6e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "82b693b4-dbef-480b-bfb3-41356d08b103",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7f507b6f-223c-4615-b098-a4a88e626b46",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "709690b8-6ba4-40b1-96e5-f064b01474a5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0a9982f4-72e0-4af8-9053-951a6d2149c0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "68dd46fe-c001-410c-a3c6-822ab24eecce",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4bc7ab20-f145-4f3e-8672-9e0d66550305",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "81822cc6-0afe-46b9-b221-f1602e3f65f5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1bebab1d-7b71-4557-8795-3be94edf24d9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9aec9db8-3d7b-477f-a260-ff3b6c256022",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "27fb4bda-68bd-48a8-9a11-721cb980c292",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0ec4cd50-5002-49e3-8984-7824384933f6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6844e24e-2920-4b9f-a592-0ee4fd918e78",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4cb180b5-6f59-403c-9226-799431574fb1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d3800987-0cc1-41d5-9493-bf24735384b1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "db4180f7-b1ae-4d95-8917-7b9e5a512d71",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "95460222-22f1-492a-a66b-e603e80835eb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d170555f-dc23-4327-881e-f7a4b34831b0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fc203f9d-2ab2-449a-9508-649d0df718a1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "69943e60-ca3e-4019-968a-70a80649fbc1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b5b9583b-a656-432c-9ff6-32d09267f2f9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d061e428-415c-4a02-9a0e-a7673c0f85f6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4949a3f4-747b-43c2-a46b-5707c9ae5d92",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "43e6aecf-250f-4ff2-881e-90f038ef0323",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "34f79a08-7329-4081-8c5b-c57abaf56494",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c555d7aa-576a-4d50-84fb-573d475c65b1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "75ce5530-87a6-4626-8d59-37ed074eace6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d9ce7c05-4638-4a20-ac57-9a9648a7b0b7",
+      "alternativeTileIds" : "8af5aac1-b43c-4410-9c81-8a0990752d81,8b4e1d89-fefb-4faa-92ca-880ad1f29ad8,f6de6bf1-f7ab-43ec-ab70-4d60f637cb24",
+      "output" : "  File \"<string>\", line 21\n    for std_name in new_dict :\n                             ^\nIndentationError: unindent does not match any outer indentation level",
+      "userInput" : ""
+    }, {
+      "id" : "7027bd59-3336-40da-a016-5ba96442a7b7",
+      "alternativeTileIds" : "8af5aac1-b43c-4410-9c81-8a0990752d81,f6de6bf1-f7ab-43ec-ab70-4d60f637cb24,8b4e1d89-fefb-4faa-92ca-880ad1f29ad8",
+      "output" : "  File \"<string>\", line 18\n    for std_name in new_dict :\n                             ^\nIndentationError: unindent does not match any outer indentation level",
+      "userInput" : ""
+    }, {
+      "id" : "ea5c7c48-0209-4297-b712-1f6593c4e5da",
+      "alternativeTileIds" : "f6de6bf1-f7ab-43ec-ab70-4d60f637cb24,8af5aac1-b43c-4410-9c81-8a0990752d81,8b4e1d89-fefb-4faa-92ca-880ad1f29ad8",
+      "output" : "  File \"<string>\", line 19\n    total+= score\n    ^\nIndentationError: unexpected indent",
+      "userInput" : ""
+    }, {
+      "id" : "02849b59-7dfe-442d-bcdb-c9c050b8135b",
+      "alternativeTileIds" : "8b4e1d89-fefb-4faa-92ca-880ad1f29ad8,f6de6bf1-f7ab-43ec-ab70-4d60f637cb24,8af5aac1-b43c-4410-9c81-8a0990752d81",
+      "output" : "  File \"<string>\", line 17\n    total = 0;\n        ^\nIndentationError: expected an indented block",
+      "userInput" : ""
+    }, {
+      "id" : "a0b50bb4-84d3-46c0-912d-949257313297",
+      "alternativeTileIds" : "8b4e1d89-fefb-4faa-92ca-880ad1f29ad8,8af5aac1-b43c-4410-9c81-8a0990752d81,f6de6bf1-f7ab-43ec-ab70-4d60f637cb24",
+      "output" : "  File \"<string>\", line 17\n    total = 0;\n        ^\nIndentationError: expected an indented block",
+      "userInput" : ""
+    }, {
+      "id" : "64e1075a-b159-4850-9076-c08a59a97e33",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "78364db7-6714-4c36-83f7-89a1e1305076",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1da29bd9-de13-4c59-bba4-b3df69849106",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7e1e12c6-3630-45e9-801e-c6753310c3b6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ac3d4403-8826-41ed-b971-21a052be1be6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "478b032d-cabd-4f82-a868-4b78bec55614",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "af729070-63e6-484a-9cba-7fa3a2c3e32e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "425a12a2-fbe3-4e9a-bb01-c414c1571d1b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ba6e48af-bb91-4f96-8b34-949a121073a4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "cee85909-4905-40bf-91c3-58e2b09e95ff",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b0b6ed45-1048-48b5-b1d9-824f34433b67",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b9d610c1-f154-466d-a2bc-a2fe94b48a02",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "70b1f20f-f566-474a-9155-584efb564d9c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5f205d6f-6a18-43e2-9141-4c9e0388dece",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2419b70f-62f3-4875-a2a3-be776d4ea259",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e9f19d1a-822a-40a1-95e1-cde3872a8dd0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "bb2d5683-f5c9-4834-beb9-752e40377de2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "12bcb2b2-0b6c-4b61-99df-8e6226e310f1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2554496a-bde8-45e6-b650-3dd4f5150258",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b5488990-ffc4-417a-bb73-f5b7931a0211",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a418af44-0aac-4785-a243-177f9e1a9783",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6c088a57-e2c2-4a95-910b-69e9b35800cc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f044ffd2-2a8f-4786-949c-a84afd25ca9e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "394f5862-751b-40c6-8f7e-c4ed173a70b5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1cad5d2d-dc9e-49c1-b068-af61b1b97447",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0ed6abc3-da52-4433-8942-26d2405fcca0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4bf5fa8f-4938-4801-ae7f-123d7c35c69c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fac503ed-d2b0-4b65-94c3-4376996ce6f3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a1931c36-6078-466a-a710-badc510b6145",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "10422d09-4733-4424-b8f4-28686ec77004",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c80a53fa-f84b-4ee4-b3c8-d59515dcff72",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3e1484db-dfb4-43b9-b893-26dcd052b6f1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1ecbb69e-2304-448e-8a85-e0248f9b1314",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2488429b-961f-424f-8990-cb22d8106de9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "aab401ac-8ec1-4541-beea-fa52e97a8360",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2491dbc5-052b-457a-8d12-f160566a129b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "cd7e6355-cffc-4377-8dd0-098525f3e61d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5d529271-9a43-457d-b978-1b8a71b41928",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "915955e1-cee6-46ea-afe4-230e17652a35",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7ed5d938-6ee8-4463-b408-83c6fa13d496",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e7f7ed13-7d00-4380-907a-e69d7fe27e66",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d1f9e195-f87b-439b-81e1-f1949d6b8c74",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8cd15c95-de4d-4de1-a1c6-42a613eb42fc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "49737853-1c8e-4b46-90eb-90e90c32bca5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "de64b8fa-3578-4c45-be14-09bb7143ead9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e18ae678-4c29-4db3-a5cd-19dab095a04b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f015edfc-748e-4342-b4af-6d567fd0c427",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3b6361b9-bfb0-4300-9bd0-b3abfcfbde76",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d1209345-65c4-4595-bc38-bb2550d84900",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9a8de324-6a09-4549-a023-3a357f3c5f66",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "931fcc22-1d6d-4926-97c8-2caf82e33836",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "56f22e5b-6e5e-4269-bb2a-5c4f87e4db23",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2c4a3866-c4a3-48c5-9821-af5bf0b181b7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "053beaca-fd5f-4832-ba75-5d826b458d0e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3e527242-04e0-4512-b90f-20c65fba3378",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "86231b38-39b0-4864-b53f-23322e45d549",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "20b9dc5f-876e-4368-8ed1-9c7767c0339a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "285dba01-aa24-471c-828e-5e813fcbb113",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2a663bb9-8a72-4033-b09d-a0f6eab3763e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a2581a47-e552-459d-bb0f-a867be510afd",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b7156b63-778b-413f-95f9-b0e40d42c96e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1d1611b5-f2a6-437d-a2a9-d184b5712ba8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "200684c3-28ef-470e-b03b-180f4c721db0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "067813eb-82e5-44b3-92e8-336266cba69c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7a60a1c2-8b6d-4f4f-a97d-98d6580a7885",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0b065e98-1827-43ed-b6ae-a43548db0f29",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "95a30587-1bd9-4efc-ab01-c538264ddb54",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b320ab26-2db2-4cc9-b395-a474ceefb20b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "13127df9-ec9b-470b-ade2-e4a21087c2fe",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "74fd8e0b-94f9-4422-9a9c-0b7cd5a55db8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "80f97d73-a3e8-41de-b9f1-ae735ecdfc72",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "04bc961e-f0d7-467f-b8bb-59b594d655ca",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "41f6e0fa-16a2-4d69-9359-d5175e835d2e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1edb27c5-e29a-4101-b2bb-60c6dc4f40a1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7e7b22de-3968-41f7-89ef-d07eb0421810",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "deacd755-fb22-4205-982e-ab45b33685a7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f0cd7fe6-88f5-4f46-b3a7-d5e40d303b6c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a556d86e-8b6d-460e-beb8-a017a765fc7e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d9318cc4-67d4-449c-a05f-63a21e0a622d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "617349cd-be26-4b31-837e-28c6a10fed12",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f7407545-9899-49c7-8dd4-9150399d3628",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "090bdce5-0e98-4644-8ce5-110980e2b8fe",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "58e21659-95d8-45cf-a0f6-2414503c8fe7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8ad53cc9-81be-4d83-a893-312a7fd92889",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "145725e8-1d4f-418e-a7c9-f7164563ee55",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "be03f424-8d07-4468-a0dc-ba2ac2342c1a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c056f1a4-1dcd-43cb-8f13-a3703d40aae3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b27534d8-3191-4884-8ce7-83b4367585e6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d5ee4d1b-d97b-4e55-a3d0-1228ed7bd166",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3eb060db-6331-4007-8aa3-edbad7bef563",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fd2c94b8-d1b4-448e-84c9-16e2babe9ffd",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "822e2e00-9e42-4a8a-bc32-e1f193eb9e8d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0dd68f36-7508-4c32-965e-5b447a7c0cb5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4009935e-ca53-4287-bafc-adc3f9040723",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "25994f42-ca5a-4ad0-aaaa-db1dfde65db7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "cd78662f-5a93-4f6d-8ce4-82fe58d766bc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "cfb758d1-7224-48f3-9a91-c04e85c8fb48",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "285f6cfe-6e4c-4000-8a9e-71c9786abbdf",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1e1e174b-ce12-42aa-adcc-b7dfcf391681",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b03669ee-58e2-4593-9830-789960839d86",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9ba0eb33-fb6c-490c-aebb-ef12a38593bb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e6ed21b6-035b-496f-80c9-a8c948660f46",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a6d54296-7657-4a67-86ef-09b56592efb8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1881542b-6f9f-4ebf-a56f-658a6e82cd48",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ca6f6b65-1b7f-4153-814c-3bd79599539a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5a2a6d62-25b5-444b-a9dc-ae9edbeef0b7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4f8a7f43-09d3-4e67-b95f-5c0dad589c75",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c9cf9871-0644-4c4c-b64f-0feb17d01998",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0b953cba-3703-4065-9473-5720b3357f3d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6f35cb0b-3fb1-4887-ab71-49524e9e9f96",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e853f043-903f-43ed-be30-326e3cf60e4e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "be0e2207-5151-40fc-b143-7e0865a9f91c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b9413551-80dd-40b8-a4be-ed0f5cd09219",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d0446114-24f7-4c89-b11c-40d5a8215743",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "cbb11f35-e8c8-4439-81eb-33e66ceca0aa",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7e13f59d-0e7d-4557-b6b3-c7f64b53f415",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3e3fde37-51eb-492b-9011-1c20c8198218",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1d36b393-5c45-490a-9363-2a5b0ef25d5f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "36dc2449-17e9-46db-96fe-da335eafbc23",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6242f479-77cc-4f3f-9b09-4bc473233e27",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "86a25aa5-eb8c-4aa2-a252-c641d0628f7a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "badee9c2-7bff-4f17-9fd3-d89c1015027f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b454640f-5403-4ea1-b0de-050fc492b0be",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "52d9c52c-3e66-42e8-89c7-0a277ae052a8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ce0c5db8-093d-44fe-8dae-61addc8a6402",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "236d27f9-a412-4025-8096-e652a66121b1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5765f84f-c976-49de-b465-a1345e0989b0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "76031040-f2f0-438e-a81b-c4d7a51a94c7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5ca829f0-4a0d-4475-b2ea-3d9e2c6c47fa",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7c1f0d3e-18d6-4fff-9009-74637e8ed7e6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4482a43d-0595-44e1-87b6-dd62b07cbf3d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "dffff2c3-aca8-425a-ae9d-8a76bdf92a31",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9bd018cb-3d25-4995-a3b0-80064ce8e7c8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ace5573c-3009-4aca-8239-6551c2d9f230",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "79152388-4765-4dcd-bbd4-37b0966754df",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "75f9e16e-264d-4798-a0b3-070c8e7a7823",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5359e9c3-ab60-43ed-adac-fbdd9f9ba0e0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ee4a79dd-8957-4b1b-939b-1527f351e94b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5e5ab007-0c55-442c-a4e8-d2952d045673",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "912ba216-392c-4be6-a7b4-ac3ea20ae756",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "35a73d6b-1b15-4fa4-843b-46670d65ed0b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "78f41ed5-83c1-4e51-80ac-cf93a8d0cdff",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0de4fdd0-9474-477f-bbda-f0b4e86eee8c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3c0acce6-7507-4bf6-bd70-8502da641c72",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "92193606-0c08-4f8d-a15c-be36c638d605",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e616160e-a1ef-4779-82b5-fc3c8a6738d1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2c0c8e4f-2acf-4787-840b-6795b216b448",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "426c4cde-fa98-466e-ac22-4f295a64938b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8fdc4f20-8d3f-4bd3-b928-3bcbbfd09f0a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "03866963-5adc-4931-a1f9-c6606c0efc7d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9fce7083-0c86-4ecb-bba7-a4786b12534b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5ac81a48-a328-47b1-8cfe-022d2ce37743",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4748c092-5bb0-4fb4-bed9-264d577c2c66",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4ff954cd-c60f-44db-9fe2-b41e3a298fdd",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "47f10ccf-4829-4821-871a-eb5e4351e9e2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ce28394e-195b-4f3b-98e4-43f7832f115e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f31cce5f-352e-477b-a5d0-639ecff38f2c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "cde37c1b-c40a-45a9-9c15-d7d70f543ab2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e420e964-01d5-4bbd-b257-de65212f6f66",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "35fc7ea5-fc28-4330-b83b-a65edf1c69ad",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ead40be6-1ed9-440e-a9e6-36093ec100a4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "eb910cca-96ad-4eea-95af-9bb785364554",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "480cd567-7a0e-4837-b850-fa616b98b1c7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b4f93534-6d62-486d-9dcd-a204223432a3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fd80af6d-0059-4855-9715-a65faa664f97",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "95af07ab-20fb-4360-b022-39354a929e65",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9d1bcf3d-d1a5-4004-aebf-db4f1b9e5df8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e03bd357-2aaa-47b7-b304-d2dc98fb8c8f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "06d5cb00-fe35-49f6-bf08-a66bbc21299f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5601abb2-3477-4196-a0e5-ef595e7eb42a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "006a3408-f2a7-4dcb-9e27-211886919a92",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1e273c6e-eb1e-4d3f-8618-1d0b3850ad37",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fb10224e-3aa4-4f85-90a4-5668aed97d9e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d4e6a919-d6a1-4d0b-8dbb-0df9d7d4e040",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "78c7c4cd-b375-492c-8318-38b20a4e16d2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "212417f0-90b2-4262-9e19-0b3e28af463b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1cd8eff5-b68b-495f-ada9-6349abcd20ec",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "af9bf512-c261-473c-9f9e-20c2213600eb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ad3e6db8-dca9-4902-b3a2-3c315ab13627",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5cd84fb0-210e-4819-8a59-c8ab25d77e21",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "02470695-fd25-4e55-aeb1-ebe06fd4d928",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a829019a-bfcd-4482-8b12-8d6b2b453ecf",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f73a6684-29ac-4997-8b3f-d3c533444e33",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fa024c55-e7c4-4716-84de-129df1447f4c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4c8faaef-3056-41da-b731-c7fc631d7c2e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "38767725-cd85-4aaf-8865-d59b0e46ecd6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "83a88fab-3dd4-4a4c-a2bf-2426ddc5b655",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6be4b9f7-8d73-45d0-b895-6983087716a2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6bb0fd4d-6a6e-4dde-8f80-958362887ab9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a3e329f1-a442-40bc-bbb6-b625f810c552",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "21837404-0884-404b-b3eb-4c292923fcc2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0c7f742d-f6dd-4713-97bc-da46bc974585",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5a41eba2-74d2-4442-b49f-796e478d023c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "225376e8-7699-4176-9632-01d315069c79",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f5daa41e-7483-4143-9637-1bf3e18ffdb8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9b5b9fd7-008e-40b2-83cf-b8318a878e0b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "93b940aa-582a-487d-a84a-f80108cdd2ff",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4f9016b6-cb26-46cc-bc58-da9c3b8c5b78",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "21eac482-b984-4dd5-8b2a-fb868ac844e6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e782e603-5f24-4b74-9ae6-7d6424ed2c1b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "393d86dc-386d-4f16-9df8-141d2cc232d9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "cb3b63e0-e1f1-41e8-87c5-4e2ecaf5a776",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "545ab724-b0c2-4993-ba87-f948ec222ef4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "58b89bb7-ef1b-4500-89a5-81386e154138",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

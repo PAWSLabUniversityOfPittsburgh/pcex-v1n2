@@ -1,0 +1,410 @@
+[ {
+  "id" : "07f3d671-3215-4f24-a9bf-686b692d7300",
+  "language" : "JAVA",
+  "activityName" : "loan_tester",
+  "activityGoals" : [ {
+    "id" : "2a2e7254-fbbe-41d2-ad78-92ea8be1a0cf",
+    "name" : "Receiving Input Integers Until a Certain Condition is Met (Case 1)",
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "loan_tester",
+    "fileName" : "LoanTester1.java",
+    "goalDescription" : "Construct a program that receives an integer from the user, outputs that integer, and exits when the user enters a negative integer.",
+    "correctOutput" : "java.util.UnknownFormatConversionException: Conversion = '.'\njava.util.Formatter.checkText(Formatter.java:2579)\n",
+    "userInputList" : [ "5", "5", "1000" ],
+    "lineList" : [ {
+      "id" : "08202176-7206-425a-bccb-04acc6d1859d",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "13c60e63-8540-4b6e-b8ab-2099ba44139e",
+      "number" : 2,
+      "content" : "public class LoanTester1 {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "99ed727d-e74e-420d-a40f-8c08d77d43ba",
+      "number" : 3,
+      "content" : "  public static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b717a21a-b093-46f3-912e-ab233feca29a",
+      "number" : 4,
+      "content" : "    // Create a Scanner",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9fbe5ae6-9f94-48ea-8b74-8385e0cdf8ee",
+      "number" : 5,
+      "content" : "    Scanner input = new Scanner(System.in);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5d421cad-c3c1-4e50-b1a1-f531c64c57a1",
+      "number" : 6,
+      "content" : "    // Enter yearly interest rate",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "650a4123-79e4-4631-a987-b6c25e8c7275",
+      "number" : 7,
+      "content" : "    System.out.print(\"Enter yearly interest rate, for example, 8.25: \");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d0e6b270-2129-4002-bcfa-868f73a674c2",
+      "number" : 8,
+      "content" : "    double annualInterestRate = input.nextDouble();",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1a9804f4-8ed1-4d89-a016-e7950a4eaea4",
+      "number" : 9,
+      "content" : "    // Enter number of years",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "18b9b1c8-8880-4b52-95e8-035c5d180dbd",
+      "number" : 10,
+      "content" : "    System.out.print(\"Enter number of years as an integer: \");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5fdf54e5-8115-469d-93d8-cf4ef8c6673c",
+      "number" : 11,
+      "content" : "    int numberOfYears = input.nextInt();",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "343652a2-cad8-454b-bfeb-50c4f678d461",
+      "number" : 12,
+      "content" : "    // Enter loan amount",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c2c7f32b-f279-4622-8b0a-07adcd8d6f05",
+      "number" : 13,
+      "content" : "    System.out.print(\"Enter loan amount, for example, 120000.95: \");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1667a13b-ca25-469d-8957-07c70a747b24",
+      "number" : 14,
+      "content" : "    double loanAmount =  input.nextDouble();",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a123f4dc-25a1-46e0-9513-34ff02476b55",
+      "number" : 15,
+      "content" : "    // Create Loan object",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "05915a9e-5d48-4864-be77-a795c44c0cd8",
+      "number" : 16,
+      "content" : "    Loan1 loan = new Loan1(annualInterestRate, numberOfYears, loanAmount);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8d63e22c-8020-4ad4-8372-d1c81a7556f6",
+      "number" : 17,
+      "content" : "    // Display loan date, monthly payment, and total payment",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ab833b35-c086-48a2-919b-e5a4db537781",
+      "number" : 18,
+      "content" : "    System.out.printf(\"The monthly payment for the loan is %.2\\n\", loan.getMonthlyPayment());",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "baf90b05-3f52-412e-9353-cd64899837a9",
+      "number" : 19,
+      "content" : "  }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b60f7a12-e97f-466d-acd5-b2473fabba19",
+      "number" : 20,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "75976eb4-4d90-46fa-82ea-2b1c272888c1",
+      "number" : 21,
+      "content" : "class Loan1 {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "393a38d5-5f5f-49f2-9256-15345f9b8dfd",
+      "number" : 22,
+      "content" : "\t  private double annualInterestRate;",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "491371c3-bc74-47c6-9478-34c0bc6f5fef",
+      "number" : 23,
+      "content" : "\t  private int numberOfYears;",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "ed9f6e39-b340-486f-805f-240fd3a2c0f6",
+      "number" : 24,
+      "content" : "\t  private double loanAmount;",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "4660f1f8-2c36-4615-a682-2b22aaa2d0e6",
+      "number" : 25,
+      "content" : "\t  public Loan1() {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "712f526a-0e63-4562-8872-af5dbd7bb89d",
+      "number" : 26,
+      "content" : "\t    this(2.5, 1, 1000);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4b7a82ed-8654-4cf7-8621-2c8c7a265578",
+      "number" : 27,
+      "content" : "\t  }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "482206cc-719b-4131-811c-93b1f2d1f960",
+      "number" : 28,
+      "content" : "\t  public Loan1(double annualInterestRate, int numberOfYears,",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "58e3eae7-e61f-4827-9396-49241fbaf863",
+      "number" : 29,
+      "content" : "\t      double loanAmount) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "1d564a9e-02da-4c81-8e61-7b6c12e1db05",
+      "number" : 30,
+      "content" : "\t    this.annualInterestRate = annualInterestRate;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "22d85c9a-7667-402e-8b14-702e76b129f3",
+      "number" : 31,
+      "content" : "\t    this.numberOfYears = numberOfYears;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9ffaa6c9-e917-4c99-b9ea-7671dabfbcbe",
+      "number" : 32,
+      "content" : "\t    this.loanAmount = loanAmount;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "50724113-5ba8-4447-a45d-5885aa170f81",
+      "number" : 33,
+      "content" : "\t  }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "3180ee19-21cc-45a3-a557-3d54362ffd61",
+      "number" : 34,
+      "content" : "\t  public double getAnnualInterestRate() {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "04a9bcf7-3371-4ed4-bc75-2d52ea91fc87",
+      "number" : 35,
+      "content" : "\t    return annualInterestRate;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8999861d-e789-40c5-a388-567a4480b12c",
+      "number" : 36,
+      "content" : "\t  }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "897732f4-6b64-45bc-8b32-700b7923f2c6",
+      "number" : 37,
+      "content" : "\t  public void setAnnualInterestRate(double annualInterestRate) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e80989a6-e08d-4453-8c72-dc8ba4d53af8",
+      "number" : 38,
+      "content" : "\t    this.annualInterestRate = annualInterestRate;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ae4731fd-dfa3-46c0-8278-a51b79ff65d2",
+      "number" : 39,
+      "content" : "\t  }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "34c98bba-1edf-41cc-94e5-9e342bbd0f03",
+      "number" : 40,
+      "content" : "\t  public int getNumberOfYears() {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "6a8078dc-75b2-4ef6-9cc3-dd4de52fca01",
+      "number" : 41,
+      "content" : "\t    return numberOfYears;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ee0ae6a9-c7ae-4f5a-ae94-655cd00656f6",
+      "number" : 42,
+      "content" : "\t  }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "33255e5d-17d5-4de9-9601-aed543ba5894",
+      "number" : 43,
+      "content" : "\t  public void setNumberOfYears(int numberOfYears) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "7745007d-74ef-4971-9e10-671a483b0c3e",
+      "number" : 44,
+      "content" : "\t    this.numberOfYears = numberOfYears;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f3af5e1e-c080-4e8c-ba6c-aa7c83b784d3",
+      "number" : 45,
+      "content" : "\t  }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "79c33fec-a289-406c-ae0a-6c915c2e07ba",
+      "number" : 46,
+      "content" : "\t  public double getLoanAmount() {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "23c79c2e-d804-4056-a5ed-b06da24e16d4",
+      "number" : 47,
+      "content" : "\t    return loanAmount;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0122ea27-e25a-4125-84b2-17bcf9c96f4b",
+      "number" : 48,
+      "content" : "\t  }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "75dafbf6-b040-43c9-b434-ea2b6ee78592",
+      "number" : 49,
+      "content" : "\t  public void setLoanAmount(double loanAmount) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "f2c6453b-f71f-4748-8900-b288dbed8e25",
+      "number" : 50,
+      "content" : "\t    this.loanAmount = loanAmount;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "71df0e19-b62e-4d76-ab72-1c1e2225405e",
+      "number" : 51,
+      "content" : "\t  }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c771ab53-e1ba-43a7-977b-2ca7dbae92cb",
+      "number" : 52,
+      "content" : "\t  public double getMonthlyPayment() {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d5164c8a-722f-4f09-9c99-630371f735f7",
+      "number" : 53,
+      "content" : "\t    double monthlyInterestRate = annualInterestRate / 1200;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "64bd63a0-443b-4c29-b221-afdea8b36edb",
+      "number" : 54,
+      "content" : "\t    double monthlyPayment = loanAmount * monthlyInterestRate / (1 -",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "50f2f3bc-a12d-4663-b43c-b2c93d44084a",
+      "number" : 55,
+      "content" : "\t      (1 / Math.pow(1 + monthlyInterestRate, numberOfYears * 12)));",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a69f0e94-2e8d-4338-96f9-a48b6bf5d3d2",
+      "number" : 56,
+      "content" : "\t    return monthlyPayment;    ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0db83c8e-04d7-4d84-b1d0-869e316e50b2",
+      "number" : 57,
+      "content" : "\t  }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "79b3dd60-f69b-4f9e-89b7-550909bd0744",
+      "number" : 58,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "d3dbfbaf-490f-4655-92b4-37f92b19da40",
+      "line" : {
+        "id" : "44c5312f-42be-4491-b649-45540cd64fa6",
+        "number" : 0,
+        "content" : "while ( num > 0 ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "c3632858-2bc2-43fa-95ef-a50a00fd0d75",
+      "line" : {
+        "id" : "c6dc04fc-a7b5-4e0e-a736-fb801be10bfe",
+        "number" : 0,
+        "content" : "while ( num <= 0 ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "b382381f-8b6d-4e94-bbcc-52fa882dee96",
+      "line" : {
+        "id" : "50cd10d8-6fef-46da-94c8-144c3ef8fc32",
+        "number" : 0,
+        "content" : "while ( num != 0 ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "5f6f33a2-3a88-4345-b9db-f0e0d0a4072b",
+      "line" : {
+        "id" : "47edad5c-b3e4-44f9-bbb3-475e0aeb2a4a",
+        "number" : 0,
+        "content" : "while ( num == 0 ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "userInput" : "5 5 1000",
+    "fullyWorkedOut" : true
+  } ]
+} ]

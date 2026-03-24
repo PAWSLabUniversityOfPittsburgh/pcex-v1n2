@@ -1,0 +1,154 @@
+{
+  "id" : "a7c6b9fc-5d07-4e20-acd6-6ed8767ccdda",
+  "language" : "JAVA",
+  "activityName" : "csedpad.input.inputtype",
+  "activityGoals" : [ {
+    "id" : "6c7b1bb2-f1ea-4eb6-898c-244fb7da06bb",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.input.inputtype",
+    "fileName" : "EmployeeDetail.java",
+    "goalDescription" : "This program takes user inputs where there are different input types, as it collects details of the employee.",
+    "correctOutput" : "java.util.NoSuchElementException: No line found\njava.base/java.util.Scanner.nextLine(Scanner.java:1651)\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "c9c63c1f-3843-42d4-b29e-a8138fe61ab2",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ "import Scanner java library to get the user inputs" ],
+      "indentLevel" : 0
+    }, {
+      "id" : "7f0e657b-5bdd-4d82-bfbe-6404c35c672e",
+      "number" : 2,
+      "content" : "public class EmployeeDetail {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "7c5e176e-e075-4a60-9e79-d5aa9b232231",
+      "number" : 3,
+      "content" : "      public static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "59d2863f-f18b-4d7d-b8b0-215c890f5a7b",
+      "number" : 4,
+      "content" : "//Create a new Scanner object to get the input from the user, where user is an employee",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f248c750-bad5-41c5-8215-a2aac2923971",
+      "number" : 5,
+      "content" : "            Scanner empDetails = new Scanner(System.in);",
+      "commentList" : [ "Create new object \"empDetails\" of Scanner" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "560cf022-6da5-4118-a1ae-a76b47992ee3",
+      "number" : 6,
+      "content" : "//Prompt user to input their name, age and salary",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2ba86bb7-aa60-4ea9-899a-e587c2cee085",
+      "number" : 7,
+      "content" : "            System.out.println(\"Enter Name, Position, Age and Salary\");",
+      "commentList" : [ "Prompt user for inputs" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "db820e46-e436-4bde-82a0-50250b7d9739",
+      "number" : 8,
+      "content" : "            String name = empDetails.nextLine();",
+      "commentList" : [ "get user input for name" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "68a1325b-bf3f-4705-bdca-c303a71f5f37",
+      "number" : 9,
+      "content" : "            String position = empDetails.nextLine();",
+      "commentList" : [ "get user input for position" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "cfe348b8-9ad1-422d-9824-46d20acb9f49",
+      "number" : 10,
+      "content" : "            int age = empDetails.nextInt();",
+      "commentList" : [ "get user input for age" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7cb52af9-f639-40b8-a496-8776d9c6c614",
+      "number" : 11,
+      "content" : "            double salary = empDetails.nextDouble();",
+      "commentList" : [ "get user input for salary" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6731cea2-1279-4e5a-a175-7bb146eb30c6",
+      "number" : 12,
+      "content" : "//Prompt user to input True or False for the given question",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9e160e31-d472-4d14-97fa-c671d4bbc3d8",
+      "number" : 13,
+      "content" : "            System.out.println(\"Are you permanent employee? (True or False)\");",
+      "commentList" : [ "Prompt user for their contract and ask to enter either \"True\" or \"False\"" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e66bab95-812c-4347-a6ac-03ce0bd0953d",
+      "number" : 14,
+      "content" : "            boolean bn = empDetails.nextBoolean();",
+      "commentList" : [ "get user input for bn" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a6afdef7-f64a-4636-9156-fdddf284931d",
+      "number" : 15,
+      "content" : "            System.out.println(\"Following are the details that you have provided!!\");",
+      "commentList" : [ "Prints the message for the user" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8655fd75-a0ae-4917-9756-773e331e1e33",
+      "number" : 16,
+      "content" : "            System.out.println(\"Name: \" + name);",
+      "commentList" : [ "Print the user input for name" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a9bd871d-699d-422a-b24d-2e4763086a13",
+      "number" : 17,
+      "content" : "            System.out.println(\"Position: \" + position);",
+      "commentList" : [ "Print the user input for age" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5e2f7fb5-f220-45f4-b569-e45f73eb2d9d",
+      "number" : 18,
+      "content" : "            System.out.println(\"Age: \" + age);",
+      "commentList" : [ "Print the user input for age" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4ffea00f-87b6-4bc2-89be-532818d820cc",
+      "number" : 19,
+      "content" : "            System.out.println(\"Salary: \" + salary);",
+      "commentList" : [ "Print the user input for salary" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0a3be371-30f7-4825-babe-23a76334e474",
+      "number" : 20,
+      "content" : "            System.out.println(\"Permanent Contract \" + bn);",
+      "commentList" : [ "Print the user input for bn" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "eaee293d-4695-460e-b20e-4ce3fe237de4",
+      "number" : 21,
+      "content" : "      }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "28e5cedd-561b-4630-ba12-b18454736027",
+      "number" : 22,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

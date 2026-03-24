@@ -1,0 +1,314 @@
+{
+  "id" : "914188f0-3e9d-45a5-9519-6b9a285274dc",
+  "language" : "JAVA",
+  "activityName" : "strings.charAt",
+  "activityGoals" : [ {
+    "id" : "153aaabc-61c2-4793-bade-f5b2a41c0690",
+    "name" : "Accessing String Characters (Case 1)",
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "strings.charAt",
+    "fileName" : "JCharAt1.java",
+    "goalDescription" : "Construct a program that prints the 1st, 9th, and the last character of the string \"String Example!\".",
+    "correctOutput" : "The 1st character: S\nThe 9th character: x\nThe last character: !\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "641bce47-a037-4176-ab7f-b0023b67dc6e",
+      "number" : 1,
+      "content" : "public class JCharAt1 {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "18865302-4cea-4eff-a4a5-c5eb08d1af8b",
+      "number" : 2,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "16745fd2-69e0-47a3-bf37-6daf25a1b03e",
+      "number" : 3,
+      "content" : "\t\t//Step 1: Extract the characters from the string",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "883c9cf5-d898-4951-934f-445a325dae2b",
+      "number" : 4,
+      "content" : "\t\tString str = \"String Example!\";",
+      "commentList" : [ "The string variable." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "bab49ce6-7496-4a00-957d-cd7236bcfa49",
+      "number" : 5,
+      "content" : "\t\tchar ch1 = str.charAt(0);",
+      "commentList" : [ "We get the 1st character of the string str by calling the charAt(0) method. This method returns the char value in the position 0 of the string str. Note that String positions are counted starting with 0." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "bf71f8f5-f9f7-4c7f-9209-afc995018e24",
+      "number" : 6,
+      "content" : "\t\tchar ch2 = str.charAt(8);",
+      "commentList" : [ "We get the 9th character of the string str by calling the charAt(8) method. This method returns the char value in the position 8 of the string str. Note that String positions are counted starting with 0." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1ad42328-b34f-4acc-ab7b-27986d060a70",
+      "number" : 7,
+      "content" : "\t\tchar ch3 = str.charAt(str.length()-1);",
+      "commentList" : [ "We get the last character of the string str by calling the charAt(str.length()-1) method. This method returns the char value in the last position of the string str, i.e., position str.length()-1.", "Note that String positions are counted starting with 0 and the last position is str.length()-1. The str.length() is the number of characters in the string." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "072101cd-fb6b-4c88-b472-e36fae338223",
+      "number" : 8,
+      "content" : "\t\t//Step 2: Print the extracted characters",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "fce78be7-89e2-494e-8755-33cc7aa048f3",
+      "number" : 9,
+      "content" : "\t\tSystem.out.println(\"The 1st character: \" + ch1);",
+      "commentList" : [ "This statement prints the character ch1 to the default standard output stream. The printed text is followed by the end-of-line character at the end.", "The expression in the argument of the println method returns a string that is obtained by concatenating the given string and value of the variable." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "82b84c9f-80a2-4298-8955-49f4adf95414",
+      "number" : 10,
+      "content" : "\t\tSystem.out.println(\"The 9th character: \" + ch2);",
+      "commentList" : [ "This statement prints the character ch2 to the default standard output stream. The printed text is followed by the end-of-line character at the end.", "The expression in the argument of the println method returns a string that is obtained by concatenating the given string and value of the variable." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5dd2c200-6ede-45a1-903a-2f373d595619",
+      "number" : 11,
+      "content" : "\t\tSystem.out.println(\"The last character: \" + ch3);",
+      "commentList" : [ "This statement prints the character ch3 to the default standard output stream. The printed text is followed by the end-of-line character at the end.", "The expression in the argument of the println method returns a string that is obtained by concatenating the given string and value of the variable." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2e13595b-f5e2-4adc-9798-f61707b40e08",
+      "number" : 12,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "62bff7a5-cb3e-400e-b812-2b45441ca211",
+      "number" : 13,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "6b471726-3857-4388-963f-585777775147",
+      "line" : {
+        "id" : "89b0f16c-29cd-4bf4-b7e1-8ca113f64cd1",
+        "number" : 0,
+        "content" : "char ch3 = str.charAt(12);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "f9f47f89-bbbf-4271-980d-85104d36afbd",
+      "line" : {
+        "id" : "af81cbd8-2099-4947-8d07-39dafb5f40fa",
+        "number" : 0,
+        "content" : "char ch3 = str.charAt(16);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "99ac5a93-7d59-45a7-889b-ae665621fa0d",
+      "line" : {
+        "id" : "251cf46a-01ea-4b2d-9336-fcb2d0f7e5e4",
+        "number" : 0,
+        "content" : "char ch3 = str.charAt(15);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "337629ef-92e5-4648-ba72-0832f77f8040",
+      "line" : {
+        "id" : "9a43d37a-e101-492c-8b49-1f9162cb973f",
+        "number" : 0,
+        "content" : "char ch3 = str.charAt(13);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "46849a59-69db-4115-8556-4211c5d0acd6",
+      "line" : {
+        "id" : "1ad42328-b34f-4acc-ab7b-27986d060a70",
+        "number" : 7,
+        "content" : "\t\tchar ch3 = str.charAt(str.length()-1);",
+        "commentList" : [ "We get the last character of the string str by calling the charAt(str.length()-1) method. This method returns the char value in the last position of the string str, i.e., position str.length()-1.", "Note that String positions are counted starting with 0 and the last position is str.length()-1. The str.length() is the number of characters in the string." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We get the last character of the string str by calling the charAt(str.length()-1) method. This method returns the char value in the last position of the string str, i.e., position str.length()-1.", "Note that String positions are counted starting with 0 and the last position is str.length()-1. The str.length() is the number of characters in the string." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "ab72a793-4101-49d8-a34d-7573ad2e49ed",
+    "name" : "Accessing String Characters (Case 2)",
+    "order" : 1,
+    "language" : "JAVA",
+    "activityName" : "strings.charAt",
+    "fileName" : "JCharAt2.java",
+    "goalDescription" : "Construct a program that prints the 7th, 11th, and 14th character of the string \"Second Example!\".",
+    "correctOutput" : "The 7th character:  \nThe 11th character: m\nThe 14th character: e\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "f09557d3-081d-49de-923f-d706596ae393",
+      "number" : 1,
+      "content" : "public class JCharAt2 {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e5b3eb15-a2be-4607-b6f4-7def0375a37b",
+      "number" : 2,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "04f8f743-d672-4654-bf58-b4060fd8a9b0",
+      "number" : 3,
+      "content" : "\t\t//Step 1: Extract the characters from the string",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a7fd1409-768a-4591-b257-a7f3776408c0",
+      "number" : 4,
+      "content" : "\t\tString str = \"Second Example!\"; ",
+      "commentList" : [ "The string variable." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c20072b3-dfc5-4d9e-9b11-73f4663194fe",
+      "number" : 5,
+      "content" : "\t\tchar ch1 = str.charAt(6);",
+      "commentList" : [ "We get the 7th character of the string str by calling the charAt(6) method. This method returns the char value in the position 6 of the string str. Note that String positions are counted starting with 0." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e1bee0b1-3e17-45c0-af88-b2f2aa1081d0",
+      "number" : 6,
+      "content" : "\t\tchar ch2 = str.charAt(10);",
+      "commentList" : [ "We get the 11th character of the string str by calling the charAt(10) method. This method returns the char value in the position 10 of the string str. Note that String positions are counted starting with 0." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "cf506422-3a0c-45d5-a21b-640a1f8852b8",
+      "number" : 7,
+      "content" : "\t\tchar ch3 = str.charAt(13);",
+      "commentList" : [ "We get the 14th character of the string str by calling the charAt(13) method. This method returns the char value in the position 13 of the string str. Note that String positions are counted starting with 0." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "346be36e-499c-42c6-86d5-23cd3b363329",
+      "number" : 8,
+      "content" : "\t\t//Step 2: Print the extracted characters",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3b180d0e-aee3-47d7-8316-144e052e8239",
+      "number" : 9,
+      "content" : "\t\tSystem.out.println(\"The 7th character: \"+ch1);",
+      "commentList" : [ "This statement prints the character ch1 to the default standard output stream. The printed text is followed by the end-of-line character at the end.", "The expression in the argument of the println method returns a string that is obtained by concatenating the given string and value of the variable." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "744bc53c-59ed-419c-bf50-3ccc6251a473",
+      "number" : 10,
+      "content" : "\t\tSystem.out.println(\"The 11th character: \"+ch2);",
+      "commentList" : [ "This statement prints the character ch2 to the default standard output stream. The printed text is followed by the end-of-line character at the end.", "The expression in the argument of the println method returns a string that is obtained by concatenating the given string and value of the variable." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "94aac00b-92c8-418d-8c43-f77f4659ed30",
+      "number" : 11,
+      "content" : "\t\tSystem.out.println(\"The 14th character: \"+ch3);",
+      "commentList" : [ "This statement prints the character ch3 to the default standard output stream. The printed text is followed by the end-of-line character at the end.", "The expression in the argument of the println method returns a string that is obtained by concatenating the given string and value of the variable." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e0d66ac1-cb71-46b1-bda9-b454fec014c7",
+      "number" : 12,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e17ac63e-4013-4470-a1a1-620d94082b05",
+      "number" : 13,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "df01d0ea-f68d-46ee-b80a-9b890ac3a6aa",
+      "line" : {
+        "id" : "f4c6f620-1445-45a2-94c3-33b41e662a01",
+        "number" : 0,
+        "content" : "char ch1 = str.charAt(7);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "eb04db14-9cbd-4348-b7a1-83db822d8857",
+      "line" : {
+        "id" : "022bb60c-a6c4-49d7-82ce-02e586852292",
+        "number" : 0,
+        "content" : "char ch1 = str.charAt(5);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "f8b90458-5b2d-407f-b455-ee4c4c2f93e5",
+      "line" : {
+        "id" : "71a60c77-02ed-4139-91fe-05f9fd8977f6",
+        "number" : 0,
+        "content" : "char ch1 = str.charAt(8);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "06040a66-30e9-4684-8373-fafb19397fc4",
+      "line" : {
+        "id" : "20a6f648-309b-4b57-8e80-b9963cd5e672",
+        "number" : 0,
+        "content" : "char ch1 = str.charAt(4);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "844f9ad8-eb92-4590-9efc-2f5651d00fe7",
+      "line" : {
+        "id" : "c20072b3-dfc5-4d9e-9b11-73f4663194fe",
+        "number" : 5,
+        "content" : "\t\tchar ch1 = str.charAt(6);",
+        "commentList" : [ "We get the 7th character of the string str by calling the charAt(6) method. This method returns the char value in the position 6 of the string str. Note that String positions are counted starting with 0." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We get the 7th character of the string str by calling the charAt(6) method. This method returns the char value in the position 6 of the string str. Note that String positions are counted starting with 0." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "7e24c091-87a6-4b1e-8209-eb32a03a76e2",
+      "alternativeTileIds" : "f4c6f620-1445-45a2-94c3-33b41e662a01",
+      "output" : "The 7th character: E\nThe 11th character: m\nThe 14th character: e\n",
+      "userInput" : ""
+    }, {
+      "id" : "c2221fcd-96d6-4a01-9ad5-797992f1efaa",
+      "alternativeTileIds" : "71a60c77-02ed-4139-91fe-05f9fd8977f6",
+      "output" : "The 7th character: x\nThe 11th character: m\nThe 14th character: e\n",
+      "userInput" : ""
+    }, {
+      "id" : "0e08ca95-50b1-4811-80b4-0256f19ccf6c",
+      "alternativeTileIds" : "20a6f648-309b-4b57-8e80-b9963cd5e672",
+      "output" : "The 7th character: n\nThe 11th character: m\nThe 14th character: e\n",
+      "userInput" : ""
+    }, {
+      "id" : "116cdabe-ffc4-4e27-9460-4f45d360c64a",
+      "alternativeTileIds" : "022bb60c-a6c4-49d7-82ce-02e586852292",
+      "output" : "The 7th character: d\nThe 11th character: m\nThe 14th character: e\n",
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

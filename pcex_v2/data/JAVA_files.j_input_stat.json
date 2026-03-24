@@ -1,0 +1,1315 @@
+{
+  "id" : "b8ebbb55-b949-4ca8-9284-c25163c34fa1",
+  "language" : "JAVA",
+  "activityName" : "files.j_input_stat",
+  "activityGoals" : [ {
+    "id" : "8764f164-ae3b-4279-a343-61e0b47009e4",
+    "name" : "Reporting File Information (Case 1) ",
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "files.j_input_stat",
+    "fileName" : "JInputStat1.java",
+    "goalDescription" : " Construct a program that receives the full path to an input file from the user, reads that file and reports the number of lines, the longest line, and the number of words on each line. Make sure that the program handles each specific exception that could occur.",
+    "correctOutput" : "Enter the name of the file:\nLine 1 has 5 tokens \nLine 2 has 8 tokens \nLine 3 has 6 tokens \nLine 4 has 3 tokens \nLongest line:the jaws that bite, the claws that catch,\n",
+    "userInputList" : [ "input_stat.txt" ],
+    "userInput" : "input_stat.txt",
+    "lineList" : [ {
+      "id" : "84f18c11-82bb-4b08-8dea-20892322069a",
+      "number" : 1,
+      "content" : "import java.io.*;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "989c2509-790a-4f7d-b5b0-1c21520f8238",
+      "number" : 2,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "08d5e846-148a-422d-b586-26c29cd9a023",
+      "number" : 3,
+      "content" : "public class JInputStat1 {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ecae3ef9-0cdb-4224-ae1d-c4a14da35ca3",
+      "number" : 4,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "2a962b43-f1dc-4d20-a43a-24dc1727fe26",
+      "number" : 5,
+      "content" : "\t\tScanner scan = new Scanner(System.in);",
+      "commentList" : [ "We need to read the file name that the user enters. To read the input string from the user, we need to define a Scanner object.", "We can create a Scanner object using the operator new, as shown in this statement. The System.in object represents the standard input stream, which by default is the keyboard. It tells the java compiler that the input will be provided through keyboard." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c5619e49-04c9-4fa2-a4fc-0eb0f2a7a9c6",
+      "number" : 6,
+      "content" : "\t\tSystem.out.println(\"Enter the name of the file:\");",
+      "commentList" : [ "We prompt the user to enter the name of the file." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "84ca0556-a1f8-4fab-ba3e-10ce9a1cd0c0",
+      "number" : 7,
+      "content" : "\t\tString name = scan.next();",
+      "commentList" : [ "We need to read the file name that the user enters and store it in a variable. We read the string by calling the next() method." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "038e6bbf-c36f-4456-b2e0-6c60d2441d05",
+      "number" : 8,
+      "content" : "\t\tJInputStat1 i1 = new JInputStat1();",
+      "commentList" : [ "This statement creates a JInputStat1 object using the new keyword and empty parentheses. The variable i1 holds a reference to a JInputStat1 object." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8000b471-6686-4123-a35e-b01ad98c3377",
+      "number" : 9,
+      "content" : "\t\ti1.getStat(name);",
+      "commentList" : [ "This statement invokes the method getStat of the i1 and passes the file name received from the user as its argument." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3403d3d2-d964-4f5d-b95f-6a4d40021ae5",
+      "number" : 10,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "dc08c788-7d26-4171-8f16-cf6fedddc1dd",
+      "number" : 11,
+      "content" : "\t//Step 1: Define the method",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "5b5cb2b2-5021-4c74-8cce-fa3b8884110a",
+      "number" : 12,
+      "content" : "\tpublic void getStat(String file_name) {",
+      "commentList" : [ "We need to first declare the method that receives a file as its parameter, reads that file, and reports some information related to that file. We define this method as public to provide access to this method from outside of the class. Also, we define its return type as void, as it does not return any value." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a57542dc-042e-4a04-9476-b08e805954eb",
+      "number" : 13,
+      "content" : "\t\t//Step 1.1: Define the variables that we need for reporting the file information",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7f1e1fd7-f046-4b15-81e0-4d57e816bf44",
+      "number" : 14,
+      "content" : "\t\tint numLines = 0;",
+      "commentList" : [ "We need this variable to track the line numbers. We set it to 0 because we have not started processing the lines yet." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4fd9b751-ed68-4560-aa40-81ea22ad2662",
+      "number" : 15,
+      "content" : "\t\tString longestLine = \"\";",
+      "commentList" : [ "We need this variable to track the longest line. This statement sets variable longestLine to the empty string. Later, we will update the content of this variable as we iterate through the lines in the file." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "73e147eb-5313-46af-897e-73e7abc5c285",
+      "number" : 16,
+      "content" : "\t\t//Step 1.2: Enclose the code that might throw an exception within the try block",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0b96f8d6-4b23-41e8-a4a2-cc3190afc3a8",
+      "number" : 17,
+      "content" : "\t\ttry {",
+      "commentList" : [ "The try blocks tries to execute the code within it. The statements in the try block may throw several types of exception.", "If an error is encountered, the try block code execution is stopped and transferred down to the except block(s)." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "16eb98f4-5991-45cd-89b0-c548f77d64c3",
+      "number" : 18,
+      "content" : "\t\t\t//Step 1.2.1: Wrap a BufferedReader around a FileReader",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "a9b1b2d6-ce6e-4489-86a2-2e2be3c1610f",
+      "number" : 19,
+      "content" : "\t\t\tFileReader fr = new FileReader(file_name); ",
+      "commentList" : [ "We want to read a text file; therefore, we need to use a FileReader and wrap it in a BufferedReader. This statement create a FileReader object using the new keyword and empty parentheses. The variable fr holds a reference to a FileReader object." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "e934ae04-2fda-4690-816f-2b7f56e5417c",
+      "number" : 20,
+      "content" : "\t\t\tBufferedReader br = new BufferedReader(fr); ",
+      "commentList" : [ "We wrap a BufferedReader around the FileReader because the BufferedReader buffers the input to make the reading process much faster. The variable br holds a reference to a BufferedReader object." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "3c060677-fbd2-4bed-9265-628bccb9cb83",
+      "number" : 21,
+      "content" : "\t\t\t//Step 1.2.2: Use the BufferedReader object to read one line at a time",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "4d5a580e-4065-4e5c-b8ab-826af8a5f573",
+      "number" : 22,
+      "content" : "\t\t\tString line = null;",
+      "commentList" : [ "We define a string variable to hold the content of each line that the BufferedReader object reads from the file. We set it to null." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "628537ef-f7db-4be7-a003-6929d3af0474",
+      "number" : 23,
+      "content" : "\t\t\twhile ( ( line = br.readLine() ) != null) {",
+      "commentList" : [ "We need to read the lines as long as we have not reached the end of the file. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the line that is read is not null.", "We could read a line by invoking the readLine method of the BufferedReader object. Here, we compare the result of calling the readLine method to null. We assign the result of calling the readLine method to variable line because we need to process it in the body of the while loop.", "The body of the while loop is repeated as long as the line that is read is not null. The loop terminates when the loop condition evaluates to false, that is when the line that is read is null." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "231c3c8b-4a02-4da7-9bd6-19d28756edc2",
+      "number" : 24,
+      "content" : "\t\t\t\tnumLines += 1;",
+      "commentList" : [ "Once we start processing each line, we increment the line number by 1.", "The += operator adds the value on the right-hand side of the assignment operator (i.e., 1) to the current value of the variable on the left-hand side (i.e., value of variable numLines) and the result is stored in the variable numLines. Thus, this statement is equivalent to the statement numLines = numLines + 1." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "301622d7-83cb-43b0-9dcf-7a03f3cbf0fe",
+      "number" : 25,
+      "content" : "\t\t\t\tString[] tokens = line.split(\" \");",
+      "commentList" : [ "We need to split the line into words and store the words in an array.", "We use split() method with \" \" as its argument because we want the split method to separate strings using a single space character." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "541c7b4f-c9aa-4917-9729-2b8f178e0a32",
+      "number" : 26,
+      "content" : "\t\t\t\tint numWords = tokens.length;",
+      "commentList" : [ "We count the number of words in the line by calling the length method on the array of words." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "799a2bbc-68e1-4488-b638-8f950c01e940",
+      "number" : 27,
+      "content" : "\t\t\t\t//Determine if the line is the longest line so far",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "e3acf0dd-8cbd-4629-8cb0-02ddabb34c14",
+      "number" : 28,
+      "content" : "\t\t\t\tif (line.length() > longestLine.length()) {",
+      "commentList" : [ "To find the longest line, we need to compare the number of characters in the current line with the number of characters in the longest line we've found so far. If the current line has more characters, then we need to set the variable longestLine to the current line.", "line.length() returns the number of characters in the current line.<br>longestLine.length() returns the number of characters in the longest line we've found so far.", "Note that the length() method returns the number of characters in a string.", "If the current line has more characters than the longest line we've found so far, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "6b3d1547-ffb5-4835-8088-7991a903008b",
+      "number" : 29,
+      "content" : "\t\t\t\t\tlongestLine = line;",
+      "commentList" : [ "This statement sets the longest line to the current line." ],
+      "indentLevel" : 5
+    }, {
+      "id" : "8c674959-e793-47d4-90a4-7d8a14fcc416",
+      "number" : 30,
+      "content" : "\t\t\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "731c9b29-4c3c-42bf-ac98-479278321e86",
+      "number" : 31,
+      "content" : "\t\t\t\t//Print the line information",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "eda2bef5-becd-4e3c-b358-77b14e351cde",
+      "number" : 32,
+      "content" : "\t\t\t\tSystem.out.println(\"Line \" + numLines + \" has \" + numWords + \" tokens \");",
+      "commentList" : [ "This statement concatenates the content of the given strings and variables to print the file information. We concatenate the content of these variables using the + operator.", "Note that the concatenating and printing are done in the same line. That is, we don't have to store the concatenated string to a new variable at first and then print it in the next line.", "Note that the + operator creates a new string from the contents of its operands joined. This string will be printed by the print method and followed by the end-of-line character at the end." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "0e1879e2-be6d-4106-b347-eee38b7731a5",
+      "number" : 33,
+      "content" : "\t\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "d7d4f20f-f724-4341-848e-bec2021e33de",
+      "number" : 34,
+      "content" : "\t\t\tSystem.out.println(\"Longest line:\" + longestLine);",
+      "commentList" : [ "This statement prints the given text followed by the longest line to the default output stream. The printed text is followed by the end-of-line character at the end.", "Note that we concatenate the content of two strings using the + operator. Also, note that the concatenating and printing are done in the same line. That is, we don't have to store the concatenated string to a new variable at first and then print it in the next line." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "dc683b5c-4f48-4bfa-8219-587dfe39557f",
+      "number" : 35,
+      "content" : "\t\t\t//Step 1.2.3: Close the BufferedReader object attached to the file",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "ab75f71f-5308-4140-a94f-e07cc84292cf",
+      "number" : 36,
+      "content" : "\t\t\tbr.close();",
+      "commentList" : [ "We're done reading the file; so, we need to close the BufferedReader object. Closing a BufferedReader object will also close the Reader object from which the BufferedReader is reading. Therefore, we don't need to close the FileReader object (i.e., object referred by variable fr) when the BufferedReader object is closed ." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "96f8682e-da86-4c93-954d-07bc8379b5aa",
+      "number" : 37,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "61069b5c-9626-467d-95ff-63a6c7695207",
+      "number" : 38,
+      "content" : "\t\t//Step 1.3: Handle all possible exceptions that may be thrown in the try block ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ec530484-0eda-4d0a-ad78-01b848126563",
+      "number" : 39,
+      "content" : "\t\tcatch (FileNotFoundException ex) {",
+      "commentList" : [ "We need to handle the FileNotFoundException. This error occurs when the file could not be found.", "The body of this catch block gets executed only if the file could not be found. Otherwise, the body of this catch statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "de292caa-cc0c-4b8f-a524-09c04e47c181",
+      "number" : 40,
+      "content" : "\t\t\tSystem.out.println(\"File not found\");",
+      "commentList" : [ "This statement prints to the default standard output stream the error that caused the FileNotFoundException. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "120bd88d-1d5a-4bb5-9e62-9174e795ed2f",
+      "number" : 41,
+      "content" : "\t\t} catch (IOException ex ) {",
+      "commentList" : [ "We need to handle the IOException. This error occurs when an error occurs when trying to read/close the file.", "The body of this catch block gets executed only if an error occurs when trying to read/close the file. Otherwise, the body of this catch statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4d011729-47bf-4d69-9cc7-7fab9eceed14",
+      "number" : 42,
+      "content" : "\t\t\tSystem.out.println(\"Problem with the file!\");",
+      "commentList" : [ "This statement prints to the default standard output stream the error that caused the IOException. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "ce684493-acc1-4e17-b749-41f1794b87cb",
+      "number" : 43,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6d37e7a6-924f-4491-bf37-d96b88332142",
+      "number" : 44,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "740e49e8-df36-4549-8360-1dc0e15bfc73",
+      "number" : 45,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "6f908a7f-0d58-4cde-b595-9515705961a6",
+      "line" : {
+        "id" : "aefa2259-06ce-4a01-a1a9-d8975cf357b7",
+        "number" : 0,
+        "content" : "if ( w.length() > longestLine.length() ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "63aee30f-9c60-435a-b4f7-56468aecee19",
+      "line" : {
+        "id" : "e5a2242f-8d0c-41a3-a7ed-183533468912",
+        "number" : 0,
+        "content" : "if ( w > longestWord ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "8a845efe-82a4-484b-8c69-2f3c761d0d9e",
+      "line" : {
+        "id" : "65a56915-d32f-4908-b576-50f17ea319d0",
+        "number" : 0,
+        "content" : "longestWord = w;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "522ba63b-b3f4-44bd-ad84-0628c871676c",
+      "line" : {
+        "id" : "628537ef-f7db-4be7-a003-6929d3af0474",
+        "number" : 23,
+        "content" : "\t\t\twhile ( ( line = br.readLine() ) != null) {",
+        "commentList" : [ "We need to read the lines as long as we have not reached the end of the file. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the line that is read is not null.", "We could read a line by invoking the readLine method of the BufferedReader object. Here, we compare the result of calling the readLine method to null. We assign the result of calling the readLine method to variable line because we need to process it in the body of the while loop.", "The body of the while loop is repeated as long as the line that is read is not null. The loop terminates when the loop condition evaluates to false, that is when the line that is read is null." ],
+        "indentLevel" : 3
+      },
+      "helpList" : [ "We need to read the lines as long as we have not reached the end of the file. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the line that is read is not null.", "We could read a line by invoking the readLine method of the BufferedReader object. Here, we compare the result of calling the readLine method to null. We assign the result of calling the readLine method to variable line because we need to process it in the body of the while loop.", "The body of the while loop is repeated as long as the line that is read is not null. The loop terminates when the loop condition evaluates to false, that is when the line that is read is null." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "50a88841-1ec6-4412-aa05-1d2c666c7884",
+    "name" : "Reporting File Information (Case 2) ",
+    "order" : 1,
+    "language" : "JAVA",
+    "activityName" : "files.j_input_stat",
+    "fileName" : "JInputStat2.java",
+    "goalDescription" : " Construct a program that receives the full path to an input file from the user, reads that file and reports the number of lines, the longest line, the number of words on each line, and the length of the longest word on each line. Make sure that the program handles each specific exception that could occur.",
+    "correctOutput" : "Enter the name of the file:\nLine 1 has 5 tokens (longest = 11)\nLine 2 has 8 tokens (longest = 6)\nLine 3 has 6 tokens (longest = 6)\nLine 4 has 3 tokens (longest = 13)\nLongest line:the jaws that bite, the claws that catch,\n",
+    "userInputList" : [ "input_stat.txt" ],
+    "userInput" : "input_stat.txt",
+    "lineList" : [ {
+      "id" : "03e1eb2e-1a78-41f1-a8ba-dccbddfbcb3d",
+      "number" : 1,
+      "content" : "import java.io.*;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c4451a84-b7c5-48dc-a516-feaaa5f7884c",
+      "number" : 2,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ade0cea8-676e-4b95-8da4-d9e8b2e293f7",
+      "number" : 3,
+      "content" : "public class JInputStat2 {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c96d257b-b9c5-4058-afb1-d45a86389b42",
+      "number" : 4,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "0746c88c-32d0-4015-bf43-d3082349eee0",
+      "number" : 5,
+      "content" : "\t\tScanner scan = new Scanner(System.in);",
+      "commentList" : [ "We need to read the file name that the user enters. To read the input string from the user, we need to define a Scanner object.", "We can create a Scanner object using the operator new, as shown in this statement. The System.in object represents the standard input stream, which by default is the keyboard. It tells the java compiler that the input will be provided through keyboard." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e918bd7c-8597-4cbd-a10f-f3e8be218d2e",
+      "number" : 6,
+      "content" : "\t\tSystem.out.println(\"Enter the name of the file:\");",
+      "commentList" : [ "We prompt the user to enter the name of the file." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "581b267a-6a51-448c-81d8-5069bfdb78de",
+      "number" : 7,
+      "content" : "\t\tString name = scan.next();",
+      "commentList" : [ "We need to read the file name that the user enters and store it in a variable. We read the string by calling the next() method." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0f2dc151-e986-47db-a39e-9886651cecc7",
+      "number" : 8,
+      "content" : "\t\tJInputStat2 i2 = new JInputStat2();",
+      "commentList" : [ "This statement creates a JInputStat2 object using the new keyword and empty parentheses. The variable i2 holds a reference to a JInputStat2 object." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d129a082-55b6-4a4c-bf63-97b887c8f95f",
+      "number" : 9,
+      "content" : "\t\ti2.getStat(name);",
+      "commentList" : [ "This statement invokes the method getStat of the i2 and passes the file name received from the user as its argument." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "30564d47-f91c-43a4-9153-f885acfd0070",
+      "number" : 10,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "95bc99a2-9a18-4073-a499-6185269b7006",
+      "number" : 11,
+      "content" : "\t//Step 1: Define the method",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "2d92f2d2-1e35-4c35-bfc3-536c20c02afa",
+      "number" : 12,
+      "content" : "\tpublic void getStat(String file_name) {",
+      "commentList" : [ "We need to first declare the method that receives a file as its parameter, reads that file, and reports some information related to that file. We define this method as public to provide access to this method from outside of the class. Also, we define its return type as void, as it does not return any value." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c2341d80-8280-4000-bf71-d8e7d0f14a9a",
+      "number" : 13,
+      "content" : "\t\t//Step 1.1: Define the variables that we need for reporting the file information",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e3226cac-aedc-452b-8685-8170347d40cb",
+      "number" : 14,
+      "content" : "\t\tint numLines = 0;",
+      "commentList" : [ "We need this variable to track the line numbers. We set it to 0 because we have not started processing the lines yet." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e8cac38c-dc87-4fde-a391-51dfb3c4381c",
+      "number" : 15,
+      "content" : "\t\tString longestLine = \"\";",
+      "commentList" : [ "We need this variable to track the longest line. This statement sets variable longestLine to the empty string. Later, we will update the content of this variable as we iterate through the lines in the file." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "35c1b847-63b4-443e-a850-ea21106e25cb",
+      "number" : 16,
+      "content" : "\t\t//Step 1.2: Enclose the code that might throw an exception within the try block",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "39d9c6be-36a8-4615-bcf0-a64cbe5e5023",
+      "number" : 17,
+      "content" : "\t\ttry {",
+      "commentList" : [ "The try blocks tries to execute the code within it. The statements in the try block may throw several types of exception.", "If an error is encountered, the try block code execution is stopped and transferred down to the except block(s)." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3ac39178-5bb1-4e23-9b52-f8ee51cec000",
+      "number" : 18,
+      "content" : "\t\t\t//Step 1.2.1: Wrap a BufferedReader around a FileReader",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "202f1633-8fb9-470a-b474-69226728395d",
+      "number" : 19,
+      "content" : "\t\t\tFileReader fr = new FileReader(file_name); ",
+      "commentList" : [ "We want to read a text file; therefore, we need to use a FileReader and wrap it in a BufferedReader. This statement create a FileReader object using the new keyword and empty parentheses. The variable fr holds a reference to a FileReader object." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "6d025c1a-f2d0-4cc2-8ae0-84dc7660880f",
+      "number" : 20,
+      "content" : "\t\t\tBufferedReader br = new BufferedReader(fr); ",
+      "commentList" : [ "We wrap a BufferedReader around the FileReader because the BufferedReader buffers the input to make the reading process much faster. The variable br holds a reference to a BufferedReader object." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "e18c9028-07ef-48f2-9764-5d2e62e11692",
+      "number" : 21,
+      "content" : "\t\t\t//Step 1.2.2: Use the BufferedReader object to read one line at a time",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "445dbd98-86f4-4bef-a320-fab6106e77c1",
+      "number" : 22,
+      "content" : "\t\t\tString line = null;",
+      "commentList" : [ "We define a string variable to hold the content of each line that the BufferedReader object reads from the file. We set it to null." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "aacd4717-b2a4-411e-893c-2ca776e9df69",
+      "number" : 23,
+      "content" : "\t\t\twhile ( ( line = br.readLine() ) != null) {",
+      "commentList" : [ "We need to read the lines as long as we have not reached the end of the file. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the line that is read is not null.", "We could read a line by invoking the readLine method of the BufferedReader object. Here, we compare the result of calling the readLine method to null. We assign the result of calling the readLine method to variable line because we need to process it in the body of the while loop.", "The body of the while loop is repeated as long as the line that is read is not null. The loop terminates when the loop condition evaluates to false, that is when the line that is read is null." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "d8151a8e-f21c-406e-9f99-2bdd6680c603",
+      "number" : 24,
+      "content" : "\t\t\t\tnumLines += 1;",
+      "commentList" : [ "Once we start processing each line, we increment the line number by 1.", "The += operator adds the value on the right-hand side of the assignment operator (i.e., 1) to the current value of the variable on the left-hand side (i.e., value of variable numLines) and the result is stored in the variable numLines. Thus, this statement is equivalent to the statement numLines = numLines + 1." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "d41710e6-bbc2-420b-97c2-f8e269574e00",
+      "number" : 25,
+      "content" : "\t\t\t\tString[] tokens = line.split(\" \");",
+      "commentList" : [ "We need to split the line into words and store the words in an array.", "We use split() method with \" \" as its argument because we want the split method to separate strings using a single space character." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "e47ef1b2-0422-43c7-91d0-b28ad32892fb",
+      "number" : 26,
+      "content" : "\t\t\t\tint numWords = tokens.length;",
+      "commentList" : [ "We count the number of words in the line by calling the length method on the array of words." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "bd646b40-f32c-43f9-b066-743c69735164",
+      "number" : 27,
+      "content" : "\t\t\t\t//Determine if the line is the longest line so far",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "1aec4a71-76f0-47e6-bfc8-6f31451248f6",
+      "number" : 28,
+      "content" : "\t\t\t\tif (line.length() > longestLine.length()) {",
+      "commentList" : [ "To find the longest line, we need to compare the number of characters in the current line with the number of characters in the longest line we've found so far. If the current line has more characters, then we need to set the variable longestLine to the current line.", "line.length() returns the number of characters in the current line.<br>longestLine.length() returns the number of characters in the longest line we've found so far.", "Note that the length() method returns the number of characters in a string.", "If the current line has more characters than the longest line we've found so far, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "2175125d-3654-422a-b600-232598c2dcc0",
+      "number" : 29,
+      "content" : "\t\t\t\t\tlongestLine = line;",
+      "commentList" : [ "This statement sets the longest line to the current line." ],
+      "indentLevel" : 5
+    }, {
+      "id" : "d2780369-6ded-41d4-96f6-1657a867c145",
+      "number" : 30,
+      "content" : "\t\t\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "1308edc9-9fd1-4b84-a8c6-0dda9762fd55",
+      "number" : 31,
+      "content" : "\t\t\t\t//Find the length of the longest word in the line",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "8fa84028-6e84-44db-a9b4-31ada851e3c4",
+      "number" : 32,
+      "content" : "\t\t\t\tint longestWord = 0;",
+      "commentList" : [ "We need this variable to find the length of the longest word in the line. We set it to 0 because we have not started processing the words of the line yet." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "56fdcf5c-5a3c-4019-839a-84feb3c173e2",
+      "number" : 33,
+      "content" : "\t\t\t\tfor (String w : tokens ) {",
+      "commentList" : [ "We want to iterate over the words in the line and find the length of the longest word. We can use a for loop to iterate through the words in the list of words in the line.", "This for loop assigns the name w to each of the words in the array of words in turn, from left to right, and then the statement in the loop body will be executed for each word." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "3ad59364-18bf-4725-b3e9-7df1f8acccdc",
+      "number" : 34,
+      "content" : "\t\t\t\t\tif ( w.length() > longestWord ) {",
+      "commentList" : [ "To find the length of the longest word, we need to compare the number of characters in the visited word with the number of characters in the longest word that we've found so far. If the visited word has more characters, then we need to set the variable longestWord to the length of the visited word.", "Note that the method w.length() returns the number of characters in the visited word.", "If the visited word has more characters than the longest word that we've found so far, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 5
+    }, {
+      "id" : "c78aa45b-b14f-459e-b454-caeb586c12ec",
+      "number" : 35,
+      "content" : "\t\t\t\t\t\tlongestWord = w.length();",
+      "commentList" : [ "This statement sets the length of the longest word to the length of the visited word.", "Note that the method w.length() returns the number of characters in the visited word." ],
+      "indentLevel" : 6
+    }, {
+      "id" : "fced12a2-89e4-45cb-bad7-7c5043198f13",
+      "number" : 36,
+      "content" : "\t\t\t\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 5
+    }, {
+      "id" : "1cbfd1a7-abf0-4901-94bc-b26629d36f17",
+      "number" : 37,
+      "content" : "\t\t\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "95b92366-b51a-40b1-a7eb-9502a5c5870b",
+      "number" : 38,
+      "content" : "\t\t\t\t//Print the line information",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "20541eac-aeb1-415a-9867-f1cdd2a1fc0f",
+      "number" : 39,
+      "content" : "\t\t\t\tSystem.out.println(\"Line \" + numLines + \" has \" + numWords + \" tokens (longest = \" + longestWord + \")\");",
+      "commentList" : [ "This statement concatenates the content of the given strings and variables to print the file information. We concatenate the content of these variables using the + operator.", "Note that the concatenating and printing are done in the same line. That is, we don't have to store the concatenated string to a new variable at first and then print it in the next line.", "Note that the + operator creates a new string from the contents of its operands joined. This string will be printed by the print method and followed by the end-of-line character at the end." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "a9b16b56-633d-4440-9a69-3588e3c2156d",
+      "number" : 40,
+      "content" : "\t\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "70cd0c81-f2be-4199-9dce-582826d31dbe",
+      "number" : 41,
+      "content" : "\t\t\tSystem.out.println(\"Longest line:\" + longestLine);",
+      "commentList" : [ "This statement prints the given text followed by the longest line to the default output stream. The printed text is followed by the end-of-line character at the end.", "Note that we concatenate the content of two strings using the + operator. Also, note that the concatenating and printing are done in the same line. That is, we don't have to store the concatenated string to a new variable at first and then print it in the next line." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "7ebad6f7-37de-4722-b4d8-7b230adeab7b",
+      "number" : 42,
+      "content" : "\t\t\t//Step 1.2.3: Close the BufferedReader object attached to the file",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "285aa356-a4f6-4565-b503-746da6bf4310",
+      "number" : 43,
+      "content" : "\t\t\tbr.close();",
+      "commentList" : [ "We're done reading the file; so, we need to close the BufferedReader object. Closing a BufferedReader object will also close the Reader object from which the BufferedReader is reading. Therefore, we don't need to close the FileReader object (i.e., object referred by variable fr) when the BufferedReader object is closed ." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "5c167929-66a1-4303-8f9e-9c80992c5ad1",
+      "number" : 44,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "06abcd92-9d34-4c30-a999-aa8c2c23a1ea",
+      "number" : 45,
+      "content" : "\t\t//Step 1.3: Handle all possible exceptions that may be thrown in the try block ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2afe10a7-74d7-4074-9669-2deb9237f794",
+      "number" : 46,
+      "content" : "\t\tcatch (FileNotFoundException ex) {",
+      "commentList" : [ "We need to handle the FileNotFoundException. This error occurs when the file could not be found.", "The body of this catch block gets executed only if the file could not be found. Otherwise, the body of this catch statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9515eea3-5e1d-4ef4-8c56-94a03964fbb2",
+      "number" : 47,
+      "content" : "\t\t\tSystem.out.println(\"File not found\");",
+      "commentList" : [ "This statement prints to the default standard output stream the error that caused the FileNotFoundException. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "49223c26-a7d6-46a8-b906-dd29488040fc",
+      "number" : 48,
+      "content" : "\t\t} catch (IOException ex ) {",
+      "commentList" : [ "We need to handle the IOException. This error occurs when an error occurs when trying to read/close the file.", "The body of this catch block gets executed only if an error occurs when trying to read/close the file. Otherwise, the body of this catch statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f8379428-c9b0-4023-a4be-92733b99bdc7",
+      "number" : 49,
+      "content" : "\t\t\tSystem.out.println(\"Problem with the file!\");",
+      "commentList" : [ "This statement prints to the default standard output stream the error that caused the IOException. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "a1d475db-1c28-417d-b85e-bdd204adfd6e",
+      "number" : 50,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2924c974-46de-4283-aac8-2004e6105b21",
+      "number" : 51,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "610496a0-a554-4cfa-bce4-0ddfab27ef57",
+      "number" : 52,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "9acd7d86-3a48-4588-a0b4-0e0c3d123677",
+      "line" : {
+        "id" : "642bde28-5d62-42d9-82fe-7469a9a351e1",
+        "number" : 0,
+        "content" : "if ( w > longestWord ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "092e32b2-5c2e-4ae3-a561-c9ef12dea5e5",
+      "line" : {
+        "id" : "f913697c-9b32-4f55-915b-9091e1b0b673",
+        "number" : 0,
+        "content" : "if ( w.length() < longestWord ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "570e7edc-a717-4ef8-bdf4-8d6481e06685",
+      "line" : {
+        "id" : "18018b99-96cb-4f53-b672-91ec5e2b9d95",
+        "number" : 0,
+        "content" : "longestWord = w;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "02b28fa7-8b4a-41e8-97fb-8eddda131062",
+      "line" : {
+        "id" : "56fdcf5c-5a3c-4019-839a-84feb3c173e2",
+        "number" : 33,
+        "content" : "\t\t\t\tfor (String w : tokens ) {",
+        "commentList" : [ "We want to iterate over the words in the line and find the length of the longest word. We can use a for loop to iterate through the words in the list of words in the line.", "This for loop assigns the name w to each of the words in the array of words in turn, from left to right, and then the statement in the loop body will be executed for each word." ],
+        "indentLevel" : 4
+      },
+      "helpList" : [ "We want to iterate over the words in the line and find the length of the longest word. We can use a for loop to iterate through the words in the list of words in the line.", "This for loop assigns the name w to each of the words in the array of words in turn, from left to right, and then the statement in the loop body will be executed for each word." ]
+    }, {
+      "id" : "5ccfb755-81d2-4b4d-a8bb-a386e2c8d27f",
+      "line" : {
+        "id" : "3ad59364-18bf-4725-b3e9-7df1f8acccdc",
+        "number" : 34,
+        "content" : "\t\t\t\t\tif ( w.length() > longestWord ) {",
+        "commentList" : [ "To find the length of the longest word, we need to compare the number of characters in the visited word with the number of characters in the longest word that we've found so far. If the visited word has more characters, then we need to set the variable longestWord to the length of the visited word.", "Note that the method w.length() returns the number of characters in the visited word.", "If the visited word has more characters than the longest word that we've found so far, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+        "indentLevel" : 5
+      },
+      "helpList" : [ "To find the length of the longest word, we need to compare the number of characters in the visited word with the number of characters in the longest word that we've found so far. If the visited word has more characters, then we need to set the variable longestWord to the length of the visited word.", "Note that the method w.length() returns the number of characters in the visited word.", "If the visited word has more characters than the longest word that we've found so far, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ]
+    }, {
+      "id" : "95e9abec-cb46-4859-a861-c14ce224b364",
+      "line" : {
+        "id" : "c78aa45b-b14f-459e-b454-caeb586c12ec",
+        "number" : 35,
+        "content" : "\t\t\t\t\t\tlongestWord = w.length();",
+        "commentList" : [ "This statement sets the length of the longest word to the length of the visited word.", "Note that the method w.length() returns the number of characters in the visited word." ],
+        "indentLevel" : 6
+      },
+      "helpList" : [ "This statement sets the length of the longest word to the length of the visited word.", "Note that the method w.length() returns the number of characters in the visited word." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "74f6b51e-2d0e-481a-b98d-99fdb1db9f3d",
+      "alternativeTileIds" : "c78aa45b-b14f-459e-b454-caeb586c12ec,f913697c-9b32-4f55-915b-9091e1b0b673,56fdcf5c-5a3c-4019-839a-84feb3c173e2",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\n\t\t\t\t\t\tlongestWord = w.length();\n\t\t\t\t\t\t              ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\nif ( w.length() < longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n2 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "10e02ee1-5989-40e5-b17b-b140f9255801",
+      "alternativeTileIds" : "c78aa45b-b14f-459e-b454-caeb586c12ec,56fdcf5c-5a3c-4019-839a-84feb3c173e2,f913697c-9b32-4f55-915b-9091e1b0b673",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\n\t\t\t\t\t\tlongestWord = w.length();\n\t\t\t\t\t\t              ^\n  symbol:   variable w\n  location: class JInputStat2\n1 error\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "e43ec56d-9797-49fb-bd70-ae9e11b10de7",
+      "alternativeTileIds" : "56fdcf5c-5a3c-4019-839a-84feb3c173e2,c78aa45b-b14f-459e-b454-caeb586c12ec,f913697c-9b32-4f55-915b-9091e1b0b673",
+      "output" : "Enter the name of the file:\nLine 1 has 5 tokens (longest = 4)\nLine 2 has 8 tokens (longest = 6)\nLine 3 has 6 tokens (longest = 4)\nLine 4 has 3 tokens (longest = 13)\nLongest line:the jaws that bite, the claws that catch,\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "d426d27e-9e88-4a82-8bb3-dac250413a79",
+      "alternativeTileIds" : "56fdcf5c-5a3c-4019-839a-84feb3c173e2,f913697c-9b32-4f55-915b-9091e1b0b673,c78aa45b-b14f-459e-b454-caeb586c12ec",
+      "output" : "Enter the name of the file:\nLine 1 has 5 tokens (longest = 0)\nLine 2 has 8 tokens (longest = 0)\nLine 3 has 6 tokens (longest = 0)\nLine 4 has 3 tokens (longest = 0)\nLongest line:the jaws that bite, the claws that catch,\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "5e473f96-afcf-4413-a755-179fd220b5af",
+      "alternativeTileIds" : "f913697c-9b32-4f55-915b-9091e1b0b673,56fdcf5c-5a3c-4019-839a-84feb3c173e2,c78aa45b-b14f-459e-b454-caeb586c12ec",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\nif ( w.length() < longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n1 error\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "0adcb4f3-218d-466f-9944-a4256c148519",
+      "alternativeTileIds" : "f913697c-9b32-4f55-915b-9091e1b0b673,c78aa45b-b14f-459e-b454-caeb586c12ec,56fdcf5c-5a3c-4019-839a-84feb3c173e2",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\nif ( w.length() < longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\n\t\t\t\t\t\tlongestWord = w.length();\n\t\t\t\t\t\t              ^\n  symbol:   variable w\n  location: class JInputStat2\n2 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "e7ea693d-c30a-4c2c-aeb9-d159065a5fa2",
+      "alternativeTileIds" : "c78aa45b-b14f-459e-b454-caeb586c12ec,f913697c-9b32-4f55-915b-9091e1b0b673,3ad59364-18bf-4725-b3e9-7df1f8acccdc",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\n\t\t\t\t\t\tlongestWord = w.length();\n\t\t\t\t\t\t              ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\nif ( w.length() < longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:35: error: cannot find symbol\n\t\t\t\t\tif ( w.length() > longestWord ) {\n\t\t\t\t\t     ^\n  symbol:   variable w\n  location: class JInputStat2\n3 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "1d018725-b5bd-4fe9-9326-6d713f4649e0",
+      "alternativeTileIds" : "c78aa45b-b14f-459e-b454-caeb586c12ec,3ad59364-18bf-4725-b3e9-7df1f8acccdc,f913697c-9b32-4f55-915b-9091e1b0b673",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\n\t\t\t\t\t\tlongestWord = w.length();\n\t\t\t\t\t\t              ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\n\t\t\t\t\tif ( w.length() > longestWord ) {\n\t\t\t\t\t     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:35: error: cannot find symbol\nif ( w.length() < longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n3 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "46cecb0a-c946-44e6-926b-87f1d57681a6",
+      "alternativeTileIds" : "3ad59364-18bf-4725-b3e9-7df1f8acccdc,c78aa45b-b14f-459e-b454-caeb586c12ec,f913697c-9b32-4f55-915b-9091e1b0b673",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\n\t\t\t\t\tif ( w.length() > longestWord ) {\n\t\t\t\t\t     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\n\t\t\t\t\t\tlongestWord = w.length();\n\t\t\t\t\t\t              ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:35: error: cannot find symbol\nif ( w.length() < longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n3 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "eb8918e0-51e0-4913-a592-49f79d9d585f",
+      "alternativeTileIds" : "3ad59364-18bf-4725-b3e9-7df1f8acccdc,f913697c-9b32-4f55-915b-9091e1b0b673,c78aa45b-b14f-459e-b454-caeb586c12ec",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\n\t\t\t\t\tif ( w.length() > longestWord ) {\n\t\t\t\t\t     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\nif ( w.length() < longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:35: error: cannot find symbol\n\t\t\t\t\t\tlongestWord = w.length();\n\t\t\t\t\t\t              ^\n  symbol:   variable w\n  location: class JInputStat2\n3 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "826a6958-d911-4221-a3b0-0e360a3c0385",
+      "alternativeTileIds" : "f913697c-9b32-4f55-915b-9091e1b0b673,3ad59364-18bf-4725-b3e9-7df1f8acccdc,c78aa45b-b14f-459e-b454-caeb586c12ec",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\nif ( w.length() < longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\n\t\t\t\t\tif ( w.length() > longestWord ) {\n\t\t\t\t\t     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:35: error: cannot find symbol\n\t\t\t\t\t\tlongestWord = w.length();\n\t\t\t\t\t\t              ^\n  symbol:   variable w\n  location: class JInputStat2\n3 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "dd0c9878-eaf1-4246-844d-823f17f661ff",
+      "alternativeTileIds" : "f913697c-9b32-4f55-915b-9091e1b0b673,c78aa45b-b14f-459e-b454-caeb586c12ec,3ad59364-18bf-4725-b3e9-7df1f8acccdc",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\nif ( w.length() < longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\n\t\t\t\t\t\tlongestWord = w.length();\n\t\t\t\t\t\t              ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:35: error: cannot find symbol\n\t\t\t\t\tif ( w.length() > longestWord ) {\n\t\t\t\t\t     ^\n  symbol:   variable w\n  location: class JInputStat2\n3 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "0b4207e4-edfc-401a-a124-020b04f50f79",
+      "alternativeTileIds" : "c78aa45b-b14f-459e-b454-caeb586c12ec,56fdcf5c-5a3c-4019-839a-84feb3c173e2,3ad59364-18bf-4725-b3e9-7df1f8acccdc",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\n\t\t\t\t\t\tlongestWord = w.length();\n\t\t\t\t\t\t              ^\n  symbol:   variable w\n  location: class JInputStat2\n1 error\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "d337e0ce-782f-49a3-a862-5bb8a56797be",
+      "alternativeTileIds" : "c78aa45b-b14f-459e-b454-caeb586c12ec,3ad59364-18bf-4725-b3e9-7df1f8acccdc,56fdcf5c-5a3c-4019-839a-84feb3c173e2",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\n\t\t\t\t\t\tlongestWord = w.length();\n\t\t\t\t\t\t              ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\n\t\t\t\t\tif ( w.length() > longestWord ) {\n\t\t\t\t\t     ^\n  symbol:   variable w\n  location: class JInputStat2\n2 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "8345e782-da1c-4373-a1c1-b8d94c222ff4",
+      "alternativeTileIds" : "3ad59364-18bf-4725-b3e9-7df1f8acccdc,c78aa45b-b14f-459e-b454-caeb586c12ec,56fdcf5c-5a3c-4019-839a-84feb3c173e2",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\n\t\t\t\t\tif ( w.length() > longestWord ) {\n\t\t\t\t\t     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\n\t\t\t\t\t\tlongestWord = w.length();\n\t\t\t\t\t\t              ^\n  symbol:   variable w\n  location: class JInputStat2\n2 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "86129185-6b4d-49c5-a3ec-0f6eca15e746",
+      "alternativeTileIds" : "3ad59364-18bf-4725-b3e9-7df1f8acccdc,56fdcf5c-5a3c-4019-839a-84feb3c173e2,c78aa45b-b14f-459e-b454-caeb586c12ec",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\n\t\t\t\t\tif ( w.length() > longestWord ) {\n\t\t\t\t\t     ^\n  symbol:   variable w\n  location: class JInputStat2\n1 error\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "ca5ab770-8449-4edd-bdcd-af929ce5e507",
+      "alternativeTileIds" : "56fdcf5c-5a3c-4019-839a-84feb3c173e2,c78aa45b-b14f-459e-b454-caeb586c12ec,3ad59364-18bf-4725-b3e9-7df1f8acccdc",
+      "output" : "Enter the name of the file:\nLine 1 has 5 tokens (longest = 4)\nLine 2 has 8 tokens (longest = 6)\nLine 3 has 6 tokens (longest = 4)\nLine 4 has 3 tokens (longest = 13)\nLongest line:the jaws that bite, the claws that catch,\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "05eba6cd-a1e0-4708-bf99-6084ce1130dd",
+      "alternativeTileIds" : "f913697c-9b32-4f55-915b-9091e1b0b673,56fdcf5c-5a3c-4019-839a-84feb3c173e2,3ad59364-18bf-4725-b3e9-7df1f8acccdc",
+      "output" : "/JInputStat2.java:46: error: 'catch' without 'try'\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: 'catch' without 'try'\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:52: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "de3765b0-b193-4462-af78-93a3bf9c56b3",
+      "alternativeTileIds" : "f913697c-9b32-4f55-915b-9091e1b0b673,3ad59364-18bf-4725-b3e9-7df1f8acccdc,56fdcf5c-5a3c-4019-839a-84feb3c173e2",
+      "output" : "/JInputStat2.java:46: error: 'catch' without 'try'\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: 'catch' without 'try'\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:52: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "6ae3abcb-9f31-4aa2-bd19-7c745477ffc3",
+      "alternativeTileIds" : "3ad59364-18bf-4725-b3e9-7df1f8acccdc,f913697c-9b32-4f55-915b-9091e1b0b673,56fdcf5c-5a3c-4019-839a-84feb3c173e2",
+      "output" : "/JInputStat2.java:46: error: 'catch' without 'try'\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: 'catch' without 'try'\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:52: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "b2fe43d8-9261-40f1-9996-d9d33f992e7a",
+      "alternativeTileIds" : "3ad59364-18bf-4725-b3e9-7df1f8acccdc,56fdcf5c-5a3c-4019-839a-84feb3c173e2,f913697c-9b32-4f55-915b-9091e1b0b673",
+      "output" : "/JInputStat2.java:46: error: 'catch' without 'try'\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: 'catch' without 'try'\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:52: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "55847159-b842-4eb0-a6ec-1e2e644a72ae",
+      "alternativeTileIds" : "56fdcf5c-5a3c-4019-839a-84feb3c173e2,3ad59364-18bf-4725-b3e9-7df1f8acccdc,f913697c-9b32-4f55-915b-9091e1b0b673",
+      "output" : "/JInputStat2.java:46: error: 'catch' without 'try'\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: 'catch' without 'try'\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:52: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "bab7dcbc-e682-4ca9-8def-020cd359687b",
+      "alternativeTileIds" : "56fdcf5c-5a3c-4019-839a-84feb3c173e2,f913697c-9b32-4f55-915b-9091e1b0b673,3ad59364-18bf-4725-b3e9-7df1f8acccdc",
+      "output" : "/JInputStat2.java:46: error: 'catch' without 'try'\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: 'catch' without 'try'\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:52: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "876a7a38-7fae-49b4-a085-74bb093a7206",
+      "alternativeTileIds" : "c78aa45b-b14f-459e-b454-caeb586c12ec,f913697c-9b32-4f55-915b-9091e1b0b673,18018b99-96cb-4f53-b672-91ec5e2b9d95",
+      "output" : "/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:46: error: illegal start of type\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: illegal start of type\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:52: error: class, interface, or enum expected\n}\n^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "1375a41d-9267-4837-a4e6-31f54ef5bea1",
+      "alternativeTileIds" : "c78aa45b-b14f-459e-b454-caeb586c12ec,18018b99-96cb-4f53-b672-91ec5e2b9d95,f913697c-9b32-4f55-915b-9091e1b0b673",
+      "output" : "/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:46: error: illegal start of type\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: illegal start of type\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:52: error: class, interface, or enum expected\n}\n^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "f21ec8bb-206b-4b5a-b03e-75fe94792f61",
+      "alternativeTileIds" : "18018b99-96cb-4f53-b672-91ec5e2b9d95,c78aa45b-b14f-459e-b454-caeb586c12ec,f913697c-9b32-4f55-915b-9091e1b0b673",
+      "output" : "/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:46: error: illegal start of type\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: illegal start of type\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:52: error: class, interface, or enum expected\n}\n^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "34439287-e215-406f-a556-1c6363abec10",
+      "alternativeTileIds" : "18018b99-96cb-4f53-b672-91ec5e2b9d95,f913697c-9b32-4f55-915b-9091e1b0b673,c78aa45b-b14f-459e-b454-caeb586c12ec",
+      "output" : "/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:46: error: illegal start of type\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: illegal start of type\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:52: error: class, interface, or enum expected\n}\n^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "17b1fc0c-749f-42b4-8f11-f68cba279c59",
+      "alternativeTileIds" : "f913697c-9b32-4f55-915b-9091e1b0b673,18018b99-96cb-4f53-b672-91ec5e2b9d95,c78aa45b-b14f-459e-b454-caeb586c12ec",
+      "output" : "/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:46: error: illegal start of type\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: illegal start of type\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:52: error: class, interface, or enum expected\n}\n^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "07fd8a32-d7e2-4e3a-b584-7915415561a9",
+      "alternativeTileIds" : "f913697c-9b32-4f55-915b-9091e1b0b673,c78aa45b-b14f-459e-b454-caeb586c12ec,18018b99-96cb-4f53-b672-91ec5e2b9d95",
+      "output" : "/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:46: error: illegal start of type\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: illegal start of type\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:52: error: class, interface, or enum expected\n}\n^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "ca4b2fe7-f5ee-40be-9b24-3ba4ed897f1c",
+      "alternativeTileIds" : "c78aa45b-b14f-459e-b454-caeb586c12ec,56fdcf5c-5a3c-4019-839a-84feb3c173e2,18018b99-96cb-4f53-b672-91ec5e2b9d95",
+      "output" : "/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:46: error: illegal start of type\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: illegal start of type\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:52: error: class, interface, or enum expected\n}\n^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "ff53e8ff-538b-4f5b-b8ec-75e822c991ba",
+      "alternativeTileIds" : "c78aa45b-b14f-459e-b454-caeb586c12ec,18018b99-96cb-4f53-b672-91ec5e2b9d95,56fdcf5c-5a3c-4019-839a-84feb3c173e2",
+      "output" : "/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:46: error: illegal start of type\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: illegal start of type\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:52: error: class, interface, or enum expected\n}\n^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "bf72c046-a6d5-4f0d-84fa-0729da2d048d",
+      "alternativeTileIds" : "18018b99-96cb-4f53-b672-91ec5e2b9d95,c78aa45b-b14f-459e-b454-caeb586c12ec,56fdcf5c-5a3c-4019-839a-84feb3c173e2",
+      "output" : "/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:46: error: illegal start of type\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: illegal start of type\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:52: error: class, interface, or enum expected\n}\n^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "e220ca60-69ce-423d-abba-39ba7deb3672",
+      "alternativeTileIds" : "18018b99-96cb-4f53-b672-91ec5e2b9d95,56fdcf5c-5a3c-4019-839a-84feb3c173e2,c78aa45b-b14f-459e-b454-caeb586c12ec",
+      "output" : "/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:46: error: illegal start of type\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: illegal start of type\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:52: error: class, interface, or enum expected\n}\n^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "5a401d74-6d57-4285-b20b-cef8f37e9904",
+      "alternativeTileIds" : "56fdcf5c-5a3c-4019-839a-84feb3c173e2,18018b99-96cb-4f53-b672-91ec5e2b9d95,c78aa45b-b14f-459e-b454-caeb586c12ec",
+      "output" : "/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:46: error: illegal start of type\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: illegal start of type\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:52: error: class, interface, or enum expected\n}\n^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "c7148b67-fafc-4ed8-847d-f608c915e224",
+      "alternativeTileIds" : "56fdcf5c-5a3c-4019-839a-84feb3c173e2,c78aa45b-b14f-459e-b454-caeb586c12ec,18018b99-96cb-4f53-b672-91ec5e2b9d95",
+      "output" : "/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:46: error: illegal start of type\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: illegal start of type\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:52: error: class, interface, or enum expected\n}\n^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "a2675d0c-41ac-48c4-8562-a41abe72ec8b",
+      "alternativeTileIds" : "f913697c-9b32-4f55-915b-9091e1b0b673,56fdcf5c-5a3c-4019-839a-84feb3c173e2,18018b99-96cb-4f53-b672-91ec5e2b9d95",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\nif ( w.length() < longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:35: error: incompatible types: String cannot be converted to int\nlongestWord = w;\n              ^\n2 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "6b89594a-837b-42a4-b32d-4159563b7ba9",
+      "alternativeTileIds" : "f913697c-9b32-4f55-915b-9091e1b0b673,18018b99-96cb-4f53-b672-91ec5e2b9d95,56fdcf5c-5a3c-4019-839a-84feb3c173e2",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\nif ( w.length() < longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\nlongestWord = w;\n              ^\n  symbol:   variable w\n  location: class JInputStat2\n2 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "d6a542ae-0bc1-4c5e-a430-8d9705d60ddb",
+      "alternativeTileIds" : "18018b99-96cb-4f53-b672-91ec5e2b9d95,f913697c-9b32-4f55-915b-9091e1b0b673,56fdcf5c-5a3c-4019-839a-84feb3c173e2",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\nlongestWord = w;\n              ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\nif ( w.length() < longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n2 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "e087da15-ca79-4972-bd2b-8cbdac01e14e",
+      "alternativeTileIds" : "18018b99-96cb-4f53-b672-91ec5e2b9d95,56fdcf5c-5a3c-4019-839a-84feb3c173e2,f913697c-9b32-4f55-915b-9091e1b0b673",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\nlongestWord = w;\n              ^\n  symbol:   variable w\n  location: class JInputStat2\n1 error\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "2d2fa785-5ca0-4952-a48a-00a6ebc78961",
+      "alternativeTileIds" : "56fdcf5c-5a3c-4019-839a-84feb3c173e2,18018b99-96cb-4f53-b672-91ec5e2b9d95,f913697c-9b32-4f55-915b-9091e1b0b673",
+      "output" : "/JInputStat2.java:34: error: incompatible types: String cannot be converted to int\nlongestWord = w;\n              ^\n1 error\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "d4e6d218-787c-4747-90f1-dc4f676247b1",
+      "alternativeTileIds" : "56fdcf5c-5a3c-4019-839a-84feb3c173e2,f913697c-9b32-4f55-915b-9091e1b0b673,18018b99-96cb-4f53-b672-91ec5e2b9d95",
+      "output" : "/JInputStat2.java:35: error: incompatible types: String cannot be converted to int\nlongestWord = w;\n              ^\n1 error\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "1f847c93-090e-4d2c-a215-1cf85d93a5a5",
+      "alternativeTileIds" : "c78aa45b-b14f-459e-b454-caeb586c12ec,3ad59364-18bf-4725-b3e9-7df1f8acccdc,18018b99-96cb-4f53-b672-91ec5e2b9d95",
+      "output" : "/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:46: error: illegal start of type\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: illegal start of type\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:52: error: class, interface, or enum expected\n}\n^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "b276a186-27e2-4a18-8379-2fa3af649604",
+      "alternativeTileIds" : "c78aa45b-b14f-459e-b454-caeb586c12ec,18018b99-96cb-4f53-b672-91ec5e2b9d95,3ad59364-18bf-4725-b3e9-7df1f8acccdc",
+      "output" : "/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:46: error: illegal start of type\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: illegal start of type\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:52: error: class, interface, or enum expected\n}\n^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "712afda1-afcd-4c8c-8d29-f3e2ffb1191f",
+      "alternativeTileIds" : "18018b99-96cb-4f53-b672-91ec5e2b9d95,c78aa45b-b14f-459e-b454-caeb586c12ec,3ad59364-18bf-4725-b3e9-7df1f8acccdc",
+      "output" : "/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:46: error: illegal start of type\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: illegal start of type\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:52: error: class, interface, or enum expected\n}\n^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "713f11fb-b804-4799-9c52-bf13b227575f",
+      "alternativeTileIds" : "18018b99-96cb-4f53-b672-91ec5e2b9d95,3ad59364-18bf-4725-b3e9-7df1f8acccdc,c78aa45b-b14f-459e-b454-caeb586c12ec",
+      "output" : "/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:46: error: illegal start of type\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: illegal start of type\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:52: error: class, interface, or enum expected\n}\n^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "fd8025da-7b82-4231-80a6-4d2d3494f850",
+      "alternativeTileIds" : "3ad59364-18bf-4725-b3e9-7df1f8acccdc,18018b99-96cb-4f53-b672-91ec5e2b9d95,c78aa45b-b14f-459e-b454-caeb586c12ec",
+      "output" : "/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:46: error: illegal start of type\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: illegal start of type\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:52: error: class, interface, or enum expected\n}\n^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "6da60569-2c9c-4feb-8360-5db05d9e03a7",
+      "alternativeTileIds" : "3ad59364-18bf-4725-b3e9-7df1f8acccdc,c78aa45b-b14f-459e-b454-caeb586c12ec,18018b99-96cb-4f53-b672-91ec5e2b9d95",
+      "output" : "/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:46: error: illegal start of type\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: illegal start of type\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:52: error: class, interface, or enum expected\n}\n^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "017a475d-9b78-498d-ab1e-224fe955359b",
+      "alternativeTileIds" : "f913697c-9b32-4f55-915b-9091e1b0b673,3ad59364-18bf-4725-b3e9-7df1f8acccdc,18018b99-96cb-4f53-b672-91ec5e2b9d95",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\nif ( w.length() < longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\n\t\t\t\t\tif ( w.length() > longestWord ) {\n\t\t\t\t\t     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:35: error: cannot find symbol\nlongestWord = w;\n              ^\n  symbol:   variable w\n  location: class JInputStat2\n3 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "23174784-bd75-477b-9e25-7241ad05e67a",
+      "alternativeTileIds" : "f913697c-9b32-4f55-915b-9091e1b0b673,18018b99-96cb-4f53-b672-91ec5e2b9d95,3ad59364-18bf-4725-b3e9-7df1f8acccdc",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\nif ( w.length() < longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\nlongestWord = w;\n              ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:35: error: cannot find symbol\n\t\t\t\t\tif ( w.length() > longestWord ) {\n\t\t\t\t\t     ^\n  symbol:   variable w\n  location: class JInputStat2\n3 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "4aef733c-dce2-48cc-82eb-49ae98c084c8",
+      "alternativeTileIds" : "18018b99-96cb-4f53-b672-91ec5e2b9d95,f913697c-9b32-4f55-915b-9091e1b0b673,3ad59364-18bf-4725-b3e9-7df1f8acccdc",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\nlongestWord = w;\n              ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\nif ( w.length() < longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:35: error: cannot find symbol\n\t\t\t\t\tif ( w.length() > longestWord ) {\n\t\t\t\t\t     ^\n  symbol:   variable w\n  location: class JInputStat2\n3 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "3af85b2b-7eb5-4672-a390-b695ef77c9ee",
+      "alternativeTileIds" : "18018b99-96cb-4f53-b672-91ec5e2b9d95,3ad59364-18bf-4725-b3e9-7df1f8acccdc,f913697c-9b32-4f55-915b-9091e1b0b673",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\nlongestWord = w;\n              ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\n\t\t\t\t\tif ( w.length() > longestWord ) {\n\t\t\t\t\t     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:35: error: cannot find symbol\nif ( w.length() < longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n3 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "86b1dc61-9323-401d-a29a-a3e05753c328",
+      "alternativeTileIds" : "3ad59364-18bf-4725-b3e9-7df1f8acccdc,18018b99-96cb-4f53-b672-91ec5e2b9d95,f913697c-9b32-4f55-915b-9091e1b0b673",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\n\t\t\t\t\tif ( w.length() > longestWord ) {\n\t\t\t\t\t     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\nlongestWord = w;\n              ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:35: error: cannot find symbol\nif ( w.length() < longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n3 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "9bf7c319-0a1b-4304-acb1-7935b56a8364",
+      "alternativeTileIds" : "3ad59364-18bf-4725-b3e9-7df1f8acccdc,f913697c-9b32-4f55-915b-9091e1b0b673,18018b99-96cb-4f53-b672-91ec5e2b9d95",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\n\t\t\t\t\tif ( w.length() > longestWord ) {\n\t\t\t\t\t     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\nif ( w.length() < longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:35: error: cannot find symbol\nlongestWord = w;\n              ^\n  symbol:   variable w\n  location: class JInputStat2\n3 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "704dc73d-b1fa-4d61-9fa1-d99ccce3f7dc",
+      "alternativeTileIds" : "56fdcf5c-5a3c-4019-839a-84feb3c173e2,3ad59364-18bf-4725-b3e9-7df1f8acccdc,18018b99-96cb-4f53-b672-91ec5e2b9d95",
+      "output" : "/JInputStat2.java:35: error: incompatible types: String cannot be converted to int\nlongestWord = w;\n              ^\n1 error\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "8e0feb9f-0dd5-4d39-915d-fb9f25e48e4a",
+      "alternativeTileIds" : "56fdcf5c-5a3c-4019-839a-84feb3c173e2,18018b99-96cb-4f53-b672-91ec5e2b9d95,3ad59364-18bf-4725-b3e9-7df1f8acccdc",
+      "output" : "/JInputStat2.java:34: error: incompatible types: String cannot be converted to int\nlongestWord = w;\n              ^\n1 error\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "eb119897-f0fb-44d4-af02-fa50b63dc0c0",
+      "alternativeTileIds" : "18018b99-96cb-4f53-b672-91ec5e2b9d95,56fdcf5c-5a3c-4019-839a-84feb3c173e2,3ad59364-18bf-4725-b3e9-7df1f8acccdc",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\nlongestWord = w;\n              ^\n  symbol:   variable w\n  location: class JInputStat2\n1 error\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "f739c34c-71f5-434e-815a-e50462b0ed52",
+      "alternativeTileIds" : "18018b99-96cb-4f53-b672-91ec5e2b9d95,3ad59364-18bf-4725-b3e9-7df1f8acccdc,56fdcf5c-5a3c-4019-839a-84feb3c173e2",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\nlongestWord = w;\n              ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\n\t\t\t\t\tif ( w.length() > longestWord ) {\n\t\t\t\t\t     ^\n  symbol:   variable w\n  location: class JInputStat2\n2 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "36af887a-7ebf-45c9-8d13-1bd4a7a58ee1",
+      "alternativeTileIds" : "3ad59364-18bf-4725-b3e9-7df1f8acccdc,18018b99-96cb-4f53-b672-91ec5e2b9d95,56fdcf5c-5a3c-4019-839a-84feb3c173e2",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\n\t\t\t\t\tif ( w.length() > longestWord ) {\n\t\t\t\t\t     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\nlongestWord = w;\n              ^\n  symbol:   variable w\n  location: class JInputStat2\n2 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "720c903a-9eca-4551-ba80-3b59cd6cacf5",
+      "alternativeTileIds" : "3ad59364-18bf-4725-b3e9-7df1f8acccdc,56fdcf5c-5a3c-4019-839a-84feb3c173e2,18018b99-96cb-4f53-b672-91ec5e2b9d95",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\n\t\t\t\t\tif ( w.length() > longestWord ) {\n\t\t\t\t\t     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:35: error: incompatible types: String cannot be converted to int\nlongestWord = w;\n              ^\n2 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "f9ce762b-c826-476f-95d5-e77948f1534f",
+      "alternativeTileIds" : "c78aa45b-b14f-459e-b454-caeb586c12ec,f913697c-9b32-4f55-915b-9091e1b0b673,642bde28-5d62-42d9-82fe-7469a9a351e1",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\n\t\t\t\t\t\tlongestWord = w.length();\n\t\t\t\t\t\t              ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\nif ( w.length() < longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:35: error: cannot find symbol\nif ( w > longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n3 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "5ac1e4b6-8669-4e59-a692-0742c003e4c8",
+      "alternativeTileIds" : "c78aa45b-b14f-459e-b454-caeb586c12ec,642bde28-5d62-42d9-82fe-7469a9a351e1,f913697c-9b32-4f55-915b-9091e1b0b673",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\n\t\t\t\t\t\tlongestWord = w.length();\n\t\t\t\t\t\t              ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\nif ( w > longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:35: error: cannot find symbol\nif ( w.length() < longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n3 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "22f31665-e268-4135-9bbb-f1d12158f1b3",
+      "alternativeTileIds" : "642bde28-5d62-42d9-82fe-7469a9a351e1,c78aa45b-b14f-459e-b454-caeb586c12ec,f913697c-9b32-4f55-915b-9091e1b0b673",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\nif ( w > longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\n\t\t\t\t\t\tlongestWord = w.length();\n\t\t\t\t\t\t              ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:35: error: cannot find symbol\nif ( w.length() < longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n3 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "56c1b6b6-1021-476b-a66d-f85366ddc010",
+      "alternativeTileIds" : "642bde28-5d62-42d9-82fe-7469a9a351e1,f913697c-9b32-4f55-915b-9091e1b0b673,c78aa45b-b14f-459e-b454-caeb586c12ec",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\nif ( w > longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\nif ( w.length() < longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:35: error: cannot find symbol\n\t\t\t\t\t\tlongestWord = w.length();\n\t\t\t\t\t\t              ^\n  symbol:   variable w\n  location: class JInputStat2\n3 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "708beb4e-af26-47e9-a43c-773cc53f3758",
+      "alternativeTileIds" : "f913697c-9b32-4f55-915b-9091e1b0b673,642bde28-5d62-42d9-82fe-7469a9a351e1,c78aa45b-b14f-459e-b454-caeb586c12ec",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\nif ( w.length() < longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\nif ( w > longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:35: error: cannot find symbol\n\t\t\t\t\t\tlongestWord = w.length();\n\t\t\t\t\t\t              ^\n  symbol:   variable w\n  location: class JInputStat2\n3 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "2d0a3619-e7c6-490f-acea-4ec359a4be30",
+      "alternativeTileIds" : "f913697c-9b32-4f55-915b-9091e1b0b673,c78aa45b-b14f-459e-b454-caeb586c12ec,642bde28-5d62-42d9-82fe-7469a9a351e1",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\nif ( w.length() < longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\n\t\t\t\t\t\tlongestWord = w.length();\n\t\t\t\t\t\t              ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:35: error: cannot find symbol\nif ( w > longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n3 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "929b6e6d-9f3c-459a-a868-ec4bf048c3d3",
+      "alternativeTileIds" : "c78aa45b-b14f-459e-b454-caeb586c12ec,56fdcf5c-5a3c-4019-839a-84feb3c173e2,642bde28-5d62-42d9-82fe-7469a9a351e1",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\n\t\t\t\t\t\tlongestWord = w.length();\n\t\t\t\t\t\t              ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:35: error: bad operand types for binary operator '>'\nif ( w > longestWord ) {\n       ^\n  first type:  String\n  second type: int\n2 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "d0bb89c1-b255-4d17-a4b1-7d8708342bc2",
+      "alternativeTileIds" : "c78aa45b-b14f-459e-b454-caeb586c12ec,642bde28-5d62-42d9-82fe-7469a9a351e1,56fdcf5c-5a3c-4019-839a-84feb3c173e2",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\n\t\t\t\t\t\tlongestWord = w.length();\n\t\t\t\t\t\t              ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\nif ( w > longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n2 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "e6976da2-4128-4b78-aa7f-9729a994fda3",
+      "alternativeTileIds" : "642bde28-5d62-42d9-82fe-7469a9a351e1,c78aa45b-b14f-459e-b454-caeb586c12ec,56fdcf5c-5a3c-4019-839a-84feb3c173e2",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\nif ( w > longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\n\t\t\t\t\t\tlongestWord = w.length();\n\t\t\t\t\t\t              ^\n  symbol:   variable w\n  location: class JInputStat2\n2 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "9ea8e0c4-ec15-4247-8ea3-b83085d0ad01",
+      "alternativeTileIds" : "642bde28-5d62-42d9-82fe-7469a9a351e1,56fdcf5c-5a3c-4019-839a-84feb3c173e2,c78aa45b-b14f-459e-b454-caeb586c12ec",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\nif ( w > longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n1 error\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "69868cae-21a7-4544-8eec-6c4da32f024e",
+      "alternativeTileIds" : "56fdcf5c-5a3c-4019-839a-84feb3c173e2,642bde28-5d62-42d9-82fe-7469a9a351e1,c78aa45b-b14f-459e-b454-caeb586c12ec",
+      "output" : "/JInputStat2.java:34: error: bad operand types for binary operator '>'\nif ( w > longestWord ) {\n       ^\n  first type:  String\n  second type: int\n1 error\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "57f7154b-5fe4-4aea-b44d-7ff10ef562de",
+      "alternativeTileIds" : "56fdcf5c-5a3c-4019-839a-84feb3c173e2,c78aa45b-b14f-459e-b454-caeb586c12ec,642bde28-5d62-42d9-82fe-7469a9a351e1",
+      "output" : "/JInputStat2.java:35: error: bad operand types for binary operator '>'\nif ( w > longestWord ) {\n       ^\n  first type:  String\n  second type: int\n1 error\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "793b7200-13d4-484f-91e2-42ccff88b4f2",
+      "alternativeTileIds" : "f913697c-9b32-4f55-915b-9091e1b0b673,56fdcf5c-5a3c-4019-839a-84feb3c173e2,642bde28-5d62-42d9-82fe-7469a9a351e1",
+      "output" : "/JInputStat2.java:46: error: 'catch' without 'try'\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: 'catch' without 'try'\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:52: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "9e5a1016-fc88-4522-b4e5-cadac4300b9f",
+      "alternativeTileIds" : "f913697c-9b32-4f55-915b-9091e1b0b673,642bde28-5d62-42d9-82fe-7469a9a351e1,56fdcf5c-5a3c-4019-839a-84feb3c173e2",
+      "output" : "/JInputStat2.java:46: error: 'catch' without 'try'\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: 'catch' without 'try'\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:52: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "88a41cb5-b856-40b2-aa0d-e989e60bd31b",
+      "alternativeTileIds" : "642bde28-5d62-42d9-82fe-7469a9a351e1,f913697c-9b32-4f55-915b-9091e1b0b673,56fdcf5c-5a3c-4019-839a-84feb3c173e2",
+      "output" : "/JInputStat2.java:46: error: 'catch' without 'try'\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: 'catch' without 'try'\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:52: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "6c759620-8166-481f-b80d-a97f0b883eff",
+      "alternativeTileIds" : "642bde28-5d62-42d9-82fe-7469a9a351e1,56fdcf5c-5a3c-4019-839a-84feb3c173e2,f913697c-9b32-4f55-915b-9091e1b0b673",
+      "output" : "/JInputStat2.java:46: error: 'catch' without 'try'\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: 'catch' without 'try'\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:52: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "6e82aec1-a6bc-4649-9e28-f2433ba8f0d9",
+      "alternativeTileIds" : "56fdcf5c-5a3c-4019-839a-84feb3c173e2,642bde28-5d62-42d9-82fe-7469a9a351e1,f913697c-9b32-4f55-915b-9091e1b0b673",
+      "output" : "/JInputStat2.java:46: error: 'catch' without 'try'\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: 'catch' without 'try'\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:52: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "3298a6bf-374a-4827-97af-3c44e42deea4",
+      "alternativeTileIds" : "56fdcf5c-5a3c-4019-839a-84feb3c173e2,f913697c-9b32-4f55-915b-9091e1b0b673,642bde28-5d62-42d9-82fe-7469a9a351e1",
+      "output" : "/JInputStat2.java:46: error: 'catch' without 'try'\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: 'catch' without 'try'\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:52: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "7b0a0974-944b-4369-9d8f-66d9217704fd",
+      "alternativeTileIds" : "c78aa45b-b14f-459e-b454-caeb586c12ec,3ad59364-18bf-4725-b3e9-7df1f8acccdc,642bde28-5d62-42d9-82fe-7469a9a351e1",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\n\t\t\t\t\t\tlongestWord = w.length();\n\t\t\t\t\t\t              ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\n\t\t\t\t\tif ( w.length() > longestWord ) {\n\t\t\t\t\t     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:35: error: cannot find symbol\nif ( w > longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n3 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "1fe6ec25-64dc-4edc-b340-9bf0931a2103",
+      "alternativeTileIds" : "c78aa45b-b14f-459e-b454-caeb586c12ec,642bde28-5d62-42d9-82fe-7469a9a351e1,3ad59364-18bf-4725-b3e9-7df1f8acccdc",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\n\t\t\t\t\t\tlongestWord = w.length();\n\t\t\t\t\t\t              ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\nif ( w > longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:35: error: cannot find symbol\n\t\t\t\t\tif ( w.length() > longestWord ) {\n\t\t\t\t\t     ^\n  symbol:   variable w\n  location: class JInputStat2\n3 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "245243cc-9fb2-4493-b7ae-8827adc72158",
+      "alternativeTileIds" : "642bde28-5d62-42d9-82fe-7469a9a351e1,c78aa45b-b14f-459e-b454-caeb586c12ec,3ad59364-18bf-4725-b3e9-7df1f8acccdc",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\nif ( w > longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\n\t\t\t\t\t\tlongestWord = w.length();\n\t\t\t\t\t\t              ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:35: error: cannot find symbol\n\t\t\t\t\tif ( w.length() > longestWord ) {\n\t\t\t\t\t     ^\n  symbol:   variable w\n  location: class JInputStat2\n3 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "25e67c64-4e01-41d6-8f8e-2162ea140b89",
+      "alternativeTileIds" : "642bde28-5d62-42d9-82fe-7469a9a351e1,3ad59364-18bf-4725-b3e9-7df1f8acccdc,c78aa45b-b14f-459e-b454-caeb586c12ec",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\nif ( w > longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\n\t\t\t\t\tif ( w.length() > longestWord ) {\n\t\t\t\t\t     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:35: error: cannot find symbol\n\t\t\t\t\t\tlongestWord = w.length();\n\t\t\t\t\t\t              ^\n  symbol:   variable w\n  location: class JInputStat2\n3 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "b554fa7b-fc89-4e33-b95b-eead359b48f0",
+      "alternativeTileIds" : "3ad59364-18bf-4725-b3e9-7df1f8acccdc,642bde28-5d62-42d9-82fe-7469a9a351e1,c78aa45b-b14f-459e-b454-caeb586c12ec",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\n\t\t\t\t\tif ( w.length() > longestWord ) {\n\t\t\t\t\t     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\nif ( w > longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:35: error: cannot find symbol\n\t\t\t\t\t\tlongestWord = w.length();\n\t\t\t\t\t\t              ^\n  symbol:   variable w\n  location: class JInputStat2\n3 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "2ba11cca-f978-4c54-ba1a-451e5899134e",
+      "alternativeTileIds" : "3ad59364-18bf-4725-b3e9-7df1f8acccdc,c78aa45b-b14f-459e-b454-caeb586c12ec,642bde28-5d62-42d9-82fe-7469a9a351e1",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\n\t\t\t\t\tif ( w.length() > longestWord ) {\n\t\t\t\t\t     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\n\t\t\t\t\t\tlongestWord = w.length();\n\t\t\t\t\t\t              ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:35: error: cannot find symbol\nif ( w > longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n3 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "7f35228a-2ae2-442d-a3ac-78931ab49cdb",
+      "alternativeTileIds" : "f913697c-9b32-4f55-915b-9091e1b0b673,3ad59364-18bf-4725-b3e9-7df1f8acccdc,642bde28-5d62-42d9-82fe-7469a9a351e1",
+      "output" : "/JInputStat2.java:46: error: 'catch' without 'try'\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: 'catch' without 'try'\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:52: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "4e829b5a-4deb-4d31-b288-4193ca4adb3c",
+      "alternativeTileIds" : "f913697c-9b32-4f55-915b-9091e1b0b673,642bde28-5d62-42d9-82fe-7469a9a351e1,3ad59364-18bf-4725-b3e9-7df1f8acccdc",
+      "output" : "/JInputStat2.java:46: error: 'catch' without 'try'\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: 'catch' without 'try'\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:52: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "cb3c5f8f-f592-4881-bc50-3b112f863b09",
+      "alternativeTileIds" : "642bde28-5d62-42d9-82fe-7469a9a351e1,f913697c-9b32-4f55-915b-9091e1b0b673,3ad59364-18bf-4725-b3e9-7df1f8acccdc",
+      "output" : "/JInputStat2.java:46: error: 'catch' without 'try'\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: 'catch' without 'try'\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:52: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "1d2fb786-2b5e-4e57-81f7-25482e6f3d19",
+      "alternativeTileIds" : "642bde28-5d62-42d9-82fe-7469a9a351e1,3ad59364-18bf-4725-b3e9-7df1f8acccdc,f913697c-9b32-4f55-915b-9091e1b0b673",
+      "output" : "/JInputStat2.java:46: error: 'catch' without 'try'\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: 'catch' without 'try'\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:52: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "95e73f29-f687-4cba-90c2-2a3ec731069c",
+      "alternativeTileIds" : "3ad59364-18bf-4725-b3e9-7df1f8acccdc,642bde28-5d62-42d9-82fe-7469a9a351e1,f913697c-9b32-4f55-915b-9091e1b0b673",
+      "output" : "/JInputStat2.java:46: error: 'catch' without 'try'\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: 'catch' without 'try'\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:52: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "0253a155-3ea4-4baa-a57c-f33a20727cb6",
+      "alternativeTileIds" : "3ad59364-18bf-4725-b3e9-7df1f8acccdc,f913697c-9b32-4f55-915b-9091e1b0b673,642bde28-5d62-42d9-82fe-7469a9a351e1",
+      "output" : "/JInputStat2.java:46: error: 'catch' without 'try'\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: 'catch' without 'try'\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:52: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "033bc824-7cb3-4db3-98a6-365ee008e750",
+      "alternativeTileIds" : "56fdcf5c-5a3c-4019-839a-84feb3c173e2,3ad59364-18bf-4725-b3e9-7df1f8acccdc,642bde28-5d62-42d9-82fe-7469a9a351e1",
+      "output" : "/JInputStat2.java:46: error: 'catch' without 'try'\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: 'catch' without 'try'\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:52: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "0d2fa153-3948-45c2-8de6-f2a0a18984bf",
+      "alternativeTileIds" : "56fdcf5c-5a3c-4019-839a-84feb3c173e2,642bde28-5d62-42d9-82fe-7469a9a351e1,3ad59364-18bf-4725-b3e9-7df1f8acccdc",
+      "output" : "/JInputStat2.java:46: error: 'catch' without 'try'\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: 'catch' without 'try'\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:52: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "0df08c98-5c58-4e20-ae90-f2cf983e6afb",
+      "alternativeTileIds" : "642bde28-5d62-42d9-82fe-7469a9a351e1,56fdcf5c-5a3c-4019-839a-84feb3c173e2,3ad59364-18bf-4725-b3e9-7df1f8acccdc",
+      "output" : "/JInputStat2.java:46: error: 'catch' without 'try'\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: 'catch' without 'try'\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:52: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "7dc5f82d-b6a9-45d0-9dcb-7d0ceb5f74a8",
+      "alternativeTileIds" : "642bde28-5d62-42d9-82fe-7469a9a351e1,3ad59364-18bf-4725-b3e9-7df1f8acccdc,56fdcf5c-5a3c-4019-839a-84feb3c173e2",
+      "output" : "/JInputStat2.java:46: error: 'catch' without 'try'\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: 'catch' without 'try'\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:52: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "38b9a5e5-b73f-41c5-b05f-d9ffea7320ae",
+      "alternativeTileIds" : "3ad59364-18bf-4725-b3e9-7df1f8acccdc,642bde28-5d62-42d9-82fe-7469a9a351e1,56fdcf5c-5a3c-4019-839a-84feb3c173e2",
+      "output" : "/JInputStat2.java:46: error: 'catch' without 'try'\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: 'catch' without 'try'\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:52: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "0228ca6a-928b-49ac-8469-b008dabb2114",
+      "alternativeTileIds" : "3ad59364-18bf-4725-b3e9-7df1f8acccdc,56fdcf5c-5a3c-4019-839a-84feb3c173e2,642bde28-5d62-42d9-82fe-7469a9a351e1",
+      "output" : "/JInputStat2.java:46: error: 'catch' without 'try'\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: 'catch' without 'try'\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:52: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "f76777b5-ce64-4abb-8062-f94bbdab71f1",
+      "alternativeTileIds" : "c78aa45b-b14f-459e-b454-caeb586c12ec,18018b99-96cb-4f53-b672-91ec5e2b9d95,642bde28-5d62-42d9-82fe-7469a9a351e1",
+      "output" : "/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:46: error: illegal start of type\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: illegal start of type\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:52: error: class, interface, or enum expected\n}\n^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "0667f1b3-0d64-4330-aac7-c5ea13b976b8",
+      "alternativeTileIds" : "c78aa45b-b14f-459e-b454-caeb586c12ec,642bde28-5d62-42d9-82fe-7469a9a351e1,18018b99-96cb-4f53-b672-91ec5e2b9d95",
+      "output" : "/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:46: error: illegal start of type\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: illegal start of type\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:52: error: class, interface, or enum expected\n}\n^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "2779a4b4-c0db-48a2-a85c-4025cfb20558",
+      "alternativeTileIds" : "642bde28-5d62-42d9-82fe-7469a9a351e1,c78aa45b-b14f-459e-b454-caeb586c12ec,18018b99-96cb-4f53-b672-91ec5e2b9d95",
+      "output" : "/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:46: error: illegal start of type\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: illegal start of type\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:52: error: class, interface, or enum expected\n}\n^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "fdc10952-46b4-4b23-b82a-637d34e29f53",
+      "alternativeTileIds" : "642bde28-5d62-42d9-82fe-7469a9a351e1,18018b99-96cb-4f53-b672-91ec5e2b9d95,c78aa45b-b14f-459e-b454-caeb586c12ec",
+      "output" : "/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:46: error: illegal start of type\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: illegal start of type\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:52: error: class, interface, or enum expected\n}\n^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "b3edffc1-b4d3-4f24-9979-1ff489dd6028",
+      "alternativeTileIds" : "18018b99-96cb-4f53-b672-91ec5e2b9d95,642bde28-5d62-42d9-82fe-7469a9a351e1,c78aa45b-b14f-459e-b454-caeb586c12ec",
+      "output" : "/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:46: error: illegal start of type\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: illegal start of type\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:52: error: class, interface, or enum expected\n}\n^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "c81bebb4-e848-4a16-84f0-76c75a38d762",
+      "alternativeTileIds" : "18018b99-96cb-4f53-b672-91ec5e2b9d95,c78aa45b-b14f-459e-b454-caeb586c12ec,642bde28-5d62-42d9-82fe-7469a9a351e1",
+      "output" : "/JInputStat2.java:17: error: 'try' without 'catch', 'finally' or resource declarations\n\t\ttry {\n\t\t^\n/JInputStat2.java:46: error: illegal start of type\n\t\tcatch (FileNotFoundException ex) {\n\t\t^\n/JInputStat2.java:48: error: illegal start of type\n\t\t} catch (IOException ex ) {\n\t\t  ^\n/JInputStat2.java:52: error: class, interface, or enum expected\n}\n^\n4 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "3814c567-f95d-4af0-add8-d3e927bcc149",
+      "alternativeTileIds" : "f913697c-9b32-4f55-915b-9091e1b0b673,18018b99-96cb-4f53-b672-91ec5e2b9d95,642bde28-5d62-42d9-82fe-7469a9a351e1",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\nif ( w.length() < longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\nlongestWord = w;\n              ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:35: error: cannot find symbol\nif ( w > longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n3 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "3e8914dd-4aee-4f30-902c-a87b14a9dbeb",
+      "alternativeTileIds" : "f913697c-9b32-4f55-915b-9091e1b0b673,642bde28-5d62-42d9-82fe-7469a9a351e1,18018b99-96cb-4f53-b672-91ec5e2b9d95",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\nif ( w.length() < longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\nif ( w > longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:35: error: cannot find symbol\nlongestWord = w;\n              ^\n  symbol:   variable w\n  location: class JInputStat2\n3 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "141fba11-37f2-4ffc-8bfc-8d7e078dbe2e",
+      "alternativeTileIds" : "642bde28-5d62-42d9-82fe-7469a9a351e1,f913697c-9b32-4f55-915b-9091e1b0b673,18018b99-96cb-4f53-b672-91ec5e2b9d95",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\nif ( w > longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\nif ( w.length() < longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:35: error: cannot find symbol\nlongestWord = w;\n              ^\n  symbol:   variable w\n  location: class JInputStat2\n3 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "385275db-541d-4ddd-b5c9-24a9bbc677ab",
+      "alternativeTileIds" : "642bde28-5d62-42d9-82fe-7469a9a351e1,18018b99-96cb-4f53-b672-91ec5e2b9d95,f913697c-9b32-4f55-915b-9091e1b0b673",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\nif ( w > longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\nlongestWord = w;\n              ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:35: error: cannot find symbol\nif ( w.length() < longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n3 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "52ec0e20-89ea-4bd2-b95a-8a4e716a8bdd",
+      "alternativeTileIds" : "18018b99-96cb-4f53-b672-91ec5e2b9d95,642bde28-5d62-42d9-82fe-7469a9a351e1,f913697c-9b32-4f55-915b-9091e1b0b673",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\nlongestWord = w;\n              ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\nif ( w > longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:35: error: cannot find symbol\nif ( w.length() < longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n3 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "f43da927-3398-48ad-ad2a-81ae231ad595",
+      "alternativeTileIds" : "18018b99-96cb-4f53-b672-91ec5e2b9d95,f913697c-9b32-4f55-915b-9091e1b0b673,642bde28-5d62-42d9-82fe-7469a9a351e1",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\nlongestWord = w;\n              ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\nif ( w.length() < longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:35: error: cannot find symbol\nif ( w > longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n3 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "6f03e6df-e5c3-4204-af9e-a92df59d1a48",
+      "alternativeTileIds" : "56fdcf5c-5a3c-4019-839a-84feb3c173e2,18018b99-96cb-4f53-b672-91ec5e2b9d95,642bde28-5d62-42d9-82fe-7469a9a351e1",
+      "output" : "/JInputStat2.java:34: error: incompatible types: String cannot be converted to int\nlongestWord = w;\n              ^\n/JInputStat2.java:35: error: bad operand types for binary operator '>'\nif ( w > longestWord ) {\n       ^\n  first type:  String\n  second type: int\n2 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "3221955c-62cd-42c6-bc81-f15befd88fca",
+      "alternativeTileIds" : "56fdcf5c-5a3c-4019-839a-84feb3c173e2,642bde28-5d62-42d9-82fe-7469a9a351e1,18018b99-96cb-4f53-b672-91ec5e2b9d95",
+      "output" : "/JInputStat2.java:34: error: bad operand types for binary operator '>'\nif ( w > longestWord ) {\n       ^\n  first type:  String\n  second type: int\n/JInputStat2.java:35: error: incompatible types: String cannot be converted to int\nlongestWord = w;\n              ^\n2 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "eb46c3f2-5ffa-498f-9f21-160fb676b346",
+      "alternativeTileIds" : "642bde28-5d62-42d9-82fe-7469a9a351e1,56fdcf5c-5a3c-4019-839a-84feb3c173e2,18018b99-96cb-4f53-b672-91ec5e2b9d95",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\nif ( w > longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:35: error: incompatible types: String cannot be converted to int\nlongestWord = w;\n              ^\n2 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "36962062-9cd9-4ac3-a0b2-5d7496fd3553",
+      "alternativeTileIds" : "642bde28-5d62-42d9-82fe-7469a9a351e1,18018b99-96cb-4f53-b672-91ec5e2b9d95,56fdcf5c-5a3c-4019-839a-84feb3c173e2",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\nif ( w > longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\nlongestWord = w;\n              ^\n  symbol:   variable w\n  location: class JInputStat2\n2 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "7cd770c3-bd01-4ad6-be98-9d9582110560",
+      "alternativeTileIds" : "18018b99-96cb-4f53-b672-91ec5e2b9d95,642bde28-5d62-42d9-82fe-7469a9a351e1,56fdcf5c-5a3c-4019-839a-84feb3c173e2",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\nlongestWord = w;\n              ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\nif ( w > longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n2 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "08532aad-4d7d-4a7b-9519-49a037966831",
+      "alternativeTileIds" : "18018b99-96cb-4f53-b672-91ec5e2b9d95,56fdcf5c-5a3c-4019-839a-84feb3c173e2,642bde28-5d62-42d9-82fe-7469a9a351e1",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\nlongestWord = w;\n              ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:35: error: bad operand types for binary operator '>'\nif ( w > longestWord ) {\n       ^\n  first type:  String\n  second type: int\n2 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "d8b610fd-c646-4234-a5c4-854dc91ab0dd",
+      "alternativeTileIds" : "3ad59364-18bf-4725-b3e9-7df1f8acccdc,18018b99-96cb-4f53-b672-91ec5e2b9d95,642bde28-5d62-42d9-82fe-7469a9a351e1",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\n\t\t\t\t\tif ( w.length() > longestWord ) {\n\t\t\t\t\t     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\nlongestWord = w;\n              ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:35: error: cannot find symbol\nif ( w > longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n3 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "beaf9715-1926-4dd1-9f0a-c0610cd99507",
+      "alternativeTileIds" : "3ad59364-18bf-4725-b3e9-7df1f8acccdc,642bde28-5d62-42d9-82fe-7469a9a351e1,18018b99-96cb-4f53-b672-91ec5e2b9d95",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\n\t\t\t\t\tif ( w.length() > longestWord ) {\n\t\t\t\t\t     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\nif ( w > longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:35: error: cannot find symbol\nlongestWord = w;\n              ^\n  symbol:   variable w\n  location: class JInputStat2\n3 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "608a7f73-c40b-458f-a1a0-d2a918658be2",
+      "alternativeTileIds" : "642bde28-5d62-42d9-82fe-7469a9a351e1,3ad59364-18bf-4725-b3e9-7df1f8acccdc,18018b99-96cb-4f53-b672-91ec5e2b9d95",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\nif ( w > longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\n\t\t\t\t\tif ( w.length() > longestWord ) {\n\t\t\t\t\t     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:35: error: cannot find symbol\nlongestWord = w;\n              ^\n  symbol:   variable w\n  location: class JInputStat2\n3 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "852c2c10-549c-48b4-bf87-b1e2e6c23665",
+      "alternativeTileIds" : "642bde28-5d62-42d9-82fe-7469a9a351e1,18018b99-96cb-4f53-b672-91ec5e2b9d95,3ad59364-18bf-4725-b3e9-7df1f8acccdc",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\nif ( w > longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\nlongestWord = w;\n              ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:35: error: cannot find symbol\n\t\t\t\t\tif ( w.length() > longestWord ) {\n\t\t\t\t\t     ^\n  symbol:   variable w\n  location: class JInputStat2\n3 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "596cf97a-7da9-4b16-93ee-0d7cd57bc037",
+      "alternativeTileIds" : "18018b99-96cb-4f53-b672-91ec5e2b9d95,642bde28-5d62-42d9-82fe-7469a9a351e1,3ad59364-18bf-4725-b3e9-7df1f8acccdc",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\nlongestWord = w;\n              ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\nif ( w > longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:35: error: cannot find symbol\n\t\t\t\t\tif ( w.length() > longestWord ) {\n\t\t\t\t\t     ^\n  symbol:   variable w\n  location: class JInputStat2\n3 errors\n",
+      "userInput" : "input_stat.txt"
+    }, {
+      "id" : "1668f417-ac12-4e36-89b6-70dcec597e24",
+      "alternativeTileIds" : "18018b99-96cb-4f53-b672-91ec5e2b9d95,3ad59364-18bf-4725-b3e9-7df1f8acccdc,642bde28-5d62-42d9-82fe-7469a9a351e1",
+      "output" : "/JInputStat2.java:33: error: cannot find symbol\nlongestWord = w;\n              ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:34: error: cannot find symbol\n\t\t\t\t\tif ( w.length() > longestWord ) {\n\t\t\t\t\t     ^\n  symbol:   variable w\n  location: class JInputStat2\n/JInputStat2.java:35: error: cannot find symbol\nif ( w > longestWord ) {\n     ^\n  symbol:   variable w\n  location: class JInputStat2\n3 errors\n",
+      "userInput" : "input_stat.txt"
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

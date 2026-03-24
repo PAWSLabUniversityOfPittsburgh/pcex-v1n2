@@ -1,0 +1,96 @@
+/* YOUR CUSTOM STYLES */
+.pcex_button { 
+	margin-top: 20px;
+	font-size:12px;
+	border: none;
+	align-content: center;
+    text-align: center;
+	color: white;
+}
+
+.btn {
+	padding: 0 2rem !important;
+}
+
+.btn-floating {
+	width: 21px;
+    height: 21px;
+    line-height: 21px;
+	margin-top: 0px;
+	margin-left: 6px;
+}
+
+.linenumber {
+	user-select: none;
+	opacity: .5;
+	text-align: right;
+    padding-right: 3px;
+    margin-right: 10px;
+}
+
+.btn-floating i {
+	line-height: inherit;
+	font-size:1.1rem;
+}
+
+.hljs {
+  font-size: 14px;
+  background: transparent;	
+ }
+ 
+.line {
+	padding-left: 5px;
+}
+
+.stepline {
+	margin-top: 3px;
+	margin-bottom: 3px;
+	background: rgba(0,0,0,0.04);
+}
+
+.line.hljs {
+	padding: 0em !important;
+}
+
+#goal_column {
+	margin-top: 10px;
+	margin-left: 15px;
+}
+
+h4, h5, h6 {
+	margin-top: 0px;
+}
+
+#div_code {
+  min-height: 50px;
+  list-style-type: none;
+  padding-top: 5px;
+}
+
+#div_code .hljs {
+  font-size:14px;
+}
+
+#goal_title {
+	font-size: 14px;
+}
+
+#goal_description {
+	font-size: 14px;
+	font-family: "Roboto", sans-serif;
+	white-space: pre-wrap;
+}
+
+#goal_title img {
+	display: inline;
+	margin-left: -10px;
+	padding-right: 10px;
+}
+
+.codeBox {
+    margin-top: 0px;
+    margin-bottom: 0px;
+    /*background: rgba(0,0,0,0.04);*/
+    background-color: #f3f1f0;
+    display: block;
+}

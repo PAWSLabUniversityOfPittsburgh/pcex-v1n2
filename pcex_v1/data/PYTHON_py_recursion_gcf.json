@@ -1,0 +1,429 @@
+{
+  "id" : "5e30c57b-135c-4f72-8aef-e3928ee2986d",
+  "language" : "PYTHON",
+  "activityName" : "py_recursion_gcf",
+  "activityGoals" : [ {
+    "id" : "6e7e74ca-fdfd-448d-a3c2-716eca854bd7",
+    "name" : "Greatest Common Factor",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_recursion_gcf",
+    "fileName" : "recursion_gcf.py",
+    "goalDescription" : "Construct a program that recursively finds and returns the great common factor between of two integers.",
+    "correctOutput" : "2",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "501292b0-a2a9-433b-a154-4e1b51893653",
+      "number" : 1,
+      "content" : "# Step 1: Define the starting condition",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "65d23f5e-aa2b-408f-b82a-51805b78d981",
+      "number" : 2,
+      "content" : "def Recurgcf(a, b):",
+      "commentList" : [ "Define a function that passes in two integers, a and b, that you are trying to find the greatest common factor (GCF) for.", "Recall: the Great Common Factor is the largest number by which two numbers is divisible by. For example, the greatest common factor of 16 and 20 is 4, because 4 is the largest number 16 and 20 are both divisible by." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2462c816-bdbe-43d2-8d14-2155909bcf99",
+      "number" : 3,
+      "content" : "    low = min(a, b)",
+      "commentList" : [ "The min function returns the smallest of a tuple of a numbers" ],
+      "indentLevel" : 1
+    }, {
+      "id" : "606a6c11-4c4f-4fa4-b293-46380f088ab0",
+      "number" : 4,
+      "content" : "    high = max(a, b)",
+      "commentList" : [ "The max function returns the largest of a tuple of a numbers" ],
+      "indentLevel" : 1
+    }, {
+      "id" : "fb3a0453-19c2-485c-9f4d-6545728a108f",
+      "number" : 5,
+      "content" : "# Step 2: Define the terminating condition",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2cf97a13-834f-4540-a40e-b5240f30c488",
+      "number" : 6,
+      "content" : "    if low == 0:",
+      "commentList" : [ "If the smaller of the two numbers is 0, then the great common factor is the larger number because 0 is divisble by every number except itself, and the largest value any other number is divisible by is itself." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "593374bd-dc36-471c-a296-788c5bccd52a",
+      "number" : 7,
+      "content" : "        return high",
+      "commentList" : [ "" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "06901148-d573-4637-97a6-467a1c06d7f7",
+      "number" : 8,
+      "content" : "    elif low == 1:",
+      "commentList" : [ "If the smaller of the two numbers is 1, then the great common factor is 1 because 1 is not divisible by any other number." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "9eb8c733-76e0-4cda-ba7e-dab5c6c792c0",
+      "number" : 9,
+      "content" : "        return 1",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "84da91c2-5734-4365-bac7-cf4b10a7ab02",
+      "number" : 10,
+      "content" : "    # Step 3: Recursion",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "fb109b3b-ccc0-4c96-964e-fd901332437e",
+      "number" : 11,
+      "content" : "    else:",
+      "commentList" : [ "The GCF cannot be greater than the smaller of the two numbers, and cannot be smaller than the remainder of the bigger number divded by the smaller number. Therefore, we recursively call the function again but passing in low, and the modulo of high%low as the possible range of the GCF. The function is called recursively until low = 0 or low = 1, meaning the high%low reached 1 or 0, and cannot be divided anymore. GCF is found as the larger of the two numbers, as the smaller number is 0 or 1.", "Recall: The modulo operator (%) returns the remainder when two numbers are divided." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b6065932-9fc5-434b-9fab-9306a7a44d4d",
+      "number" : 12,
+      "content" : "        return Recurgcf(low, high%low)",
+      "commentList" : [ "" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8b6d3095-71c4-4e80-a7f9-e5696868da9d",
+      "number" : 13,
+      "content" : "print(Recurgcf(12,14))",
+      "commentList" : [ "Pass in two numbers you are looking for the greatest common factor of." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "a0328549-b7d6-45d6-8071-7d1c5bfc7f2d",
+      "line" : {
+        "id" : "08a05aa7-e225-406e-b5d7-f4fb0546b284",
+        "number" : 0,
+        "content" : "",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "fb9ac289-024e-43e1-b3f4-a9ef3eafa2cd",
+      "line" : {
+        "id" : "02fe0ec4-c884-4355-a371-ad7c9dcc6f17",
+        "number" : 0,
+        "content" : "",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "34ec6e0e-7677-450a-9474-cb9776129d85",
+      "line" : {
+        "id" : "0838401d-811c-4f3f-93b7-58786b25c22f",
+        "number" : 0,
+        "content" : "",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "03c9bba1-7f66-40c5-8444-93aace5308d6",
+      "line" : {
+        "id" : "593374bd-dc36-471c-a296-788c5bccd52a",
+        "number" : 7,
+        "content" : "        return high",
+        "commentList" : [ "" ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "5238331b-6d11-4698-8d84-d8eb32b986f1",
+      "line" : {
+        "id" : "b6065932-9fc5-434b-9fab-9306a7a44d4d",
+        "number" : 12,
+        "content" : "        return Recurgcf(low, high%low)",
+        "commentList" : [ "" ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "a65b7bc3-0293-4153-a60f-414d8aa5bf44",
+      "line" : {
+        "id" : "8b6d3095-71c4-4e80-a7f9-e5696868da9d",
+        "number" : 13,
+        "content" : "print(Recurgcf(12,14))",
+        "commentList" : [ "Pass in two numbers you are looking for the greatest common factor of." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "Pass in two numbers you are looking for the greatest common factor of." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "3ced03da-7819-4a39-8f20-50b3a5e0d9f4",
+    "name" : "Greatest Common Factor",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_recursion_gcf",
+    "fileName" : "recursion_gcf_challenge.py",
+    "goalDescription" : "Construct a program that recursively finds and returns the great common factor between of two integers. This is a simple implementation--fill in the missing lines.",
+    "correctOutput" : "2",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "4e04a7de-6779-41c3-b3fc-a074d8dfc383",
+      "number" : 1,
+      "content" : "# Step 1: Define the terminating condition",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "60fd8c09-9cbd-4cad-a3ad-8516fb4190d6",
+      "number" : 2,
+      "content" : "def gcd2(a, b):",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a39448c2-3f41-48fa-b291-19437ade29f9",
+      "number" : 3,
+      "content" : "    if b == 0:",
+      "commentList" : [ "If b is 0, then the great common factor is a because 0 is divisble by anything." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "9dfcf526-b0c9-491c-95b8-8420e4e38f05",
+      "number" : 4,
+      "content" : "        return a",
+      "commentList" : [ "When called recursively, b is 0 when a divided by b has a remainder of 0. This means that a and b are multiples of each other, and that the great common factor must be a." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b6a1667a-ae8b-4dc0-991a-2b8ec7c3ee17",
+      "number" : 5,
+      "content" : "        # Step 3: Recursion",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c59c0a12-57e9-4934-a42c-0cd08de019f1",
+      "number" : 6,
+      "content" : "    else:",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "cc1050a1-5812-46ce-9ba5-fa67e2b76d3d",
+      "number" : 7,
+      "content" : "        return gcd2(b, a%b)",
+      "commentList" : [ "If a and b are not multiples of each other to start, we recursively call the gcd() method again, but passing in b and the remainder of a%b as the values of a and b respectively. The greatest common factor must be between these two numbers because the greatest common factor must be between the smaller number, and the remainder between the bigger number divided by the smaller number." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "debd1c1e-2926-4984-9e59-195d71f93b90",
+      "number" : 8,
+      "content" : "print(gcd2(12,14))",
+      "commentList" : [ "Pass in two numbers you are looking for the greatest common factor of." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "e9362f2d-b54f-4287-930a-faa00feb39e8",
+      "line" : {
+        "id" : "86ba0d31-be2f-4024-8c87-74ba9c10342a",
+        "number" : 0,
+        "content" : "return b",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "1282d302-7df0-42b8-8c95-3ece3cae1201",
+      "line" : {
+        "id" : "160c641c-3514-4368-afa8-f735c2c6b27a",
+        "number" : 0,
+        "content" : "return a%b",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "43ba867c-ac2c-4326-ad64-9f0c99347d5d",
+      "line" : {
+        "id" : "c8cfd0a9-b004-4d9d-9a50-282f9634097a",
+        "number" : 0,
+        "content" : "return gcd2(b%a, b)",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "9c5e5673-2b63-4cf1-8839-a635facaf50f",
+      "line" : {
+        "id" : "fbb46995-736b-4444-aaf2-23ea7c9efa61",
+        "number" : 0,
+        "content" : "return gcd2(a%b, b)",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "1c654a8b-1ed0-43d2-83b9-c8eb70f843ca",
+      "line" : {
+        "id" : "9dfcf526-b0c9-491c-95b8-8420e4e38f05",
+        "number" : 4,
+        "content" : "        return a",
+        "commentList" : [ "When called recursively, b is 0 when a divided by b has a remainder of 0. This means that a and b are multiples of each other, and that the great common factor must be a." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "When called recursively, b is 0 when a divided by b has a remainder of 0. This means that a and b are multiples of each other, and that the great common factor must be a." ]
+    }, {
+      "id" : "6b074884-5c1c-41d7-ae0c-a5f210ba899a",
+      "line" : {
+        "id" : "cc1050a1-5812-46ce-9ba5-fa67e2b76d3d",
+        "number" : 7,
+        "content" : "        return gcd2(b, a%b)",
+        "commentList" : [ "If a and b are not multiples of each other to start, we recursively call the gcd() method again, but passing in b and the remainder of a%b as the values of a and b respectively. The greatest common factor must be between these two numbers because the greatest common factor must be between the smaller number, and the remainder between the bigger number divided by the smaller number." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "If a and b are not multiples of each other to start, we recursively call the gcd() method again, but passing in b and the remainder of a%b as the values of a and b respectively. The greatest common factor must be between these two numbers because the greatest common factor must be between the smaller number, and the remainder between the bigger number divided by the smaller number." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "bcb4cbc3-e809-4332-ac5d-b21b70cda922",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c04cdffa-7c9a-428e-bf2e-e81e49aaef01",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8550bfed-318b-4b9b-aed2-70fbd7ac3bb2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fda37bb3-85ad-414c-864e-2e8dc6daeaf6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4401f811-74ac-46fb-82ce-b2c27485a2a4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5e8ad70b-bce0-4779-8749-76bf7a33c5a3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "06a4cead-b765-45ba-88d5-b8b3453914ee",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "05c4e7bf-7c5f-400c-9afa-531aaaaecf77",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "727755aa-a56d-47db-8bde-217e4e5777bc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "cedcd95c-0084-4703-bcda-fda17ed286e5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "75d79bcd-a2a7-4b92-85a0-845fa8d890b5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "edcc1926-e889-484c-b63a-191bbeae6f48",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "08b17e15-beeb-4ffe-851b-ff27169cb157",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "47b74510-6315-41d6-b75c-5ff1df5660ae",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b235a662-9a94-48a8-919a-ca717dcfa6a8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "278c9319-5110-4d66-9d89-dcf8d6e5cf35",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8d876c8c-608b-4b69-b721-ba6d4992d13e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d0798c0e-378d-45bc-865f-2d93c228b69a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4d454e2d-eb68-4676-96d6-29070c38802f",
+      "alternativeTileIds" : "cc1050a1-5812-46ce-9ba5-fa67e2b76d3d,9dfcf526-b0c9-491c-95b8-8420e4e38f05",
+      "output" : "12",
+      "userInput" : ""
+    }, {
+      "id" : "65e79237-5c47-4498-ac4c-a76bea0619ce",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e465bc5d-ff5f-427c-a746-2e98daaa5e56",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b083aaaf-c32f-4c96-a886-41df1e22ce0d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f5306a61-7016-435b-bb04-c3e27c20f764",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e0d591db-1e1d-4ff3-bc2c-25a35ca82ea7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8b9a759c-fe8a-4402-abc7-08fe9a237b5d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "66b6ec64-ef78-475c-ac72-e187f67d2f8f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ded4e487-edb2-4cd1-8731-516a3eb59f47",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "399cdeae-6b9f-47ed-98e6-bcb800c5bfb9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "827f83ed-0ade-4822-98f5-44114c7fb77d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

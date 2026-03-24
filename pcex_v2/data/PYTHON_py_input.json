@@ -1,0 +1,546 @@
+{
+  "id" : "1cfcffc9-6031-4cfa-951a-5d520dad2196",
+  "language" : "PYTHON",
+  "activityName" : "py_input",
+  "activityGoals" : [ {
+    "id" : "47773c9f-3fca-4753-88f5-940cf4ee3b68",
+    "name" : "Receiving Input Integers Until a Certain Condition is Met (Case 1)",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_input",
+    "fileName" : "py_input1.py",
+    "goalDescription" : "Construct a program that receives an integer from the user, outputs that integer, and stops receiving integers when the user enters a negative integer.",
+    "correctOutput" : "Enter an integer:\nThe integer entered is: 5\nEnter an integer:\nThe integer entered is: 0\nEnter an integer:\nEnd of input.",
+    "userInputList" : [ "5", "0", "-4" ],
+    "userInput" : "5 0 -4",
+    "lineList" : [ {
+      "id" : "ee63bb64-89b6-4d4c-8890-c3980563bdf0",
+      "number" : 1,
+      "content" : "#Step 1: Read the first integer that the user enters",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "bc42675d-2140-4777-a01d-da24becf8170",
+      "number" : 2,
+      "content" : "text = input(\"Enter an integer:\")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the integer, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "65c4c309-d87a-4484-9380-49ca21ac474a",
+      "number" : 3,
+      "content" : "num = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "1c37245b-e73b-4a2e-9585-e1efc763a98b",
+      "number" : 4,
+      "content" : "#Step 2: Print the integer that the user has entered, then receive the next integers as long as the user enters an integer that is not negative;; otherwise stop",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9b76ed9a-8ae3-45cc-9818-e23301c4e9ec",
+      "number" : 5,
+      "content" : "while num >= 0 :",
+      "commentList" : [ "We need to repeat receiving the integers from the user as long as the user enters an integer that is not negative. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input integer is non-negative.<br><br>We could check whether the input integer is non-negative by checking whether the input integer is greater than or equal to zero.", "The body of the while loop is repeated as long as the user enters an integer that is greater than or equal to zero. The loop terminates when the loop condition evaluates to False, that is when the user enters a negative integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c4e0cdec-55a7-4e60-ad30-d70245db5282",
+      "number" : 6,
+      "content" : "    print(\"The integer entered is:\", num)",
+      "commentList" : [ "This statement prints to the default standard output stream the text \"The integer entered is:\" and the value of variable num.<br>The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b629b65c-5188-4f82-aa63-69bf32d21752",
+      "number" : 7,
+      "content" : "    text = input(\"Enter an integer:\")",
+      "commentList" : [ "We need to read and process the next input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the integer, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e94d8439-fcf8-4bff-86d7-e7970997e376",
+      "number" : 8,
+      "content" : "    num = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "35784dd4-4f25-420d-bee6-3cc9da9872ed",
+      "number" : 9,
+      "content" : "print(\"End of input.\")",
+      "commentList" : [ "We inform the user that this is the end of input. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "2ad7e355-6c28-455d-b93a-19bf05a41d1a",
+      "line" : {
+        "id" : "87cd1f99-d54a-4e22-9982-7bcb02359b1f",
+        "number" : 0,
+        "content" : "while num > 0 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "b812a528-9771-4236-b586-31511b8763e1",
+      "line" : {
+        "id" : "95493916-1c98-4060-aab5-3b3351ac0e3c",
+        "number" : 0,
+        "content" : "while num <= 0 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "34bff694-9af6-47e2-8a1e-590f24c0906a",
+      "line" : {
+        "id" : "f59b48b7-102c-4064-85f6-2d99d78b9c9c",
+        "number" : 0,
+        "content" : "while num != 0 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "2a2c8df0-a101-42d9-b3b9-01f4fbcc8934",
+      "line" : {
+        "id" : "9f8eb6b3-9ba0-414d-84a3-7b002d3b2219",
+        "number" : 0,
+        "content" : "while num == 0 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "59c8d0c1-7f68-44dd-adde-4ea16734c8d1",
+      "line" : {
+        "id" : "9b76ed9a-8ae3-45cc-9818-e23301c4e9ec",
+        "number" : 5,
+        "content" : "while num >= 0 :",
+        "commentList" : [ "We need to repeat receiving the integers from the user as long as the user enters an integer that is not negative. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input integer is non-negative.<br><br>We could check whether the input integer is non-negative by checking whether the input integer is greater than or equal to zero.", "The body of the while loop is repeated as long as the user enters an integer that is greater than or equal to zero. The loop terminates when the loop condition evaluates to False, that is when the user enters a negative integer." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We need to repeat receiving the integers from the user as long as the user enters an integer that is not negative. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input integer is non-negative.<br><br>We could check whether the input integer is non-negative by checking whether the input integer is greater than or equal to zero.", "The body of the while loop is repeated as long as the user enters an integer that is greater than or equal to zero. The loop terminates when the loop condition evaluates to False, that is when the user enters a negative integer." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "07400721-bffa-42b7-b8e5-94a33b55e577",
+    "name" : "Receiving Input Integers Until a Certain Condition is Met (Case 2)",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_input",
+    "fileName" : "py_input2.py",
+    "goalDescription" : "Construct a program that receives an integer from the user, outputs that integer, and stops receiving integers when the user enters an integer that is not in the range of 30 to 90 both inclusive.",
+    "correctOutput" : "Enter an integer:\nThe integer entered is: 80\nEnter an integer:\nThe integer entered is: 40\nEnter an integer:\nThe integer entered is: 30\nEnter an integer:\nThe integer entered is: 90\nEnter an integer:\nEnd of input.",
+    "userInputList" : [ "80", "40", "30", "90", "10" ],
+    "userInput" : "80 40 30 90 10",
+    "lineList" : [ {
+      "id" : "110fb95b-f191-4462-a90c-37fc2478b1ee",
+      "number" : 1,
+      "content" : "#Step 1: Read the first integer that the user enters",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e6e110ae-1e1f-4fa9-8207-be255a0db26b",
+      "number" : 2,
+      "content" : "text = input(\"Enter an integer:\")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the integer, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0d0de7cf-af1f-4c60-b914-3d31a8e2dcc9",
+      "number" : 3,
+      "content" : "num = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "06a2a329-fb64-4fd1-99f5-c2db2611017b",
+      "number" : 4,
+      "content" : "#Step 2: Print the integer that the user has entered, then receive the next integers as long as the user enters an integer that is in the range of 30 to 90 both inclusive; otherwise stop",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "aaddbc67-ea7c-4b7a-8802-271bdf4d2a9e",
+      "number" : 5,
+      "content" : "while num >= 30 and num <= 90 :",
+      "commentList" : [ "We need to repeat receiving the integers from the user as long as the user enters an integer that is in the range of 30 to 90 both inclusive. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input integer is in the range of 30 to 90 both inclusive.<br><br>We could check whether the input integer is in the range of 30 to 90 (both inclusive) by checking whether the input integer is greater than or equal to 30 and less than or equal to 90.", "The body of the while loop is repeated as long as the user enters an integer that is in the range of 30 to 90 both inclusive. The loop terminates when the loop condition evaluates to False, that is when the user enters an integer that is not in this range.", "Note that the and operator yields the result True if both conditions are True." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "43ec4c0d-5e46-4d33-ab86-1fc665fcc911",
+      "number" : 6,
+      "content" : "    print(\"The integer entered is:\", num)",
+      "commentList" : [ "This statement prints to the default standard output stream the text \"The integer entered is:\" and the value of variable num.<br>The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "ae7b3007-07a8-43c5-be90-313500fbf342",
+      "number" : 7,
+      "content" : "    text = input(\"Enter an integer:\")",
+      "commentList" : [ "We need to read and process the next input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the integer, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "253234a7-8e4c-4939-9045-0c7f927b0e17",
+      "number" : 8,
+      "content" : "    num = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "4f8c1539-8747-43dc-91c6-740e06b6f61e",
+      "number" : 9,
+      "content" : "print(\"End of input.\")",
+      "commentList" : [ "We inform the user that this is the end of input. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "659039e7-6685-4d86-b943-a422e4e81c35",
+      "line" : {
+        "id" : "109f1ed6-447e-4399-a393-00511d59d029",
+        "number" : 0,
+        "content" : "while num >= 30 or num <= 90 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "d79d8dc7-64a0-4f51-94fd-14865d21602d",
+      "line" : {
+        "id" : "96414de8-6c98-492c-a5bf-8a643c09d085",
+        "number" : 0,
+        "content" : "while num > 30 and num < 90 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "6983a8ff-1cba-4ad2-9691-4830e91f108f",
+      "line" : {
+        "id" : "15f5495d-cb1c-4ed9-b173-c2a4aa9dea0b",
+        "number" : 0,
+        "content" : "while num <= 30 or num >= 90 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "1d0887a7-d4f8-425a-bc7e-1914fb811682",
+      "line" : {
+        "id" : "3fb7131f-06e6-4c41-b6e3-24e136dfa950",
+        "number" : 0,
+        "content" : "while num <= 30 and num >= 90 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "38cccfc2-799f-4744-8c9e-7db266c2b897",
+      "line" : {
+        "id" : "aaddbc67-ea7c-4b7a-8802-271bdf4d2a9e",
+        "number" : 5,
+        "content" : "while num >= 30 and num <= 90 :",
+        "commentList" : [ "We need to repeat receiving the integers from the user as long as the user enters an integer that is in the range of 30 to 90 both inclusive. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input integer is in the range of 30 to 90 both inclusive.<br><br>We could check whether the input integer is in the range of 30 to 90 (both inclusive) by checking whether the input integer is greater than or equal to 30 and less than or equal to 90.", "The body of the while loop is repeated as long as the user enters an integer that is in the range of 30 to 90 both inclusive. The loop terminates when the loop condition evaluates to False, that is when the user enters an integer that is not in this range.", "Note that the and operator yields the result True if both conditions are True." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We need to repeat receiving the integers from the user as long as the user enters an integer that is in the range of 30 to 90 both inclusive. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input integer is in the range of 30 to 90 both inclusive.<br><br>We could check whether the input integer is in the range of 30 to 90 (both inclusive) by checking whether the input integer is greater than or equal to 30 and less than or equal to 90.", "The body of the while loop is repeated as long as the user enters an integer that is in the range of 30 to 90 both inclusive. The loop terminates when the loop condition evaluates to False, that is when the user enters an integer that is not in this range.", "Note that the and operator yields the result True if both conditions are True." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "ad88a7d8-9b1e-4127-a774-7493c7624be9",
+      "alternativeTileIds" : "96414de8-6c98-492c-a5bf-8a643c09d085",
+      "output" : null,
+      "userInput" : "80 40 30 90 10"
+    }, {
+      "id" : "0d23f7d3-96cf-4a1b-b98b-30eb57a92580",
+      "alternativeTileIds" : "3fb7131f-06e6-4c41-b6e3-24e136dfa950",
+      "output" : null,
+      "userInput" : "80 40 30 90 10"
+    }, {
+      "id" : "9b7b652f-2846-49c0-b726-8df9bec9823e",
+      "alternativeTileIds" : "15f5495d-cb1c-4ed9-b173-c2a4aa9dea0b",
+      "output" : null,
+      "userInput" : "80 40 30 90 10"
+    }, {
+      "id" : "abf9f5df-c688-459f-9e84-e2572f6708ec",
+      "alternativeTileIds" : "109f1ed6-447e-4399-a393-00511d59d029",
+      "output" : null,
+      "userInput" : "80 40 30 90 10"
+    } ],
+    "fullyWorkedOut" : false
+  }, {
+    "id" : "56ca2de6-ff07-45cf-b473-99e421a9c38a",
+    "name" : "Receiving Input Integers Until a Certain Condition is Met (Case 3)",
+    "order" : 2,
+    "language" : "PYTHON",
+    "activityName" : "py_input",
+    "fileName" : "py_input3.py",
+    "goalDescription" : "Construct a program that receives an integer from the user, outputs that integer, and stops receiving integers when the user enters a negative integer or an integer greater than 1000.",
+    "correctOutput" : "Enter an integer:\nThe integer entered is: 999\nEnter an integer:\nThe integer entered is: 1000\nEnter an integer:\nThe integer entered is: 0\nEnter an integer:\nEnd of input.",
+    "userInputList" : [ "999", "1000", "0", "1001" ],
+    "userInput" : "999 1000 0 1001",
+    "lineList" : [ {
+      "id" : "b9f07312-667f-4c8f-a155-9f73de896eb1",
+      "number" : 1,
+      "content" : "#Step 1: Read the first integer that the user enters",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b44b7cb9-7ef4-40b6-90d7-cb5f4be32635",
+      "number" : 2,
+      "content" : "text = input(\"Enter an integer:\")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the integer, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a9677a43-404a-498d-a1de-133969e2f8a8",
+      "number" : 3,
+      "content" : "num = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "5ed316f7-68c3-467b-a562-37a557414119",
+      "number" : 4,
+      "content" : "#Step 2: Print the integer that the user has entered, then receive the next integers as long as the user enters an integer that is not negative and is not greater than 1000; otherwise stop",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f5b95382-1a74-4824-8c2c-02ce0dbd58bb",
+      "number" : 5,
+      "content" : "while num >= 0 and num <= 1000 :",
+      "commentList" : [ "We need to repeat receiving the integers from the user as long as the user enters an integer that not negative and is not greater than 1000. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input integer is non-negative and not greater than 1000.<br><br>We could check whether the input integer is non-negative by checking whether the input integer is greater than or equal to zero. We could check whether the input integer is not greater than 1000 by checking whether the input integer is less than or equal to 1000.", "The body of the while loop is repeated as long as the user enters an integer that is not negative and is not greater than 1000. The loop terminates when the loop condition evaluates to False, that is when the user enters a negative integer or an integer greater than 1000.", "Note that the and operator yields the result True if both conditions are True." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b3f83863-7a31-46fc-8dda-e96e06c8a49e",
+      "number" : 6,
+      "content" : "    print(\"The integer entered is:\", num)",
+      "commentList" : [ "This statement prints to the default standard output stream the text \"The integer entered is:\" and the value of variable num.<br>The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "dc6ec922-a471-496d-b0c5-b6c3e17d1fb2",
+      "number" : 7,
+      "content" : "    text = input(\"Enter an integer:\")",
+      "commentList" : [ "We need to read and process the next input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the integer, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "18de2dd8-1a31-4e49-94c7-e462cbb4be35",
+      "number" : 8,
+      "content" : "    num = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "5d6ca3b7-e4f9-49b7-a655-d5b550d89911",
+      "number" : 9,
+      "content" : "print(\"End of input.\")",
+      "commentList" : [ "We inform the user that this is the end of input. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "1decda00-2801-4d03-befc-59b68d412624",
+      "line" : {
+        "id" : "4283bb7a-20db-4e36-b169-669c0511923d",
+        "number" : 0,
+        "content" : "while num > 0 and num <= 1000 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "c2b8e893-3edc-4982-91a6-f3fd677ead19",
+      "line" : {
+        "id" : "7c2dc29e-dba6-4ef6-9991-005e93888391",
+        "number" : 0,
+        "content" : "while num >= 0 and num < 1000 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "41d285d8-cc63-43fd-9d53-3b0b5c723523",
+      "line" : {
+        "id" : "ac0546a9-1735-4643-9fc1-076c3bd35c68",
+        "number" : 0,
+        "content" : "while num <= 0 or num > 1000 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "895bc6a8-e358-4925-b176-a5b3b81f3dcb",
+      "line" : {
+        "id" : "85827e65-fa8f-470b-91ad-900f463e936c",
+        "number" : 0,
+        "content" : "while num >= 0 or num <= 1000 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "1972a99d-9939-4ac8-bd77-9f8b77d86b26",
+      "line" : {
+        "id" : "f5b95382-1a74-4824-8c2c-02ce0dbd58bb",
+        "number" : 5,
+        "content" : "while num >= 0 and num <= 1000 :",
+        "commentList" : [ "We need to repeat receiving the integers from the user as long as the user enters an integer that not negative and is not greater than 1000. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input integer is non-negative and not greater than 1000.<br><br>We could check whether the input integer is non-negative by checking whether the input integer is greater than or equal to zero. We could check whether the input integer is not greater than 1000 by checking whether the input integer is less than or equal to 1000.", "The body of the while loop is repeated as long as the user enters an integer that is not negative and is not greater than 1000. The loop terminates when the loop condition evaluates to False, that is when the user enters a negative integer or an integer greater than 1000.", "Note that the and operator yields the result True if both conditions are True." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We need to repeat receiving the integers from the user as long as the user enters an integer that not negative and is not greater than 1000. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input integer is non-negative and not greater than 1000.<br><br>We could check whether the input integer is non-negative by checking whether the input integer is greater than or equal to zero. We could check whether the input integer is not greater than 1000 by checking whether the input integer is less than or equal to 1000.", "The body of the while loop is repeated as long as the user enters an integer that is not negative and is not greater than 1000. The loop terminates when the loop condition evaluates to False, that is when the user enters a negative integer or an integer greater than 1000.", "Note that the and operator yields the result True if both conditions are True." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "807757c2-672b-46df-aaef-5c76846e20ca",
+      "alternativeTileIds" : "ac0546a9-1735-4643-9fc1-076c3bd35c68",
+      "output" : null,
+      "userInput" : "999 1000 0 1001"
+    }, {
+      "id" : "469f7d42-dd38-4f52-9989-634a0abfd2ec",
+      "alternativeTileIds" : "85827e65-fa8f-470b-91ad-900f463e936c",
+      "output" : null,
+      "userInput" : "999 1000 0 1001"
+    }, {
+      "id" : "85563c3c-f930-48ad-a899-8e4596f10af7",
+      "alternativeTileIds" : "4283bb7a-20db-4e36-b169-669c0511923d",
+      "output" : null,
+      "userInput" : "999 1000 0 1001"
+    }, {
+      "id" : "71e60786-ae04-4601-b55b-1ce7232e3a06",
+      "alternativeTileIds" : "7c2dc29e-dba6-4ef6-9991-005e93888391",
+      "output" : null,
+      "userInput" : "999 1000 0 1001"
+    } ],
+    "fullyWorkedOut" : false
+  }, {
+    "id" : "f6ef4301-954d-4830-844c-b3d0403083b4",
+    "name" : "Receiving Input Integers Until a Certain Condition is Met (Case 4)",
+    "order" : 3,
+    "language" : "PYTHON",
+    "activityName" : "py_input",
+    "fileName" : "py_input4.py",
+    "goalDescription" : "Construct a program that receives an integer from the user, outputs that integer, and stops receiving integers when the user enters an even integer less than 10.",
+    "correctOutput" : "Enter an integer:\nThe integer entered is: 16\nEnter an integer:\nThe integer entered is: 10\nEnter an integer:\nThe integer entered is: 3\nEnter an integer:\nThe integer entered is: 1\nEnter an integer:\nEnd of input.",
+    "userInputList" : [ "16", "10", "3", "1", "4" ],
+    "userInput" : "16 10 3 1 4",
+    "lineList" : [ {
+      "id" : "fde61a42-d899-4704-a2b7-bc3b200043a2",
+      "number" : 1,
+      "content" : "#Step 1: Read the first integer that the user enters",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "5108debe-ce9b-44d2-824f-1355a6e8cb70",
+      "number" : 2,
+      "content" : "text = input(\"Enter an integer:\")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the integer, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "bfedc33e-f97f-41d8-b83d-424ed959e802",
+      "number" : 3,
+      "content" : "num = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "de250936-15cd-4cc5-9932-4439b8b32c67",
+      "number" : 4,
+      "content" : "#Step 2: Print the integer that the user has entered, then receive the next integers as long as the user enters an integer that is not even or is not less than 10; otherwise stop",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "5e315fab-8d2a-4719-abb9-2c424dad3e6a",
+      "number" : 5,
+      "content" : "while num % 2 != 0 or num >= 10 :",
+      "commentList" : [ "We need to repeat receiving the integers from the user as long as the user enters an integer that is not even or is not less than 10. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input integer is not even or not less than 10.<br><br>We check whether the input integer is not even by checking whether the remainder when the integer is divided by 2 is not zero. We could check whether the input integer is not less than 10 by checking whether the input integer is greater than or equal to 10.", "The body of the while loop is repeated as long as the user enters an integer that is not even or is not less than 10. The loop terminates when the loop condition evaluates to False, that is when the user enters an even integer less than 10.", "Note that the or operator yields the result True if at least one of the conditions is True. Also note that the % operator returns the remainder of the division." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "3028af0c-339c-4bc9-ab45-38e257a04a21",
+      "number" : 6,
+      "content" : "    print(\"The integer entered is:\", num)",
+      "commentList" : [ "This statement prints to the default standard output stream the text \"The integer entered is:\" and the value of variable num.<br>The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "ac80ac1c-74b9-4632-9012-25b46db129d7",
+      "number" : 7,
+      "content" : "    text = input(\"Enter an integer:\")",
+      "commentList" : [ "We need to read and process the next input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the integer, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "677cdb13-530e-46c9-a581-23061943a5cd",
+      "number" : 8,
+      "content" : "    num = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "453c48a8-cb22-4c16-bb76-afa3cb298f12",
+      "number" : 9,
+      "content" : "print(\"End of input.\")",
+      "commentList" : [ "We inform the user that this is the end of input. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "7d090f4f-371b-42ba-9012-76cd99993aee",
+      "line" : {
+        "id" : "4a538541-68b1-4075-be2e-81875ac9e63a",
+        "number" : 0,
+        "content" : "while num % 2 == 0 and num < 10 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "c9bb2abc-e55b-4d04-943a-1a20b78853f3",
+      "line" : {
+        "id" : "39dc0e8f-c242-494c-9314-7e8491cda6e8",
+        "number" : 0,
+        "content" : "while num % 2 != 0 and num >= 10 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "dc94adde-9827-44eb-b083-ed2bd2e1c6b6",
+      "line" : {
+        "id" : "f47b12ea-6725-4ace-b333-61f27af07549",
+        "number" : 0,
+        "content" : "while num % 2 == 0 or num < 10 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "e138f61c-4684-496c-aa3d-5f8fc044f311",
+      "line" : {
+        "id" : "fc287e82-c67e-45f7-b89b-4b1906a2aaf2",
+        "number" : 0,
+        "content" : "while num % 2 != 0 or num > 10 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "1d63747b-3d7e-4ac6-8998-6640a761f9de",
+      "line" : {
+        "id" : "5e315fab-8d2a-4719-abb9-2c424dad3e6a",
+        "number" : 5,
+        "content" : "while num % 2 != 0 or num >= 10 :",
+        "commentList" : [ "We need to repeat receiving the integers from the user as long as the user enters an integer that is not even or is not less than 10. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input integer is not even or not less than 10.<br><br>We check whether the input integer is not even by checking whether the remainder when the integer is divided by 2 is not zero. We could check whether the input integer is not less than 10 by checking whether the input integer is greater than or equal to 10.", "The body of the while loop is repeated as long as the user enters an integer that is not even or is not less than 10. The loop terminates when the loop condition evaluates to False, that is when the user enters an even integer less than 10.", "Note that the or operator yields the result True if at least one of the conditions is True. Also note that the % operator returns the remainder of the division." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We need to repeat receiving the integers from the user as long as the user enters an integer that is not even or is not less than 10. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input integer is not even or not less than 10.<br><br>We check whether the input integer is not even by checking whether the remainder when the integer is divided by 2 is not zero. We could check whether the input integer is not less than 10 by checking whether the input integer is greater than or equal to 10.", "The body of the while loop is repeated as long as the user enters an integer that is not even or is not less than 10. The loop terminates when the loop condition evaluates to False, that is when the user enters an even integer less than 10.", "Note that the or operator yields the result True if at least one of the conditions is True. Also note that the % operator returns the remainder of the division." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "8d3b845c-c1ec-4b10-befd-8d2052cc6183",
+      "alternativeTileIds" : "4a538541-68b1-4075-be2e-81875ac9e63a",
+      "output" : null,
+      "userInput" : "16 10 3 1 4"
+    }, {
+      "id" : "4bc5997f-0cf3-4a92-b160-52ce9ad0e893",
+      "alternativeTileIds" : "fc287e82-c67e-45f7-b89b-4b1906a2aaf2",
+      "output" : null,
+      "userInput" : "16 10 3 1 4"
+    }, {
+      "id" : "42247103-7af5-4042-8780-8eba5c89b907",
+      "alternativeTileIds" : "f47b12ea-6725-4ace-b333-61f27af07549",
+      "output" : null,
+      "userInput" : "16 10 3 1 4"
+    }, {
+      "id" : "3f026976-26ff-47a8-b298-953ef0e33643",
+      "alternativeTileIds" : "39dc0e8f-c242-494c-9314-7e8491cda6e8",
+      "output" : null,
+      "userInput" : "16 10 3 1 4"
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

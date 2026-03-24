@@ -1,0 +1,2232 @@
+{
+  "id" : "e2f9edf0-0f3f-41bd-8503-7a55a71dc682",
+  "language" : "PYTHON",
+  "activityName" : "py_find_average",
+  "activityGoals" : [ {
+    "id" : "eabfd79a-9e8b-4702-b3a0-99ff8a7be6ca",
+    "name" : "Calculating the Average of Input Integers",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_find_average",
+    "fileName" : "py_average.py",
+    "goalDescription" : "Construct a program that reads a series of integers from the user, sums them up, and calculates their average. The user enters 0 to indicate the end of the input.",
+    "correctOutput" : "Enter an integer (0 to quit): \nThe sum so far is 9 , count = 1\nEnter an integer (0 to quit): \nThe sum so far is 11 , count = 2\nEnter an integer (0 to quit): \nThe sum so far is 16 , count = 3\nEnter an integer (0 to quit): \nThe sum so far is 22 , count = 4\nEnter an integer (0 to quit): \nThe average is: 5.5",
+    "userInputList" : [ "9", "2", "5", "6", "0" ],
+    "userInput" : "9 2 5 6 0",
+    "lineList" : [ {
+      "id" : "90146eb3-93a3-42b0-bae6-a2cafcdb80a2",
+      "number" : 1,
+      "content" : "#Step 1: Assign initial values to the variables which we need for this program",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "32e09568-4d4f-4f2e-ac87-645b7937df22",
+      "number" : 2,
+      "content" : "total = 0",
+      "commentList" : [ "We need variable total to maintain a running total, which means the sum of the integers that the user enters." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "10445bf0-9799-45c3-817b-9ceda5230404",
+      "number" : 3,
+      "content" : "count = 0",
+      "commentList" : [ "We need variable count to count how many integers the user enters. This is required for calculating the average of the integers that the user enters." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9bca9b87-8a0b-4689-a5e1-1f701301ea79",
+      "number" : 4,
+      "content" : "#Step 2: Read the first integer that the user enters",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "8122b900-611a-45c6-89d9-c54122705a44",
+      "number" : 5,
+      "content" : "text = input(\"Enter an integer (0 to quit): \")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter an integer, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d82542af-2c30-4034-ba24-32907c2c28ba",
+      "number" : 6,
+      "content" : "num = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "db7b27e3-e7fd-455f-a4ba-d9f710e77e23",
+      "number" : 7,
+      "content" : "#Step 3: Process the integer that the user has entered, then receive and process the next integers as long as the user enters a non-zero integer; otherwise stop",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "1d07f868-f5af-4b8f-805a-d9dbc2fbdc01",
+      "number" : 8,
+      "content" : "while num != 0 :",
+      "commentList" : [ "We need to process the integer that the user has entered and repeat receiving and processing the integers from the user as long as the user enters an integer that is different from 0. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input integer is different from 0.", "The body of the while loop is repeated as long as the user enters an integer that is different from 0. The loop terminates when the loop condition evaluates to False, that is when the user enters 0." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "1fe9cdf6-1923-4378-add2-99ba2ccaf7f7",
+      "number" : 9,
+      "content" : "    count += 1",
+      "commentList" : [ "We have to count the number of integers that are entered because we need it for calculating the average. Therefore, each time that the user enters an integer, we need to increment the number of integers that user has entered by 1. Note that if the user enters 0, it will not be counted.", "The += operator adds the value on the right-hand side of the assignment operator (i.e., 1) to the current value of the variable on the left-hand side (i.e., value of variable count) and the result is stored in the variable count. Thus, this statement is equivalent to the statement count = count + 1." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "3ae1e4fe-da02-4981-b31c-de4e974431d7",
+      "number" : 10,
+      "content" : "    total += num",
+      "commentList" : [ "We need to add the integer that the user has entered to the running total. So, each time that the user enters an integer, that integer needs to be added to and stored back into total.", "The += operator adds the value on the right-hand side of the assignment operator (i.e., value of variable num) to the current value of the variable on the left-hand side (i.e., value of variable total) and the result is stored in the variable total. Thus, this statement is equivalent to the statement total = total + num." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "8b39644b-d154-4976-aa73-4a89497630af",
+      "number" : 11,
+      "content" : "    print(\"The sum so far is\", total, \", count =\", count)",
+      "commentList" : [ "Each time the body of the while loop is repeated, the sum and the number of the integers that the user has entered will be printed to the default standard output stream. We do this to see how sum and count are updated after each repeat of the loop.<br>The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "ffc3924a-7100-4539-b085-ea6c325bf1de",
+      "number" : 12,
+      "content" : "    text = input(\"Enter an integer (0 to quit): \")",
+      "commentList" : [ "We need to read and process the next integer value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the next integer, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d7542751-4c32-41f5-a318-f638e807658e",
+      "number" : 13,
+      "content" : "    num = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a0124326-1880-497e-9876-c5ade82d2d63",
+      "number" : 14,
+      "content" : "#Step 4: Calculate and print the average of the integers entered by the user",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "68a1c338-35b8-48aa-92b9-d259c7321897",
+      "number" : 15,
+      "content" : "if count == 0 :",
+      "commentList" : [ "We need the if statement at the end of the program to avoid a divide-by-zero error. This occurs if the user immediately enters zero before entering any other integers.<br><br>To determine if the divide-by-zero error would occur, we need to test if the number of integers entered by the user is equal to zero. ", "If the number of integers that the user has entered is equal to zero, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "19c019f3-e2b1-4891-9ed3-8c88dc741b90",
+      "number" : 16,
+      "content" : "    print(\"No integers were entered.\")",
+      "commentList" : [ "This statement prints to the default standard output stream that no integers were entered. This text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "4d423613-a133-4b0c-bfc0-8a0c092332cd",
+      "number" : 17,
+      "content" : "else :",
+      "commentList" : [ "If the above if test fails (i.e., when the number of integers the the user has entered is different from zero), we could calculate the average by dividing the sum by the number of integers entered by the user." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f521e2b3-3ee8-47a0-a93e-09c1372cd353",
+      "number" : 18,
+      "content" : "    average = total / count",
+      "commentList" : [ "We need to calculate the average by dividing the sum of the integers by the number of the integers that the user entered. Note that since we want to keep the fractional part of the division result, we need to use the real division by using / operator." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b0f2b170-3d56-4553-87cb-f834b50496dd",
+      "number" : 19,
+      "content" : "print(\"The average is:\", average)",
+      "commentList" : [ "This statement prints to the default standard output stream the text \"The average is:\" and the value of variable average.<br>The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "0445f05a-f6fb-44ac-bed0-367bed9d7747",
+      "line" : {
+        "id" : "e50e0dec-f2a6-4798-8bc2-a6a3644ab75b",
+        "number" : 0,
+        "content" : "total = num",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "4577cc95-8069-44f2-9522-c2cfa09cd07d",
+      "line" : {
+        "id" : "e171fecf-d912-4cad-b124-588bb367249f",
+        "number" : 0,
+        "content" : "num += total",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "58d03808-8c66-4f97-a8b8-de140c6ff2c2",
+      "line" : {
+        "id" : "7f3c7d15-94ae-49f0-a063-4d7891f2118f",
+        "number" : 0,
+        "content" : "num = float(text)",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "d19bb570-3e54-4f64-b319-931c324ed2fb",
+      "line" : {
+        "id" : "dcd54dc1-a8f6-44e1-9270-f6896495c4d8",
+        "number" : 0,
+        "content" : "num = text",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "27ddcc42-6b70-48be-a12b-7a913112f91d",
+      "line" : {
+        "id" : "1fe9cdf6-1923-4378-add2-99ba2ccaf7f7",
+        "number" : 9,
+        "content" : "    count += 1",
+        "commentList" : [ "We have to count the number of integers that are entered because we need it for calculating the average. Therefore, each time that the user enters an integer, we need to increment the number of integers that user has entered by 1. Note that if the user enters 0, it will not be counted.", "The += operator adds the value on the right-hand side of the assignment operator (i.e., 1) to the current value of the variable on the left-hand side (i.e., value of variable count) and the result is stored in the variable count. Thus, this statement is equivalent to the statement count = count + 1." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "The += operator adds the value on the right-hand side of the assignment operator (i.e., 1) to the current value of the variable on the left-hand side (i.e., value of variable count) and the result is stored in the variable count. Thus, this statement is equivalent to the statement count = count + 1." ]
+    }, {
+      "id" : "25c47edd-6375-4a60-bc8f-4bf9b31b9df1",
+      "line" : {
+        "id" : "3ae1e4fe-da02-4981-b31c-de4e974431d7",
+        "number" : 10,
+        "content" : "    total += num",
+        "commentList" : [ "We need to add the integer that the user has entered to the running total. So, each time that the user enters an integer, that integer needs to be added to and stored back into total.", "The += operator adds the value on the right-hand side of the assignment operator (i.e., value of variable num) to the current value of the variable on the left-hand side (i.e., value of variable total) and the result is stored in the variable total. Thus, this statement is equivalent to the statement total = total + num." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "We need to add the integer that the user has entered to the running total. So, each time that the user enters an integer, that integer needs to be added to and stored back into total.", "The += operator adds the value on the right-hand side of the assignment operator (i.e., value of variable num) to the current value of the variable on the left-hand side (i.e., value of variable total) and the result is stored in the variable total. Thus, this statement is equivalent to the statement total = total + num." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "a303c00f-2241-419b-8406-e81a5d36fc2f",
+    "name" : "Calculating the Average of the Input Integers that are an Even Number",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_find_average",
+    "fileName" : "py_average_even_nums.py",
+    "goalDescription" : "Construct a program that reads a series of integer values from the user, sums up the integers that are an even number, and calculate their average. The user enters 0 to indicate the end of the input.",
+    "correctOutput" : "Enter an integer (0 to quit): \nThe sum of even numbers so far is 0 , count of even numbers = 0\nEnter an integer (0 to quit): \nThe sum of even numbers so far is 2 , count of even numbers = 1\nEnter an integer (0 to quit): \nThe sum of even numbers so far is 2 , count of even numbers = 1\nEnter an integer (0 to quit): \nThe sum of even numbers so far is 6 , count of even numbers = 2\nEnter an integer (0 to quit): \nThe sum of even numbers so far is 6 , count of even numbers = 2\nEnter an integer (0 to quit): \nThe sum of even numbers so far is 12 , count of even numbers = 3\nEnter an integer (0 to quit): \nThe average is: 4.0",
+    "userInputList" : [ "1", "2", "3", "4", "5", "6", "0" ],
+    "userInput" : "1 2 3 4 5 6 0",
+    "lineList" : [ {
+      "id" : "eb5e30e8-1743-4be8-8bbc-3e3a7c368862",
+      "number" : 1,
+      "content" : "#Step 1: Assign initial values to the variables which we need for this program",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "978cbcc0-3555-416f-a2c7-dc34c08de269",
+      "number" : 2,
+      "content" : "total = 0",
+      "commentList" : [ "We need variable total to maintain a running total, which means the sum of the even integers that the user enters." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "055d456c-b031-458a-8f60-69056b5a7fe0",
+      "number" : 3,
+      "content" : "count = 0",
+      "commentList" : [ "We need variable count to count how many even integers the user enters. This is required for calculating the average of the even integers that the user enters." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "50e8aa6b-7f36-4269-8c1b-d790924b93f1",
+      "number" : 4,
+      "content" : "#Step 2: Read the first integer that the user enters",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c7a302fe-031c-4852-9179-0c3aa864a3aa",
+      "number" : 5,
+      "content" : "text = input(\"Enter an integer (0 to quit): \")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter an integer, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9fd6825c-e1b6-4b8b-b590-e8a15c36f85b",
+      "number" : 6,
+      "content" : "num = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0ddf22a8-c045-4d1c-88e2-d3622294ff66",
+      "number" : 7,
+      "content" : "#Step 3: Process the integer that the user has entered, then receive and process the next integers as long as the user enters a non-zero integer; otherwise stop",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d8b0ba4f-bf95-4c41-a4b6-746798c6cd2d",
+      "number" : 8,
+      "content" : "while num != 0 :",
+      "commentList" : [ "We need to process the integer that the user has entered and repeat receiving and processing the integers from the user as long as the user enters an integer that is different from 0. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input integer is different from 0.", "The body of the while loop is repeated as long as the user enters an integer that is different from 0. The loop terminates when the loop condition evaluates to False, that is when the user enters 0." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e9c00991-31e6-4012-836b-e8a740a88596",
+      "number" : 9,
+      "content" : "    if num % 2 == 0 :",
+      "commentList" : [ "We want to calculate the average of the even numbers that the user enters. Therefore, we should skip numbers that aren't even. To do this, we need an if statement that uses the remainder (%) operator to test whether the integer that the user entered is even. The even integer must be divisible by 2 i.e. when it is divided by 2, there is a zero remainder.", "The body of this if statement is executed only if the integer is even, that is the remainder when the integer is divided by 2 is zero. Note that the % operator returns the remainder of the division." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "964e44a0-61eb-497d-8930-916822d1f541",
+      "number" : 10,
+      "content" : "        count += 1",
+      "commentList" : [ "We have to count the number of even integers that are entered because we need it for calculating the average of even integers. Therefore, each time that the user enters an even integer, we need to increment the number of even integers that user has entered by 1. Note that if the user enters 0, it will not be counted.", "The += operator adds the value on the right-hand side of the assignment operator (i.e., 1) to the current value of the variable on the left-hand side (i.e., value of variable count) and the result is stored in the variable count. Thus, this statement is equivalent to the statement count = count + 1." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1a5fade5-3cb7-49c0-a8c6-49707d288b4d",
+      "number" : 11,
+      "content" : "        total += num",
+      "commentList" : [ "We need to add the even integer that the user has entered to the running total. So, each time that the user enters an even integer, that integer needs to be added to and stored back into total.", "The += operator adds the value on the right-hand side of the assignment operator (i.e., value of variable num) to the current value of the variable on the left-hand side (i.e., value of variable total) and the result is stored in the variable total. Thus, this statement is equivalent to the statement total = total + num." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f625f0b1-3319-415b-8fab-569078550bdf",
+      "number" : 12,
+      "content" : "    print(\"The sum of even numbers so far is\", total, \", count of even numbers =\", count)",
+      "commentList" : [ "Each time the body of the while loop is repeated, the sum and the number of the even integers that the user has entered will be printed to the default standard output stream. We do this to see how sum and count are updated after each repeat of the loop. The printed text is followed by the end-of-line character at the end.", "The expression in the argument of the println method returns a string that is obtained by concatenating the given strings and value of the variables." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "1f6e6ec3-2b5c-4ffe-ab43-04f2dec47eeb",
+      "number" : 13,
+      "content" : "    text = input(\"Enter an integer (0 to quit): \")",
+      "commentList" : [ "We need to read and process the next integer value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the next integer, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c8bc5811-06e5-4fd0-91c6-5e80a3d0ce9a",
+      "number" : 14,
+      "content" : "    num = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "9e8db745-e4bd-472d-916b-a44dcac1259d",
+      "number" : 15,
+      "content" : "#Step 4: Calculate and print the average of the even integers entered by the user",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "93063459-f765-43c4-ad92-a4673f269f1d",
+      "number" : 16,
+      "content" : "if count == 0 :",
+      "commentList" : [ "We need the if statement at the end of the program to avoid a divide-by-zero error. This occurs if the user does not enter any even integer.<br><br>To determine if the divide-by-zero error would occur, we need to test if the number of even integers entered by the user is equal to zero. ", "If the number of even integers that the user has entered is equal to zero, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e25cc854-f944-4186-ad80-7cdd4a7a83b9",
+      "number" : 17,
+      "content" : "    print(\"No even integers were entered.\")",
+      "commentList" : [ "This statement prints to the default standard output stream that no even integers were entered. This text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a9c264ca-f81b-460e-a0e4-a296f4f38e34",
+      "number" : 18,
+      "content" : "else :",
+      "commentList" : [ "If the above if test fails (i.e., when the number of even integers the the user has entered is different from zero), we could calculate the average by dividing the sum by the number of even integers entered by the user." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a4e04cfa-df56-42af-816b-378a663baa73",
+      "number" : 19,
+      "content" : "    average = total / count",
+      "commentList" : [ "We need to calculate the average by dividing the sum of the even integers by the number of the even integers that the user entered. Note that since we want to keep the fractional part of the division result, we need to use the real division by using / operator." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "fe4141ae-dd8c-4a3e-ae8e-60fd042cb281",
+      "number" : 20,
+      "content" : "print(\"The average is:\", average)",
+      "commentList" : [ "This statement prints to the default standard output stream the text \"The average is:\" and the value of variable average.<br>The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "a6aa687b-9407-461d-b1e5-e1d02b241af3",
+      "line" : {
+        "id" : "84f01df6-af6c-4426-bbd5-d11623061dcb",
+        "number" : 0,
+        "content" : "if count % 2 == 0 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "afb5f678-cb97-46e0-9fb8-b1fbfeb39527",
+      "line" : {
+        "id" : "5fcfa043-e759-4bdc-973d-371bbe6b11f2",
+        "number" : 0,
+        "content" : "count += 2",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "cb5c9541-0ec7-4baa-a165-3e1157a1e48e",
+      "line" : {
+        "id" : "e317c2a3-223c-41bf-a901-27775f33d7cc",
+        "number" : 0,
+        "content" : "num = num + 2",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "d5c7bb06-a78f-49d4-b01e-38fa5cbe42fe",
+      "line" : {
+        "id" : "e9c00991-31e6-4012-836b-e8a740a88596",
+        "number" : 9,
+        "content" : "    if num % 2 == 0 :",
+        "commentList" : [ "We want to calculate the average of the even numbers that the user enters. Therefore, we should skip numbers that aren't even. To do this, we need an if statement that uses the remainder (%) operator to test whether the integer that the user entered is even. The even integer must be divisible by 2 i.e. when it is divided by 2, there is a zero remainder.", "The body of this if statement is executed only if the integer is even, that is the remainder when the integer is divided by 2 is zero. Note that the % operator returns the remainder of the division." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "We want to calculate the average of the even numbers that the user enters. Therefore, we should skip numbers that aren't even. To do this, we need an if statement that uses the remainder (%) operator to test whether the integer that the user entered is even. The even integer must be divisible by 2 i.e. when it is divided by 2, there is a zero remainder.", "The body of this if statement is executed only if the integer is even, that is the remainder when the integer is divided by 2 is zero. Note that the % operator returns the remainder of the division." ]
+    }, {
+      "id" : "ec16af59-a55c-489a-bed1-dc47f5bdb81f",
+      "line" : {
+        "id" : "964e44a0-61eb-497d-8930-916822d1f541",
+        "number" : 10,
+        "content" : "        count += 1",
+        "commentList" : [ "We have to count the number of even integers that are entered because we need it for calculating the average of even integers. Therefore, each time that the user enters an even integer, we need to increment the number of even integers that user has entered by 1. Note that if the user enters 0, it will not be counted.", "The += operator adds the value on the right-hand side of the assignment operator (i.e., 1) to the current value of the variable on the left-hand side (i.e., value of variable count) and the result is stored in the variable count. Thus, this statement is equivalent to the statement count = count + 1." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We have to count the number of even integers that are entered because we need it for calculating the average of even integers. Therefore, each time that the user enters an even integer, we need to increment the number of even integers that user has entered by 1. Note that if the user enters 0, it will not be counted.", "The += operator adds the value on the right-hand side of the assignment operator (i.e., 1) to the current value of the variable on the left-hand side (i.e., value of variable count) and the result is stored in the variable count. Thus, this statement is equivalent to the statement count = count + 1." ]
+    }, {
+      "id" : "06d540f2-1883-4873-8db6-d9a940db6fdc",
+      "line" : {
+        "id" : "1a5fade5-3cb7-49c0-a8c6-49707d288b4d",
+        "number" : 11,
+        "content" : "        total += num",
+        "commentList" : [ "We need to add the even integer that the user has entered to the running total. So, each time that the user enters an even integer, that integer needs to be added to and stored back into total.", "The += operator adds the value on the right-hand side of the assignment operator (i.e., value of variable num) to the current value of the variable on the left-hand side (i.e., value of variable total) and the result is stored in the variable total. Thus, this statement is equivalent to the statement total = total + num." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need to add the even integer that the user has entered to the running total. So, each time that the user enters an even integer, that integer needs to be added to and stored back into total.", "The += operator adds the value on the right-hand side of the assignment operator (i.e., value of variable num) to the current value of the variable on the left-hand side (i.e., value of variable total) and the result is stored in the variable total. Thus, this statement is equivalent to the statement total = total + num." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "2628d4e1-849f-4ddd-bc20-e043b8b7fc41",
+      "alternativeTileIds" : "e9c00991-31e6-4012-836b-e8a740a88596,e317c2a3-223c-41bf-a901-27775f33d7cc,1a5fade5-3cb7-49c0-a8c6-49707d288b4d",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "339ac9ff-0f53-450c-9e3b-f3ba4c715fed",
+      "alternativeTileIds" : "e9c00991-31e6-4012-836b-e8a740a88596,1a5fade5-3cb7-49c0-a8c6-49707d288b4d,e317c2a3-223c-41bf-a901-27775f33d7cc",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "ec94f712-cd94-4b66-b6b5-147a310236a2",
+      "alternativeTileIds" : "1a5fade5-3cb7-49c0-a8c6-49707d288b4d,e9c00991-31e6-4012-836b-e8a740a88596,e317c2a3-223c-41bf-a901-27775f33d7cc",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "3528300d-92ea-419b-86f5-16caa1ac5adc",
+      "alternativeTileIds" : "1a5fade5-3cb7-49c0-a8c6-49707d288b4d,e317c2a3-223c-41bf-a901-27775f33d7cc,e9c00991-31e6-4012-836b-e8a740a88596",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "b0617fb7-a324-4e59-96e6-e1a7db897fbc",
+      "alternativeTileIds" : "e317c2a3-223c-41bf-a901-27775f33d7cc,1a5fade5-3cb7-49c0-a8c6-49707d288b4d,e9c00991-31e6-4012-836b-e8a740a88596",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "7427e906-aa62-430d-8bcc-700fbefce29e",
+      "alternativeTileIds" : "e317c2a3-223c-41bf-a901-27775f33d7cc,e9c00991-31e6-4012-836b-e8a740a88596,1a5fade5-3cb7-49c0-a8c6-49707d288b4d",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "4d3841d7-6f74-4cf8-86ce-acb1542d389a",
+      "alternativeTileIds" : "e9c00991-31e6-4012-836b-e8a740a88596,e317c2a3-223c-41bf-a901-27775f33d7cc,5fcfa043-e759-4bdc-973d-371bbe6b11f2",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "bbf0ac74-2d55-46cd-9c7f-f5f6dc13250e",
+      "alternativeTileIds" : "e9c00991-31e6-4012-836b-e8a740a88596,5fcfa043-e759-4bdc-973d-371bbe6b11f2,e317c2a3-223c-41bf-a901-27775f33d7cc",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "dc86344d-ca16-481c-8ec0-f37fc79ded2f",
+      "alternativeTileIds" : "5fcfa043-e759-4bdc-973d-371bbe6b11f2,e9c00991-31e6-4012-836b-e8a740a88596,e317c2a3-223c-41bf-a901-27775f33d7cc",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "adbd2cc6-a7df-4668-be2f-8318d9d106f8",
+      "alternativeTileIds" : "5fcfa043-e759-4bdc-973d-371bbe6b11f2,e317c2a3-223c-41bf-a901-27775f33d7cc,e9c00991-31e6-4012-836b-e8a740a88596",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "8acb794d-89d0-48b5-b1ae-e3c790802357",
+      "alternativeTileIds" : "e317c2a3-223c-41bf-a901-27775f33d7cc,5fcfa043-e759-4bdc-973d-371bbe6b11f2,e9c00991-31e6-4012-836b-e8a740a88596",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "a366e356-8b23-453c-bb74-816cc4a9827a",
+      "alternativeTileIds" : "e317c2a3-223c-41bf-a901-27775f33d7cc,e9c00991-31e6-4012-836b-e8a740a88596,5fcfa043-e759-4bdc-973d-371bbe6b11f2",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "4b6f3f40-1221-402f-a4aa-dc37f46a56c3",
+      "alternativeTileIds" : "e9c00991-31e6-4012-836b-e8a740a88596,1a5fade5-3cb7-49c0-a8c6-49707d288b4d,5fcfa043-e759-4bdc-973d-371bbe6b11f2",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "f7839f5a-cdbf-4c61-bc4a-86290c442800",
+      "alternativeTileIds" : "e9c00991-31e6-4012-836b-e8a740a88596,5fcfa043-e759-4bdc-973d-371bbe6b11f2,1a5fade5-3cb7-49c0-a8c6-49707d288b4d",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "23197dee-4026-4460-9cbb-3a25dd2b5be0",
+      "alternativeTileIds" : "5fcfa043-e759-4bdc-973d-371bbe6b11f2,e9c00991-31e6-4012-836b-e8a740a88596,1a5fade5-3cb7-49c0-a8c6-49707d288b4d",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "bbb07945-2a87-4d41-a875-927c04ad4cb3",
+      "alternativeTileIds" : "5fcfa043-e759-4bdc-973d-371bbe6b11f2,1a5fade5-3cb7-49c0-a8c6-49707d288b4d,e9c00991-31e6-4012-836b-e8a740a88596",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "66034a71-4c2c-48c6-977a-cafb81e177b6",
+      "alternativeTileIds" : "1a5fade5-3cb7-49c0-a8c6-49707d288b4d,5fcfa043-e759-4bdc-973d-371bbe6b11f2,e9c00991-31e6-4012-836b-e8a740a88596",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "156ff1e4-44f3-471e-a250-efa4e965a3fb",
+      "alternativeTileIds" : "1a5fade5-3cb7-49c0-a8c6-49707d288b4d,e9c00991-31e6-4012-836b-e8a740a88596,5fcfa043-e759-4bdc-973d-371bbe6b11f2",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "8afac5ca-be1f-4adc-8803-15bd5b2fe352",
+      "alternativeTileIds" : "e317c2a3-223c-41bf-a901-27775f33d7cc,1a5fade5-3cb7-49c0-a8c6-49707d288b4d,5fcfa043-e759-4bdc-973d-371bbe6b11f2",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "0058b92c-d3f2-4eac-bfa9-c6f4ea308476",
+      "alternativeTileIds" : "e317c2a3-223c-41bf-a901-27775f33d7cc,5fcfa043-e759-4bdc-973d-371bbe6b11f2,1a5fade5-3cb7-49c0-a8c6-49707d288b4d",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "13426b48-a43d-4ebc-af46-e3cc220cbc18",
+      "alternativeTileIds" : "5fcfa043-e759-4bdc-973d-371bbe6b11f2,e317c2a3-223c-41bf-a901-27775f33d7cc,1a5fade5-3cb7-49c0-a8c6-49707d288b4d",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "4b46f5ee-d03f-4887-a38a-d688493b0281",
+      "alternativeTileIds" : "5fcfa043-e759-4bdc-973d-371bbe6b11f2,1a5fade5-3cb7-49c0-a8c6-49707d288b4d,e317c2a3-223c-41bf-a901-27775f33d7cc",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "ad3df767-8d05-46fa-9d93-6f8972d7ab4e",
+      "alternativeTileIds" : "1a5fade5-3cb7-49c0-a8c6-49707d288b4d,5fcfa043-e759-4bdc-973d-371bbe6b11f2,e317c2a3-223c-41bf-a901-27775f33d7cc",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "67934689-2111-40d2-af26-8a0e9fd9a7a8",
+      "alternativeTileIds" : "1a5fade5-3cb7-49c0-a8c6-49707d288b4d,e317c2a3-223c-41bf-a901-27775f33d7cc,5fcfa043-e759-4bdc-973d-371bbe6b11f2",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "d3e036c6-a527-485a-bf39-7beee5f546c8",
+      "alternativeTileIds" : "e9c00991-31e6-4012-836b-e8a740a88596,e317c2a3-223c-41bf-a901-27775f33d7cc,964e44a0-61eb-497d-8930-916822d1f541",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "8d9a5be0-7eba-427d-949f-b0847512b4d0",
+      "alternativeTileIds" : "e9c00991-31e6-4012-836b-e8a740a88596,964e44a0-61eb-497d-8930-916822d1f541,e317c2a3-223c-41bf-a901-27775f33d7cc",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "b55d81fc-df45-4ab2-b7c6-6a8c47b0521b",
+      "alternativeTileIds" : "964e44a0-61eb-497d-8930-916822d1f541,e9c00991-31e6-4012-836b-e8a740a88596,e317c2a3-223c-41bf-a901-27775f33d7cc",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "d1dc1a0a-037a-49ab-87c6-682b7e07cee1",
+      "alternativeTileIds" : "964e44a0-61eb-497d-8930-916822d1f541,e317c2a3-223c-41bf-a901-27775f33d7cc,e9c00991-31e6-4012-836b-e8a740a88596",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "1975642f-708b-4432-b1be-dc227b3c4f30",
+      "alternativeTileIds" : "e317c2a3-223c-41bf-a901-27775f33d7cc,964e44a0-61eb-497d-8930-916822d1f541,e9c00991-31e6-4012-836b-e8a740a88596",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "4ccd229c-13d6-4597-8aca-04c543b097e5",
+      "alternativeTileIds" : "e317c2a3-223c-41bf-a901-27775f33d7cc,e9c00991-31e6-4012-836b-e8a740a88596,964e44a0-61eb-497d-8930-916822d1f541",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "4033afff-6074-48ed-8c99-d4788f1052c5",
+      "alternativeTileIds" : "e9c00991-31e6-4012-836b-e8a740a88596,1a5fade5-3cb7-49c0-a8c6-49707d288b4d,964e44a0-61eb-497d-8930-916822d1f541",
+      "output" : "Enter an integer (0 to quit): \nThe sum of even numbers so far is 0 , count of even numbers = 0\nEnter an integer (0 to quit): \nThe sum of even numbers so far is 2 , count of even numbers = 1\nEnter an integer (0 to quit): \nThe sum of even numbers so far is 2 , count of even numbers = 1\nEnter an integer (0 to quit): \nThe sum of even numbers so far is 6 , count of even numbers = 2\nEnter an integer (0 to quit): \nThe sum of even numbers so far is 6 , count of even numbers = 2\nEnter an integer (0 to quit): \nThe sum of even numbers so far is 12 , count of even numbers = 3\nEnter an integer (0 to quit): \nThe average is: 4.0",
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "d77b21ac-346b-41bf-be76-ab2aa0904f08",
+      "alternativeTileIds" : "964e44a0-61eb-497d-8930-916822d1f541,e9c00991-31e6-4012-836b-e8a740a88596,1a5fade5-3cb7-49c0-a8c6-49707d288b4d",
+      "output" : "  File \"<string>\", line 10\n    if num % 2 == 0 :\n                    ^\nIndentationError: unindent does not match any outer indentation level",
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "15120bb6-d5f2-49cb-95f1-926067a52da3",
+      "alternativeTileIds" : "964e44a0-61eb-497d-8930-916822d1f541,1a5fade5-3cb7-49c0-a8c6-49707d288b4d,e9c00991-31e6-4012-836b-e8a740a88596",
+      "output" : "  File \"<string>\", line 11\n    if num % 2 == 0 :\n                    ^\nIndentationError: unindent does not match any outer indentation level",
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "056aa591-df10-4cad-9299-a88e43bf97fc",
+      "alternativeTileIds" : "1a5fade5-3cb7-49c0-a8c6-49707d288b4d,964e44a0-61eb-497d-8930-916822d1f541,e9c00991-31e6-4012-836b-e8a740a88596",
+      "output" : "  File \"<string>\", line 11\n    if num % 2 == 0 :\n                    ^\nIndentationError: unindent does not match any outer indentation level",
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "99f5f66b-723c-4ae8-8502-b334b212b958",
+      "alternativeTileIds" : "1a5fade5-3cb7-49c0-a8c6-49707d288b4d,e9c00991-31e6-4012-836b-e8a740a88596,964e44a0-61eb-497d-8930-916822d1f541",
+      "output" : "  File \"<string>\", line 10\n    if num % 2 == 0 :\n                    ^\nIndentationError: unindent does not match any outer indentation level",
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "9181d2ce-9905-4eda-b9fc-919ee56004f4",
+      "alternativeTileIds" : "e317c2a3-223c-41bf-a901-27775f33d7cc,1a5fade5-3cb7-49c0-a8c6-49707d288b4d,964e44a0-61eb-497d-8930-916822d1f541",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "1763d930-0059-4292-bb71-81bfd133259f",
+      "alternativeTileIds" : "e317c2a3-223c-41bf-a901-27775f33d7cc,964e44a0-61eb-497d-8930-916822d1f541,1a5fade5-3cb7-49c0-a8c6-49707d288b4d",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "f5a7da26-bec1-4958-ac73-838563b2f53e",
+      "alternativeTileIds" : "964e44a0-61eb-497d-8930-916822d1f541,e317c2a3-223c-41bf-a901-27775f33d7cc,1a5fade5-3cb7-49c0-a8c6-49707d288b4d",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "d11c280c-0474-48b4-99e7-59cddb74649e",
+      "alternativeTileIds" : "964e44a0-61eb-497d-8930-916822d1f541,1a5fade5-3cb7-49c0-a8c6-49707d288b4d,e317c2a3-223c-41bf-a901-27775f33d7cc",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "a456b8c7-79d6-4adf-97b7-7b1d0c1370d5",
+      "alternativeTileIds" : "1a5fade5-3cb7-49c0-a8c6-49707d288b4d,964e44a0-61eb-497d-8930-916822d1f541,e317c2a3-223c-41bf-a901-27775f33d7cc",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "4df356e7-ac0a-42a3-94dd-ad7695120d6a",
+      "alternativeTileIds" : "1a5fade5-3cb7-49c0-a8c6-49707d288b4d,e317c2a3-223c-41bf-a901-27775f33d7cc,964e44a0-61eb-497d-8930-916822d1f541",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "4f1608e1-c6ca-4efa-9f23-f2018b4353bc",
+      "alternativeTileIds" : "e9c00991-31e6-4012-836b-e8a740a88596,5fcfa043-e759-4bdc-973d-371bbe6b11f2,964e44a0-61eb-497d-8930-916822d1f541",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "7d6ddbb7-6d1f-420d-90a5-307755da9b00",
+      "alternativeTileIds" : "e9c00991-31e6-4012-836b-e8a740a88596,964e44a0-61eb-497d-8930-916822d1f541,5fcfa043-e759-4bdc-973d-371bbe6b11f2",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "d5e0a32e-4e7c-4d49-bdba-f1f21dc850dd",
+      "alternativeTileIds" : "964e44a0-61eb-497d-8930-916822d1f541,e9c00991-31e6-4012-836b-e8a740a88596,5fcfa043-e759-4bdc-973d-371bbe6b11f2",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "986c7979-8921-4400-83c1-985d95ba29cf",
+      "alternativeTileIds" : "964e44a0-61eb-497d-8930-916822d1f541,5fcfa043-e759-4bdc-973d-371bbe6b11f2,e9c00991-31e6-4012-836b-e8a740a88596",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "22729f98-efd1-47ba-a0f2-1580bcb2fab9",
+      "alternativeTileIds" : "5fcfa043-e759-4bdc-973d-371bbe6b11f2,964e44a0-61eb-497d-8930-916822d1f541,e9c00991-31e6-4012-836b-e8a740a88596",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "62c453dc-71f2-4111-9d8e-abfbd5472ff8",
+      "alternativeTileIds" : "5fcfa043-e759-4bdc-973d-371bbe6b11f2,e9c00991-31e6-4012-836b-e8a740a88596,964e44a0-61eb-497d-8930-916822d1f541",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "868a8909-3130-477b-a6ef-5093c0523e7f",
+      "alternativeTileIds" : "e317c2a3-223c-41bf-a901-27775f33d7cc,5fcfa043-e759-4bdc-973d-371bbe6b11f2,964e44a0-61eb-497d-8930-916822d1f541",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "7ee178a2-42b2-492e-a46b-8225ef9cfb48",
+      "alternativeTileIds" : "e317c2a3-223c-41bf-a901-27775f33d7cc,964e44a0-61eb-497d-8930-916822d1f541,5fcfa043-e759-4bdc-973d-371bbe6b11f2",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "be0889e0-e8fe-4305-b3e7-1b421e0f104d",
+      "alternativeTileIds" : "964e44a0-61eb-497d-8930-916822d1f541,e317c2a3-223c-41bf-a901-27775f33d7cc,5fcfa043-e759-4bdc-973d-371bbe6b11f2",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "e2a4e2a6-51f4-4640-a784-baaa59ad4eab",
+      "alternativeTileIds" : "964e44a0-61eb-497d-8930-916822d1f541,5fcfa043-e759-4bdc-973d-371bbe6b11f2,e317c2a3-223c-41bf-a901-27775f33d7cc",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "48d613f6-4715-4621-b817-dd1d3bbb40ca",
+      "alternativeTileIds" : "5fcfa043-e759-4bdc-973d-371bbe6b11f2,964e44a0-61eb-497d-8930-916822d1f541,e317c2a3-223c-41bf-a901-27775f33d7cc",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "f02c05f1-05e7-4d0d-a66e-1230bcb189a6",
+      "alternativeTileIds" : "5fcfa043-e759-4bdc-973d-371bbe6b11f2,e317c2a3-223c-41bf-a901-27775f33d7cc,964e44a0-61eb-497d-8930-916822d1f541",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "a85ecef0-029b-49be-9bb6-2100bdea8a54",
+      "alternativeTileIds" : "1a5fade5-3cb7-49c0-a8c6-49707d288b4d,5fcfa043-e759-4bdc-973d-371bbe6b11f2,964e44a0-61eb-497d-8930-916822d1f541",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "1d3446c5-12d4-4960-8dae-6c78905b2f7b",
+      "alternativeTileIds" : "1a5fade5-3cb7-49c0-a8c6-49707d288b4d,964e44a0-61eb-497d-8930-916822d1f541,5fcfa043-e759-4bdc-973d-371bbe6b11f2",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "27d5b6ac-ac51-4bef-a980-9b76e57e9aaa",
+      "alternativeTileIds" : "964e44a0-61eb-497d-8930-916822d1f541,1a5fade5-3cb7-49c0-a8c6-49707d288b4d,5fcfa043-e759-4bdc-973d-371bbe6b11f2",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "a2896777-5c50-4a32-809f-213e818a4c85",
+      "alternativeTileIds" : "964e44a0-61eb-497d-8930-916822d1f541,5fcfa043-e759-4bdc-973d-371bbe6b11f2,1a5fade5-3cb7-49c0-a8c6-49707d288b4d",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "d59a0a93-81ed-4dcb-b11d-2969410bc5d7",
+      "alternativeTileIds" : "5fcfa043-e759-4bdc-973d-371bbe6b11f2,964e44a0-61eb-497d-8930-916822d1f541,1a5fade5-3cb7-49c0-a8c6-49707d288b4d",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "d90a1876-4c3e-45f3-bb48-fe3bc1681506",
+      "alternativeTileIds" : "5fcfa043-e759-4bdc-973d-371bbe6b11f2,1a5fade5-3cb7-49c0-a8c6-49707d288b4d,964e44a0-61eb-497d-8930-916822d1f541",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "b20cbf75-369a-401f-bbef-f9e1e5770d42",
+      "alternativeTileIds" : "e9c00991-31e6-4012-836b-e8a740a88596,e317c2a3-223c-41bf-a901-27775f33d7cc,84f01df6-af6c-4426-bbd5-d11623061dcb",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "ea4c0e1b-fdbd-413e-8cab-3978ce50f77a",
+      "alternativeTileIds" : "e9c00991-31e6-4012-836b-e8a740a88596,84f01df6-af6c-4426-bbd5-d11623061dcb,e317c2a3-223c-41bf-a901-27775f33d7cc",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "15d06e3c-9c37-4532-8f71-818d28f3dd2a",
+      "alternativeTileIds" : "84f01df6-af6c-4426-bbd5-d11623061dcb,e9c00991-31e6-4012-836b-e8a740a88596,e317c2a3-223c-41bf-a901-27775f33d7cc",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "c9a5cf45-06db-4c3f-ae84-1f491a250b3b",
+      "alternativeTileIds" : "84f01df6-af6c-4426-bbd5-d11623061dcb,e317c2a3-223c-41bf-a901-27775f33d7cc,e9c00991-31e6-4012-836b-e8a740a88596",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "71b0f7e2-5726-4bbc-bc66-c59a18450ed5",
+      "alternativeTileIds" : "e317c2a3-223c-41bf-a901-27775f33d7cc,84f01df6-af6c-4426-bbd5-d11623061dcb,e9c00991-31e6-4012-836b-e8a740a88596",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "c1e7b6fe-44c1-4423-bb77-d23fa11fa7e4",
+      "alternativeTileIds" : "e317c2a3-223c-41bf-a901-27775f33d7cc,e9c00991-31e6-4012-836b-e8a740a88596,84f01df6-af6c-4426-bbd5-d11623061dcb",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "5c1e650a-a2a4-4355-96dd-887642927be5",
+      "alternativeTileIds" : "e9c00991-31e6-4012-836b-e8a740a88596,1a5fade5-3cb7-49c0-a8c6-49707d288b4d,84f01df6-af6c-4426-bbd5-d11623061dcb",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "b9862957-d2bc-471f-b0d2-8db165dd1b0f",
+      "alternativeTileIds" : "e9c00991-31e6-4012-836b-e8a740a88596,84f01df6-af6c-4426-bbd5-d11623061dcb,1a5fade5-3cb7-49c0-a8c6-49707d288b4d",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "4dcc0f09-c87e-49d3-a9ae-518582031b8e",
+      "alternativeTileIds" : "84f01df6-af6c-4426-bbd5-d11623061dcb,e9c00991-31e6-4012-836b-e8a740a88596,1a5fade5-3cb7-49c0-a8c6-49707d288b4d",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "1f13ba48-f343-476b-84b7-851a7238c915",
+      "alternativeTileIds" : "84f01df6-af6c-4426-bbd5-d11623061dcb,1a5fade5-3cb7-49c0-a8c6-49707d288b4d,e9c00991-31e6-4012-836b-e8a740a88596",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "13642dd9-7042-4dc9-8b38-681cb9929502",
+      "alternativeTileIds" : "1a5fade5-3cb7-49c0-a8c6-49707d288b4d,84f01df6-af6c-4426-bbd5-d11623061dcb,e9c00991-31e6-4012-836b-e8a740a88596",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "73339198-0ee5-4cb5-b567-817ca7b1a5fd",
+      "alternativeTileIds" : "1a5fade5-3cb7-49c0-a8c6-49707d288b4d,e9c00991-31e6-4012-836b-e8a740a88596,84f01df6-af6c-4426-bbd5-d11623061dcb",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "91eda6e8-f53d-4933-9eb2-aa972985dc6e",
+      "alternativeTileIds" : "e317c2a3-223c-41bf-a901-27775f33d7cc,1a5fade5-3cb7-49c0-a8c6-49707d288b4d,84f01df6-af6c-4426-bbd5-d11623061dcb",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "b7b86976-5f02-4cd3-b522-48ea1d3282e6",
+      "alternativeTileIds" : "e317c2a3-223c-41bf-a901-27775f33d7cc,84f01df6-af6c-4426-bbd5-d11623061dcb,1a5fade5-3cb7-49c0-a8c6-49707d288b4d",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "6a848acf-1e12-4572-a727-20d28e028a75",
+      "alternativeTileIds" : "84f01df6-af6c-4426-bbd5-d11623061dcb,e317c2a3-223c-41bf-a901-27775f33d7cc,1a5fade5-3cb7-49c0-a8c6-49707d288b4d",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "d63353b9-9484-4026-9e97-67776b9daa69",
+      "alternativeTileIds" : "84f01df6-af6c-4426-bbd5-d11623061dcb,1a5fade5-3cb7-49c0-a8c6-49707d288b4d,e317c2a3-223c-41bf-a901-27775f33d7cc",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "fcf82f46-ff58-4ac1-8e89-bc28f4c24558",
+      "alternativeTileIds" : "1a5fade5-3cb7-49c0-a8c6-49707d288b4d,84f01df6-af6c-4426-bbd5-d11623061dcb,e317c2a3-223c-41bf-a901-27775f33d7cc",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "5617d764-df34-4295-8c7f-847546a32a40",
+      "alternativeTileIds" : "1a5fade5-3cb7-49c0-a8c6-49707d288b4d,e317c2a3-223c-41bf-a901-27775f33d7cc,84f01df6-af6c-4426-bbd5-d11623061dcb",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "c742cee9-8748-4943-9279-a391d05882a1",
+      "alternativeTileIds" : "e9c00991-31e6-4012-836b-e8a740a88596,5fcfa043-e759-4bdc-973d-371bbe6b11f2,84f01df6-af6c-4426-bbd5-d11623061dcb",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "14e1832f-ed5b-4b8f-83a7-1c7e1641d053",
+      "alternativeTileIds" : "e9c00991-31e6-4012-836b-e8a740a88596,84f01df6-af6c-4426-bbd5-d11623061dcb,5fcfa043-e759-4bdc-973d-371bbe6b11f2",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "b57b5932-2a1a-4b7b-8df8-65c179471ee4",
+      "alternativeTileIds" : "84f01df6-af6c-4426-bbd5-d11623061dcb,e9c00991-31e6-4012-836b-e8a740a88596,5fcfa043-e759-4bdc-973d-371bbe6b11f2",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "5602331d-d1d1-4191-909c-e20a801ea1b1",
+      "alternativeTileIds" : "84f01df6-af6c-4426-bbd5-d11623061dcb,5fcfa043-e759-4bdc-973d-371bbe6b11f2,e9c00991-31e6-4012-836b-e8a740a88596",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "0238c65c-e546-4baf-932a-5925a826792d",
+      "alternativeTileIds" : "5fcfa043-e759-4bdc-973d-371bbe6b11f2,84f01df6-af6c-4426-bbd5-d11623061dcb,e9c00991-31e6-4012-836b-e8a740a88596",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "de805afe-408c-4dee-bdc9-bdb57ceb5f62",
+      "alternativeTileIds" : "5fcfa043-e759-4bdc-973d-371bbe6b11f2,e9c00991-31e6-4012-836b-e8a740a88596,84f01df6-af6c-4426-bbd5-d11623061dcb",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "9cd5ac48-437e-418a-9769-4af25482d655",
+      "alternativeTileIds" : "e317c2a3-223c-41bf-a901-27775f33d7cc,5fcfa043-e759-4bdc-973d-371bbe6b11f2,84f01df6-af6c-4426-bbd5-d11623061dcb",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "db074d22-f27a-4a80-aa09-4eccb7112e7d",
+      "alternativeTileIds" : "e317c2a3-223c-41bf-a901-27775f33d7cc,84f01df6-af6c-4426-bbd5-d11623061dcb,5fcfa043-e759-4bdc-973d-371bbe6b11f2",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "f6c41b9f-f55e-4b95-aba1-3ad191274ac7",
+      "alternativeTileIds" : "84f01df6-af6c-4426-bbd5-d11623061dcb,e317c2a3-223c-41bf-a901-27775f33d7cc,5fcfa043-e759-4bdc-973d-371bbe6b11f2",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "5c05ffb8-b5bf-4bff-9a5e-6d3076e70523",
+      "alternativeTileIds" : "84f01df6-af6c-4426-bbd5-d11623061dcb,5fcfa043-e759-4bdc-973d-371bbe6b11f2,e317c2a3-223c-41bf-a901-27775f33d7cc",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "8e9dec1a-f5d9-4ec2-85f7-6d1d54f8a78b",
+      "alternativeTileIds" : "5fcfa043-e759-4bdc-973d-371bbe6b11f2,84f01df6-af6c-4426-bbd5-d11623061dcb,e317c2a3-223c-41bf-a901-27775f33d7cc",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "aefd05a5-9814-4d17-8fc5-430239a030d1",
+      "alternativeTileIds" : "5fcfa043-e759-4bdc-973d-371bbe6b11f2,e317c2a3-223c-41bf-a901-27775f33d7cc,84f01df6-af6c-4426-bbd5-d11623061dcb",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "62d389fb-598f-4880-9be1-4250916db000",
+      "alternativeTileIds" : "1a5fade5-3cb7-49c0-a8c6-49707d288b4d,5fcfa043-e759-4bdc-973d-371bbe6b11f2,84f01df6-af6c-4426-bbd5-d11623061dcb",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "9cfe0b07-f53c-4588-8403-db1021421c07",
+      "alternativeTileIds" : "1a5fade5-3cb7-49c0-a8c6-49707d288b4d,84f01df6-af6c-4426-bbd5-d11623061dcb,5fcfa043-e759-4bdc-973d-371bbe6b11f2",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "62b868bd-e6ec-42d7-a872-a0a8c9e9e41d",
+      "alternativeTileIds" : "84f01df6-af6c-4426-bbd5-d11623061dcb,1a5fade5-3cb7-49c0-a8c6-49707d288b4d,5fcfa043-e759-4bdc-973d-371bbe6b11f2",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "22cd3fa6-7e40-45be-a4a9-902d752793a1",
+      "alternativeTileIds" : "84f01df6-af6c-4426-bbd5-d11623061dcb,5fcfa043-e759-4bdc-973d-371bbe6b11f2,1a5fade5-3cb7-49c0-a8c6-49707d288b4d",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "76baec86-3e44-49d7-8dcb-98e8c669d646",
+      "alternativeTileIds" : "5fcfa043-e759-4bdc-973d-371bbe6b11f2,84f01df6-af6c-4426-bbd5-d11623061dcb,1a5fade5-3cb7-49c0-a8c6-49707d288b4d",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "9c7ec66a-a84c-43ce-a8b3-fa4a3fbd902a",
+      "alternativeTileIds" : "5fcfa043-e759-4bdc-973d-371bbe6b11f2,1a5fade5-3cb7-49c0-a8c6-49707d288b4d,84f01df6-af6c-4426-bbd5-d11623061dcb",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "545abb30-ccd3-4a8f-8e34-a1c2623bd232",
+      "alternativeTileIds" : "e9c00991-31e6-4012-836b-e8a740a88596,964e44a0-61eb-497d-8930-916822d1f541,84f01df6-af6c-4426-bbd5-d11623061dcb",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "4af4081f-9a25-4011-ad59-82bcfbbe274d",
+      "alternativeTileIds" : "e9c00991-31e6-4012-836b-e8a740a88596,84f01df6-af6c-4426-bbd5-d11623061dcb,964e44a0-61eb-497d-8930-916822d1f541",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "03f1519a-a128-433c-be74-dc5fc9f27897",
+      "alternativeTileIds" : "84f01df6-af6c-4426-bbd5-d11623061dcb,e9c00991-31e6-4012-836b-e8a740a88596,964e44a0-61eb-497d-8930-916822d1f541",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "999e2771-3648-40b0-b32b-da51caf6e13f",
+      "alternativeTileIds" : "84f01df6-af6c-4426-bbd5-d11623061dcb,964e44a0-61eb-497d-8930-916822d1f541,e9c00991-31e6-4012-836b-e8a740a88596",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "4dec9634-c4f6-4e1f-b67d-7e3e209b3ed1",
+      "alternativeTileIds" : "964e44a0-61eb-497d-8930-916822d1f541,84f01df6-af6c-4426-bbd5-d11623061dcb,e9c00991-31e6-4012-836b-e8a740a88596",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "657e3434-6ed1-4f7d-9e88-1d1a150a78be",
+      "alternativeTileIds" : "964e44a0-61eb-497d-8930-916822d1f541,e9c00991-31e6-4012-836b-e8a740a88596,84f01df6-af6c-4426-bbd5-d11623061dcb",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "7636356a-b80f-4a9c-8258-94d74fc53c82",
+      "alternativeTileIds" : "e317c2a3-223c-41bf-a901-27775f33d7cc,964e44a0-61eb-497d-8930-916822d1f541,84f01df6-af6c-4426-bbd5-d11623061dcb",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "08cfa60c-80b2-4cfb-8439-9e81ec88a2c8",
+      "alternativeTileIds" : "e317c2a3-223c-41bf-a901-27775f33d7cc,84f01df6-af6c-4426-bbd5-d11623061dcb,964e44a0-61eb-497d-8930-916822d1f541",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "855230e8-4ca9-4a26-834e-b3130415b233",
+      "alternativeTileIds" : "84f01df6-af6c-4426-bbd5-d11623061dcb,e317c2a3-223c-41bf-a901-27775f33d7cc,964e44a0-61eb-497d-8930-916822d1f541",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "91b5cd68-39ee-4b5d-9a0c-91aa1f5e1319",
+      "alternativeTileIds" : "84f01df6-af6c-4426-bbd5-d11623061dcb,964e44a0-61eb-497d-8930-916822d1f541,e317c2a3-223c-41bf-a901-27775f33d7cc",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "d176ee63-ef7c-4e0c-80e5-7b5490efddde",
+      "alternativeTileIds" : "964e44a0-61eb-497d-8930-916822d1f541,84f01df6-af6c-4426-bbd5-d11623061dcb,e317c2a3-223c-41bf-a901-27775f33d7cc",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "c3111d3d-febf-4905-a903-0f0cde80a4d9",
+      "alternativeTileIds" : "964e44a0-61eb-497d-8930-916822d1f541,e317c2a3-223c-41bf-a901-27775f33d7cc,84f01df6-af6c-4426-bbd5-d11623061dcb",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "37179c16-7470-40bc-a70a-2fa3967ac5ba",
+      "alternativeTileIds" : "1a5fade5-3cb7-49c0-a8c6-49707d288b4d,964e44a0-61eb-497d-8930-916822d1f541,84f01df6-af6c-4426-bbd5-d11623061dcb",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "a6c2afe8-c852-442c-8bfe-a65ba80250df",
+      "alternativeTileIds" : "1a5fade5-3cb7-49c0-a8c6-49707d288b4d,84f01df6-af6c-4426-bbd5-d11623061dcb,964e44a0-61eb-497d-8930-916822d1f541",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "db0cd68a-69ea-484f-941b-ab1aa8f5c87e",
+      "alternativeTileIds" : "84f01df6-af6c-4426-bbd5-d11623061dcb,1a5fade5-3cb7-49c0-a8c6-49707d288b4d,964e44a0-61eb-497d-8930-916822d1f541",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "a996a6a4-35c2-4d18-bea2-c6e9c4799b8e",
+      "alternativeTileIds" : "84f01df6-af6c-4426-bbd5-d11623061dcb,964e44a0-61eb-497d-8930-916822d1f541,1a5fade5-3cb7-49c0-a8c6-49707d288b4d",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "6797e78b-86f5-47e1-aad5-658b6132ae00",
+      "alternativeTileIds" : "964e44a0-61eb-497d-8930-916822d1f541,84f01df6-af6c-4426-bbd5-d11623061dcb,1a5fade5-3cb7-49c0-a8c6-49707d288b4d",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "9c97d35f-b906-49b4-a7c1-533a1fc1f36a",
+      "alternativeTileIds" : "964e44a0-61eb-497d-8930-916822d1f541,1a5fade5-3cb7-49c0-a8c6-49707d288b4d,84f01df6-af6c-4426-bbd5-d11623061dcb",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "55bd016b-5bc3-4675-9110-070c86e926d5",
+      "alternativeTileIds" : "5fcfa043-e759-4bdc-973d-371bbe6b11f2,964e44a0-61eb-497d-8930-916822d1f541,84f01df6-af6c-4426-bbd5-d11623061dcb",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "e0e70c74-47d8-4671-8e03-8a7678667687",
+      "alternativeTileIds" : "5fcfa043-e759-4bdc-973d-371bbe6b11f2,84f01df6-af6c-4426-bbd5-d11623061dcb,964e44a0-61eb-497d-8930-916822d1f541",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "e7e7fd1e-71ff-4e05-94be-f5adc4278eaa",
+      "alternativeTileIds" : "84f01df6-af6c-4426-bbd5-d11623061dcb,5fcfa043-e759-4bdc-973d-371bbe6b11f2,964e44a0-61eb-497d-8930-916822d1f541",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "6f86274a-e72b-45f8-a5b8-5b44a1570170",
+      "alternativeTileIds" : "84f01df6-af6c-4426-bbd5-d11623061dcb,964e44a0-61eb-497d-8930-916822d1f541,5fcfa043-e759-4bdc-973d-371bbe6b11f2",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "c999bd56-233b-4e6d-be01-699a66e8dbab",
+      "alternativeTileIds" : "964e44a0-61eb-497d-8930-916822d1f541,84f01df6-af6c-4426-bbd5-d11623061dcb,5fcfa043-e759-4bdc-973d-371bbe6b11f2",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    }, {
+      "id" : "8156f195-d6c7-4516-a84c-a1adde240e0c",
+      "alternativeTileIds" : "964e44a0-61eb-497d-8930-916822d1f541,5fcfa043-e759-4bdc-973d-371bbe6b11f2,84f01df6-af6c-4426-bbd5-d11623061dcb",
+      "output" : null,
+      "userInput" : "1 2 3 4 5 6 0"
+    } ],
+    "fullyWorkedOut" : false
+  }, {
+    "id" : "28b1a599-bb8c-45e8-af0d-e73013034e69",
+    "name" : "Calculating the Average of Floating-Point Numbers",
+    "order" : 2,
+    "language" : "PYTHON",
+    "activityName" : "py_find_average",
+    "fileName" : "py_average_float.py",
+    "goalDescription" : "Construct a program that reads a series of non-negative floating-point numbers from the user, sums them up, and calculate their average.\\nNote that you need to think what value should the program use to indicate the end of the input.",
+    "correctOutput" : "Enter a number: \nThe sum so far is 3.4 , count = 1\nEnter a number: \nThe sum so far is 5.9 , count = 2\nEnter a number: \nThe sum so far is 7.54 , count = 3\nEnter a number: \nThe sum so far is 9.54 , count = 4\nEnter a number: \nThe sum so far is 9.54 , count = 5\nEnter a number: \nThe average is: 1.908",
+    "userInputList" : [ "3.4", "2.5", "1.64", "2.0", "0", "-0.4", "-1" ],
+    "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1",
+    "lineList" : [ {
+      "id" : "2a8f5a81-be2d-4625-9855-d0f7b1dc8392",
+      "number" : 1,
+      "content" : "#Step 1: Define the variables that we need for this program",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a7b62674-b1f0-4a56-b185-1372c9afc149",
+      "number" : 2,
+      "content" : "total = 0",
+      "commentList" : [ "We need variable total to maintain a running total, which means the sum of the numbers that the user enters. Note that we need to define num as double because it should store the sum of floating-point numbers that we receive from the user." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f3b59443-ee9d-44c6-a9c0-ef38c5240e5f",
+      "number" : 3,
+      "content" : "count = 0",
+      "commentList" : [ "We need variable count to count how many numbers the user enters. This is required for calculating the average of the numbers that the user enters." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b7014b0e-5e89-4294-9a0a-71e2b4658108",
+      "number" : 4,
+      "content" : "#/Step 2: Read the first number that the user enters",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "85e7c053-7ea9-4516-8ce2-298ceffc7cfa",
+      "number" : 5,
+      "content" : "text = input(\"Enter a number: \")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the first number. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "3c5e1957-81da-4b5b-9927-43078a5a7214",
+      "number" : 6,
+      "content" : "num = float(text)",
+      "commentList" : [ "We need to convert the input text to its float representation because the number could have a decimal point. For this purpose, we use the conversion function float().", "Note that this can only be done if user input could be translated into a valid floating-point value." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f02b6f56-fe69-4344-aedb-7d19a96e2eb1",
+      "number" : 7,
+      "content" : "#Step 3: Process the number that the user has entered, then receive and process the next numbers as long as the user enters a non-negative number; otherwise stop",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e536ef59-1c94-4316-a6e7-dc22537292c8",
+      "number" : 8,
+      "content" : "while num >= 0.0 :",
+      "commentList" : [ "We need to process the number that the user has entered and repeat receiving and processing the numbers from the user as long as the user enters a number that is not negative. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input number is not a negative number.<br><br>We could test whether the input number is non-negative by testing if the number is greater than or equal to zero.", "The body of the while loop is repeated as long as the user enters a number that is greater than or equal to zero. The loop terminates when the loop condition evaluates to False, that is when the user enters a negative number." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d6e9ab41-59d7-4a23-ae23-4567d9c96735",
+      "number" : 9,
+      "content" : "    count += 1",
+      "commentList" : [ "We have to count the number of values that are entered because we need it for calculating the average. Therefore, each time that the user enters a number, we need to increment the number of values that user has entered by 1. Note that if the user enters 0, it will not be counted.", "The += operator adds the value on the right-hand side of the assignment operator (i.e., 1) to the current value of the variable on the left-hand side (i.e., value of variable count) and the result is stored in the variable count. Thus, this statement is equivalent to the statement count = count + 1." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "3842e74f-d758-4290-9700-3cb43ce10973",
+      "number" : 10,
+      "content" : "    total += num",
+      "commentList" : [ "We need to add the number that the user has entered to the running total. So, each time that the user enters a number, that number needs to be added to and stored back into total.", "The += operator adds the value on the right-hand side of the assignment operator (i.e., value of variable num) to the current value of the variable on the left-hand side (i.e., value of variable total) and the result is stored in the variable total. Thus, this statement is equivalent to the statement total = total + num." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e0680143-d24a-4f46-9505-4fe116306ff0",
+      "number" : 11,
+      "content" : "    print(\"The sum so far is\", total, \", count =\", count)",
+      "commentList" : [ "Each time the body of the while loop is repeated, the sum and the number of the values that the user has entered will be printed to the default standard output stream. We do this to see how sum and count are updated after each repeat of the loop. The printed text is followed by the end-of-line character at the end.", "The expression in the argument of the println method returns a string that is obtained by concatenating the given strings and value of the variables." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "efca0cac-7c05-4750-be3c-46ac54f30131",
+      "number" : 12,
+      "content" : "    text = input(\"Enter a number: \")",
+      "commentList" : [ "We need to read and process the next number that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the next number. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "770426e2-0126-4573-aece-55ced3d3ef8a",
+      "number" : 13,
+      "content" : "    num = float(text) ",
+      "commentList" : [ "We need to convert the input text to its float representation because the number could have a decimal point. For this purpose, we use the conversion function float().", "Note that this can only be done if user input could be translated into a valid floating-point value." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "7d8b9c83-8dea-4945-8492-8bc8dbd2f3d0",
+      "number" : 14,
+      "content" : "#Step 4: Calculate and print the average of the numbers entered by the user",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9b0564d5-ff50-4419-b97f-f45137636a26",
+      "number" : 15,
+      "content" : "if count == 0 :",
+      "commentList" : [ "We need the if statement at the end of the program to avoid a divide-by-zero error. This occurs if the user immediately enters a negative number before entering any other number.<br><br>To determine if the divide-by-zero error would occur, we need to test if the number of values entered by the user is equal to zero. ", "If the number of values that the user has entered is equal to zero, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6fa458d8-035e-44ea-a511-16c7841759bb",
+      "number" : 16,
+      "content" : "    print(\"No numbers were entered.\")",
+      "commentList" : [ "This statement prints to the default standard output stream that no numbers were entered. This text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "707e9e16-4e76-440f-8b76-d3f994ed40be",
+      "number" : 17,
+      "content" : "else :",
+      "commentList" : [ "If the above if test fails (i.e., when the number of values the the user has entered is different from zero), we could calculate the average by dividing the sum by the number of values entered by the user." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "5866396c-6449-4f45-8bee-68f29603e01c",
+      "number" : 18,
+      "content" : "    average = total / count",
+      "commentList" : [ "We need to calculate the average by dividing the sum of the values by the number of the values that the user entered. Note that since we want to keep the fractional part of the division result, we need to use the real division by using / operator." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a0d2e42f-cfb4-4c44-827c-ae11e7f88731",
+      "number" : 19,
+      "content" : "print(\"The average is:\", average)",
+      "commentList" : [ "This statement prints to the default standard output stream the text \"The average is:\" and the value of variable average.<br>The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "cfd39e15-6d88-4527-b243-f6234f0b9a48",
+      "line" : {
+        "id" : "e36e9804-2d6e-4e20-b30a-775aca523244",
+        "number" : 0,
+        "content" : "while num < -1 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "ea5cc95d-cda8-4227-9701-fabe748a727a",
+      "line" : {
+        "id" : "4df4b972-d062-44a2-b133-46efaa33fb66",
+        "number" : 0,
+        "content" : "while num > -1 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "f26d6748-56d9-4d0d-a92c-76389fd6da40",
+      "line" : {
+        "id" : "bc738f29-85a3-4041-9e95-ed3c955303aa",
+        "number" : 0,
+        "content" : "num = int(text)",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "bc322f56-4d22-4a65-be9a-06796bbd3798",
+      "line" : {
+        "id" : "09427e8c-476b-46a1-8111-48dae99867a6",
+        "number" : 0,
+        "content" : "num = int(text)",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "05cf1c65-540a-455b-97da-ca21ecd1aaba",
+      "line" : {
+        "id" : "236f5b9d-0764-4400-911d-0b021ee167e5",
+        "number" : 0,
+        "content" : "while num != 0.0 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "8ff2376c-aac3-4748-b27a-6a2bfbda6de6",
+      "line" : {
+        "id" : "e536ef59-1c94-4316-a6e7-dc22537292c8",
+        "number" : 8,
+        "content" : "while num >= 0.0 :",
+        "commentList" : [ "We need to process the number that the user has entered and repeat receiving and processing the numbers from the user as long as the user enters a number that is not negative. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input number is not a negative number.<br><br>We could test whether the input number is non-negative by testing if the number is greater than or equal to zero.", "The body of the while loop is repeated as long as the user enters a number that is greater than or equal to zero. The loop terminates when the loop condition evaluates to False, that is when the user enters a negative number." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We need to process the number that the user has entered and repeat receiving and processing the numbers from the user as long as the user enters a number that is not negative. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input number is not a negative number.<br><br>We could test whether the input number is non-negative by testing if the number is greater than or equal to zero.", "The body of the while loop is repeated as long as the user enters a number that is greater than or equal to zero. The loop terminates when the loop condition evaluates to False, that is when the user enters a negative number." ]
+    }, {
+      "id" : "ed3a5546-02be-4454-bd58-ec34f9ef0a77",
+      "line" : {
+        "id" : "770426e2-0126-4573-aece-55ced3d3ef8a",
+        "number" : 13,
+        "content" : "    num = float(text) ",
+        "commentList" : [ "We need to convert the input text to its float representation because the number could have a decimal point. For this purpose, we use the conversion function float().", "Note that this can only be done if user input could be translated into a valid floating-point value." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "We need to convert the input text to its float representation because the number could have a decimal point. For this purpose, we use the conversion function float().", "Note that this can only be done if user input could be translated into a valid floating-point value." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "4abdbef0-56c5-48e1-8fb1-c5f0463f915f",
+      "alternativeTileIds" : "e536ef59-1c94-4316-a6e7-dc22537292c8,4df4b972-d062-44a2-b133-46efaa33fb66,770426e2-0126-4573-aece-55ced3d3ef8a",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "a38cc479-e478-4496-ac97-9be5c06d0acf",
+      "alternativeTileIds" : "e536ef59-1c94-4316-a6e7-dc22537292c8,770426e2-0126-4573-aece-55ced3d3ef8a,4df4b972-d062-44a2-b133-46efaa33fb66",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "d3ee4970-6c59-4efe-9690-1f2e8bc66fd7",
+      "alternativeTileIds" : "770426e2-0126-4573-aece-55ced3d3ef8a,e536ef59-1c94-4316-a6e7-dc22537292c8,4df4b972-d062-44a2-b133-46efaa33fb66",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "2ff00b30-919f-409d-8bb8-956d0142caa8",
+      "alternativeTileIds" : "770426e2-0126-4573-aece-55ced3d3ef8a,4df4b972-d062-44a2-b133-46efaa33fb66,e536ef59-1c94-4316-a6e7-dc22537292c8",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "d677d015-3765-4cc6-9597-fdf331b50351",
+      "alternativeTileIds" : "4df4b972-d062-44a2-b133-46efaa33fb66,770426e2-0126-4573-aece-55ced3d3ef8a,e536ef59-1c94-4316-a6e7-dc22537292c8",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "0af8e359-d925-4b6d-b693-1ae625e88be4",
+      "alternativeTileIds" : "4df4b972-d062-44a2-b133-46efaa33fb66,e536ef59-1c94-4316-a6e7-dc22537292c8,770426e2-0126-4573-aece-55ced3d3ef8a",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "648b3a71-213d-4181-b87d-432355285163",
+      "alternativeTileIds" : "e536ef59-1c94-4316-a6e7-dc22537292c8,4df4b972-d062-44a2-b133-46efaa33fb66,3c5e1957-81da-4b5b-9927-43078a5a7214",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "9cb06dce-e34a-48a0-bafc-d073b12b8e26",
+      "alternativeTileIds" : "e536ef59-1c94-4316-a6e7-dc22537292c8,3c5e1957-81da-4b5b-9927-43078a5a7214,4df4b972-d062-44a2-b133-46efaa33fb66",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "40bb6d47-4c09-4597-8430-d4bcb3d6107b",
+      "alternativeTileIds" : "3c5e1957-81da-4b5b-9927-43078a5a7214,e536ef59-1c94-4316-a6e7-dc22537292c8,4df4b972-d062-44a2-b133-46efaa33fb66",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "a7601427-c379-4e41-8c04-17f1d7465161",
+      "alternativeTileIds" : "3c5e1957-81da-4b5b-9927-43078a5a7214,4df4b972-d062-44a2-b133-46efaa33fb66,e536ef59-1c94-4316-a6e7-dc22537292c8",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "94bb02f5-3c1e-4c84-ba60-b5ea8e45bb30",
+      "alternativeTileIds" : "4df4b972-d062-44a2-b133-46efaa33fb66,3c5e1957-81da-4b5b-9927-43078a5a7214,e536ef59-1c94-4316-a6e7-dc22537292c8",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "dc3f796c-2281-48c3-9cad-be29afc1b424",
+      "alternativeTileIds" : "4df4b972-d062-44a2-b133-46efaa33fb66,e536ef59-1c94-4316-a6e7-dc22537292c8,3c5e1957-81da-4b5b-9927-43078a5a7214",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "bef164d7-d351-4dae-82d0-e35bfcabbcfb",
+      "alternativeTileIds" : "e536ef59-1c94-4316-a6e7-dc22537292c8,770426e2-0126-4573-aece-55ced3d3ef8a,3c5e1957-81da-4b5b-9927-43078a5a7214",
+      "output" : "Traceback (most recent call last):\n  File \"<string>\", line 6, in <module>\nNameError: name 'num' is not defined",
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "a2f2a02a-4b66-406b-b9a5-ebc1b8558350",
+      "alternativeTileIds" : "e536ef59-1c94-4316-a6e7-dc22537292c8,3c5e1957-81da-4b5b-9927-43078a5a7214,770426e2-0126-4573-aece-55ced3d3ef8a",
+      "output" : "  File \"<string>\", line 8\n    num = float(text)\n      ^\nIndentationError: expected an indented block",
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "65b3b55d-8399-4e99-b2aa-8f963fe0b209",
+      "alternativeTileIds" : "3c5e1957-81da-4b5b-9927-43078a5a7214,770426e2-0126-4573-aece-55ced3d3ef8a,e536ef59-1c94-4316-a6e7-dc22537292c8",
+      "output" : "  File \"<string>\", line 8\n    num = float(text) \n    ^\nIndentationError: unexpected indent",
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "6cf2ae7e-97d6-49ed-b79a-b784890f34b3",
+      "alternativeTileIds" : "770426e2-0126-4573-aece-55ced3d3ef8a,3c5e1957-81da-4b5b-9927-43078a5a7214,e536ef59-1c94-4316-a6e7-dc22537292c8",
+      "output" : "  File \"<string>\", line 6\n    num = float(text) \n    ^\nIndentationError: unexpected indent",
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "9788e868-7be6-45f3-bb2c-9f5370e80ec5",
+      "alternativeTileIds" : "770426e2-0126-4573-aece-55ced3d3ef8a,e536ef59-1c94-4316-a6e7-dc22537292c8,3c5e1957-81da-4b5b-9927-43078a5a7214",
+      "output" : "  File \"<string>\", line 6\n    num = float(text) \n    ^\nIndentationError: unexpected indent",
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "2cedf6e1-3ce6-47fc-9659-e51337097bc3",
+      "alternativeTileIds" : "4df4b972-d062-44a2-b133-46efaa33fb66,770426e2-0126-4573-aece-55ced3d3ef8a,3c5e1957-81da-4b5b-9927-43078a5a7214",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "845896f0-9139-47c2-ba58-bad9ef0658ef",
+      "alternativeTileIds" : "4df4b972-d062-44a2-b133-46efaa33fb66,3c5e1957-81da-4b5b-9927-43078a5a7214,770426e2-0126-4573-aece-55ced3d3ef8a",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "efd5b05e-f1d9-4805-a5df-2a72ce2a17d3",
+      "alternativeTileIds" : "3c5e1957-81da-4b5b-9927-43078a5a7214,4df4b972-d062-44a2-b133-46efaa33fb66,770426e2-0126-4573-aece-55ced3d3ef8a",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "e2c0374a-1db2-4996-ab66-facf452536c2",
+      "alternativeTileIds" : "3c5e1957-81da-4b5b-9927-43078a5a7214,770426e2-0126-4573-aece-55ced3d3ef8a,4df4b972-d062-44a2-b133-46efaa33fb66",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "bef71e41-0463-4da0-9bad-b8b08c7384b5",
+      "alternativeTileIds" : "770426e2-0126-4573-aece-55ced3d3ef8a,3c5e1957-81da-4b5b-9927-43078a5a7214,4df4b972-d062-44a2-b133-46efaa33fb66",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "74d5ad58-6652-4397-aaa1-86bf4bfe9782",
+      "alternativeTileIds" : "770426e2-0126-4573-aece-55ced3d3ef8a,4df4b972-d062-44a2-b133-46efaa33fb66,3c5e1957-81da-4b5b-9927-43078a5a7214",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "22798938-115a-4a82-8da4-7a08f78e793c",
+      "alternativeTileIds" : "e536ef59-1c94-4316-a6e7-dc22537292c8,4df4b972-d062-44a2-b133-46efaa33fb66,e36e9804-2d6e-4e20-b30a-775aca523244",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "7043d01a-cb4c-49c7-83c8-7f0ff1aa9dd9",
+      "alternativeTileIds" : "e536ef59-1c94-4316-a6e7-dc22537292c8,e36e9804-2d6e-4e20-b30a-775aca523244,4df4b972-d062-44a2-b133-46efaa33fb66",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "356c58a2-02bd-4817-812f-d6fc92525c3f",
+      "alternativeTileIds" : "e36e9804-2d6e-4e20-b30a-775aca523244,e536ef59-1c94-4316-a6e7-dc22537292c8,4df4b972-d062-44a2-b133-46efaa33fb66",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "63f01f7a-b41a-499e-888d-6338970ce7c5",
+      "alternativeTileIds" : "e36e9804-2d6e-4e20-b30a-775aca523244,4df4b972-d062-44a2-b133-46efaa33fb66,e536ef59-1c94-4316-a6e7-dc22537292c8",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "dfaef6bf-8bfd-424e-8e39-5e716228e9c4",
+      "alternativeTileIds" : "4df4b972-d062-44a2-b133-46efaa33fb66,e36e9804-2d6e-4e20-b30a-775aca523244,e536ef59-1c94-4316-a6e7-dc22537292c8",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "55005011-9cd0-4fc2-80a6-496dfcb08aa5",
+      "alternativeTileIds" : "4df4b972-d062-44a2-b133-46efaa33fb66,e536ef59-1c94-4316-a6e7-dc22537292c8,e36e9804-2d6e-4e20-b30a-775aca523244",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "cc0a13b4-5573-4220-9f14-f4da4b3289ed",
+      "alternativeTileIds" : "e536ef59-1c94-4316-a6e7-dc22537292c8,770426e2-0126-4573-aece-55ced3d3ef8a,e36e9804-2d6e-4e20-b30a-775aca523244",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "763cac55-088c-4491-b20a-e8348ae3c654",
+      "alternativeTileIds" : "e536ef59-1c94-4316-a6e7-dc22537292c8,e36e9804-2d6e-4e20-b30a-775aca523244,770426e2-0126-4573-aece-55ced3d3ef8a",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "00726550-9dce-43fe-b6b0-5f55c4bf79d6",
+      "alternativeTileIds" : "e36e9804-2d6e-4e20-b30a-775aca523244,e536ef59-1c94-4316-a6e7-dc22537292c8,770426e2-0126-4573-aece-55ced3d3ef8a",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "c760ddd9-9539-4194-9f4f-6e802f0cb6be",
+      "alternativeTileIds" : "e36e9804-2d6e-4e20-b30a-775aca523244,770426e2-0126-4573-aece-55ced3d3ef8a,e536ef59-1c94-4316-a6e7-dc22537292c8",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "ad98bdd9-a8a9-409d-bcd4-cdc59242594a",
+      "alternativeTileIds" : "770426e2-0126-4573-aece-55ced3d3ef8a,e36e9804-2d6e-4e20-b30a-775aca523244,e536ef59-1c94-4316-a6e7-dc22537292c8",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "f5c044e7-3856-4174-b0c0-4703fedde143",
+      "alternativeTileIds" : "770426e2-0126-4573-aece-55ced3d3ef8a,e536ef59-1c94-4316-a6e7-dc22537292c8,e36e9804-2d6e-4e20-b30a-775aca523244",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "4ab2df06-32cc-42f3-a21c-6cbbc99e9e0b",
+      "alternativeTileIds" : "4df4b972-d062-44a2-b133-46efaa33fb66,770426e2-0126-4573-aece-55ced3d3ef8a,e36e9804-2d6e-4e20-b30a-775aca523244",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "efb42119-c2f6-481d-8208-3155cd26c065",
+      "alternativeTileIds" : "4df4b972-d062-44a2-b133-46efaa33fb66,e36e9804-2d6e-4e20-b30a-775aca523244,770426e2-0126-4573-aece-55ced3d3ef8a",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "f323b884-f0e8-4cf2-9db9-95910a2f2ff9",
+      "alternativeTileIds" : "e36e9804-2d6e-4e20-b30a-775aca523244,4df4b972-d062-44a2-b133-46efaa33fb66,770426e2-0126-4573-aece-55ced3d3ef8a",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "f0e309ca-4778-43fc-902d-39a01d0aba15",
+      "alternativeTileIds" : "e36e9804-2d6e-4e20-b30a-775aca523244,770426e2-0126-4573-aece-55ced3d3ef8a,4df4b972-d062-44a2-b133-46efaa33fb66",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "aa830bb6-fb61-43c0-866d-629e23c9af97",
+      "alternativeTileIds" : "770426e2-0126-4573-aece-55ced3d3ef8a,e36e9804-2d6e-4e20-b30a-775aca523244,4df4b972-d062-44a2-b133-46efaa33fb66",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "a3226b73-fe58-4bb1-b1d4-c98f9ba8be52",
+      "alternativeTileIds" : "770426e2-0126-4573-aece-55ced3d3ef8a,4df4b972-d062-44a2-b133-46efaa33fb66,e36e9804-2d6e-4e20-b30a-775aca523244",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "9e276b45-adc3-4286-84fb-643ac82764aa",
+      "alternativeTileIds" : "e536ef59-1c94-4316-a6e7-dc22537292c8,3c5e1957-81da-4b5b-9927-43078a5a7214,e36e9804-2d6e-4e20-b30a-775aca523244",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "e280cebd-16a1-4d88-b9b1-04809fa0ebb5",
+      "alternativeTileIds" : "e536ef59-1c94-4316-a6e7-dc22537292c8,e36e9804-2d6e-4e20-b30a-775aca523244,3c5e1957-81da-4b5b-9927-43078a5a7214",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "e214e044-d9f0-457d-b479-1045c9b64326",
+      "alternativeTileIds" : "e36e9804-2d6e-4e20-b30a-775aca523244,e536ef59-1c94-4316-a6e7-dc22537292c8,3c5e1957-81da-4b5b-9927-43078a5a7214",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "dc4516eb-90d0-4f2d-9e97-d505dc9a4ef3",
+      "alternativeTileIds" : "e36e9804-2d6e-4e20-b30a-775aca523244,3c5e1957-81da-4b5b-9927-43078a5a7214,e536ef59-1c94-4316-a6e7-dc22537292c8",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "9a390334-22d6-44a8-b5e3-a556ed7d764d",
+      "alternativeTileIds" : "3c5e1957-81da-4b5b-9927-43078a5a7214,e36e9804-2d6e-4e20-b30a-775aca523244,e536ef59-1c94-4316-a6e7-dc22537292c8",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "e4c87f84-dbd7-41f0-b229-08f9734cc908",
+      "alternativeTileIds" : "3c5e1957-81da-4b5b-9927-43078a5a7214,e536ef59-1c94-4316-a6e7-dc22537292c8,e36e9804-2d6e-4e20-b30a-775aca523244",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "3263d7a5-b29e-4e17-9f14-ca3e0f77159b",
+      "alternativeTileIds" : "4df4b972-d062-44a2-b133-46efaa33fb66,3c5e1957-81da-4b5b-9927-43078a5a7214,e36e9804-2d6e-4e20-b30a-775aca523244",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "5c3ff027-c65b-47b0-9370-4516d00ecac9",
+      "alternativeTileIds" : "4df4b972-d062-44a2-b133-46efaa33fb66,e36e9804-2d6e-4e20-b30a-775aca523244,3c5e1957-81da-4b5b-9927-43078a5a7214",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "ed5627a5-81cd-4531-892d-06056c921200",
+      "alternativeTileIds" : "e36e9804-2d6e-4e20-b30a-775aca523244,4df4b972-d062-44a2-b133-46efaa33fb66,3c5e1957-81da-4b5b-9927-43078a5a7214",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "4e927c4d-8094-44cc-99ff-91cb28dd9861",
+      "alternativeTileIds" : "e36e9804-2d6e-4e20-b30a-775aca523244,3c5e1957-81da-4b5b-9927-43078a5a7214,4df4b972-d062-44a2-b133-46efaa33fb66",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "db31d387-3cd2-46eb-aeea-ef1f21087107",
+      "alternativeTileIds" : "3c5e1957-81da-4b5b-9927-43078a5a7214,e36e9804-2d6e-4e20-b30a-775aca523244,4df4b972-d062-44a2-b133-46efaa33fb66",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "8c9e2e16-c7ef-4ae8-b6e4-523488a0f106",
+      "alternativeTileIds" : "3c5e1957-81da-4b5b-9927-43078a5a7214,4df4b972-d062-44a2-b133-46efaa33fb66,e36e9804-2d6e-4e20-b30a-775aca523244",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "ecdc6914-fd00-4d21-9923-336e564de172",
+      "alternativeTileIds" : "770426e2-0126-4573-aece-55ced3d3ef8a,3c5e1957-81da-4b5b-9927-43078a5a7214,e36e9804-2d6e-4e20-b30a-775aca523244",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "af3646d8-36a3-4481-92b4-f435958d21c0",
+      "alternativeTileIds" : "770426e2-0126-4573-aece-55ced3d3ef8a,e36e9804-2d6e-4e20-b30a-775aca523244,3c5e1957-81da-4b5b-9927-43078a5a7214",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "286cc671-d412-4931-a15b-e9af3fc25eb1",
+      "alternativeTileIds" : "e36e9804-2d6e-4e20-b30a-775aca523244,770426e2-0126-4573-aece-55ced3d3ef8a,3c5e1957-81da-4b5b-9927-43078a5a7214",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "8c38eadb-b127-4ead-90b2-a64009ac7e21",
+      "alternativeTileIds" : "e36e9804-2d6e-4e20-b30a-775aca523244,3c5e1957-81da-4b5b-9927-43078a5a7214,770426e2-0126-4573-aece-55ced3d3ef8a",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "cefccf86-9a6b-48bc-a833-6485c64425a8",
+      "alternativeTileIds" : "3c5e1957-81da-4b5b-9927-43078a5a7214,e36e9804-2d6e-4e20-b30a-775aca523244,770426e2-0126-4573-aece-55ced3d3ef8a",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "281b13a1-ef66-4bff-b9dc-4e0e18d6a560",
+      "alternativeTileIds" : "3c5e1957-81da-4b5b-9927-43078a5a7214,770426e2-0126-4573-aece-55ced3d3ef8a,e36e9804-2d6e-4e20-b30a-775aca523244",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "cc8826eb-cce0-4e29-b728-7392e902a551",
+      "alternativeTileIds" : "e536ef59-1c94-4316-a6e7-dc22537292c8,4df4b972-d062-44a2-b133-46efaa33fb66,bc738f29-85a3-4041-9e95-ed3c955303aa",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "4cc72012-f6cd-47b2-a13a-12333cb7c805",
+      "alternativeTileIds" : "e536ef59-1c94-4316-a6e7-dc22537292c8,bc738f29-85a3-4041-9e95-ed3c955303aa,4df4b972-d062-44a2-b133-46efaa33fb66",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "bbe17217-cc33-4560-bbd8-0554aa3e4a5a",
+      "alternativeTileIds" : "bc738f29-85a3-4041-9e95-ed3c955303aa,e536ef59-1c94-4316-a6e7-dc22537292c8,4df4b972-d062-44a2-b133-46efaa33fb66",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "b19a3c74-8981-42be-b8c8-0dd69bfbee83",
+      "alternativeTileIds" : "bc738f29-85a3-4041-9e95-ed3c955303aa,4df4b972-d062-44a2-b133-46efaa33fb66,e536ef59-1c94-4316-a6e7-dc22537292c8",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "e58ca4f6-c68e-4f61-a09c-1f4c23f4f715",
+      "alternativeTileIds" : "4df4b972-d062-44a2-b133-46efaa33fb66,bc738f29-85a3-4041-9e95-ed3c955303aa,e536ef59-1c94-4316-a6e7-dc22537292c8",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "d6769145-012c-4a96-9b42-3f07d9088e9a",
+      "alternativeTileIds" : "4df4b972-d062-44a2-b133-46efaa33fb66,e536ef59-1c94-4316-a6e7-dc22537292c8,bc738f29-85a3-4041-9e95-ed3c955303aa",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "85eea0cf-c869-4931-84f9-2182a982ecbb",
+      "alternativeTileIds" : "e536ef59-1c94-4316-a6e7-dc22537292c8,770426e2-0126-4573-aece-55ced3d3ef8a,bc738f29-85a3-4041-9e95-ed3c955303aa",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "024576f8-c004-4fd8-ab8e-f42e53a1efd0",
+      "alternativeTileIds" : "e536ef59-1c94-4316-a6e7-dc22537292c8,bc738f29-85a3-4041-9e95-ed3c955303aa,770426e2-0126-4573-aece-55ced3d3ef8a",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "4da9711b-0a16-4d9c-a200-d08a37d0a480",
+      "alternativeTileIds" : "bc738f29-85a3-4041-9e95-ed3c955303aa,e536ef59-1c94-4316-a6e7-dc22537292c8,770426e2-0126-4573-aece-55ced3d3ef8a",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "c6d67726-d3c7-4049-bd13-dd12550a1b2d",
+      "alternativeTileIds" : "bc738f29-85a3-4041-9e95-ed3c955303aa,770426e2-0126-4573-aece-55ced3d3ef8a,e536ef59-1c94-4316-a6e7-dc22537292c8",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "e0787620-445e-4e38-bce7-5e7f226342e4",
+      "alternativeTileIds" : "770426e2-0126-4573-aece-55ced3d3ef8a,bc738f29-85a3-4041-9e95-ed3c955303aa,e536ef59-1c94-4316-a6e7-dc22537292c8",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "ccb97a1a-3944-4e95-9362-a22715ef0b5d",
+      "alternativeTileIds" : "770426e2-0126-4573-aece-55ced3d3ef8a,e536ef59-1c94-4316-a6e7-dc22537292c8,bc738f29-85a3-4041-9e95-ed3c955303aa",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "98e4507d-5631-4f15-a6d0-853b42693ffe",
+      "alternativeTileIds" : "4df4b972-d062-44a2-b133-46efaa33fb66,770426e2-0126-4573-aece-55ced3d3ef8a,bc738f29-85a3-4041-9e95-ed3c955303aa",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "29f30512-7037-48bb-9dc3-5de123f4e9a5",
+      "alternativeTileIds" : "4df4b972-d062-44a2-b133-46efaa33fb66,bc738f29-85a3-4041-9e95-ed3c955303aa,770426e2-0126-4573-aece-55ced3d3ef8a",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "5e53a625-5f9b-475e-91ea-3190706801d4",
+      "alternativeTileIds" : "bc738f29-85a3-4041-9e95-ed3c955303aa,4df4b972-d062-44a2-b133-46efaa33fb66,770426e2-0126-4573-aece-55ced3d3ef8a",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "1c6f075b-ce7c-40a4-9f91-4de12eeaed3b",
+      "alternativeTileIds" : "bc738f29-85a3-4041-9e95-ed3c955303aa,770426e2-0126-4573-aece-55ced3d3ef8a,4df4b972-d062-44a2-b133-46efaa33fb66",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "31fa2f77-d8f2-40ef-8738-af3d8f63f5fc",
+      "alternativeTileIds" : "770426e2-0126-4573-aece-55ced3d3ef8a,bc738f29-85a3-4041-9e95-ed3c955303aa,4df4b972-d062-44a2-b133-46efaa33fb66",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "b1c43a14-7e34-4a48-b863-c74d06710534",
+      "alternativeTileIds" : "770426e2-0126-4573-aece-55ced3d3ef8a,4df4b972-d062-44a2-b133-46efaa33fb66,bc738f29-85a3-4041-9e95-ed3c955303aa",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "d7658fcf-548c-4479-9c0d-82657b42c060",
+      "alternativeTileIds" : "e536ef59-1c94-4316-a6e7-dc22537292c8,3c5e1957-81da-4b5b-9927-43078a5a7214,bc738f29-85a3-4041-9e95-ed3c955303aa",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "03f0270d-8796-43de-9112-beaa5001e565",
+      "alternativeTileIds" : "e536ef59-1c94-4316-a6e7-dc22537292c8,bc738f29-85a3-4041-9e95-ed3c955303aa,3c5e1957-81da-4b5b-9927-43078a5a7214",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "3178dd12-d836-4b42-aa72-713633ae81c6",
+      "alternativeTileIds" : "bc738f29-85a3-4041-9e95-ed3c955303aa,e536ef59-1c94-4316-a6e7-dc22537292c8,3c5e1957-81da-4b5b-9927-43078a5a7214",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "d0cef5cc-dd94-47f1-be0c-337964916d1a",
+      "alternativeTileIds" : "bc738f29-85a3-4041-9e95-ed3c955303aa,3c5e1957-81da-4b5b-9927-43078a5a7214,e536ef59-1c94-4316-a6e7-dc22537292c8",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "474b9d00-dce5-47cb-a52c-26c407b23f5a",
+      "alternativeTileIds" : "3c5e1957-81da-4b5b-9927-43078a5a7214,bc738f29-85a3-4041-9e95-ed3c955303aa,e536ef59-1c94-4316-a6e7-dc22537292c8",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "e27a34b6-aa5e-4c7b-8db6-bd557f9da8dc",
+      "alternativeTileIds" : "3c5e1957-81da-4b5b-9927-43078a5a7214,e536ef59-1c94-4316-a6e7-dc22537292c8,bc738f29-85a3-4041-9e95-ed3c955303aa",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "3a22a79b-e764-4c2c-8825-9c89595c9cfc",
+      "alternativeTileIds" : "4df4b972-d062-44a2-b133-46efaa33fb66,3c5e1957-81da-4b5b-9927-43078a5a7214,bc738f29-85a3-4041-9e95-ed3c955303aa",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "d2f9387c-b8b6-4c7c-8409-62e9e18ba068",
+      "alternativeTileIds" : "4df4b972-d062-44a2-b133-46efaa33fb66,bc738f29-85a3-4041-9e95-ed3c955303aa,3c5e1957-81da-4b5b-9927-43078a5a7214",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "7258530e-be1c-4998-b1a8-70f0ac162f54",
+      "alternativeTileIds" : "bc738f29-85a3-4041-9e95-ed3c955303aa,4df4b972-d062-44a2-b133-46efaa33fb66,3c5e1957-81da-4b5b-9927-43078a5a7214",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "86fe771f-be44-44bc-9689-b3ade3b490dd",
+      "alternativeTileIds" : "bc738f29-85a3-4041-9e95-ed3c955303aa,3c5e1957-81da-4b5b-9927-43078a5a7214,4df4b972-d062-44a2-b133-46efaa33fb66",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "bb29d054-6838-43f0-a00c-d04cf96bd33a",
+      "alternativeTileIds" : "3c5e1957-81da-4b5b-9927-43078a5a7214,bc738f29-85a3-4041-9e95-ed3c955303aa,4df4b972-d062-44a2-b133-46efaa33fb66",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "fe557194-6a25-4a27-8ac4-36809c0ae9c1",
+      "alternativeTileIds" : "3c5e1957-81da-4b5b-9927-43078a5a7214,4df4b972-d062-44a2-b133-46efaa33fb66,bc738f29-85a3-4041-9e95-ed3c955303aa",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "6d1b7fc1-c6e2-4f6d-85e3-ff4e3c5433a9",
+      "alternativeTileIds" : "770426e2-0126-4573-aece-55ced3d3ef8a,3c5e1957-81da-4b5b-9927-43078a5a7214,bc738f29-85a3-4041-9e95-ed3c955303aa",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "f7cd9b95-3698-47a8-a245-0a5de2d41bf9",
+      "alternativeTileIds" : "770426e2-0126-4573-aece-55ced3d3ef8a,bc738f29-85a3-4041-9e95-ed3c955303aa,3c5e1957-81da-4b5b-9927-43078a5a7214",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "0c8ebd9e-81f1-4471-811a-af1f1198c2cd",
+      "alternativeTileIds" : "bc738f29-85a3-4041-9e95-ed3c955303aa,770426e2-0126-4573-aece-55ced3d3ef8a,3c5e1957-81da-4b5b-9927-43078a5a7214",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "48f31fc3-749b-48b8-93c9-0c755a2b7bff",
+      "alternativeTileIds" : "bc738f29-85a3-4041-9e95-ed3c955303aa,3c5e1957-81da-4b5b-9927-43078a5a7214,770426e2-0126-4573-aece-55ced3d3ef8a",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "a66b6286-ce35-40b3-ba6c-632bd509071c",
+      "alternativeTileIds" : "3c5e1957-81da-4b5b-9927-43078a5a7214,bc738f29-85a3-4041-9e95-ed3c955303aa,770426e2-0126-4573-aece-55ced3d3ef8a",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "5d11b5d0-6278-4d25-8a90-bc18305ee315",
+      "alternativeTileIds" : "3c5e1957-81da-4b5b-9927-43078a5a7214,770426e2-0126-4573-aece-55ced3d3ef8a,bc738f29-85a3-4041-9e95-ed3c955303aa",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "58a4953d-a888-48b8-bf9e-4f0cb3b537c0",
+      "alternativeTileIds" : "e536ef59-1c94-4316-a6e7-dc22537292c8,e36e9804-2d6e-4e20-b30a-775aca523244,bc738f29-85a3-4041-9e95-ed3c955303aa",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "eafbbcf9-8c4a-44c7-976c-9117a13ee59d",
+      "alternativeTileIds" : "e536ef59-1c94-4316-a6e7-dc22537292c8,bc738f29-85a3-4041-9e95-ed3c955303aa,e36e9804-2d6e-4e20-b30a-775aca523244",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "46bc5391-57c0-445c-91e2-33154d62f638",
+      "alternativeTileIds" : "bc738f29-85a3-4041-9e95-ed3c955303aa,e536ef59-1c94-4316-a6e7-dc22537292c8,e36e9804-2d6e-4e20-b30a-775aca523244",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "445cfe65-c07a-467f-9f6a-2d31a103bce6",
+      "alternativeTileIds" : "bc738f29-85a3-4041-9e95-ed3c955303aa,e36e9804-2d6e-4e20-b30a-775aca523244,e536ef59-1c94-4316-a6e7-dc22537292c8",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "2c3d9786-c443-4d60-82bb-fe23704a98b4",
+      "alternativeTileIds" : "e36e9804-2d6e-4e20-b30a-775aca523244,bc738f29-85a3-4041-9e95-ed3c955303aa,e536ef59-1c94-4316-a6e7-dc22537292c8",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "5fe97e4a-6003-4691-a237-bc4dc97da030",
+      "alternativeTileIds" : "e36e9804-2d6e-4e20-b30a-775aca523244,e536ef59-1c94-4316-a6e7-dc22537292c8,bc738f29-85a3-4041-9e95-ed3c955303aa",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "88989d26-e633-4442-84e8-808a580652c8",
+      "alternativeTileIds" : "4df4b972-d062-44a2-b133-46efaa33fb66,e36e9804-2d6e-4e20-b30a-775aca523244,bc738f29-85a3-4041-9e95-ed3c955303aa",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "6be2e860-6b88-4905-b08c-4d8a4338ab3f",
+      "alternativeTileIds" : "4df4b972-d062-44a2-b133-46efaa33fb66,bc738f29-85a3-4041-9e95-ed3c955303aa,e36e9804-2d6e-4e20-b30a-775aca523244",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "87b8b844-2372-49dc-a958-8170dd16b4f6",
+      "alternativeTileIds" : "bc738f29-85a3-4041-9e95-ed3c955303aa,4df4b972-d062-44a2-b133-46efaa33fb66,e36e9804-2d6e-4e20-b30a-775aca523244",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "6e8b9488-e35b-4b47-b3d0-7516c60a4504",
+      "alternativeTileIds" : "bc738f29-85a3-4041-9e95-ed3c955303aa,e36e9804-2d6e-4e20-b30a-775aca523244,4df4b972-d062-44a2-b133-46efaa33fb66",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "0e0f57dd-3c0c-47bf-af73-306ab841a5ae",
+      "alternativeTileIds" : "e36e9804-2d6e-4e20-b30a-775aca523244,bc738f29-85a3-4041-9e95-ed3c955303aa,4df4b972-d062-44a2-b133-46efaa33fb66",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "fc35b56d-17e4-4d07-aaa1-c8c5e44dab48",
+      "alternativeTileIds" : "e36e9804-2d6e-4e20-b30a-775aca523244,4df4b972-d062-44a2-b133-46efaa33fb66,bc738f29-85a3-4041-9e95-ed3c955303aa",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "9844f923-d134-473e-b635-07cd2bbc1341",
+      "alternativeTileIds" : "770426e2-0126-4573-aece-55ced3d3ef8a,e36e9804-2d6e-4e20-b30a-775aca523244,bc738f29-85a3-4041-9e95-ed3c955303aa",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "f0c31b3b-8175-43de-b282-64c60bbda5d8",
+      "alternativeTileIds" : "770426e2-0126-4573-aece-55ced3d3ef8a,bc738f29-85a3-4041-9e95-ed3c955303aa,e36e9804-2d6e-4e20-b30a-775aca523244",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "3147c56a-e55e-428d-9649-4ec61e1b4797",
+      "alternativeTileIds" : "bc738f29-85a3-4041-9e95-ed3c955303aa,770426e2-0126-4573-aece-55ced3d3ef8a,e36e9804-2d6e-4e20-b30a-775aca523244",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "3bc6dead-5620-47dd-90a3-d061e3def7eb",
+      "alternativeTileIds" : "bc738f29-85a3-4041-9e95-ed3c955303aa,e36e9804-2d6e-4e20-b30a-775aca523244,770426e2-0126-4573-aece-55ced3d3ef8a",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "f740fb4e-765e-4f43-a870-acb7b23a5ab3",
+      "alternativeTileIds" : "e36e9804-2d6e-4e20-b30a-775aca523244,bc738f29-85a3-4041-9e95-ed3c955303aa,770426e2-0126-4573-aece-55ced3d3ef8a",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "2960bff2-69bc-4524-a297-b0062fa9715f",
+      "alternativeTileIds" : "e36e9804-2d6e-4e20-b30a-775aca523244,770426e2-0126-4573-aece-55ced3d3ef8a,bc738f29-85a3-4041-9e95-ed3c955303aa",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "0c95156c-5501-42ed-ad5b-8c99393dc7b0",
+      "alternativeTileIds" : "3c5e1957-81da-4b5b-9927-43078a5a7214,e36e9804-2d6e-4e20-b30a-775aca523244,bc738f29-85a3-4041-9e95-ed3c955303aa",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "83e5522b-5eca-4505-bb2c-89752d9728bd",
+      "alternativeTileIds" : "3c5e1957-81da-4b5b-9927-43078a5a7214,bc738f29-85a3-4041-9e95-ed3c955303aa,e36e9804-2d6e-4e20-b30a-775aca523244",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "b1bd2f46-9a5e-4bfc-b50e-4c6b234263aa",
+      "alternativeTileIds" : "bc738f29-85a3-4041-9e95-ed3c955303aa,3c5e1957-81da-4b5b-9927-43078a5a7214,e36e9804-2d6e-4e20-b30a-775aca523244",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "c6492b17-1f0b-4a0f-a377-5664e5439a05",
+      "alternativeTileIds" : "bc738f29-85a3-4041-9e95-ed3c955303aa,e36e9804-2d6e-4e20-b30a-775aca523244,3c5e1957-81da-4b5b-9927-43078a5a7214",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "892df648-2031-4d23-8211-a14a01d285da",
+      "alternativeTileIds" : "e36e9804-2d6e-4e20-b30a-775aca523244,bc738f29-85a3-4041-9e95-ed3c955303aa,3c5e1957-81da-4b5b-9927-43078a5a7214",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "5a503e2c-deb4-43ae-966e-0dbd76efab91",
+      "alternativeTileIds" : "e36e9804-2d6e-4e20-b30a-775aca523244,3c5e1957-81da-4b5b-9927-43078a5a7214,bc738f29-85a3-4041-9e95-ed3c955303aa",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "af01a812-302f-447c-b659-b4dd985d9f2e",
+      "alternativeTileIds" : "e536ef59-1c94-4316-a6e7-dc22537292c8,4df4b972-d062-44a2-b133-46efaa33fb66,236f5b9d-0764-4400-911d-0b021ee167e5",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "ad9202d1-abe4-4af7-b52d-e69d4840e77d",
+      "alternativeTileIds" : "e536ef59-1c94-4316-a6e7-dc22537292c8,236f5b9d-0764-4400-911d-0b021ee167e5,4df4b972-d062-44a2-b133-46efaa33fb66",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "cd81b5f1-e427-4652-9c68-45122a992019",
+      "alternativeTileIds" : "236f5b9d-0764-4400-911d-0b021ee167e5,e536ef59-1c94-4316-a6e7-dc22537292c8,4df4b972-d062-44a2-b133-46efaa33fb66",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "a7f5d53f-e2a1-4cea-8755-b7ef1611a10d",
+      "alternativeTileIds" : "236f5b9d-0764-4400-911d-0b021ee167e5,4df4b972-d062-44a2-b133-46efaa33fb66,e536ef59-1c94-4316-a6e7-dc22537292c8",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "0ea13745-d006-4909-9109-bcf3b9847f81",
+      "alternativeTileIds" : "4df4b972-d062-44a2-b133-46efaa33fb66,236f5b9d-0764-4400-911d-0b021ee167e5,e536ef59-1c94-4316-a6e7-dc22537292c8",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "e26c86e3-38fe-4a72-9479-5e9945b86d23",
+      "alternativeTileIds" : "4df4b972-d062-44a2-b133-46efaa33fb66,e536ef59-1c94-4316-a6e7-dc22537292c8,236f5b9d-0764-4400-911d-0b021ee167e5",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "e5183129-bc93-44fb-aca9-0def6d1381f5",
+      "alternativeTileIds" : "e536ef59-1c94-4316-a6e7-dc22537292c8,770426e2-0126-4573-aece-55ced3d3ef8a,236f5b9d-0764-4400-911d-0b021ee167e5",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "f6412d40-90a3-4dbb-b352-923772680055",
+      "alternativeTileIds" : "e536ef59-1c94-4316-a6e7-dc22537292c8,236f5b9d-0764-4400-911d-0b021ee167e5,770426e2-0126-4573-aece-55ced3d3ef8a",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "05892c2f-a98f-4879-8cee-0237810ab293",
+      "alternativeTileIds" : "236f5b9d-0764-4400-911d-0b021ee167e5,e536ef59-1c94-4316-a6e7-dc22537292c8,770426e2-0126-4573-aece-55ced3d3ef8a",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "0c76fcda-9a85-4a5f-bf65-03e1a8721af5",
+      "alternativeTileIds" : "236f5b9d-0764-4400-911d-0b021ee167e5,770426e2-0126-4573-aece-55ced3d3ef8a,e536ef59-1c94-4316-a6e7-dc22537292c8",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "b79b4dfd-d700-4150-b0d3-c252fba86728",
+      "alternativeTileIds" : "770426e2-0126-4573-aece-55ced3d3ef8a,236f5b9d-0764-4400-911d-0b021ee167e5,e536ef59-1c94-4316-a6e7-dc22537292c8",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "eb377f95-08d2-4c36-8031-5271d58ef45c",
+      "alternativeTileIds" : "770426e2-0126-4573-aece-55ced3d3ef8a,e536ef59-1c94-4316-a6e7-dc22537292c8,236f5b9d-0764-4400-911d-0b021ee167e5",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "6397413e-1366-41c9-9497-54f87a9aff75",
+      "alternativeTileIds" : "4df4b972-d062-44a2-b133-46efaa33fb66,770426e2-0126-4573-aece-55ced3d3ef8a,236f5b9d-0764-4400-911d-0b021ee167e5",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "0d1ccbe6-5291-4520-9fdb-92efaf23c718",
+      "alternativeTileIds" : "4df4b972-d062-44a2-b133-46efaa33fb66,236f5b9d-0764-4400-911d-0b021ee167e5,770426e2-0126-4573-aece-55ced3d3ef8a",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "49221e8f-2699-42b8-9529-698c11d401e9",
+      "alternativeTileIds" : "236f5b9d-0764-4400-911d-0b021ee167e5,4df4b972-d062-44a2-b133-46efaa33fb66,770426e2-0126-4573-aece-55ced3d3ef8a",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "bbda8f9d-ca6b-4468-8219-82467cc35b6a",
+      "alternativeTileIds" : "236f5b9d-0764-4400-911d-0b021ee167e5,770426e2-0126-4573-aece-55ced3d3ef8a,4df4b972-d062-44a2-b133-46efaa33fb66",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "b62225c2-e509-48d5-abb1-cb819f02022b",
+      "alternativeTileIds" : "770426e2-0126-4573-aece-55ced3d3ef8a,236f5b9d-0764-4400-911d-0b021ee167e5,4df4b972-d062-44a2-b133-46efaa33fb66",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "7ae9b51e-5566-43ba-b948-bf3a446208dc",
+      "alternativeTileIds" : "770426e2-0126-4573-aece-55ced3d3ef8a,4df4b972-d062-44a2-b133-46efaa33fb66,236f5b9d-0764-4400-911d-0b021ee167e5",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "8bd8b3c6-26b1-4bfc-bd7d-64ee31cdd812",
+      "alternativeTileIds" : "e536ef59-1c94-4316-a6e7-dc22537292c8,3c5e1957-81da-4b5b-9927-43078a5a7214,236f5b9d-0764-4400-911d-0b021ee167e5",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "39beb0f9-6ddd-4094-b467-554d78d469dd",
+      "alternativeTileIds" : "e536ef59-1c94-4316-a6e7-dc22537292c8,236f5b9d-0764-4400-911d-0b021ee167e5,3c5e1957-81da-4b5b-9927-43078a5a7214",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "7e49ec04-a55f-4321-812e-949402eed192",
+      "alternativeTileIds" : "236f5b9d-0764-4400-911d-0b021ee167e5,e536ef59-1c94-4316-a6e7-dc22537292c8,3c5e1957-81da-4b5b-9927-43078a5a7214",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "cc5f8405-0c4f-4b51-a62a-d3736c2f65ed",
+      "alternativeTileIds" : "236f5b9d-0764-4400-911d-0b021ee167e5,3c5e1957-81da-4b5b-9927-43078a5a7214,e536ef59-1c94-4316-a6e7-dc22537292c8",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "741bac61-1809-4e98-abdb-0dbcdef1ce30",
+      "alternativeTileIds" : "3c5e1957-81da-4b5b-9927-43078a5a7214,236f5b9d-0764-4400-911d-0b021ee167e5,e536ef59-1c94-4316-a6e7-dc22537292c8",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "7d811a9f-1204-4af8-a337-1594949893e6",
+      "alternativeTileIds" : "3c5e1957-81da-4b5b-9927-43078a5a7214,e536ef59-1c94-4316-a6e7-dc22537292c8,236f5b9d-0764-4400-911d-0b021ee167e5",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "8397a51c-6d08-4644-99db-10ddb0ea22e9",
+      "alternativeTileIds" : "4df4b972-d062-44a2-b133-46efaa33fb66,3c5e1957-81da-4b5b-9927-43078a5a7214,236f5b9d-0764-4400-911d-0b021ee167e5",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "9be2267b-806e-4d4e-9b8b-df44f4ae085f",
+      "alternativeTileIds" : "4df4b972-d062-44a2-b133-46efaa33fb66,236f5b9d-0764-4400-911d-0b021ee167e5,3c5e1957-81da-4b5b-9927-43078a5a7214",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "cb4b13c4-97ce-4746-8042-3b036237ce1d",
+      "alternativeTileIds" : "236f5b9d-0764-4400-911d-0b021ee167e5,4df4b972-d062-44a2-b133-46efaa33fb66,3c5e1957-81da-4b5b-9927-43078a5a7214",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "709477e5-9992-4cb6-8f97-be285679dfb7",
+      "alternativeTileIds" : "236f5b9d-0764-4400-911d-0b021ee167e5,3c5e1957-81da-4b5b-9927-43078a5a7214,4df4b972-d062-44a2-b133-46efaa33fb66",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "39cb656c-f6da-488e-af76-bdee8a65df32",
+      "alternativeTileIds" : "3c5e1957-81da-4b5b-9927-43078a5a7214,236f5b9d-0764-4400-911d-0b021ee167e5,4df4b972-d062-44a2-b133-46efaa33fb66",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "3671dfa5-b64c-4dc7-8555-c5db48704e04",
+      "alternativeTileIds" : "3c5e1957-81da-4b5b-9927-43078a5a7214,4df4b972-d062-44a2-b133-46efaa33fb66,236f5b9d-0764-4400-911d-0b021ee167e5",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "dd63e333-308b-4173-ac4a-4e664134fca4",
+      "alternativeTileIds" : "770426e2-0126-4573-aece-55ced3d3ef8a,3c5e1957-81da-4b5b-9927-43078a5a7214,236f5b9d-0764-4400-911d-0b021ee167e5",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "426379f0-888f-433d-ba54-b9a30647345e",
+      "alternativeTileIds" : "770426e2-0126-4573-aece-55ced3d3ef8a,236f5b9d-0764-4400-911d-0b021ee167e5,3c5e1957-81da-4b5b-9927-43078a5a7214",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "17cccafb-4129-4912-a90a-5099ae8dc1b1",
+      "alternativeTileIds" : "236f5b9d-0764-4400-911d-0b021ee167e5,770426e2-0126-4573-aece-55ced3d3ef8a,3c5e1957-81da-4b5b-9927-43078a5a7214",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "3f0f9847-8eab-4ac7-834e-03a7c3360cf3",
+      "alternativeTileIds" : "236f5b9d-0764-4400-911d-0b021ee167e5,3c5e1957-81da-4b5b-9927-43078a5a7214,770426e2-0126-4573-aece-55ced3d3ef8a",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "613e1d3a-ee33-4be0-ad6c-f6cfc199311f",
+      "alternativeTileIds" : "3c5e1957-81da-4b5b-9927-43078a5a7214,236f5b9d-0764-4400-911d-0b021ee167e5,770426e2-0126-4573-aece-55ced3d3ef8a",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "726bb7cc-e1f2-417a-ac51-43e7cb3acd90",
+      "alternativeTileIds" : "3c5e1957-81da-4b5b-9927-43078a5a7214,770426e2-0126-4573-aece-55ced3d3ef8a,236f5b9d-0764-4400-911d-0b021ee167e5",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "6930f5be-cacc-4ec7-82ee-41ccbbc14cc6",
+      "alternativeTileIds" : "e536ef59-1c94-4316-a6e7-dc22537292c8,e36e9804-2d6e-4e20-b30a-775aca523244,236f5b9d-0764-4400-911d-0b021ee167e5",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "2439ae58-3b49-4aea-9a4b-3776bedf64d9",
+      "alternativeTileIds" : "e536ef59-1c94-4316-a6e7-dc22537292c8,236f5b9d-0764-4400-911d-0b021ee167e5,e36e9804-2d6e-4e20-b30a-775aca523244",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "79b88058-130c-434b-bb40-9e7442475048",
+      "alternativeTileIds" : "236f5b9d-0764-4400-911d-0b021ee167e5,e536ef59-1c94-4316-a6e7-dc22537292c8,e36e9804-2d6e-4e20-b30a-775aca523244",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "0686b611-99d9-4d08-b170-3714991a92a1",
+      "alternativeTileIds" : "236f5b9d-0764-4400-911d-0b021ee167e5,e36e9804-2d6e-4e20-b30a-775aca523244,e536ef59-1c94-4316-a6e7-dc22537292c8",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "2ba3152c-5241-48bf-bb15-f417bcf01431",
+      "alternativeTileIds" : "e36e9804-2d6e-4e20-b30a-775aca523244,236f5b9d-0764-4400-911d-0b021ee167e5,e536ef59-1c94-4316-a6e7-dc22537292c8",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "26f0ae78-9b1b-4993-949e-9980b63aa00b",
+      "alternativeTileIds" : "e36e9804-2d6e-4e20-b30a-775aca523244,e536ef59-1c94-4316-a6e7-dc22537292c8,236f5b9d-0764-4400-911d-0b021ee167e5",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "fee59bbf-9820-4dcc-b533-1110ce1da76a",
+      "alternativeTileIds" : "4df4b972-d062-44a2-b133-46efaa33fb66,e36e9804-2d6e-4e20-b30a-775aca523244,236f5b9d-0764-4400-911d-0b021ee167e5",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "f8ed8c3a-266a-432b-9a0d-7ee777fa992e",
+      "alternativeTileIds" : "4df4b972-d062-44a2-b133-46efaa33fb66,236f5b9d-0764-4400-911d-0b021ee167e5,e36e9804-2d6e-4e20-b30a-775aca523244",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "829d79af-a207-4e67-a6df-4e8964392cc3",
+      "alternativeTileIds" : "236f5b9d-0764-4400-911d-0b021ee167e5,4df4b972-d062-44a2-b133-46efaa33fb66,e36e9804-2d6e-4e20-b30a-775aca523244",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "7509b54d-45a8-4ae9-864a-11c4a4a2a46a",
+      "alternativeTileIds" : "236f5b9d-0764-4400-911d-0b021ee167e5,e36e9804-2d6e-4e20-b30a-775aca523244,4df4b972-d062-44a2-b133-46efaa33fb66",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "c84376d2-c90b-4812-9b2d-b3e46ff1b28a",
+      "alternativeTileIds" : "e36e9804-2d6e-4e20-b30a-775aca523244,236f5b9d-0764-4400-911d-0b021ee167e5,4df4b972-d062-44a2-b133-46efaa33fb66",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "907310e4-6445-49fd-b23d-e0699b5b4a24",
+      "alternativeTileIds" : "e36e9804-2d6e-4e20-b30a-775aca523244,4df4b972-d062-44a2-b133-46efaa33fb66,236f5b9d-0764-4400-911d-0b021ee167e5",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "87a71b48-0e4f-4640-a8eb-6221ec6f6648",
+      "alternativeTileIds" : "770426e2-0126-4573-aece-55ced3d3ef8a,e36e9804-2d6e-4e20-b30a-775aca523244,236f5b9d-0764-4400-911d-0b021ee167e5",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "e3f374a3-a8f1-4915-a172-59e18ee6b4c7",
+      "alternativeTileIds" : "770426e2-0126-4573-aece-55ced3d3ef8a,236f5b9d-0764-4400-911d-0b021ee167e5,e36e9804-2d6e-4e20-b30a-775aca523244",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "ca235591-8e50-45d1-a957-529c45e02cad",
+      "alternativeTileIds" : "236f5b9d-0764-4400-911d-0b021ee167e5,770426e2-0126-4573-aece-55ced3d3ef8a,e36e9804-2d6e-4e20-b30a-775aca523244",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "809de316-8f3a-4837-a710-f8bcf54fc20b",
+      "alternativeTileIds" : "236f5b9d-0764-4400-911d-0b021ee167e5,e36e9804-2d6e-4e20-b30a-775aca523244,770426e2-0126-4573-aece-55ced3d3ef8a",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "6decbd31-c1a4-44b6-9411-be6a2a1ad7a4",
+      "alternativeTileIds" : "e36e9804-2d6e-4e20-b30a-775aca523244,236f5b9d-0764-4400-911d-0b021ee167e5,770426e2-0126-4573-aece-55ced3d3ef8a",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "4d7fbc02-77ab-44be-914c-421694994f26",
+      "alternativeTileIds" : "e36e9804-2d6e-4e20-b30a-775aca523244,770426e2-0126-4573-aece-55ced3d3ef8a,236f5b9d-0764-4400-911d-0b021ee167e5",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "3bde5006-1d9c-4c47-bf53-1bf676526ee9",
+      "alternativeTileIds" : "3c5e1957-81da-4b5b-9927-43078a5a7214,e36e9804-2d6e-4e20-b30a-775aca523244,236f5b9d-0764-4400-911d-0b021ee167e5",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "7b804ce7-f31e-43cc-85cd-e256fdb58031",
+      "alternativeTileIds" : "3c5e1957-81da-4b5b-9927-43078a5a7214,236f5b9d-0764-4400-911d-0b021ee167e5,e36e9804-2d6e-4e20-b30a-775aca523244",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "529755a1-bda6-4400-b279-9b526c11a9f0",
+      "alternativeTileIds" : "236f5b9d-0764-4400-911d-0b021ee167e5,3c5e1957-81da-4b5b-9927-43078a5a7214,e36e9804-2d6e-4e20-b30a-775aca523244",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "30a432ff-66b3-4380-ab53-662dcb5aa48b",
+      "alternativeTileIds" : "236f5b9d-0764-4400-911d-0b021ee167e5,e36e9804-2d6e-4e20-b30a-775aca523244,3c5e1957-81da-4b5b-9927-43078a5a7214",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "07683bc7-8650-4fff-912f-b5cd34700d05",
+      "alternativeTileIds" : "e36e9804-2d6e-4e20-b30a-775aca523244,236f5b9d-0764-4400-911d-0b021ee167e5,3c5e1957-81da-4b5b-9927-43078a5a7214",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "95b7d306-c042-4894-b5fc-b427782440ef",
+      "alternativeTileIds" : "e36e9804-2d6e-4e20-b30a-775aca523244,3c5e1957-81da-4b5b-9927-43078a5a7214,236f5b9d-0764-4400-911d-0b021ee167e5",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "6510415f-bb34-495d-a5b3-c1e77d22ce5d",
+      "alternativeTileIds" : "e536ef59-1c94-4316-a6e7-dc22537292c8,bc738f29-85a3-4041-9e95-ed3c955303aa,236f5b9d-0764-4400-911d-0b021ee167e5",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "3b47a316-bc22-4c30-ad29-c477f325f990",
+      "alternativeTileIds" : "e536ef59-1c94-4316-a6e7-dc22537292c8,236f5b9d-0764-4400-911d-0b021ee167e5,bc738f29-85a3-4041-9e95-ed3c955303aa",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "cf6361fa-4ef4-4e16-9cf4-dbcbc4d2197f",
+      "alternativeTileIds" : "236f5b9d-0764-4400-911d-0b021ee167e5,e536ef59-1c94-4316-a6e7-dc22537292c8,bc738f29-85a3-4041-9e95-ed3c955303aa",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "6ac9cd35-54a2-435a-8c0c-d468111756d4",
+      "alternativeTileIds" : "236f5b9d-0764-4400-911d-0b021ee167e5,bc738f29-85a3-4041-9e95-ed3c955303aa,e536ef59-1c94-4316-a6e7-dc22537292c8",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "febe2232-7241-4e00-9dec-3f560147fa43",
+      "alternativeTileIds" : "bc738f29-85a3-4041-9e95-ed3c955303aa,236f5b9d-0764-4400-911d-0b021ee167e5,e536ef59-1c94-4316-a6e7-dc22537292c8",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "ed5f7253-c1ac-412f-8e36-a11cc08166d4",
+      "alternativeTileIds" : "bc738f29-85a3-4041-9e95-ed3c955303aa,e536ef59-1c94-4316-a6e7-dc22537292c8,236f5b9d-0764-4400-911d-0b021ee167e5",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "171b4f9b-80ad-44a4-b2a3-e03d95c310e3",
+      "alternativeTileIds" : "4df4b972-d062-44a2-b133-46efaa33fb66,bc738f29-85a3-4041-9e95-ed3c955303aa,236f5b9d-0764-4400-911d-0b021ee167e5",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "4bbf5290-b821-4f1e-bd18-4789439381ae",
+      "alternativeTileIds" : "4df4b972-d062-44a2-b133-46efaa33fb66,236f5b9d-0764-4400-911d-0b021ee167e5,bc738f29-85a3-4041-9e95-ed3c955303aa",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "e3692696-097c-4390-b402-d9dff002e137",
+      "alternativeTileIds" : "236f5b9d-0764-4400-911d-0b021ee167e5,4df4b972-d062-44a2-b133-46efaa33fb66,bc738f29-85a3-4041-9e95-ed3c955303aa",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "045bf1d3-3c52-4359-9930-754d65f2db89",
+      "alternativeTileIds" : "236f5b9d-0764-4400-911d-0b021ee167e5,bc738f29-85a3-4041-9e95-ed3c955303aa,4df4b972-d062-44a2-b133-46efaa33fb66",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "dfd88f44-8f7c-4e7e-9ec3-8919e4ae9f99",
+      "alternativeTileIds" : "bc738f29-85a3-4041-9e95-ed3c955303aa,236f5b9d-0764-4400-911d-0b021ee167e5,4df4b972-d062-44a2-b133-46efaa33fb66",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "e558a3ed-5185-4227-8205-f6a2d050d77c",
+      "alternativeTileIds" : "bc738f29-85a3-4041-9e95-ed3c955303aa,4df4b972-d062-44a2-b133-46efaa33fb66,236f5b9d-0764-4400-911d-0b021ee167e5",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "213e7ef9-8e43-4f7a-862d-c7fe871c81b7",
+      "alternativeTileIds" : "770426e2-0126-4573-aece-55ced3d3ef8a,bc738f29-85a3-4041-9e95-ed3c955303aa,236f5b9d-0764-4400-911d-0b021ee167e5",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "4fcaeb58-3245-493d-bbed-a4f33d65c2e2",
+      "alternativeTileIds" : "770426e2-0126-4573-aece-55ced3d3ef8a,236f5b9d-0764-4400-911d-0b021ee167e5,bc738f29-85a3-4041-9e95-ed3c955303aa",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "5ed291bf-da1c-48fa-992f-3c9b09301049",
+      "alternativeTileIds" : "236f5b9d-0764-4400-911d-0b021ee167e5,770426e2-0126-4573-aece-55ced3d3ef8a,bc738f29-85a3-4041-9e95-ed3c955303aa",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "a1f1693f-a130-4446-a76a-fa259c1b720b",
+      "alternativeTileIds" : "236f5b9d-0764-4400-911d-0b021ee167e5,bc738f29-85a3-4041-9e95-ed3c955303aa,770426e2-0126-4573-aece-55ced3d3ef8a",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "b14ee2e6-0ed2-4b6b-adc4-3536aeb8e55e",
+      "alternativeTileIds" : "bc738f29-85a3-4041-9e95-ed3c955303aa,236f5b9d-0764-4400-911d-0b021ee167e5,770426e2-0126-4573-aece-55ced3d3ef8a",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "5a3bd117-4008-4eae-be0d-13f528529df1",
+      "alternativeTileIds" : "bc738f29-85a3-4041-9e95-ed3c955303aa,770426e2-0126-4573-aece-55ced3d3ef8a,236f5b9d-0764-4400-911d-0b021ee167e5",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "619883f2-c751-4487-a5ee-75eb84cf7139",
+      "alternativeTileIds" : "3c5e1957-81da-4b5b-9927-43078a5a7214,bc738f29-85a3-4041-9e95-ed3c955303aa,236f5b9d-0764-4400-911d-0b021ee167e5",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "ec0a0088-6fa9-4093-b3e7-66c3612625c5",
+      "alternativeTileIds" : "3c5e1957-81da-4b5b-9927-43078a5a7214,236f5b9d-0764-4400-911d-0b021ee167e5,bc738f29-85a3-4041-9e95-ed3c955303aa",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "44a69386-fbb2-4369-b560-e5e2b18f6663",
+      "alternativeTileIds" : "236f5b9d-0764-4400-911d-0b021ee167e5,3c5e1957-81da-4b5b-9927-43078a5a7214,bc738f29-85a3-4041-9e95-ed3c955303aa",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "43e39c6c-9c9f-49bf-948d-ac4e68d55433",
+      "alternativeTileIds" : "236f5b9d-0764-4400-911d-0b021ee167e5,bc738f29-85a3-4041-9e95-ed3c955303aa,3c5e1957-81da-4b5b-9927-43078a5a7214",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "539a55e6-c71c-4b00-9e91-ee45f080edbe",
+      "alternativeTileIds" : "bc738f29-85a3-4041-9e95-ed3c955303aa,236f5b9d-0764-4400-911d-0b021ee167e5,3c5e1957-81da-4b5b-9927-43078a5a7214",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "99f9feb4-6141-4650-b25d-ba4011048aaa",
+      "alternativeTileIds" : "bc738f29-85a3-4041-9e95-ed3c955303aa,3c5e1957-81da-4b5b-9927-43078a5a7214,236f5b9d-0764-4400-911d-0b021ee167e5",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "46a0bad3-3972-475f-861e-c6e6d8aafecf",
+      "alternativeTileIds" : "e36e9804-2d6e-4e20-b30a-775aca523244,bc738f29-85a3-4041-9e95-ed3c955303aa,236f5b9d-0764-4400-911d-0b021ee167e5",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "85244648-41e6-4950-b536-db018e612622",
+      "alternativeTileIds" : "e36e9804-2d6e-4e20-b30a-775aca523244,236f5b9d-0764-4400-911d-0b021ee167e5,bc738f29-85a3-4041-9e95-ed3c955303aa",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "7fedd2bc-d88b-4268-ba31-7f481b4a25a5",
+      "alternativeTileIds" : "236f5b9d-0764-4400-911d-0b021ee167e5,e36e9804-2d6e-4e20-b30a-775aca523244,bc738f29-85a3-4041-9e95-ed3c955303aa",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "436b7b09-573d-4bf5-a8ad-b2afd9624bfa",
+      "alternativeTileIds" : "236f5b9d-0764-4400-911d-0b021ee167e5,bc738f29-85a3-4041-9e95-ed3c955303aa,e36e9804-2d6e-4e20-b30a-775aca523244",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "a3eebc94-52fa-4300-8432-40171d990530",
+      "alternativeTileIds" : "bc738f29-85a3-4041-9e95-ed3c955303aa,236f5b9d-0764-4400-911d-0b021ee167e5,e36e9804-2d6e-4e20-b30a-775aca523244",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    }, {
+      "id" : "cfa1a720-7dc0-46b4-853e-314a540e1e50",
+      "alternativeTileIds" : "bc738f29-85a3-4041-9e95-ed3c955303aa,e36e9804-2d6e-4e20-b30a-775aca523244,236f5b9d-0764-4400-911d-0b021ee167e5",
+      "output" : null,
+      "userInput" : "3.4 2.5 1.64 2.0 0 -0.4 -1"
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

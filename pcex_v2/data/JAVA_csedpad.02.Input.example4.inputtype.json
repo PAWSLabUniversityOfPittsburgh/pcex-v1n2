@@ -1,0 +1,142 @@
+{
+  "id" : "69ce9f02-6703-403a-90a4-fe134800d3d2",
+  "language" : "JAVA",
+  "activityName" : "csedpad.02.Input.example4.inputtype",
+  "activityGoals" : [ {
+    "id" : "7cfdcb77-f547-40d9-ab6a-4432e1860db5",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.02.Input.example4.inputtype",
+    "fileName" : "StudentDetail.java",
+    "goalDescription" : "This program collects various information about a student from the standard input device. The collected student information is then displayed on the screen.",
+    "correctOutput" : "java.util.NoSuchElementException: No line found\njava.base/java.util.Scanner.nextLine(Scanner.java:1651)\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "9cf0f754-5377-40a6-a630-b9e84d243bba",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "06ba35b3-b5e2-4de5-b582-bbaa9682a337",
+      "number" : 2,
+      "content" : "public class StudentDetail {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "13542916-b7d8-4c96-8825-9ce43698415c",
+      "number" : 3,
+      "content" : "    public static void main(String[] args) ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c6c02016-cb60-484f-9592-48f48cd2f0c1",
+      "number" : 4,
+      "content" : "    { ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "257b29f2-0f0b-4d0b-86d1-4b2d78d5fa9d",
+      "number" : 5,
+      "content" : "//Create a new Scanner object to get the input from the user.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2efde009-bac7-4348-bcf7-7f8831fcf15e",
+      "number" : 6,
+      "content" : "        Scanner stuDetails = new Scanner(System.in); ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5d777e63-8fbb-4809-b413-a0420a079533",
+      "number" : 7,
+      "content" : "//Prompt the user to input their name, faculty, gender, and mobileNo.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a972fcef-c423-4bfa-941a-6b5d43d04ff1",
+      "number" : 8,
+      "content" : "        System.out.println(\"Enter Name, Faculty, Gender and MobileNo\");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "82a8bcad-0d29-438a-92c1-5094e6c9fa0a",
+      "number" : 9,
+      "content" : "        String name = stuDetails.nextLine();",
+      "commentList" : [ "String, character and long integer variables are declared, which stores different types of input with the help of Scanner class object stuDetails using the various next methods. question_1: What next methods are used by a Scanner class object stuDetails to read variable like string, character and long integer? answer_1: To read string nextLine() is used, for character next().charAt(0) and for long integer nextLong() is used." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8704c55c-80fb-492c-90ad-fcd694043770",
+      "number" : 10,
+      "content" : "        String faculty = stuDetails.nextLine(); ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3538cbe8-2c87-4bf8-98dc-ec3db6757667",
+      "number" : 11,
+      "content" : "        char gender = stuDetails.next().charAt(0); ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "cdcc5331-3acc-41bc-837f-e452c27b762b",
+      "number" : 12,
+      "content" : "        long mobileNo = stuDetails.nextLong();  ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1f2abda5-4d9e-48bc-b0a6-ab6b10738195",
+      "number" : 13,
+      "content" : "//Prints out the whole details that the student has entered.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "814a6546-36ed-459b-ba4a-8a79e34bcb68",
+      "number" : 14,
+      "content" : "        System.out.println(\"Following are the details that you have provided:\");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "fc2da9e2-72df-46d6-bfa4-43e394d88373",
+      "number" : 15,
+      "content" : "        System.out.println(\"Name: \" + name); ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "82cee900-f913-47c5-8b12-8efcb55936ec",
+      "number" : 16,
+      "content" : "        System.out.println(\"Faculty: \" + faculty); ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c0c07788-073b-4f1f-bdb0-682c0ab1d517",
+      "number" : 17,
+      "content" : "        System.out.println(\"Gender: \" + gender);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "23b6b8ee-2472-467f-b88a-24386c43601d",
+      "number" : 18,
+      "content" : "        System.out.println(\"Mobile Number: \" + mobileNo);  ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "17c0105f-1d6d-4ee9-b1b9-e61b26bbad0b",
+      "number" : 19,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "58216ed2-8999-431d-b2d4-4253b77b8382",
+      "number" : 20,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

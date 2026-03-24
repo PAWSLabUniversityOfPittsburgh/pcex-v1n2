@@ -1,0 +1,593 @@
+{
+  "id" : "7d8814e5-2d61-43d2-b96c-38d158e942b9",
+  "language" : "JAVA",
+  "activityName" : "while_loops.j_digits",
+  "activityGoals" : [ {
+    "id" : "2115b52f-0370-4ea8-b90b-2e5fa6c532b3",
+    "name" : "Printing Digits of an Integer from Right to Left",
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "while_loops.j_digits",
+    "fileName" : "JPrintDigitsReverse.java",
+    "goalDescription" : "Construct a program that prints the digits of an integer from right to left.",
+    "correctOutput" : "4\n3\n2\n1\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "02f3ffaa-7bf2-4f16-b4b3-0827a46b3a22",
+      "number" : 1,
+      "content" : "public class JPrintDigitsReverse {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "82008bd7-6867-432c-9374-bd60a6688e62",
+      "number" : 2,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c1f51378-ee7b-4ece-9b19-6f6b41b084cd",
+      "number" : 3,
+      "content" : "\t\t//Step 1: Define the variables that we need for this program",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "dafcc935-b91f-4c25-bfc8-ec79e4a233c6",
+      "number" : 4,
+      "content" : "\t\tint num = 1234;",
+      "commentList" : [ "We need variable num to store the integer that we want to print its digits." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f551afa1-1eee-4f1b-b1cf-0fdcdf5226a0",
+      "number" : 5,
+      "content" : "\t\tint lastDigit;",
+      "commentList" : [ "We need variable lastDigit to point to the digit in the 1's position of the integer." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ff972e04-2ba3-49e3-9610-c78f2b7b0230",
+      "number" : 6,
+      "content" : "\t\t//Step 2: Print the digits of the integer from right to left",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d5f9f981-f5ce-476f-a501-9ce012cc7440",
+      "number" : 7,
+      "content" : "\t\tdo {",
+      "commentList" : [ "We need to process the digits of the integer from right to left and print them. Therefore, we need to use a loop structure. In this program, we do this by using a do loop. The do loop is more appropriate than a while loop because a positive integer always has at least one digit which results in the body of the loop performing at least once." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f788d2a5-0b13-46e6-affa-ec1053cb566c",
+      "number" : 8,
+      "content" : "\t\t\t//Step 2.1: Get the last digit in the integer",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "3ec59fcb-6b49-4937-b88e-7c318c83493a",
+      "number" : 9,
+      "content" : "\t\t\tlastDigit = num % 10;",
+      "commentList" : [ "We need to extract the last digit in the 1's position of the integer. For example, if the integer is 1234, we want to extract the digit 4 that is in 1's position of the integer. We do this by calculating the remainder of the division of the integer by 10." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "be54e5df-ac02-48d0-a6a9-5cdb41d53dde",
+      "number" : 10,
+      "content" : "\t\t\t//Step 2.2: Print the extracted digit",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "73a08d3f-ca61-4b1f-9d84-b43e8fffd009",
+      "number" : 11,
+      "content" : "\t\t\tSystem.out.println(lastDigit);",
+      "commentList" : [ "This statement prints each digit in the integer to the default standard output stream. Each printed digit is followed by the end-of-line character at the end." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "7e0cd1cc-130d-4e06-b1b9-78b86d3dc81a",
+      "number" : 12,
+      "content" : "\t\t\t//Step 2.3: Remove the last digit from the integer",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "7a7813b2-89ed-4acd-988b-63ada4e895ea",
+      "number" : 13,
+      "content" : "\t\t\tnum = num / 10;",
+      "commentList" : [ "We truncate the extracted digit that we processed from the original integer by dividing the integer by 10. Note that this statement performs an integer division because both operand of the / operator are integer. Therefore, this division will remove the digit that we processed (lastDigit) and we can move on to the next digit." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "cf855526-a5e7-4edb-8a39-3d22b032071a",
+      "number" : 14,
+      "content" : "\t\t} while (num > 0);",
+      "commentList" : [ "We need to check for termination conditions to avoid infinite loops. The body of the while loop should repeat as long as there are more digits left that we have not processed yet. The loop should terminate when we run out of digits to process.<br><br>We could check whether the are more digits left by checking whether the variable num, which gets updated in the body of the do loop, is greater than zero. If variable num is greater than zero, then it must have at least one digit, and in that case, the body of the do loop will be repeated again." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "dc0f7230-81de-489e-a512-0b2376573697",
+      "number" : 15,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "fc9fa5cc-6e94-457a-8b9f-f14289a287f2",
+      "number" : 16,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "0837117c-34d8-42d5-b476-e3baf0206c44",
+      "line" : {
+        "id" : "485ed4db-541c-406a-bb6d-13c2cd8f1e4e",
+        "number" : 0,
+        "content" : "} while (num > 1);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "58741f8c-8288-4c03-96ed-1f8388d0b294",
+      "line" : {
+        "id" : "00005ac2-e505-48b1-8120-5f8bf2316692",
+        "number" : 0,
+        "content" : "} while (num >= 0);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "717f7be1-b5af-4755-a4e1-392a39ba1744",
+      "line" : {
+        "id" : "38eec8f0-2cf3-4df7-84bc-cf29a9f690fd",
+        "number" : 0,
+        "content" : "} while (num == 0);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "3e681ca0-f868-4eea-8f7a-d6e12fe061a6",
+      "line" : {
+        "id" : "8f64e3f8-80e5-4ee0-b9e9-d474699bfb67",
+        "number" : 0,
+        "content" : "lastDigit = num % 100;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "d35ce917-0848-49d7-b1b6-14dd252fa5ca",
+      "line" : {
+        "id" : "c4cd24b1-9df0-4b4a-9550-61ab8021e1cc",
+        "number" : 0,
+        "content" : "lastDigit = num % 1000;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "db8db3f8-cd88-4ad5-9a5c-18bdf449cd7b",
+      "line" : {
+        "id" : "cf855526-a5e7-4edb-8a39-3d22b032071a",
+        "number" : 14,
+        "content" : "\t\t} while (num > 0);",
+        "commentList" : [ "We need to check for termination conditions to avoid infinite loops. The body of the while loop should repeat as long as there are more digits left that we have not processed yet. The loop should terminate when we run out of digits to process.<br><br>We could check whether the are more digits left by checking whether the variable num, which gets updated in the body of the do loop, is greater than zero. If variable num is greater than zero, then it must have at least one digit, and in that case, the body of the do loop will be repeated again." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need to check for termination conditions to avoid infinite loops. The body of the while loop should repeat as long as there are more digits left that we have not processed yet. The loop should terminate when we run out of digits to process.<br><br>We could check whether the are more digits left by checking whether the variable num, which gets updated in the body of the do loop, is greater than zero. If variable num is greater than zero, then it must have at least one digit, and in that case, the body of the do loop will be repeated again." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "7a50c3f3-11d5-43f7-956a-a561c323fffb",
+    "name" : "The Digit Sum of an Integer",
+    "order" : 1,
+    "language" : "JAVA",
+    "activityName" : "while_loops.j_digits",
+    "fileName" : "JSumDigits.java",
+    "goalDescription" : "Construct a program that calculates the sum of the digits of an integer.",
+    "correctOutput" : "last digit: 4, sum: 4, integer: 123\nlast digit: 3, sum: 7, integer: 12\nlast digit: 2, sum: 9, integer: 1\nlast digit: 1, sum: 10, integer: 0\nThe sum of the digits: 10\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "40ac1310-7c34-45b1-a62c-791eecb2f873",
+      "number" : 1,
+      "content" : "public class JSumDigits {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "837a8769-0c17-4808-aec7-8c9ebcf37284",
+      "number" : 2,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "9203c9d6-2b47-4825-9836-c041b2e702d6",
+      "number" : 3,
+      "content" : "\t\t//Step 1: Define the variables that we need for this program",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "01d63111-ddd5-45e9-922e-136f7ffde6fc",
+      "number" : 4,
+      "content" : "\t\tint num = 1234;",
+      "commentList" : [ "We need variable num to store the integer that we want to sum up its digits." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "18fd0bfc-2c28-4f4b-b385-2be75d81f199",
+      "number" : 5,
+      "content" : "\t\tint lastDigit;",
+      "commentList" : [ "We need variable lastDigit to point to the digit in the 1's position of the integer." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1a6cfa5d-009f-42e9-a8af-74d05b6fce63",
+      "number" : 6,
+      "content" : "\t\tint total = 0;",
+      "commentList" : [ "We need variable total to store the sum of the digits of the integer. We initialize it to 0." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "55e4c0c6-e619-40fa-80f7-d479c1d8aca6",
+      "number" : 7,
+      "content" : "\t\t//Step 2: Sum up the digits of the integer ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b4c5c99f-4760-4a37-beb0-60963fee81fb",
+      "number" : 8,
+      "content" : "\t\tdo {",
+      "commentList" : [ "To sum up the digits in the integer we could extract each digit of the integer from right to left and add that to a variable that stores the sum of the digits. We need to use a loop structure. In this program, we do this by using a do loop. The do loop is more appropriate than a while loop because a positive integer always has at least one digit which results in the body of the loop performing at least once." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "be297484-bcaf-4425-9b12-ec58aeb93206",
+      "number" : 9,
+      "content" : "\t\t\t//Step 2.1: Get the last digit in the integer",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "6a393e09-34e8-4bb3-9840-09f64a1e57e5",
+      "number" : 10,
+      "content" : "\t\t\tlastDigit = num % 10;",
+      "commentList" : [ "We need to extract the last digit in the 1's position of the integer. For example, if the integer is 1234, we want to extract the digit 4 that is in 1's position of the integer. We do this by calculating the remainder of the division of the integer by 10." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "4566b93e-3af9-4c14-a91b-db01b4dddbbd",
+      "number" : 11,
+      "content" : "\t\t\t//Step 2.2: Add the last digit to the sum of digits so far",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "1941ed1c-025d-4ad7-b30b-f485ee270959",
+      "number" : 12,
+      "content" : "\t\t\ttotal = total + lastDigit;",
+      "commentList" : [ "We add the extracted digit to the variable total that stores the sum of the digits of the integer and store the result back into the variable total." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "541c8fd2-8812-4edf-beef-aa10f565a0c8",
+      "number" : 13,
+      "content" : "\t\t\t//Step 2.3: Remove the last digit from the integer",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "00b195b2-6cbc-40d7-867d-fec116c635c3",
+      "number" : 14,
+      "content" : "\t\t\tnum = num / 10;",
+      "commentList" : [ "We truncate the extracted digit that we processed from the original integer by dividing the integer by 10. Note that this statement performs an integer division because both operand of the / operator are integer. Therefore, this division will remove the digit that we processed (lastDigit) and we can move on to the next digit." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "aedc91d8-722e-4f58-b782-db2304c5be1e",
+      "number" : 15,
+      "content" : "\t\t\tSystem.out.println(\"last digit: \"+lastDigit+\", sum: \"+total+\", integer: \"+num);",
+      "commentList" : [ "Each time the body of the do loop is repeated, this statement prints to the default standard output stream the updated values of the variables that we use to find the sum of the digits in the integer. The printed text is followed by the end-of-line character at the end.", "The expression in the argument of the println method returns a string that is obtained by concatenating the given strings and value of the variables." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "f3f476e2-ea60-4742-bef9-513c1fe1ee13",
+      "number" : 16,
+      "content" : "\t\t} while (num > 0);",
+      "commentList" : [ "We need to check for termination conditions to avoid infinite loops. The body of the while loop should repeat as long as there are more digits left that we have not processed yet. The loop should terminate when we run out of digits to process.<br><br>We could check whether the are more digits left by checking whether the variable num, which gets updated in the body of the do loop, is greater than zero. If variable num is greater than zero, then it must have at least one digit, and in that case, the body of the do loop will be repeated again." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1c4744a6-8086-4def-be17-4ac1af3df1cd",
+      "number" : 17,
+      "content" : "\t\tSystem.out.println(\"The sum of the digits: \" + total);",
+      "commentList" : [ "This statement prints the sum of the digits of the integer to the default standard output stream. The printed text is followed by the end-of-line character at the end.", "The expression in the argument of the println method returns a string that is obtained by concatenating the given string and value of the variable." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "58bffae1-ae87-4fa2-8ace-404821b889a8",
+      "number" : 18,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "30650f59-4d2b-41a2-95ad-bae053dd4854",
+      "number" : 19,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "2e5fffeb-6ad6-46c7-a223-95cef1340f9a",
+      "line" : {
+        "id" : "c39f77dc-9f73-4065-affa-9617773116e2",
+        "number" : 0,
+        "content" : "} while (num > 1);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "e592ea00-daba-434f-80cb-e9693848af78",
+      "line" : {
+        "id" : "6aa92052-8752-4f1a-8bf1-44de6e66b48b",
+        "number" : 0,
+        "content" : "} while (num > -1);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "5185631c-4590-41a0-9c72-75583305807c",
+      "line" : {
+        "id" : "8eaec28f-b45f-4d66-b791-e02cd268bb37",
+        "number" : 0,
+        "content" : "total = lastDigit;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "052e68b6-04ae-451d-a53b-c88d1d764026",
+      "line" : {
+        "id" : "6bc7740e-233a-4034-9196-b6d31dd291c1",
+        "number" : 0,
+        "content" : "total = num + lastDigit;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "bdbbd276-f53c-4972-a028-a1b6fecadeda",
+      "line" : {
+        "id" : "a2b762c3-ba37-4f82-a99d-d9d46abf071d",
+        "number" : 0,
+        "content" : "total++;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "c76c4083-9d81-4d7f-83fe-dc00cbe989e4",
+      "line" : {
+        "id" : "1941ed1c-025d-4ad7-b30b-f485ee270959",
+        "number" : 12,
+        "content" : "\t\t\ttotal = total + lastDigit;",
+        "commentList" : [ "We add the extracted digit to the variable total that stores the sum of the digits of the integer and store the result back into the variable total." ],
+        "indentLevel" : 3
+      },
+      "helpList" : [ "We add the extracted digit to the variable total that stores the sum of the digits of the integer and store the result back into the variable total." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "7876b4d4-b385-4c23-a281-0ce33d603fdf",
+      "alternativeTileIds" : "6aa92052-8752-4f1a-8bf1-44de6e66b48b",
+      "output" : "/JSumDigits.java:16: error: illegal start of type\n\t\t} while (num > 0);\n\t\t  ^\n/JSumDigits.java:16: error: <identifier> expected\n\t\t} while (num > 0);\n\t\t            ^\n/JSumDigits.java:16: error: ';' expected\n\t\t} while (num > 0);\n\t\t              ^\n/JSumDigits.java:16: error: illegal start of type\n\t\t} while (num > 0);\n\t\t                ^\n/JSumDigits.java:16: error: <identifier> expected\n\t\t} while (num > 0);\n\t\t                 ^\n/JSumDigits.java:16: error: ';' expected\n\t\t} while (num > 0);\n\t\t                  ^\n/JSumDigits.java:17: error: illegal start of type\n\t\tSystem.out.println(\"The sum of the digits: \" + total);\n\t\t      ^\n/JSumDigits.java:17: error: ';' expected\n\t\tSystem.out.println(\"The sum of the digits: \" + total);\n\t\t          ^\n/JSumDigits.java:17: error: invalid method declaration; return type required\n\t\tSystem.out.println(\"The sum of the digits: \" + total);\n\t\t           ^\n/JSumDigits.java:17: error: illegal start of type\n\t\tSystem.out.println(\"The sum of the digits: \" + total);\n\t\t                   ^\n/JSumDigits.java:17: error: ')' expected\n\t\tSystem.out.println(\"The sum of the digits: \" + total);\n\t\t                                            ^\n/JSumDigits.java:17: error: ';' expected\n\t\tSystem.out.println(\"The sum of the digits: \" + total);\n\t\t                                              ^\n/JSumDigits.java:17: error: illegal start of type\n\t\tSystem.out.println(\"The sum of the digits: \" + total);\n\t\t                                                    ^\n/JSumDigits.java:17: error: <identifier> expected\n\t\tSystem.out.println(\"The sum of the digits: \" + total);\n\t\t                                                     ^\n/JSumDigits.java:17: error: ';' expected\n\t\tSystem.out.println(\"The sum of the digits: \" + total);\n\t\t                                                      ^\n15 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "55bd9340-6f61-40ba-a2b0-782f9c8d0519",
+      "alternativeTileIds" : "a2b762c3-ba37-4f82-a99d-d9d46abf071d",
+      "output" : "last digit: 4, sum: 1, integer: 123\nlast digit: 3, sum: 2, integer: 12\nlast digit: 2, sum: 3, integer: 1\nlast digit: 1, sum: 4, integer: 0\nThe sum of the digits: 4\n",
+      "userInput" : ""
+    }, {
+      "id" : "e95ccec0-ca26-40ca-89c1-e7578a81858c",
+      "alternativeTileIds" : "c39f77dc-9f73-4065-affa-9617773116e2",
+      "output" : "/JSumDigits.java:16: error: illegal start of type\n\t\t} while (num > 0);\n\t\t  ^\n/JSumDigits.java:16: error: <identifier> expected\n\t\t} while (num > 0);\n\t\t            ^\n/JSumDigits.java:16: error: ';' expected\n\t\t} while (num > 0);\n\t\t              ^\n/JSumDigits.java:16: error: illegal start of type\n\t\t} while (num > 0);\n\t\t                ^\n/JSumDigits.java:16: error: <identifier> expected\n\t\t} while (num > 0);\n\t\t                 ^\n/JSumDigits.java:16: error: ';' expected\n\t\t} while (num > 0);\n\t\t                  ^\n/JSumDigits.java:17: error: illegal start of type\n\t\tSystem.out.println(\"The sum of the digits: \" + total);\n\t\t      ^\n/JSumDigits.java:17: error: ';' expected\n\t\tSystem.out.println(\"The sum of the digits: \" + total);\n\t\t          ^\n/JSumDigits.java:17: error: invalid method declaration; return type required\n\t\tSystem.out.println(\"The sum of the digits: \" + total);\n\t\t           ^\n/JSumDigits.java:17: error: illegal start of type\n\t\tSystem.out.println(\"The sum of the digits: \" + total);\n\t\t                   ^\n/JSumDigits.java:17: error: ')' expected\n\t\tSystem.out.println(\"The sum of the digits: \" + total);\n\t\t                                            ^\n/JSumDigits.java:17: error: ';' expected\n\t\tSystem.out.println(\"The sum of the digits: \" + total);\n\t\t                                              ^\n/JSumDigits.java:17: error: illegal start of type\n\t\tSystem.out.println(\"The sum of the digits: \" + total);\n\t\t                                                    ^\n/JSumDigits.java:17: error: <identifier> expected\n\t\tSystem.out.println(\"The sum of the digits: \" + total);\n\t\t                                                     ^\n/JSumDigits.java:17: error: ';' expected\n\t\tSystem.out.println(\"The sum of the digits: \" + total);\n\t\t                                                      ^\n15 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "56eb3876-0946-4aaa-ba93-2ad554525876",
+      "alternativeTileIds" : "8eaec28f-b45f-4d66-b791-e02cd268bb37",
+      "output" : "last digit: 4, sum: 4, integer: 123\nlast digit: 3, sum: 3, integer: 12\nlast digit: 2, sum: 2, integer: 1\nlast digit: 1, sum: 1, integer: 0\nThe sum of the digits: 1\n",
+      "userInput" : ""
+    }, {
+      "id" : "2b728bb6-649d-44dc-bf29-c68247868993",
+      "alternativeTileIds" : "6bc7740e-233a-4034-9196-b6d31dd291c1",
+      "output" : "last digit: 4, sum: 1238, integer: 123\nlast digit: 3, sum: 126, integer: 12\nlast digit: 2, sum: 14, integer: 1\nlast digit: 1, sum: 2, integer: 0\nThe sum of the digits: 2\n",
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  }, {
+    "id" : "6307399c-3d05-4c9b-8bec-59bf75d0aeba",
+    "name" : "Reversing the Digits of an Integer",
+    "order" : 2,
+    "language" : "JAVA",
+    "activityName" : "while_loops.j_digits",
+    "fileName" : "JReverseNumber.java",
+    "goalDescription" : "Construct a program that reverses the digits of an integer mathematically.",
+    "correctOutput" : "last digit: 4, reverse: 4, integer: 123\nlast digit: 3, reverse: 43, integer: 12\nlast digit: 2, reverse: 432, integer: 1\nlast digit: 1, reverse: 4321, integer: 0\nThe reversed integer is 4321\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "05a661a1-3a70-4698-99d4-2ac853de6763",
+      "number" : 1,
+      "content" : "public class JReverseNumber {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "018d4a09-3212-4113-b270-5d1ae724a51a",
+      "number" : 2,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "465f575a-d36b-4512-a4ca-1aa2531895ed",
+      "number" : 3,
+      "content" : "\t\t//Step 1: Define the variables that we need for this program",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "72329c13-3309-4217-bc08-013345203c0a",
+      "number" : 4,
+      "content" : "\t\tint num = 1234;",
+      "commentList" : [ "We need variable num to store the integer that we want to reverse it." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ce627fc1-fc47-4cdd-b3a0-ab9589c53d17",
+      "number" : 5,
+      "content" : "\t\tint lastDigit;",
+      "commentList" : [ "We need variable lastDigit to point to the digit in the 1's position of the integer." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "564b43df-62a9-4b42-878c-d90f86f640c9",
+      "number" : 6,
+      "content" : "\t\tint reverse = 0;",
+      "commentList" : [ "We need variable reverse to store the reversed integer. We initialize it to 0." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "126d76eb-46e8-428b-858b-d906e37609e1",
+      "number" : 7,
+      "content" : "\t\t//Step 2: Reverse the digits of the integer mathematically",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c0e1bc59-0c8c-4b19-b5c3-2a959e88f7db",
+      "number" : 8,
+      "content" : "\t\tdo {",
+      "commentList" : [ "To reverse the integer we need to remove the last digit from our integer and append it to the end of our reversed integer variable until our original integer is gone and the reversed integer is complete. Therefore, we need to use a loop structure. In this program, we do this by using a do loop. The do loop is more appropriate than a while loop because a positive integer always has at least one digit which results in the body of the loop performing at least once." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "96daa497-1811-46cb-8176-aaa85ecb3402",
+      "number" : 9,
+      "content" : "\t\t\t//Step 2.1: Get the last digit in the integer",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "07eefc52-dbe0-4269-b41f-12dfe54bcfcf",
+      "number" : 10,
+      "content" : "\t\t\tlastDigit = num % 10;",
+      "commentList" : [ "We need to extract the last digit in the 1's position of the integer. For example, if the integer is 1234, we want to extract the digit 4 that is in 1's position of the integer. We do this by calculating the remainder of the division of the integer by 10." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "97d49a95-e0e5-4370-99ca-afcefc1bedf8",
+      "number" : 11,
+      "content" : "\t\t\t//Step 2.2: Append the last digit to reverse",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "98342a08-3a8e-4eee-9f85-398e66904455",
+      "number" : 12,
+      "content" : "\t\t\treverse = (reverse * 10) + lastDigit;",
+      "commentList" : [ "To build the reversed number we need to append the last digit that we extracted onto the end of the reversed integer. Remember that both the last digit and the reversed integer are numbers so we can not simply concatenate them. Therefore, we need to first multiply the reversed integer by 10 so that the ones column becomes the tens column, the tens column becomes the hundreds column, and so on. This also leaves us with a new ones column where we can add the last digit. After the reversed integer is multiplied by 10, we need to add the last digit to the reversed integer." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "ddf11fcb-8107-4bba-9788-bd7f57a485f0",
+      "number" : 13,
+      "content" : "\t\t\t//Step 2.3: Remove the last digit from the integer",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "ba2acbcc-f0c6-4fb5-95d1-da39ee8cfcee",
+      "number" : 14,
+      "content" : "\t\t\tnum = num / 10;",
+      "commentList" : [ "We truncate the extracted digit that we processed from the original integer by dividing the integer by 10. Note that this statement performs an integer division because both operand of the / operator are integer. Therefore, this division will remove the digit that we processed (lastDigit) and we can move on to the next digit." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "101156e8-920e-4408-82df-be4c73a5d31b",
+      "number" : 15,
+      "content" : "\t\t\tSystem.out.println(\"last digit: \"+lastDigit+\", reverse: \"+reverse+\", integer: \"+num);",
+      "commentList" : [ "Each time the body of the do loop is repeated, this statement prints to the default standard output stream the updated values of the variables that we use to find the reversed integer. The printed text is followed by the end-of-line character at the end.", "The expression in the argument of the println method returns a string that is obtained by concatenating the given strings and value of the variables." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "8d07260e-19ce-4684-884d-5d4744b7cb49",
+      "number" : 16,
+      "content" : "\t\t} while (num > 0);",
+      "commentList" : [ "We need to check for termination conditions to avoid infinite loops. The body of the while loop should repeat as long as there are more digits left that we have not processed yet. The loop should terminate when we run out of digits to process.<br><br>We could check whether the are more digits left by checking whether the variable num, which gets updated in the body of the do loop, is greater than zero. If variable num is greater than zero, then it must have at least one digit, and in that case, the body of the do loop will be repeated again." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "38b45e30-c9ed-4ad6-919b-0bd3add680ca",
+      "number" : 17,
+      "content" : "\t\tSystem.out.println(\"The reversed integer is \" + reverse);",
+      "commentList" : [ "This statement prints the reversed integer to the default standard output stream. The printed text is followed by the end-of-line character at the end.", "The expression in the argument of the println method returns a string that is obtained by concatenating the given string and value of the variable." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "349460ca-f8e2-4b77-b74c-5f988b7ececf",
+      "number" : 18,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "de1d9f0f-ad53-4c2c-8835-345496cef436",
+      "number" : 19,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "5c396a4a-9bdd-4428-8122-8f6fd51f33d8",
+      "line" : {
+        "id" : "2d0b4060-0b1b-4db6-b81e-481475c98858",
+        "number" : 0,
+        "content" : "reverse = (reverse * 100) + lastDigit;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "76126008-559e-40f8-ac81-36dda8e78776",
+      "line" : {
+        "id" : "6de67d09-d186-451b-b872-b0559ec76f7d",
+        "number" : 0,
+        "content" : "reverse = reverse + lastDigit;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "3ce2a415-e9dc-46c4-8ed6-7b1a1a5c82f5",
+      "line" : {
+        "id" : "398ecbfc-419c-45a9-8ed7-c57d845da0c6",
+        "number" : 0,
+        "content" : "num = num / 100;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "25c33abf-d0b2-4f36-a833-703cc5607e55",
+      "line" : {
+        "id" : "be1489f0-e683-4862-aec4-3ef8ebb30d42",
+        "number" : 0,
+        "content" : "num = num / 1000;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "2be18072-0d9e-4002-80e3-a2cc19b28f1e",
+      "line" : {
+        "id" : "98342a08-3a8e-4eee-9f85-398e66904455",
+        "number" : 12,
+        "content" : "\t\t\treverse = (reverse * 10) + lastDigit;",
+        "commentList" : [ "To build the reversed number we need to append the last digit that we extracted onto the end of the reversed integer. Remember that both the last digit and the reversed integer are numbers so we can not simply concatenate them. Therefore, we need to first multiply the reversed integer by 10 so that the ones column becomes the tens column, the tens column becomes the hundreds column, and so on. This also leaves us with a new ones column where we can add the last digit. After the reversed integer is multiplied by 10, we need to add the last digit to the reversed integer." ],
+        "indentLevel" : 3
+      },
+      "helpList" : [ "To build the reversed number we need to append the last digit that we extracted onto the end of the reversed integer. Remember that both the last digit and the reversed integer are numbers so we can not simply concatenate them. Therefore, we need to first multiply the reversed integer by 10 so that the ones column becomes the tens column, the tens column becomes the hundreds column, and so on. This also leaves us with a new ones column where we can add the last digit. After the reversed integer is multiplied by 10, we need to add the last digit to the reversed integer." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "c5413675-5a09-422e-92b8-17b1a326ab9c",
+      "alternativeTileIds" : "6de67d09-d186-451b-b872-b0559ec76f7d",
+      "output" : "last digit: 4, reverse: 4, integer: 123\nlast digit: 3, reverse: 7, integer: 12\nlast digit: 2, reverse: 9, integer: 1\nlast digit: 1, reverse: 10, integer: 0\nThe reversed integer is 10\n",
+      "userInput" : ""
+    }, {
+      "id" : "68f6d292-e8ad-4d76-9b25-97ab806106f5",
+      "alternativeTileIds" : "2d0b4060-0b1b-4db6-b81e-481475c98858",
+      "output" : "last digit: 4, reverse: 4, integer: 123\nlast digit: 3, reverse: 403, integer: 12\nlast digit: 2, reverse: 40302, integer: 1\nlast digit: 1, reverse: 4030201, integer: 0\nThe reversed integer is 4030201\n",
+      "userInput" : ""
+    }, {
+      "id" : "84764c2f-25d7-4f2d-be25-11ac1f0c6d1a",
+      "alternativeTileIds" : "be1489f0-e683-4862-aec4-3ef8ebb30d42",
+      "output" : "last digit: 4, reverse: 0, integer: 0\nThe reversed integer is 0\n",
+      "userInput" : ""
+    }, {
+      "id" : "54efde91-e6d1-4962-af9c-21243cb67613",
+      "alternativeTileIds" : "398ecbfc-419c-45a9-8ed7-c57d845da0c6",
+      "output" : "last digit: 4, reverse: 0, integer: 1\nlast digit: 1, reverse: 0, integer: 0\nThe reversed integer is 0\n",
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

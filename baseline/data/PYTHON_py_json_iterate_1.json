@@ -1,0 +1,318 @@
+{
+  "id" : "7c9a3050-9304-431c-84f6-a017f99670f6",
+  "language" : "PYTHON",
+  "activityName" : "py_json_iterate_1",
+  "activityGoals" : [ {
+    "id" : "97dc7845-7a22-4223-a5b2-b9c2a69d2c60",
+    "name" : "JSON ITERATION 1",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_json_iterate_1",
+    "fileName" : "py_json_iterate_1_ex.py",
+    "goalDescription" : "Write the code that prints the all NFL stats for the superbowl winning teams from the year 2022 to 2025. You're provided with a simple json data assigned to a variable",
+    "correctOutput" : "Traceback (most recent call last):\n  File \"<string>\", line 15, in <module>\n  File \"/usr/lib/python3.12/json/__init__.py\", line 346, in loads\n    return _default_decoder.decode(s)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/json/decoder.py\", line 338, in decode\n    obj, end = self.raw_decode(s, idx=_w(s, 0).end())\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/json/decoder.py\", line 354, in raw_decode\n    obj, end = self.scan_once(s, idx)\n               ^^^^^^^^^^^^^^^^^^^^^^\njson.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 3 column 6 (char 8)",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "4949a21d-aa7f-412f-81fe-f8b23883515e",
+      "number" : 1,
+      "content" : "# Modified from ChatGPT\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a793d4a1-a41b-4fb2-bbf5-7ebe438ea609",
+      "number" : 2,
+      "content" : "import json\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9899bf81-0946-4c7e-829c-b7c58602df2d",
+      "number" : 3,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e523702e-538d-4bc2-86fb-2388271d9d25",
+      "number" : 4,
+      "content" : "# Sample JSON data (structure with year, team, and stats)\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "09acb5f9-cdd8-431c-b343-f63a42ffa71c",
+      "number" : 5,
+      "content" : "nfl_data = '''\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f9d913ef-3eef-4b46-b32d-f0331b75e004",
+      "number" : 6,
+      "content" : "[\r",
+      "commentList" : [ "This line begins the definition of a JSON array, which is a collection of objects. ", "In this context, it sets up the structure for the NFL data that will be parsed later.", "The square brackets '[]' indicate that the data will be in array format, which is essential for organizing multiple entries (in this case, the stats for different teams across different years)." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "59dc6408-040a-48ff-b88b-789a44386e50",
+      "number" : 7,
+      "content" : "    {\"year\": 2022, \"team\": \"Los Angeles Rams\", \"stats\": {\"wins\": 12, \"losses\": 5, \"points_scored\": 460}},\r",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a05d8c45-a994-41f0-971d-ffd60c3c60cb",
+      "number" : 8,
+      "content" : "    {\"year\": 2023, \"team\": \"Kansas City Chiefs\", \"stats\": {\"wins\": 14, \"losses\": 3, \"points_scored\": 496}},\r",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "fc89d8b2-523b-4a00-b7a5-99f48f68796e",
+      "number" : 9,
+      "content" : "    {\"year\": 2024, \"team\": \"San Francisco 49ers\", \"stats\": {\"wins\": 13, \"losses\": 4, \"points_scored\": 478}},\r",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "cdd8a40f-cb96-4fba-927e-09776da058ba",
+      "number" : 10,
+      "content" : "    {\"year\": 2025, \"team\": \"Buffalo Bills\", \"stats\": {\"wins\": 15, \"losses\": 2, \"points_scored\": 510}}\r",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "29244484-10fe-464b-ae2f-90302c3d130b",
+      "number" : 11,
+      "content" : "]\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "418ace6c-62c2-43b7-95d1-5cf173b6d650",
+      "number" : 12,
+      "content" : "'''\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d358411a-8acf-4009-8bab-8ad6737c1801",
+      "number" : 13,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "01f670bb-b74e-4035-8721-0a7f998d8128",
+      "number" : 14,
+      "content" : "# Load JSON data\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "4a6430dd-7ce3-4ed0-8dac-54a00009abdf",
+      "number" : 15,
+      "content" : "data = json.loads(nfl_data)\r",
+      "commentList" : [ "This line uses the `json.loads()` function to parse the JSON string stored in the variable `nfl_data` into a Python object, specifically a list of dictionaries. ", "The syntax `data = json.loads(nfl_data)` consists of the function call `json.loads()` which takes a single argument, the JSON string. ", "This is essential because it transforms the raw JSON data into a format that you can easily manipulate in Python.", "The result is assigned to the variable `data`, which will now hold the structured data." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2de5b3bf-77e0-4373-9931-e0f0ba63bb2a",
+      "number" : 16,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b4230ee1-5d37-4cff-90f6-cedbd520dc73",
+      "number" : 17,
+      "content" : "# Print stats for Super Bowl-winning teams from 2022 to 2025\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c53e1300-b45b-4576-ae62-cdd8edc7d815",
+      "number" : 18,
+      "content" : "for entry in data:\r",
+      "commentList" : [ "This line initiates a for loop that iterates over each entry in the 'data' list, which contains the JSON objects representing the NFL stats for the Super Bowl-winning teams from 2022 to 2025. ", "The syntax 'for entry in data:' is a common Python construct known as a 'for loop'. " ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6e77ac3b-496f-449e-ae40-32184361f301",
+      "number" : 19,
+      "content" : "    print(\"Year:\", entry['year'])\r",
+      "commentList" : [ "This line prints the year of the Super Bowl-winning team, which is accessed from the current entry in the loop using the key 'year'.", "The syntax 'entry['year']' uses square brackets to access the value associated with the 'year' key in the dictionary 'entry'. ", "A potential error here could be if 'entry' does not contain the 'year' key, which would raise a KeyError.", " Ensure that the JSON structure is consistent and that 'year' is always present in each entry.", "Best practice suggests using formatted strings (f-strings) for better readability, such as 'print(f\"Year: {entry['year']}\")', which can make the output formatting clearer." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "9d143296-facc-4f4a-973e-1ae455b50b19",
+      "number" : 20,
+      "content" : "    print(f\"Team:\",entry['team'])\r",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "4efb5856-7a19-476d-a142-09e970e64d1c",
+      "number" : 21,
+      "content" : "    print(\"Stats:\")\r",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "71f10b01-9614-4a27-9a78-6ca0f5d4a710",
+      "number" : 22,
+      "content" : "    for stat, value in entry['stats'].items():\r",
+      "commentList" : [ "This line iterates over each key-value pair in the 'stats' dictionary of the current entry, allowing you to access both the statistic name (key) and its corresponding value.", "The syntax 'for stat, value in entry['stats'].items():' uses the .items() method, which returns a view object that displays a list of a dictionary's key-value tuple pairs", "This is essential for unpacking the dictionary into two variables, 'stat' and 'value'.", "Remember, if you only use 'for stat in entry['stats']:', you will only get the keys, not the values.", "A common misconception is that you can directly access dictionary values without using .items(). ", "Best practice is to ensure that the dictionary you are iterating over is not empty to avoid unnecessary iterations. ", "You can check this by using 'if entry['stats']:' before the loop to confirm there are items to process." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d61c87ff-776d-418a-8b9e-626b7f962c4b",
+      "number" : 23,
+      "content" : "        print(stat,value)\r",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "fd8da6aa-7fbc-493b-b828-3c95a2faa5c2",
+      "number" : 24,
+      "content" : "    print(\"-\")",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "0b07d13f-9a0a-483b-ba77-3dcf7ddcf7ef",
+    "name" : "JSON ITERATION 1",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_json_iterate_1",
+    "fileName" : "py_json_iterate_1_ch.py",
+    "goalDescription" : "Write the code that prints the names of all restaurants. You're provided with list of restaurants in json format",
+    "correctOutput" : "Taqueria\nRomanos\nBao",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "0b033c7d-2bd8-4eb4-a698-6603b5fee442",
+      "number" : 1,
+      "content" : "restaurant_json = [",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d7ebf47e-b483-4d34-a209-1270f3a5bc82",
+      "number" : 2,
+      "content" : "    {\"name\": \"Taqueria\",\"menu\":['Tacos','Quesedillas','Fajitas']},",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a0c58e6e-b850-4d4f-8d18-841d2c8059f7",
+      "number" : 3,
+      "content" : "    {\"name\": \"Romanos\",\"menu\":['Pizzas','Pastas']},",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "dc015ea4-2699-45bb-b72b-2a98bb806104",
+      "number" : 4,
+      "content" : "    {\"name\": \"Bao\", \"menu\":['orange chicken','spicy ramen']}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "9173f09b-a42c-4a20-834b-d844beb3d63f",
+      "number" : 5,
+      "content" : "]",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "486ccf64-c9f3-460d-b975-dd1e57917d04",
+      "number" : 6,
+      "content" : "",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e76e9991-86d3-4f09-a61f-b5d94a994758",
+      "number" : 7,
+      "content" : "for item in restaurant_json:",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "5b15d932-d8b8-4e14-a8d6-3f0851c17c9f",
+      "number" : 8,
+      "content" : "    print(item['name'])",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "4062055c-8db9-4cf5-87c4-5f1f27e16333",
+      "number" : 9,
+      "content" : "",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "15487082-5fad-4b0a-98ee-ba3f053a3588",
+      "number" : 10,
+      "content" : "",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "58d96f18-18bc-4d1e-8757-8b2d4bd317d0",
+      "number" : 11,
+      "content" : "",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "41c236cc-646d-4a2f-ba3b-67976bd64c66",
+      "line" : {
+        "id" : "f95e679e-e22a-497d-b94b-8e42feb187fe",
+        "number" : 0,
+        "content" : "print(item.name)",
+        "commentList" : [ "You might think that since 'item' represents a restaurant, you can access its properties like you would with an object in some programming languages. However, in Python, dictionaries use keys to access values, not attributes. If you use 'item.name', Python will raise an AttributeError because 'item' is a dictionary, not an object with attributes. This distractor highlights a common misconception about how data structures work in Python, especially for those coming from languages that treat objects differently." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "You might think that since 'item' represents a restaurant, you can access its properties like you would with an object in some programming languages. However, in Python, dictionaries use keys to access values, not attributes. If you use 'item.name', Python will raise an AttributeError because 'item' is a dictionary, not an object with attributes. This distractor highlights a common misconception about how data structures work in Python, especially for those coming from languages that treat objects differently." ]
+    }, {
+      "id" : "63015055-ec87-40ad-ba98-e621a308e60f",
+      "line" : {
+        "id" : "d406771b-0eed-46c0-a4e9-c4ce9ec73834",
+        "number" : 0,
+        "content" : "print(item['menu'])",
+        "commentList" : [ "You might misinterpret the problem statement and think that you need to print the menu of each restaurant instead of their names. While 'item['menu']' is a valid way to access the menu list, it does not fulfill the requirement of printing the restaurant names. This distractor shows how easily one can overlook the specific task at hand, leading to incorrect outputs that do not meet the problem's criteria." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "You might misinterpret the problem statement and think that you need to print the menu of each restaurant instead of their names. While 'item['menu']' is a valid way to access the menu list, it does not fulfill the requirement of printing the restaurant names. This distractor shows how easily one can overlook the specific task at hand, leading to incorrect outputs that do not meet the problem's criteria." ]
+    }, {
+      "id" : "32459d5b-9568-453c-b397-51079fa28763",
+      "line" : {
+        "id" : "4fb4f674-5165-4396-b790-52baf50cbd14",
+        "number" : 0,
+        "content" : "print(item[0])",
+        "commentList" : [ "You might mistakenly think that 'item' is a list and try to access its first element using an index. However, 'item' is actually a dictionary representing a restaurant, and using an index like 'item[0]' will result in a TypeError. This distractor illustrates a common error where students confuse the types of data structures, leading to incorrect assumptions about how to access their contents." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "You might mistakenly think that 'item' is a list and try to access its first element using an index. However, 'item' is actually a dictionary representing a restaurant, and using an index like 'item[0]' will result in a TypeError. This distractor illustrates a common error where students confuse the types of data structures, leading to incorrect assumptions about how to access their contents." ]
+    }, {
+      "id" : "f3570665-f330-4264-b130-de636ed3b678",
+      "line" : {
+        "id" : "8102c89b-e8c3-417d-84d7-808236432188",
+        "number" : 0,
+        "content" : "print('item.name')",
+        "commentList" : [ "You might think that you need to use a string to represent the key when printing, leading you to write 'print('item.name')'. This will simply print the string 'item.name' instead of the actual name of the restaurant. This distractor highlights a misunderstanding of how to access values in a dictionary, as it confuses the syntax for accessing dictionary keys with string formatting. This would not produce the desired output and shows a lack of understanding of how to work with data structures in Python." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "You might think that you need to use a string to represent the key when printing, leading you to write 'print('item.name')'. This will simply print the string 'item.name' instead of the actual name of the restaurant. This distractor highlights a misunderstanding of how to access values in a dictionary, as it confuses the syntax for accessing dictionary keys with string formatting. This would not produce the desired output and shows a lack of understanding of how to work with data structures in Python." ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "f4904252-1605-4e70-bdd6-45738a392a48",
+      "line" : {
+        "id" : "5b15d932-d8b8-4e14-a8d6-3f0851c17c9f",
+        "number" : 8,
+        "content" : "    print(item['name'])",
+        "commentList" : [ ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ ]
+    } ],
+    "alternatives" : [ {
+      "id" : "886e12d5-7a45-46e5-b23d-dea7cef6927c",
+      "alternativeTileIds" : "4fb4f674-5165-4396-b790-52baf50cbd14",
+      "output" : "  File \"<string>\", line 8\n    print(item[0])\n    ^^^^^\nIndentationError: expected an indented block after 'for' statement on line 7",
+      "userInput" : ""
+    }, {
+      "id" : "f5db96df-6bc8-44bc-b4d0-992655aeeeba",
+      "alternativeTileIds" : "8102c89b-e8c3-417d-84d7-808236432188",
+      "output" : "  File \"<string>\", line 8\n    print('item.name')\n    ^^^^^\nIndentationError: expected an indented block after 'for' statement on line 7",
+      "userInput" : ""
+    }, {
+      "id" : "02ce66a4-2eb0-470d-804b-d165cb67cac8",
+      "alternativeTileIds" : "d406771b-0eed-46c0-a4e9-c4ce9ec73834",
+      "output" : "  File \"<string>\", line 8\n    print(item['menu'])\n    ^^^^^\nIndentationError: expected an indented block after 'for' statement on line 7",
+      "userInput" : ""
+    }, {
+      "id" : "f29c5694-fd27-42ca-af9a-e27cfd3b20e6",
+      "alternativeTileIds" : "f95e679e-e22a-497d-b94b-8e42feb187fe",
+      "output" : "  File \"<string>\", line 8\n    print(item.name)\n    ^^^^^\nIndentationError: expected an indented block after 'for' statement on line 7",
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

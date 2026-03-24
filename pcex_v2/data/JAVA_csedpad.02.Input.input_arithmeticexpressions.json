@@ -1,0 +1,118 @@
+{
+  "id" : "79fa48a8-0d21-45a3-94c4-e99c2b289c96",
+  "language" : "JAVA",
+  "activityName" : "csedpad.02.Input.input_arithmeticexpressions",
+  "activityGoals" : [ {
+    "id" : "e664fff0-e577-4198-964f-7c801ad8d065",
+    "name" : "Seconds to Minutes Conversion",
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.02.Input.input_arithmeticexpressions",
+    "fileName" : "ConvertSecondsToMinutes.java",
+    "goalDescription" : "Construct a program that calculates the minutes and remaining seconds from the user input for seconds and prints to the console. For example, 500 seconds contains 8 minutes and 20 seconds.",
+    "correctOutput" : "java.util.NoSuchElementException\njava.base/java.util.Scanner.throwFor(Scanner.java:937)\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "6cb7ed86-c500-4099-ac18-10b76cfc1709",
+      "number" : 1,
+      "content" : "//Import Scanner class.",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "420ddc76-0cd5-4150-9bc4-a989af2fa8aa",
+      "number" : 2,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ "In Java, the import keyword is used to make classes available and accessible to the current program. By importing java.util.Scanner from the java.util package, Scanner class can be used in the program by just typing Scanner, without specifying fully qualified package names (i.e. java.util.Scanner). Imports are use outside/before the class declaration." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "455dc442-fb1a-4a3a-a625-6f59b4d6a364",
+      "number" : 3,
+      "content" : "public class ConvertSecondsToMinutes {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "bc404e65-a7a2-4ae4-9a46-f03dcfbc5cea",
+      "number" : 4,
+      "content" : "    public static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "6b3dcb73-8a6d-404b-837e-667705dd72b4",
+      "number" : 5,
+      "content" : "//Use Scanner to read user input from the keyboard.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d6a3157d-97e0-4ab6-b071-913c7f93f856",
+      "number" : 6,
+      "content" : "        Scanner scan = new Scanner(System.in);",
+      "commentList" : [ "A Scanner object is created and assigned to a variable called scan. A Scanner object is required to read the input value from the user. Because it has already been imported using the import keyword, Scanner is declared by only using the name Scanner and not its full name java.util.Scanner. System.in represents the standard input stream, which by default is the keyboard. It tells the Java compiler that the input will be provided through the keyboard. " ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0c78f6cc-9a61-4a78-9b1f-9b994de67195",
+      "number" : 7,
+      "content" : "        System.out.println(\"Enter an integer for seconds: \");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6c98f7a1-8831-43bc-a9fe-3f89b96c59db",
+      "number" : 8,
+      "content" : "        int seconds = scan.nextInt();",
+      "commentList" : [ "We read the seconds entered by the user through the keyboard by calling the nextInt() method because the user will enter an integer input. This lines makes the program halt until the user enters the input from the keyboard. Note that if the user enters a non-integer number, this line will throw an exception stating that an integer value is expected." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "feb1f22a-3b73-4680-acca-2802b04857bb",
+      "number" : 9,
+      "content" : "        scan.close();",
+      "commentList" : [ "The scanner objects are closed using close method. This method is called when the program will not use the scanner object anymore to read a new input value." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4bfd726b-d861-4c68-9b55-12a480d0ac8b",
+      "number" : 10,
+      "content" : "//Calculate the minutes and remaining seconds from the information the user input.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "bbe781b3-1a52-40cd-bbab-18784714c474",
+      "number" : 11,
+      "content" : "        int minutes = seconds / 60;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "279fa748-5a9f-4dd8-b129-3369ac00bb0c",
+      "number" : 12,
+      "content" : "        int remainingSeconds = seconds % 60;",
+      "commentList" : [ "% is a modulus or remainder arithmetic operator. % calculates the remainder of a division. seconds%60 returns the remainder of the division seconds/60." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "fc7e4f12-f841-4a13-9151-4157ce832541",
+      "number" : 13,
+      "content" : "//Print the minutes and remaining seconds to the console.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "335ceca1-c931-4cd7-b412-20fe138430ed",
+      "number" : 14,
+      "content" : "\t\tSystem.out.println(seconds + \" seconds is \" + minutes + \" minutes and \" + remainingSeconds + \" seconds.\"); ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3f37434a-57ca-4fb3-9034-05883b6dee9d",
+      "number" : 15,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "05fdfd88-7d8c-440b-962a-fb80d20b0c19",
+      "number" : 16,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

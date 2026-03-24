@@ -1,0 +1,1125 @@
+{
+  "id" : "c9df5cd7-f405-416e-a5a8-d087b08638e7",
+  "language" : "PYTHON",
+  "activityName" : "py_trees_traversal",
+  "activityGoals" : [ {
+    "id" : "b9ef7fe3-1c30-48c1-b23f-6aa0e6467a82",
+    "name" : "Tree traversal.",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_trees_traversal",
+    "fileName" : "traversal.py",
+    "goalDescription" : "The tree can be traversed by deciding on a sequence to visit each node. There are three traversal algorithms: in-order traversal, pre-order traversal and post-order traversal.\\n<b>In-order traversal</b> visits the nodes from the left, the root node and the right\\n<b>Pre-order traversal</b> visits the nodes from the root node, the left and the right\\n<b>Post-order traversal</b> visits the nodes from the left, the right and the root node.\\nIn this example, we construct an in-order traversal algorithm. ",
+    "correctOutput" : "[3, 4, 5, 10, 14, 16]",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "521aeb90-d91c-489f-b80b-1a7793a20501",
+      "number" : 1,
+      "content" : "# Define a binary tree class",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "775b74a4-4ccc-4ffe-94c2-734d6263113b",
+      "number" : 2,
+      "content" : "class BinaryTree:",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "175daa0e-d8f8-4f2a-8941-d7ce220e5eca",
+      "number" : 3,
+      "content" : "    def __init__(self, root):",
+      "commentList" : [ "We want to define the __init__ method for the BinaryTree class to take in a root node, so we specify the two parameters to be self and root. Recall that self is a required parameter." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a94b60bf-faa3-4b54-936b-a83ab35ddf18",
+      "number" : 4,
+      "content" : "        self.left = None",
+      "commentList" : [ "We set the node to the left of root equal to None (since it doesn’t exist yet" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5e49cc93-615a-45b6-ad67-13f03d43df04",
+      "number" : 5,
+      "content" : "        self.right = None",
+      "commentList" : [ "We set the node to the left of root equal to None (since it doesn’t exist yet" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "432196ff-03bf-4592-a23a-7713ddcae85c",
+      "number" : 6,
+      "content" : "        self.key = root",
+      "commentList" : [ "We set the key value of the BinaryTree equal to root" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "144c29e0-d92b-4a3a-b140-53b3db5b7d3a",
+      "number" : 7,
+      "content" : "    # Define the Insert Node function",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "2234f305-927a-4e3e-86e3-d04ccdc5497b",
+      "number" : 8,
+      "content" : "    def insert(self, data):",
+      "commentList" : [ "We define the insert function here. The insert function compares the value of the node to the parent node and decides to add it as a left node or a right node." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e1358f13-568e-400f-94b0-77939829cc00",
+      "number" : 9,
+      "content" : "        if self.key:",
+      "commentList" : [ "We first need to check if there is an existing root node" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "26bd563e-32a4-445b-a88a-f17f7dbafb97",
+      "number" : 10,
+      "content" : "            if data < self.key:",
+      "commentList" : [ "If the new node smaller than the previous node, we insert it to the left of the previous node." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "7fc9a9e1-ecc4-40db-9594-e6dd7455c15f",
+      "number" : 11,
+      "content" : "                if self.left is None:",
+      "commentList" : [ "If the previous node left is empty, we insert it at the position" ],
+      "indentLevel" : 4
+    }, {
+      "id" : "64854a1d-195e-4d9a-9774-e63ecd1cbc28",
+      "number" : 12,
+      "content" : "                    self.left = BinaryTree(data)",
+      "commentList" : [ ],
+      "indentLevel" : 5
+    }, {
+      "id" : "79790b18-ab95-470d-8dc1-3e2f4da723c9",
+      "number" : 13,
+      "content" : "                else:",
+      "commentList" : [ "If the left is not empty, we recurse the insert function and compare the new node to the current left node, in order to decide where to insert the new node." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "abf4b35d-3bb4-4146-b182-55e95b6d0ed6",
+      "number" : 14,
+      "content" : "                    self.left.insert(data)",
+      "commentList" : [ ],
+      "indentLevel" : 5
+    }, {
+      "id" : "2fd52217-6a56-4b52-aca8-4bbdc8d661e3",
+      "number" : 15,
+      "content" : "            elif data > self.key:",
+      "commentList" : [ "If the new node smaller than the previous node, we insert it to the left." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "36f02569-4587-481f-a588-abe323dac538",
+      "number" : 16,
+      "content" : "                if self.right is None:",
+      "commentList" : [ "If the previous node left is empty, we insert it at the  position." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "1ec79b94-d7f4-4c4f-aac9-aa90684abf38",
+      "number" : 17,
+      "content" : "                    self.right = BinaryTree(data)",
+      "commentList" : [ ],
+      "indentLevel" : 5
+    }, {
+      "id" : "bb6c9a53-c042-48f5-8565-c21d2d22df5c",
+      "number" : 18,
+      "content" : "                else:",
+      "commentList" : [ "If the left is not empty, we recurse the insert function and compare the new node to the current right node, in order to decide where to insert the new node." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "2a10674d-ebf8-4539-a9f5-5e75d4998927",
+      "number" : 19,
+      "content" : "                    self.right.insert(data)",
+      "commentList" : [ ],
+      "indentLevel" : 5
+    }, {
+      "id" : "6d67eeca-1d29-47c5-9275-61a897e88d2a",
+      "number" : 20,
+      "content" : "        else:",
+      "commentList" : [ "If there is no root node exist, the new data will be assigned as the root node." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5334db21-a1ab-4500-bc38-f907d8150169",
+      "number" : 21,
+      "content" : "            self.key = data",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "d1d5575a-d464-4b49-836d-6ae71ecd9e40",
+      "number" : 22,
+      "content" : "    # Define Inorder traversal function",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e0144607-1800-4a51-9a4c-14ac0867caf4",
+      "number" : 23,
+      "content" : "    def inorder_traversal(self, root):",
+      "commentList" : [ "We define the in-order traversal algorithm here. In-order traversal algorithm travers the tree from the left, the root node and the right.", "Note that this process is repeated for each sub-tree until all the nodes are traversed." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a39685b5-8698-41af-b290-99fa3786eb0a",
+      "number" : 24,
+      "content" : "        res = []",
+      "commentList" : [ "We initiate a list to store the traversed tree node values." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b19c77da-21ad-4080-8bb5-63568aa15f0f",
+      "number" : 25,
+      "content" : "        if root:",
+      "commentList" : [ "The function runs only when the root exists." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4e11d0c3-95b8-4e26-83a9-e9e495702411",
+      "number" : 26,
+      "content" : "            res = self.inorder_traversal(root.left)",
+      "commentList" : [ "We recursively visit the left nodes first, then the root node, and last the right nodes." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "b4c2db5b-afe2-4198-aa05-70498014ec45",
+      "number" : 27,
+      "content" : "            res.append(root.key)",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "a9b56cfe-ddef-4e77-9207-8eeeb4812d1c",
+      "number" : 28,
+      "content" : "            res = res + self.inorder_traversal(root.right)",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "758d53fa-599d-4443-93e6-5948ebf94ec0",
+      "number" : 29,
+      "content" : "        return res",
+      "commentList" : [ "We return the final list that stored the tree values." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f346bbd2-942a-4a63-b168-96b67bd61159",
+      "number" : 30,
+      "content" : "root = BinaryTree(5)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c23172e5-b4ee-4ef5-9a0d-744879d46100",
+      "number" : 31,
+      "content" : "root.insert(14)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b5bb7927-3ab8-4f18-89c1-60f8abd03007",
+      "number" : 32,
+      "content" : "root.insert(16)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "74d8cb30-1f67-46be-9af9-7d32c136c5a1",
+      "number" : 33,
+      "content" : "root.insert(3)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "bd674388-84e1-4501-ab1f-af704f881f85",
+      "number" : 34,
+      "content" : "root.insert(4)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b1bd2dc9-112e-44b5-96db-40b4b9362290",
+      "number" : 35,
+      "content" : "root.insert(10)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "dcdab40c-cab4-4060-add0-b6c28c0310ed",
+      "number" : 36,
+      "content" : "print(root.inorder_traversal(root))",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "b812cdea-c2f1-40c8-8ec0-34065c7ca888",
+    "name" : "Tree traversal.",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_trees_traversal",
+    "fileName" : "traversal_ch.py",
+    "goalDescription" : "The tree can be traversed by deciding on a sequence to visit each node. There are three traversal algorithms: in-order traversal, pre-order traversal and post-order traversal.\\n<b>In-order traversal</b> visits the nodes from the left, the root node and the right\\n<b>Pre-order traversal</b> visits the nodes from the root node, the left and the right\\n<b>Post-order traversal</b> visits the nodes from the left, the right and the root node.\\nIn this challenge, we construct an post-order traversal algorithm. ",
+    "correctOutput" : "[4, 3, 10, 16, 14, 5]",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "36a66981-9a07-43bd-980f-946b90cb4d75",
+      "number" : 1,
+      "content" : "# Define a binary tree class",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a9310e5c-15b3-4a0e-96e3-2da994d3a9f8",
+      "number" : 2,
+      "content" : "class BinaryTree:",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c754bae0-f669-4186-b2f4-dcd75050d016",
+      "number" : 3,
+      "content" : "    def __init__(self, root):",
+      "commentList" : [ "We want to define the __init__ method for the BinaryTree class to take in a root node, so we specify the two parameters to be self and root. Recall that self is a required parameter." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "4ce7747c-7722-43e3-b1c2-1f791f89c7ce",
+      "number" : 4,
+      "content" : "        self.left = None",
+      "commentList" : [ "We set the node to the left of root equal to None (since it doesn’t exist yet" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2e7f4118-6226-4245-bd12-3a397fe27e88",
+      "number" : 5,
+      "content" : "        self.right = None",
+      "commentList" : [ "We set the node to the left of root equal to None (since it doesn’t exist yet" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ec680b9e-911b-4f0c-917b-88d40402d7a4",
+      "number" : 6,
+      "content" : "        self.key = root",
+      "commentList" : [ "We set the key value of the BinaryTree equal to root" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "94a52dfa-9879-40c1-b6d3-a31c40bf65e9",
+      "number" : 7,
+      "content" : "    # Define the Insert Node function",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "39883353-48db-4336-9570-b6cd7253a012",
+      "number" : 8,
+      "content" : "    def insert(self, data):",
+      "commentList" : [ "We define the insert function here. The insert function compares the value of the node to the parent node and decides to add it as a left node or a right node." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "1bbec028-1898-48d5-8576-759c967e10e8",
+      "number" : 9,
+      "content" : "        if self.key:",
+      "commentList" : [ "We first need to check if there is an existing root node" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a1c560c5-f854-4a96-8a50-08a0c35111d7",
+      "number" : 10,
+      "content" : "            if data < self.key:",
+      "commentList" : [ "If the new node smaller than the previous node, we insert it to the left." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "c0792606-67d5-4f99-adf6-8a1b018e5a03",
+      "number" : 11,
+      "content" : "                if self.left is None:",
+      "commentList" : [ "If the previous node left is empty, we insert it at the  position" ],
+      "indentLevel" : 4
+    }, {
+      "id" : "22180d9e-37d7-4c41-b00b-2a37db9dc6a5",
+      "number" : 12,
+      "content" : "                    self.left = BinaryTree(data)",
+      "commentList" : [ ],
+      "indentLevel" : 5
+    }, {
+      "id" : "721dc0eb-bf30-4594-9f3d-c20e941352e9",
+      "number" : 13,
+      "content" : "                else:",
+      "commentList" : [ "If the left is not empty, we recurse the insert function and compare the new node to the current left node, in order to decide where to insert the new node." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "467594ae-9e0a-46e3-aea9-da74173c3300",
+      "number" : 14,
+      "content" : "                    self.left.insert(data)",
+      "commentList" : [ ],
+      "indentLevel" : 5
+    }, {
+      "id" : "dfc1f791-5dea-4f1c-98c2-bd1c54eda1b2",
+      "number" : 15,
+      "content" : "            elif data > self.key:",
+      "commentList" : [ "If the new node smaller than the previous node, we insert it to the left." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "e694b57b-ab90-4f18-8d5a-29c58335b6a1",
+      "number" : 16,
+      "content" : "                if self.right is None:",
+      "commentList" : [ "If the previous node left is empty, we insert it at the  position." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "69be9dfd-97ad-47ab-97cd-0b9156523125",
+      "number" : 17,
+      "content" : "                    self.right = BinaryTree(data)",
+      "commentList" : [ ],
+      "indentLevel" : 5
+    }, {
+      "id" : "8e16f955-bf8b-4ed0-9c09-7d347ab5d54e",
+      "number" : 18,
+      "content" : "                else:",
+      "commentList" : [ "If the left is not empty, we recurse the insert function and compare the new node to the current right node, in order to decide where to insert the new node." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "e5e1521b-659b-4bca-914e-bf3427c07b26",
+      "number" : 19,
+      "content" : "                    self.right.insert(data)",
+      "commentList" : [ ],
+      "indentLevel" : 5
+    }, {
+      "id" : "b5dc9a3e-4580-4650-8ef1-45e6d2c7f49a",
+      "number" : 20,
+      "content" : "        else:",
+      "commentList" : [ "If there is no root node exist, the new data will be assigned as the root node." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "02dfbcba-ae0e-480c-a175-8edc44d18203",
+      "number" : 21,
+      "content" : "            self.key = data",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "99b78e00-7590-4261-af80-db1418b608e8",
+      "number" : 22,
+      "content" : "    # Define Post order traversal function",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e0caef10-8111-4eb3-b90c-a3e8b1f6ce34",
+      "number" : 23,
+      "content" : "    def postorder_traversal(self, root):",
+      "commentList" : [ "We define the post-order traversal algorithm here. Post-order traversal algorithm travers the tree from the left, the right and the root node.", "Note that this process is repeated for each sub-tree until all the nodes are traversed." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "21017fb5-caf8-43dd-bdcb-17887d7d6749",
+      "number" : 24,
+      "content" : "        res = []",
+      "commentList" : [ "We initiate a list to store the traversed tree node values." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "330e14b7-8839-4956-bbb6-2f73a2137a39",
+      "number" : 25,
+      "content" : "        if root:",
+      "commentList" : [ "The function runs only when the root exists." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "08f01c6d-175b-49f1-8148-7d53d6a0a5c6",
+      "number" : 26,
+      "content" : "            res = self.postorder_traversal(root.left)",
+      "commentList" : [ "We recursively visit the left nodes first" ],
+      "indentLevel" : 3
+    }, {
+      "id" : "39627e5c-8d15-42d5-b8e4-3fbf03c72d77",
+      "number" : 27,
+      "content" : "            res = res + self.postorder_traversal(root.right)",
+      "commentList" : [ "We recursively visit the right nodes the next" ],
+      "indentLevel" : 3
+    }, {
+      "id" : "1fb54c39-fcfe-48de-b73d-92c1ac835192",
+      "number" : 28,
+      "content" : "            res.append(root.key)",
+      "commentList" : [ "We last visit the root node of the tree and the subtree" ],
+      "indentLevel" : 3
+    }, {
+      "id" : "38c3ce70-63a4-45b1-b7ac-073a7ffbda2c",
+      "number" : 29,
+      "content" : "        return res",
+      "commentList" : [ "We return the final list that stored the tree values." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7267cf66-8f42-447d-a488-6456a6e7fc39",
+      "number" : 30,
+      "content" : "root = BinaryTree(5)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2feb237b-75e1-4a64-9102-0e3dd69f4271",
+      "number" : 31,
+      "content" : "root.insert(14)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f50df342-5115-4c36-827e-b5dcff4f5476",
+      "number" : 32,
+      "content" : "root.insert(16)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "75e384b0-e976-48f9-af05-771ac21a8297",
+      "number" : 33,
+      "content" : "root.insert(3)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c148d94f-6e6a-40d2-800a-d09b8bf08433",
+      "number" : 34,
+      "content" : "root.insert(4)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "30bc3f08-d120-4d52-9978-fd45322683de",
+      "number" : 35,
+      "content" : "root.insert(10)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "40eba0f7-d727-4228-8cc9-2828b846a1b1",
+      "number" : 36,
+      "content" : "print(root.postorder_traversal(root))",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "fb76f5ef-ee0c-4b32-b4b5-3f724001968c",
+      "line" : {
+        "id" : "2c84300f-0e47-4bdb-a94d-86cf25b10c18",
+        "number" : 0,
+        "content" : "res = root.left",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "95a4d80d-50b9-46c9-915b-caaef8b93909",
+      "line" : {
+        "id" : "2dab110d-66f1-4c71-8ca9-0c98f7176c5a",
+        "number" : 0,
+        "content" : "res = res + self.right",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "c7387a71-0c18-4d50-bdc0-83b5371a3224",
+      "line" : {
+        "id" : "c2c9f7a7-cc1e-4765-9c72-94467f519f8b",
+        "number" : 0,
+        "content" : "res.append(postorder_traversal(root.key))",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "913df949-e1ec-4501-826d-0043965ed986",
+      "line" : {
+        "id" : "08f01c6d-175b-49f1-8148-7d53d6a0a5c6",
+        "number" : 26,
+        "content" : "            res = self.postorder_traversal(root.left)",
+        "commentList" : [ "We recursively visit the left nodes first" ],
+        "indentLevel" : 3
+      },
+      "helpList" : [ "We recursively visit the left nodes first" ]
+    }, {
+      "id" : "fd31d27a-a459-4f13-952f-0e24e2f122a9",
+      "line" : {
+        "id" : "39627e5c-8d15-42d5-b8e4-3fbf03c72d77",
+        "number" : 27,
+        "content" : "            res = res + self.postorder_traversal(root.right)",
+        "commentList" : [ "We recursively visit the right nodes the next" ],
+        "indentLevel" : 3
+      },
+      "helpList" : [ "We recursively visit the right nodes the next" ]
+    }, {
+      "id" : "075fbf4c-8fda-4608-a7ea-dc0399aa02c3",
+      "line" : {
+        "id" : "1fb54c39-fcfe-48de-b73d-92c1ac835192",
+        "number" : 28,
+        "content" : "            res.append(root.key)",
+        "commentList" : [ "We last visit the root node of the tree and the subtree" ],
+        "indentLevel" : 3
+      },
+      "helpList" : [ "We last visit the root node of the tree and the subtree" ]
+    } ],
+    "alternatives" : [ {
+      "id" : "f9012dac-23b4-4c9d-b4c6-ab3bff030216",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4fce3200-b1cb-4b6a-b326-a3a96d62aeba",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "034f4eeb-236e-4d34-8d15-6eaffbba8806",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ac4b9a72-0669-40b7-a5c6-b24e9aeace58",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e0535e46-25ab-43eb-b9bf-5426c05e0fc7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b297e82d-6da7-4591-aff4-e83365a7fef8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "cfac63c3-4035-49b0-9e3a-6511fcc9a548",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3de72e7a-324b-4969-904b-5ee3bcf01261",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d0da5118-0741-49fa-86a4-e1886195e81c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7b9cd60b-889c-46d6-ad8f-c82cde9f178f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "676f6c61-17a5-4efb-96a9-5557169c0dc1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1a3080c4-f5bc-4bc9-917f-6e02c87903b9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "cba7a7b0-cc35-4266-9812-d6551f9ab48d",
+      "alternativeTileIds" : "39627e5c-8d15-42d5-b8e4-3fbf03c72d77,08f01c6d-175b-49f1-8148-7d53d6a0a5c6,1fb54c39-fcfe-48de-b73d-92c1ac835192",
+      "output" : "[3, 5]",
+      "userInput" : ""
+    }, {
+      "id" : "9ac23af3-ed8e-4a9f-af95-7a03fccdfddd",
+      "alternativeTileIds" : "39627e5c-8d15-42d5-b8e4-3fbf03c72d77,1fb54c39-fcfe-48de-b73d-92c1ac835192,08f01c6d-175b-49f1-8148-7d53d6a0a5c6",
+      "output" : "[]",
+      "userInput" : ""
+    }, {
+      "id" : "3ade9c6d-e746-45dd-84a8-635ed02f23e7",
+      "alternativeTileIds" : "1fb54c39-fcfe-48de-b73d-92c1ac835192,39627e5c-8d15-42d5-b8e4-3fbf03c72d77,08f01c6d-175b-49f1-8148-7d53d6a0a5c6",
+      "output" : "[]",
+      "userInput" : ""
+    }, {
+      "id" : "796d0286-257c-41eb-903b-9409d7c4066e",
+      "alternativeTileIds" : "1fb54c39-fcfe-48de-b73d-92c1ac835192,08f01c6d-175b-49f1-8148-7d53d6a0a5c6,39627e5c-8d15-42d5-b8e4-3fbf03c72d77",
+      "output" : "[]",
+      "userInput" : ""
+    }, {
+      "id" : "8cefeab9-0dc8-4c41-aa5f-6a9b1844379b",
+      "alternativeTileIds" : "08f01c6d-175b-49f1-8148-7d53d6a0a5c6,1fb54c39-fcfe-48de-b73d-92c1ac835192,39627e5c-8d15-42d5-b8e4-3fbf03c72d77",
+      "output" : "[3, 4, 5, 10, 14, 16]",
+      "userInput" : ""
+    }, {
+      "id" : "a43a869a-54a4-4fb4-8d2b-e552b6948d09",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9e35edc4-9425-4065-9135-ead17e1057ea",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0e14a92f-65b9-4bee-be14-5777125e53d0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0f7369d3-3dc4-44f4-9604-53f23bb92941",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "cf94abaf-2028-44f7-a896-6077e34d5cec",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c1eb4574-3313-41e2-9f48-ea65a3d1705e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6e627cfd-40d2-4102-b6c0-3a7ccdfabd8e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1f8e16ea-cec0-438f-908a-fe6f544bb217",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7ccd8edf-8261-49a1-8f2c-63bfe2008af4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c4539faf-560f-415c-86ba-8b9a6453961e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3ffd4a01-1f03-437f-b680-0f6c1dfbb4de",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "608a8fed-b532-4cf1-8013-49b1757a9c8b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "abeab51d-5d86-4073-9073-8e17a589f05f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fac6c8c7-69b3-42ac-b9d0-9e09a5111770",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8a5580d7-1694-4092-8719-d0d3c2973648",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "095c6b92-3c10-4c0e-91a7-28c3f8884d2f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "039a41ca-58c8-4974-9457-4bc745fa0da4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6ffdf24e-0dc2-4561-96a7-6d71a28c405f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1ffe0f1b-4c26-4757-9547-070674450e61",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ee8d568c-4c83-4f7e-8971-2fb72728c328",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "48a35107-d0b0-44ee-b24f-b568ed29ecaa",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "81226a39-28f0-485f-a7ab-dd57d46e1db6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b0d0c9c9-3cdc-441f-ac8b-19d5967a7b87",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3cbc2799-ef55-492f-a5fb-5395333fe924",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c77660ef-d208-4690-bb09-14b8b9217dea",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fb3cff01-7009-461f-9c32-a209f04e0aad",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "13f91d9e-44e1-4f3f-97dc-7b8939ed3abe",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8e9682ff-7299-49d0-8c30-5cc105dafe28",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "bd4e7098-f1a9-4b5a-8f27-cfbeafdb2bd3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ec74ac28-faab-4e46-a0f8-070cfc02a446",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d847bcdf-7766-4cfc-830b-087f53d48585",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5779af41-3950-4dff-8173-1e2e8fadb7bb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0a0df911-1055-4008-9137-af15aaddb8e6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d1418217-9b65-49bd-a3c5-47e644f4ec93",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "02118c39-3eba-4eeb-8ce3-629bdcaeff63",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b1601479-8d36-4504-8214-52c1cb16675e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "951e8a7c-ee8a-44ae-965f-5338c35add0b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "798be72f-579d-4d3e-98e0-a0b7a6e51df5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7232fe7c-5a68-4356-96f9-6a4b78b659f7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b2d0cfef-d526-4791-8af8-23c24201b3b1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9d96a623-9ad9-4f1b-b00d-e676f251007d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f717321c-ea92-43a3-8c8b-89fcb9b73002",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a4abd9d0-c008-44c8-a477-29fe931d801f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b63671cc-ea28-4437-a5c0-04c3a4f2bd83",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d240ba71-4a08-44b4-9890-e6d789cd03e5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a0d3aa93-f7ea-4934-b7e0-55983780fbc1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c9113a64-9549-4b34-a979-06a09412dd44",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c495077e-764d-46fa-9f1b-03cdd899518e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "81eb8c7c-e4ef-4617-9868-1d5848291a09",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "cbe39a3d-d6d5-4d62-b030-f03140fd8756",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3abac22c-38e1-4a10-a1fb-510e9479f875",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "095c0efc-a33e-4528-8112-6748034eabc4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6abc6e78-0ce9-4e8f-b44b-a17c5546ca7e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "057eff85-4238-48b9-85e3-6ff898f5dba9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ee6cb154-193f-4fe5-83f9-449512806c98",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "656ca5f9-92e5-42d0-b3a5-546943d26127",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f27b5777-b40f-42d3-b028-ae034ecd877c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "eadc7d3a-67b5-4dfb-82c3-701db788ea88",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6dad67ce-81ae-4cad-a29b-9960984e1dc0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b468bee5-3e96-44bd-bb6d-275d33abe96a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f6522d89-bbd4-4cf5-bb80-9f4b2fde957a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "cc06cd9e-ac02-4f20-9ced-4dbee4071292",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a9e622f4-f19c-4948-8e6a-51bae12ecf84",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "335b299a-8c94-4cff-a0a8-87defb4409f9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0faebe82-4798-4d44-8aa0-942dc2d6873e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7c5a7f0a-3ff9-4d91-829e-45312c8e60c0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9644fbaf-fa80-4fdd-be57-ea5e8324da45",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e1953826-3491-442a-87fe-13e2df5cb951",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "71df5549-e1a1-4ece-b105-377ae8466d00",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1328e1a7-219a-4d18-9f5d-f7d66a4079ca",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "40f193df-91bb-42b4-90db-6af754bb3387",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c3b48780-692f-4496-9888-1de5f83203d4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6e6f1a53-8487-4c6d-9d4b-ac0551163e6f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7738e00a-32b1-4cf8-aa5f-f316f0b8f874",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "865ac523-27ae-4086-be7e-6907a0a7339f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "63e8ee87-a138-4e9d-9075-5a77bdddf9f0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "81f26f9b-b40f-49f1-8eca-429b0a0358f7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "84ae9dc6-5ca8-4ff5-b6bc-2a3fcd6dfbae",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "52c1d565-8679-4d87-ab6d-22b1cbe211ca",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "87719c60-37fb-4482-a948-94e884bca4cd",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9cf31b8d-a549-4b2e-bd49-58b2e333938f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6aa9b910-6056-43b6-a958-e3066c1e159e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0b0ee3be-55aa-4472-a072-7dc7dc4db413",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b4902251-e013-4764-9a8a-64f5ab6f0615",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "befd5f95-523c-4e27-8c6d-4e3788a0a7f1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6c7466d9-07de-46d1-8120-b43d9d537bf9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "27364e24-1124-4680-8eb9-0271c5fcadb2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "30deed68-7cdd-4f91-93c3-89476653a994",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "816145f8-4aea-400d-9bb6-3e2ac925b939",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "519a14a8-a562-45d4-8b8b-aece9c1517ed",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "39b3882c-9f71-49a8-b5bd-99f409594a83",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "47655092-1d87-460d-b436-d5c1064accdb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "52914f6e-1b09-4ce3-a6d7-cd850b644155",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d8dd18a4-6282-41c2-a018-0ccdc31017dd",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "876d5335-fd65-408b-83de-d680feaead98",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2924974a-ccc8-49e3-878a-2cf45b1a15c1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c4d8f2d7-f81c-4b2e-b4a5-65d8ebc8f854",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "464a69a6-a6d7-4b21-9ec0-8fc8778823f3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "945a3f41-a573-4fd0-9cbb-4da176c7c224",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6085d3b1-2a26-434d-a05c-829d6e8772a1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "706d77d1-a51b-47d6-a79e-66313ff35a78",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2d116fcd-2f59-4abc-b251-af5e085cb52c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

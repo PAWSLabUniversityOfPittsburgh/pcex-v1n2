@@ -1,0 +1,1561 @@
+{
+  "id" : "9d9680cf-eea6-4509-817b-9914f3ea0254",
+  "language" : "PYTHON",
+  "activityName" : "py_class_fish_2",
+  "activityGoals" : [ {
+    "id" : "a523de07-233d-48e6-b5b5-ae9136487bc6",
+    "name" : "Inheritance of Fish",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_class_fish_2",
+    "fileName" : "class_fish2.py",
+    "goalDescription" : "Construct a class Fish which describes the name and appearance of most fish. Create another class Trout, which inherits all the properties of the class Fish.",
+    "correctOutput" : "  File \"<string>\", line 7\n    self.skeleton = \\'skeleton\\'\n                               ^\nSyntaxError: unexpected character after line continuation character",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "f09cef6c-991a-4227-9ec9-a0c58353624c",
+      "number" : 1,
+      "content" : "# Step 1: Define the Parent class",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "fc11d58f-76d6-4543-9508-33686f94a9ce",
+      "number" : 2,
+      "content" : "class Fish:",
+      "commentList" : [ "The parent class defines properties, methods, and patterns which the child classes can inherit. Inheritance allows children classes to use the properties of parent class as if it were its own." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b10db2af-8e0c-4cec-b9ce-a92de6f4dacd",
+      "number" : 3,
+      "content" : "    # Step 1.1: Initialize the Fish class",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "6a20c263-97fe-4384-af99-d9d07986eabd",
+      "number" : 4,
+      "content" : "    def __init__(self, first_name, last_name=\"Fish\", fins=True):",
+      "commentList" : [ "The __init__ method allows us to initalize instance attributes of the Fish class. self represents the instance of the class, and we can access instance attributes, in this case first name, last name, skeleton, and eyelids witht the self keyword.", "The arguments in the __init__ method, which represent values within the class, must be passed in when the class is defined. The argument self is is automatically invoked when the class is defined, and does not need to be passed in. The __init__ method also run automatically when the class is initalized, and does not need to be called on specifically.", "last_name=\"Fish\" represents an optional argument. If the last name of the Fish is not passed in, the default value \"Fish\" Will be assigned to last_name. Otherwise, last_name will the passed in." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "2aee6f54-50d8-4974-8d46-8a69261c67db",
+      "number" : 5,
+      "content" : "        self.first_name = first_name",
+      "commentList" : [ "The instance methods of a class can be called anywhere within the class. Here, the first_name, last_name, skeleton, and eyelids of the Fish class is assigned to values passed in when the Fish class is invoked." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f0999db0-cba9-48a8-b1a2-58f217cdd916",
+      "number" : 6,
+      "content" : "        self.last_name = last_name",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7b2310fd-d9a8-4bda-b87a-56b7cd69e7aa",
+      "number" : 7,
+      "content" : "        self.skeleton = 'skeleton'",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e3b28611-499c-4cdb-a07a-633df61119c4",
+      "number" : 8,
+      "content" : "        self.eyelids = 'eyelids'",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "543355af-6a6a-473f-a6c0-dca71caa29da",
+      "number" : 9,
+      "content" : "    # Step 1.2: Define additional methods of the Fish class",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b17cf471-8725-4a1f-a3aa-10a9f1fbc25b",
+      "number" : 10,
+      "content" : "    def swim_backwards(self):",
+      "commentList" : [ "This method defines whether the fish can swim backwards. The argument self is automatically passed in when the method is called, so no arguments need to be passed in." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a14b950a-10c9-4ae0-a237-227313867fd8",
+      "number" : 11,
+      "content" : "        print(\"The fish can swim backwards.\")",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7ab5ee59-082f-41d6-b7da-3c7519abf0ec",
+      "number" : 12,
+      "content" : "# Step 2: Define a child class",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ba9a9bc4-16ec-4d2c-955d-0a1f5e39074f",
+      "number" : 13,
+      "content" : "class Shark(Fish):",
+      "commentList" : [ "A Child class is defined by passing the parent class as an argument in the child class. Child classes inherit properties and methods from the parent class, which the child class is able to use without declaring in its own class." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c2616811-f56b-4c97-880a-a72165ca9161",
+      "number" : 14,
+      "content" : "    def __init__(self, first_name, last_name=\"Shark\", skeleton=\"cartilage\", eyelids=True):",
+      "commentList" : [ "Writing a method in the child class which has the same name as one in the parent class will override the method in the parent class. When an instance of class Shark is created, it will use only the child class' __init__ method. In this case, this __init__ method overrides the inherited __init__ method class Fish.", "last_name, skeleton, and eyelids are optional parameters. If not passed in, they will have the default values of \"Shark\", \"cartilge\", and \"True\" respectively." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b5872a1a-73e7-42a5-aef4-0bfd57f8f7cb",
+      "number" : 15,
+      "content" : "        self.first_name = first_name",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "81d0269b-30f7-443f-b038-78668c12ebf6",
+      "number" : 16,
+      "content" : "        self.last_name = last_name",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6d3a6014-8984-4b56-ad93-6053a3bed130",
+      "number" : 17,
+      "content" : "        self.skeleton = skeleton",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b8d48c1d-33d8-4372-9121-0a318edf4e69",
+      "number" : 18,
+      "content" : "        self.eyelids = eyelids",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0f98aa4d-de03-44d1-a024-89de81b28362",
+      "number" : 19,
+      "content" : "    def swim_backwards(self):",
+      "commentList" : [ "Method swim_backwards will also override the swim_backwards method in the parent class." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c86f368a-96c2-479b-befa-dc9fb5708997",
+      "number" : 20,
+      "content" : "        print(\"The shark cannot swim backwards, but can sink backwards.\")",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6777cb29-27f9-4bcd-a962-ee097ed8888a",
+      "number" : 21,
+      "content" : "# Step 3: Test the classes",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "4b6fd52a-e594-4884-9f54-4ca90fd093f8",
+      "number" : 22,
+      "content" : "sammy = Shark(\"Sammy\")",
+      "commentList" : [ "An instance of the class Trout is created, with the first_name sammy. The last_name is not passed in, so the default values of \"Shark\" from the Shark class is assigned." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "daec25ae-9a1f-4f08-b10f-96b211baadf2",
+      "number" : 23,
+      "content" : "print(sammy.first_name + \" \" + sammy.last_name)",
+      "commentList" : [ "The first_name and last_name of the class instance sammy is defined by the Shark class" ],
+      "indentLevel" : 0
+    }, {
+      "id" : "72a09859-d268-4d29-a032-979fd7139420",
+      "number" : 24,
+      "content" : "print(sammy.eyelids)",
+      "commentList" : [ "Sammy's eyelids and skeleton is defined by the Shark class" ],
+      "indentLevel" : 0
+    }, {
+      "id" : "90c067ee-5943-480d-8344-3210b82a0312",
+      "number" : 25,
+      "content" : "print(sammy.skeleton)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a7f44e63-a893-4b25-884d-58898c2ae169",
+      "number" : 26,
+      "content" : "sammy.swim_backwards()",
+      "commentList" : [ "The method swim_backwards is called from the Shark class.", "Any method in the child class overrides the method with the same name in the parent class." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "586ee556-1fd1-46ac-9100-3a162539e49a",
+      "number" : 27,
+      "content" : "# Step 3: Test the classes",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "8e2ac884-60ee-49ab-916b-2bd87ffb1749",
+      "number" : 28,
+      "content" : "terry = Trout(\"Terry\")",
+      "commentList" : [ "An instance of the class Trout is created, with the first_name Terry. The last_name is not passed in, so the default values of \"Fish\" is assigned." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "8ec36a30-4afc-4ec1-a909-701cad949bb6",
+      "number" : 29,
+      "content" : "print(terry.first_name + \" \" + terry.last_name)",
+      "commentList" : [ "The first_name and last_name of the class instance terry is defined, and printed through the methods it inherited from the parent class Fish." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "1d1c7d24-d686-4c27-8ba9-674f3b0e647d",
+      "number" : 30,
+      "content" : "print(terry.skeleton)",
+      "commentList" : [ "The class instances skeleton and eyelids are called, as it is defined through the properties it inherits from the Fish class." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "3ebdfccf-0729-4091-a0cb-1e5f1b94ea64",
+      "number" : 31,
+      "content" : "print(terry.eyelids)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "bf83a7ba-38f1-4a57-bc21-a412d92cd6c5",
+      "number" : 32,
+      "content" : "terry.swim_backwards()",
+      "commentList" : [ "The method swim_backwards is called, as it is inherited from the Fish class." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "f8ac9c7c-5134-4f68-9eec-7642691deda5",
+      "line" : {
+        "id" : "8d4b40f8-2ab1-4831-8051-e8c7b8e4cf6e",
+        "number" : 0,
+        "content" : "",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "b4513b5b-1c24-468a-9206-fb05919a5eff",
+      "line" : {
+        "id" : "c949e551-daf3-4e28-8174-c86a77f306c3",
+        "number" : 0,
+        "content" : "",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "88fc1bdd-2c04-4225-aab1-a1b4a392876e",
+      "line" : {
+        "id" : "70d4b7c7-6ac7-43b5-900e-74a2d74b945a",
+        "number" : 0,
+        "content" : "",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "f9a799cf-4138-43f8-bf0a-dd47ea698e3d",
+      "line" : {
+        "id" : "6a20c263-97fe-4384-af99-d9d07986eabd",
+        "number" : 4,
+        "content" : "    def __init__(self, first_name, last_name=\"Fish\", fins=True):",
+        "commentList" : [ "The __init__ method allows us to initalize instance attributes of the Fish class. self represents the instance of the class, and we can access instance attributes, in this case first name, last name, skeleton, and eyelids witht the self keyword.", "The arguments in the __init__ method, which represent values within the class, must be passed in when the class is defined. The argument self is is automatically invoked when the class is defined, and does not need to be passed in. The __init__ method also run automatically when the class is initalized, and does not need to be called on specifically.", "last_name=\"Fish\" represents an optional argument. If the last name of the Fish is not passed in, the default value \"Fish\" Will be assigned to last_name. Otherwise, last_name will the passed in." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "The __init__ method allows us to initalize instance attributes of the Fish class. self represents the instance of the class, and we can access instance attributes, in this case first name, last name, skeleton, and eyelids witht the self keyword.", "The arguments in the __init__ method, which represent values within the class, must be passed in when the class is defined. The argument self is is automatically invoked when the class is defined, and does not need to be passed in. The __init__ method also run automatically when the class is initalized, and does not need to be called on specifically.", "last_name=\"Fish\" represents an optional argument. If the last name of the Fish is not passed in, the default value \"Fish\" Will be assigned to last_name. Otherwise, last_name will the passed in." ]
+    }, {
+      "id" : "cb72987f-63f3-47c3-a9ec-dd04f3b88000",
+      "line" : {
+        "id" : "ba9a9bc4-16ec-4d2c-955d-0a1f5e39074f",
+        "number" : 13,
+        "content" : "class Shark(Fish):",
+        "commentList" : [ "A Child class is defined by passing the parent class as an argument in the child class. Child classes inherit properties and methods from the parent class, which the child class is able to use without declaring in its own class." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "A Child class is defined by passing the parent class as an argument in the child class. Child classes inherit properties and methods from the parent class, which the child class is able to use without declaring in its own class." ]
+    }, {
+      "id" : "0b86c7b2-0467-45eb-b20f-3d66f5383bbe",
+      "line" : {
+        "id" : "c2616811-f56b-4c97-880a-a72165ca9161",
+        "number" : 14,
+        "content" : "    def __init__(self, first_name, last_name=\"Shark\", skeleton=\"cartilage\", eyelids=True):",
+        "commentList" : [ "Writing a method in the child class which has the same name as one in the parent class will override the method in the parent class. When an instance of class Shark is created, it will use only the child class' __init__ method. In this case, this __init__ method overrides the inherited __init__ method class Fish.", "last_name, skeleton, and eyelids are optional parameters. If not passed in, they will have the default values of \"Shark\", \"cartilge\", and \"True\" respectively." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "Writing a method in the child class which has the same name as one in the parent class will override the method in the parent class. When an instance of class Shark is created, it will use only the child class' __init__ method. In this case, this __init__ method overrides the inherited __init__ method class Fish.", "last_name, skeleton, and eyelids are optional parameters. If not passed in, they will have the default values of \"Shark\", \"cartilge\", and \"True\" respectively." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "9336cfc9-a4b7-4b23-9901-3ceb54f30a69",
+    "name" : "Inheritance of Fish",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_class_fish_2",
+    "fileName" : "class_fish2_challenge.py",
+    "goalDescription" : "Construct a class Fish which describes the name and appearance of most fish. Create another class Shark, which inherits the properties of the class Fish but has some unique ones. Finally, print the characteristics of an instance of a Shark class.",
+    "correctOutput" : "Sammy Shark\ncartilage\nSharks have sharp teeth\nThe fish do not like to be touched",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "38f954c1-4cf8-46b0-b9cd-1a8b1aeb35f8",
+      "number" : 1,
+      "content" : "# Step 1: Define the Parent class",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f1538280-bebb-4b7f-a24c-20b39e1038ed",
+      "number" : 2,
+      "content" : "class Fish:",
+      "commentList" : [ "The parent class defines properties, methods, and patterns which the child classes can inherit. Inheritance allows children classes to use the properties of parent class as if it were its own." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0997257d-d6b5-4202-b177-b663c01a6ab6",
+      "number" : 3,
+      "content" : "    # Step 1.1: Initialize the Fish class with first_name and last_name. Default last_name is set to \"Fish\".",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "14b0b142-004f-4e29-9532-e6d1b68408a1",
+      "number" : 4,
+      "content" : "    def __init__(self, first_name, last_name=\"Fish\"):",
+      "commentList" : [ "The __init__ method allows us to initalize instance attributes of the Fish class. self represents the instance of the class, and we can access instance attributes, in this case first name, last name, skeleton, and eyelids witht the self keyword.", "The arguments in the __init__ method, which represent values within the class, must be passed in when the class is defined. The argument self is is automatically invoked when the class is defined, and does not need to be passed in. The __init__ method also run automatically when the class is initalized, and does not need to be called on specifically.", "last_name=\"Fish\" represents an optional argument. If the last name of the Fish is not passed in, the default value \"Fish\" Will be assigned to last_name. Otherwise, last_name will the passed in." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "01f3f37f-0e4e-418b-988d-2fabc6340787",
+      "number" : 5,
+      "content" : "        self.first_name = first_name",
+      "commentList" : [ "The instance methods of a class can be called anywhere within the class. Here, the first_name, last_name, skeleton, and eyelids of the Fish class is assigned to values passed in when the Fish class is invoked." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d88ea914-bd12-4ab9-be4b-8e3e536884c6",
+      "number" : 6,
+      "content" : "        self.last_name = last_name",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e5c9492e-b194-4732-8c10-8e2daef45bfc",
+      "number" : 7,
+      "content" : "        self.fins = fins",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b6c2f3cf-0b15-4ad3-b69d-54382c4068df",
+      "number" : 8,
+      "content" : "    # Step 1.2: Define additional methods of the Fish class",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "2d0a8a48-c0e1-4d7c-88e9-dcfc9ee29da3",
+      "number" : 9,
+      "content" : "    def characteristics(self):",
+      "commentList" : [ "This method defines whether the fish can swim backwards. The argument self is automatically passed in when the method is called, so no arguments need to be passed in." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a6b3758b-5761-4dc1-a7bc-0d835f8d0311",
+      "number" : 10,
+      "content" : "        print(\"The fish do not like to be touched\")",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0226b7de-1189-427d-bd1c-eea870899e07",
+      "number" : 11,
+      "content" : "# Step 2: Define a child class",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "eb388051-b896-4ffd-8e47-ce509cc63560",
+      "number" : 12,
+      "content" : "class Shark(Fish):",
+      "commentList" : [ "A Child class is defined by passing the parent class as an argument in the child class. Child classes inherit properties and methods from the parent class, which the child class is able to use without declaring in its own class." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "74de54d8-727f-4dcb-a013-11d4ed3c6492",
+      "number" : 13,
+      "content" : "    # Step 2.1: Write the __init__() method which will override the __init__ method of the parent class, listing the Shark's default last_name as \"Shark\" and the default skeleton is made from cartilage.",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "4494c0fb-834f-4093-a086-a6e98dfcb165",
+      "number" : 14,
+      "content" : "    def __init__(self, first_name, last_name=\"Shark\", skeleton=\"cartilage\"):",
+      "commentList" : [ "Writing a method in the child class which has the same name as one in the parent class will override the method in the parent class. When an instance of class Shark is created, it will use only the child class' __init__ method. In this case, this __init__ method overrides the inherited __init__ method class Fish.", "last_name, skeleton, and eyelids are optional parameters. If not passed in, they will have the default values of \"Shark\", \"cartilge\", and \"True\" respectively." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "fb99d951-7652-4ef4-a2e1-948a1b363bdc",
+      "number" : 15,
+      "content" : "        self.first_name = first_name",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5272ab09-8adb-44c0-8155-c2fd4f34b69d",
+      "number" : 16,
+      "content" : "        self.last_name = last_name",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "12ed7d36-0c97-4d03-9ed5-6b41e489176e",
+      "number" : 17,
+      "content" : "        self.skeleton = skeleton",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "52ca1b5a-6979-4eb1-bfa6-2417180bccbf",
+      "number" : 18,
+      "content" : "    # Step 2.2: Write the characteristics() method which will override the method with the same name in the parent class, but import the characteristics() method from the parent class.",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "0544aa83-f77c-46bd-bc4a-1844cc090bfc",
+      "number" : 19,
+      "content" : "    def characteristics(self):",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a4faf053-c9d4-4c77-aa42-3cfce592046d",
+      "number" : 20,
+      "content" : "        print(\"Sharks have sharp teeth\")",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d78e6d6e-25fe-404f-b37f-3dcd92eb5ea6",
+      "number" : 21,
+      "content" : "        Fish.characteristics(self)",
+      "commentList" : [ "Method swim_backwards will also override the swim_backwards method in the parent class. Find a way to import the characteristics() method from the parent class after it has been overriden." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a78c8afc-4133-417d-a134-61185ad9bcfa",
+      "number" : 22,
+      "content" : "# Step 3: Test the classes",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "05ec4e8a-79bd-4816-acc4-46c0745442d9",
+      "number" : 23,
+      "content" : "sammy = Shark(\"Sammy\")",
+      "commentList" : [ "An instance of the class Trout is created, with the first_name sammy. The last_name is not passed in, so the default values of \"Shark\" from the Shark class is assigned." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "4f34e5ce-b9a5-45d4-91bd-6ec9e966df18",
+      "number" : 24,
+      "content" : "print(sammy.first_name + \" \" + sammy.last_name)",
+      "commentList" : [ "The first_name and last_name of the class instance sammy is defined by the Shark class" ],
+      "indentLevel" : 0
+    }, {
+      "id" : "55e924e6-098b-43b4-b110-290a5091db7a",
+      "number" : 25,
+      "content" : "print(sammy.skeleton)",
+      "commentList" : [ "Sammy's eyelids and skeleton is defined by the Shark class" ],
+      "indentLevel" : 0
+    }, {
+      "id" : "58c53b87-8c9a-46b8-9b6c-7e2b6ebaa410",
+      "number" : 26,
+      "content" : "sammy.characteristics()",
+      "commentList" : [ "The method characteristics() is called from the Shark class, but is inherited from the Fish class. It overrides the method with the same name in the parent class." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "1639938a-d16b-4a34-8445-46b4277c7461",
+      "line" : {
+        "id" : "7c784310-1b07-4b22-a0d5-5756d0205b56",
+        "number" : 0,
+        "content" : "def __init__(self, first_name, last_name):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "00b81596-2c61-4e7c-967e-0ab906705a4a",
+      "line" : {
+        "id" : "65ebe3b2-6736-40b9-958b-1fd54308aece",
+        "number" : 0,
+        "content" : "def __init__(self, first_name, last_name, skeleton):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "0e0ac214-17cc-4b74-8df2-af5838892959",
+      "line" : {
+        "id" : "cbab4f4f-7223-4ce7-b211-3e0fac46f15a",
+        "number" : 0,
+        "content" : "Fish.characteristics()",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "4c6f5bf8-5266-44e9-8c2f-06d9642687a4",
+      "line" : {
+        "id" : "a8ba4628-9b97-4ba1-acbe-4becdd4f0212",
+        "number" : 0,
+        "content" : "return Fish.characteristics()",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "b014494d-1c50-4750-a80a-b740d89b66cb",
+      "line" : {
+        "id" : "14b0b142-004f-4e29-9532-e6d1b68408a1",
+        "number" : 4,
+        "content" : "    def __init__(self, first_name, last_name=\"Fish\"):",
+        "commentList" : [ "The __init__ method allows us to initalize instance attributes of the Fish class. self represents the instance of the class, and we can access instance attributes, in this case first name, last name, skeleton, and eyelids witht the self keyword.", "The arguments in the __init__ method, which represent values within the class, must be passed in when the class is defined. The argument self is is automatically invoked when the class is defined, and does not need to be passed in. The __init__ method also run automatically when the class is initalized, and does not need to be called on specifically.", "last_name=\"Fish\" represents an optional argument. If the last name of the Fish is not passed in, the default value \"Fish\" Will be assigned to last_name. Otherwise, last_name will the passed in." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "The __init__ method allows us to initalize instance attributes of the Fish class. self represents the instance of the class, and we can access instance attributes, in this case first name, last name, skeleton, and eyelids witht the self keyword.", "The arguments in the __init__ method, which represent values within the class, must be passed in when the class is defined. The argument self is is automatically invoked when the class is defined, and does not need to be passed in. The __init__ method also run automatically when the class is initalized, and does not need to be called on specifically.", "last_name=\"Fish\" represents an optional argument. If the last name of the Fish is not passed in, the default value \"Fish\" Will be assigned to last_name. Otherwise, last_name will the passed in." ]
+    }, {
+      "id" : "e1516f08-f93a-4f58-9551-a272337117e8",
+      "line" : {
+        "id" : "4494c0fb-834f-4093-a086-a6e98dfcb165",
+        "number" : 14,
+        "content" : "    def __init__(self, first_name, last_name=\"Shark\", skeleton=\"cartilage\"):",
+        "commentList" : [ "Writing a method in the child class which has the same name as one in the parent class will override the method in the parent class. When an instance of class Shark is created, it will use only the child class' __init__ method. In this case, this __init__ method overrides the inherited __init__ method class Fish.", "last_name, skeleton, and eyelids are optional parameters. If not passed in, they will have the default values of \"Shark\", \"cartilge\", and \"True\" respectively." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "Writing a method in the child class which has the same name as one in the parent class will override the method in the parent class. When an instance of class Shark is created, it will use only the child class' __init__ method. In this case, this __init__ method overrides the inherited __init__ method class Fish.", "last_name, skeleton, and eyelids are optional parameters. If not passed in, they will have the default values of \"Shark\", \"cartilge\", and \"True\" respectively." ]
+    }, {
+      "id" : "5f88a9ed-b82c-4fc2-8123-896b0d0e983c",
+      "line" : {
+        "id" : "d78e6d6e-25fe-404f-b37f-3dcd92eb5ea6",
+        "number" : 21,
+        "content" : "        Fish.characteristics(self)",
+        "commentList" : [ "Method swim_backwards will also override the swim_backwards method in the parent class. Find a way to import the characteristics() method from the parent class after it has been overriden." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "Method swim_backwards will also override the swim_backwards method in the parent class. Find a way to import the characteristics() method from the parent class after it has been overriden." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "f81c428e-dee0-49d7-8304-09d2fa94c194",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f152ab10-c196-4eba-a525-cbc67ad7c275",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "03e67f45-d018-4ddf-863e-1a738d3e18b7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f4406acd-35e9-4610-8517-fe0810ac881e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9e446b24-82c5-4873-ac52-b28cc3465b05",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "cd53490b-09e7-4928-91f0-91558689969f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5f4d83d4-5f26-4631-a39d-8841c51f1960",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0b5a5a4d-f58a-4add-affd-312732129f60",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "cea1ff45-8054-4be0-a67a-7b4042003c8a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "622b5203-562b-490b-abd0-20a29c9f39e4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "40b6b708-7812-4125-9d5b-1cb0b1f3c047",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "335b36cf-bf1e-44fe-b208-74ae0d73d468",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1503f2f6-eade-443f-abd6-ef7d9f52c0aa",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "33fb0e78-f38f-4ab9-a5df-bd6f0f11b8f7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1c7220bd-904a-452a-b78e-c2994743cdd3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b57b25c7-2efd-4e6d-b046-debacf050a60",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "684c5e4a-12a2-435d-b850-d3c14718007b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fb48e00d-b31d-4d63-acdc-8090f9607583",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "00f57c7b-6a84-42bb-b73d-744050bb6af3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "330b1ac7-f574-4ee7-9d76-6084788aef0a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d078bc1d-2db6-4d0d-993b-d6691db07ecd",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "573035f9-34d0-41f8-8f08-2c45abdfe810",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a912210f-6789-4696-9f41-be59d7377926",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ddb34fda-37ce-462c-86ea-d3d42c19473c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7ec01990-2eeb-4f45-b7d5-37ca30fdc568",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "60937d8a-20d1-47bd-9c53-eaadb0dc1a12",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "83c96fe5-5c3d-400b-9e79-9f7d570d6e30",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a39b59aa-18f4-4b0b-9199-77bfe7d9e3ad",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b3631b6a-3345-4794-a912-b6e628b69425",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "165f4f3f-256f-4080-9dfe-f34fb5229d63",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c3229e9b-36d9-47fc-9d3f-73ab01a52f07",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b8913302-3f29-4b28-959c-5f367bce006e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b1e3a56c-a341-4a53-9cb9-a547ccd0a119",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4f08b039-76cd-49a8-9ca8-76b6c20f145e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f87ea411-5ea0-44be-978f-0df0e1548bb9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f0c8e20b-5942-469e-92f5-dbdafb973043",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2a0a6ad9-6470-4866-99c9-8efbd025556c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "efdf72c1-4750-4e2c-b2e9-0f91d333a2c6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f7c5a6e6-373a-4257-a922-a14926fac76e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e41dc111-aa83-4011-ac0d-ad7176ea0d87",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "875f9d48-45c5-4231-a7c5-81540012f44f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a90e82ba-cbbc-44ec-9666-b9863cf4490d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d4005dc6-6dc8-4c7c-9050-306d1b0efdca",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3d00bee8-401a-4ba0-9280-ba451f5659c8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fa882266-0a67-445e-99ec-2967fddc934f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7f7c223b-b199-4984-b51d-ea54f582d9f5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5cde7332-748b-4681-99c2-a788513e5d24",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4550e7b0-6347-4dda-96fa-9d2497ba5319",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "dfcd0458-08b4-4f14-b8f1-1f15a4e0b647",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d3a6503a-2d06-4177-91fc-714ec992c815",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "344542e2-b6f6-4a5f-8170-646a8ccc1097",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "732bd598-e315-4430-960a-3a2d11c2d11f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6391d8f2-32db-492d-93cc-406591452ede",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "505cc002-7ad0-411e-9aa2-467e126a9606",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8e4be60d-1190-4b69-a07f-efb0bddf7c3a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "dbdc1d92-56d9-4b67-ad59-63c6bb3a644c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a795c8d9-5adb-4b6c-ab76-4f12d1560d69",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c8e07356-bf0e-497d-80ba-cf2e52a24c9d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a7f69842-120b-4e40-92cd-107eb69294e5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "56ce57ef-c072-4ee5-9d17-8e4e2de9daa3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2ff62a21-c1ea-4cab-84c8-ab9ebd9ebddc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "da54570b-952a-4675-9441-b02b1bca49c3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2dd872d2-aa9a-4131-8ef5-bf4f360993bd",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f5bac767-da2b-4fdb-9bf6-6ec54d51fcb5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "aaba1928-deec-490c-8bc9-e6bbaed80c9e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c2565531-4eb5-4251-af2e-c6238d7f74c5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "72dea3c9-adc5-4a06-a70f-15ef01f0be90",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3c8c89d0-cee3-46e7-b189-3a115a01a484",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "442320e5-f9ab-4215-9957-1d01e501c6e6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c5417869-1ffc-4c1c-8b33-16b23962493f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "265c4d09-c40d-46af-83dc-a4a2e17caa8c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e81bd274-6c27-4fdc-b6e6-fe4f9268f6c3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d8d395a5-3d78-4194-9367-f902f0dab780",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7d35b739-3c8d-4788-b2bf-4fc5b0d677db",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e5db4de1-0213-4be7-ad0b-ce14eea96be9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f033d3a4-e086-4d45-acb7-92ec17c6d97c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "61157a35-8abc-4844-9921-f143445997b9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "bf2f0e54-e055-4966-b416-53323d2de0b0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "94b70c93-5c0f-4f7a-b48e-381cafd65fb7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8d2bdb06-baa5-46e3-9b86-f98e3aa8fd39",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3c97e85c-5622-401b-b2f6-c6c16dcc4bd0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d07f879e-3e19-4a9a-a87a-9879d70ced08",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1c64410e-3f48-4b04-9ea6-88a22fb2e76b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "80a2b31b-1e9b-46c2-b7eb-cdc3c1772410",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b60d9b2a-4b7c-4a18-8c26-3550db861aee",
+      "alternativeTileIds" : "14b0b142-004f-4e29-9532-e6d1b68408a1,d78e6d6e-25fe-404f-b37f-3dcd92eb5ea6,4494c0fb-834f-4093-a086-a6e98dfcb165",
+      "output" : "  File \"<string>\", line 19\n    def characteristics(self):\n                             ^\nIndentationError: unindent does not match any outer indentation level",
+      "userInput" : ""
+    }, {
+      "id" : "b4424fce-82ee-45d2-a903-d1d157828d62",
+      "alternativeTileIds" : "4494c0fb-834f-4093-a086-a6e98dfcb165,14b0b142-004f-4e29-9532-e6d1b68408a1,d78e6d6e-25fe-404f-b37f-3dcd92eb5ea6",
+      "output" : "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n  File \"<string>\", line 17, in __init__\nNameError: name 'skeleton' is not defined",
+      "userInput" : ""
+    }, {
+      "id" : "9fef1ed1-9551-4676-bfe9-d616ec31d416",
+      "alternativeTileIds" : "4494c0fb-834f-4093-a086-a6e98dfcb165,d78e6d6e-25fe-404f-b37f-3dcd92eb5ea6,14b0b142-004f-4e29-9532-e6d1b68408a1",
+      "output" : "  File \"<string>\", line 19\n    def characteristics(self):\n                             ^\nIndentationError: unindent does not match any outer indentation level",
+      "userInput" : ""
+    }, {
+      "id" : "b1045dc9-6e12-43a8-a850-3082daa58aad",
+      "alternativeTileIds" : "d78e6d6e-25fe-404f-b37f-3dcd92eb5ea6,4494c0fb-834f-4093-a086-a6e98dfcb165,14b0b142-004f-4e29-9532-e6d1b68408a1",
+      "output" : "  File \"<string>\", line 9\n    def characteristics(self):\n                             ^\nIndentationError: unindent does not match any outer indentation level",
+      "userInput" : ""
+    }, {
+      "id" : "edf3bc9a-cd16-4560-a9f0-03e555ee85d2",
+      "alternativeTileIds" : "d78e6d6e-25fe-404f-b37f-3dcd92eb5ea6,14b0b142-004f-4e29-9532-e6d1b68408a1,4494c0fb-834f-4093-a086-a6e98dfcb165",
+      "output" : "  File \"<string>\", line 9\n    def characteristics(self):\n                             ^\nIndentationError: unindent does not match any outer indentation level",
+      "userInput" : ""
+    }, {
+      "id" : "e4a0ef50-67a7-4572-ba49-9b41cb8096ce",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3d7e8e16-d4b6-4f35-943b-e0697635671f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "32da32d6-fb5e-41a8-91b5-f347a54765b8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2f07dcae-213b-4d5d-9362-670f8ff32d9f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d3e72156-c1c2-4f72-9ac4-aae7d5e55d53",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "66c997a3-11e7-4fdb-88a0-d67f93f9d5ed",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b752980d-6a60-4800-a3f2-4e7bf0ac1afb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "14838de5-b5ac-4e5b-97ed-5fb631392a9c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "469d4994-5b61-47f5-87ad-a27575571a55",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8e60c39b-1041-4bed-80e3-5dafa4e7b169",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2cbbfd62-0b5d-4b9e-ade1-58a3497ecaf0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "028f2692-8b4f-425d-9b92-d7c656f94241",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "983e2c45-5297-4c8e-ad78-41dc54dc6f0b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "84170b3e-a7a2-44d6-b674-aa97d1147c89",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ff450870-eddd-4162-a817-7387cf1fda15",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3ca8209a-3221-4723-86c7-9583a0194a6e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d13fa68a-7d7d-4d1b-8731-6760dccbbb3a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "29b42b7c-069a-42b5-9788-255f0eae8771",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f57afc2a-1d0a-4d20-a0c4-85fbc92b5754",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9f857b6f-9f6b-4a45-90bb-dfe0a47a864e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ae556689-f556-4adf-b82d-6e23854c392b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2eb772fa-9c86-4ea9-acf8-4dd3dff53eca",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "eb27d782-cd21-4880-a0d1-0ac9da5d46e0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e6704119-a185-4b97-afaa-6770a8a3c7c8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "affa0b4e-959c-4a5c-8e6c-51f68e33d8e5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5629d894-25f9-4283-b184-865cb3732d7b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4f39244f-c813-48cf-94f0-44f49d38d707",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b58be136-4cea-4d54-b250-357aa2f54d76",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "156ae141-e8a5-4e52-90bd-6fc948963406",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "24c50140-4531-4370-838c-44ec4c3e29e3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3181b6af-b5e8-4bab-b19a-cbb0c23e9153",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "176a5531-87be-4352-8b4c-5b515c49dcfe",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ece7326e-1919-4da7-97c9-44b6b9c3e3c8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "87341ed8-7582-431e-8234-f3106428e2ae",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "69044298-e683-44c6-b99c-7f4d360b4d56",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5623d8f7-c635-43d0-a77d-97360381c788",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "412e19ee-8e91-4291-8aff-8ca3622c6bd5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8886f32b-6704-409e-a8b5-b647c1e6acda",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4ce92fe9-8d60-4d03-b45f-0b80bc2d42b7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "16c7a629-a215-4f95-826d-3ad0b2627506",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9e2d6553-d972-4aeb-a377-3b5655c2308b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a457e319-09cd-4395-aab9-12f6d1757fbb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5ad2fb70-ad2b-4f14-9cb6-5e0a773f367a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4ea7c0af-a1ba-495c-bafb-02f2e7b3e013",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "cbb06cc3-8763-4dae-9c24-3514383aac5a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "787d23a8-86fe-4dba-b85b-56d38bcc0e29",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1cc5da98-163b-4a94-a6c7-9b61860b9497",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f6c7e32e-6af5-4b7f-a8c7-75cf89c97a4d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e0e70eda-ea9a-4833-8d4d-bc7d103cc040",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b8005780-9a76-4690-acff-0e970360326e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f19aba51-23a9-4a0c-8048-cb7384ad68d4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1c352072-3053-44a3-8a74-806babc110ac",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9f25ac53-f59e-4813-a36d-b74ef2079177",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f24f1c94-b94e-4adc-afcb-17d5229ef1d4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8220ed65-132a-43f1-baeb-245cfb16bfde",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0c2ce00e-8f10-4cb3-9eba-b861b2477b51",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c78b7d60-2e2c-41bf-ab70-59bb62d49a57",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c602828a-9ec8-4c56-abd7-1d35ecaf8672",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "14127be8-85d7-4379-b373-c821af0fce48",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "09ff1555-dfa0-41fd-a3d8-218870258b45",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "413c3a5e-2a4f-4190-a6ca-0a24caf5bc2f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "11410d7f-0704-4690-93c7-89d06a297422",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5717412f-6b72-46a7-a04b-e7999363420a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c7e5f609-49f2-4993-90b9-1aa20408e706",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b2c03e75-051b-43d6-b0a1-7717c6ad31a2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4a7c9d5c-bb40-46df-b07f-efd5c1bdc4dc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3608b036-1e0a-4105-b6cb-f1d49136ea40",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8af7f944-72bd-4cb4-9c22-9f701a2d4cba",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "bfd258e5-1d31-4827-990c-c0786f4fce6e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "82699af7-7a6a-48c2-a863-8e3757076fa5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "56364629-c71b-4654-b006-ee6f54d07085",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5d0ad2e8-3173-4915-b679-05599318ba87",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d88a4ba5-7611-4be0-9e4a-c59df88e8e4d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1efdffea-89c6-41eb-90b2-73f0095b5389",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e5fe6945-c221-45b1-aa75-645fa486e6a4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2e29d5e9-e647-4091-a31e-9104a8173607",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "bf7c5df5-7c61-4471-8f4c-15a943642a4e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "303e6e62-e6c5-47ee-9984-0927764bdc43",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b4c1a2d3-9525-4d56-8d9a-704f91e83133",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d7ba1fa1-22e8-4a12-9c25-505b2c1e17d8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "26545338-9bdb-4f6c-93b7-95fa018f1667",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3a373f34-8b79-47c5-be99-90786ddb439e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "87746435-b92c-4cdb-ac33-91ebb0b155b3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "57f05d46-2511-43ae-848f-73ac28fdc671",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "78239d1a-b008-45a0-bdb2-076ea6a235d5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f31fa94f-e6d1-4d65-9ca3-29b21ca00b3e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e91b9100-263a-4fdf-813a-1eceeb7b455a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f1d937af-232c-4064-822f-07e9bbfd242a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9c432cc9-6a96-417b-bab8-231fcf5f18b4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1a27a235-be6d-4ef7-b3cd-ea7700ea9494",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d2f667e0-dce2-4a16-b2e0-1c68450eb012",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fdb32a71-a0d0-4387-a186-10263ecb9840",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "095d1bbd-574b-46ff-9d92-7311ed068b57",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ddc452f5-ffc7-4484-bfb9-63d6df3c74e7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "28a3686b-2d74-48ee-81e1-c80e574c7ea2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "82ea1672-fb94-4170-9405-bffcd4a32e97",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c63fd8df-8a2e-4153-b627-4610c520ff87",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "be81f81b-e95e-42d3-af63-ba9df2751766",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "dde8cec7-2936-480c-8c46-1afcad938129",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9dc5a3ba-38fa-4653-aefc-471015f3af6c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "db5f4fc7-f536-4628-9b6e-05c41578976c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5bce6f9b-5977-435b-837e-c523f0e81c50",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a0b050ed-e8a1-4488-810b-3c40cbeaf80f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "42bd841e-77ae-424a-a12d-e33242dbb1bb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7b8a58c7-2492-40e2-9dc9-e078f81ed36c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fd037595-a94d-48bf-85bd-31d523429282",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ff923a7a-bb32-4137-b5c4-b6542ae18a50",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "096226ef-0b3c-461c-a092-857fd9f3213d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5a9b4e3f-f7ce-424d-b01d-f72239b4d708",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "615d78a9-d3c0-4589-b9a9-26b7603e9af1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b20a6248-1804-490b-bf4a-2457acbbd755",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fb7f5960-341d-446e-98b8-b32473a547f0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9af00f72-5461-4f20-8632-a73723669864",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "330c87dd-d794-4f89-aaed-ecbb893911bd",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6b3e9686-9be9-418c-899e-401ce9d33305",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c54762ba-7ed6-49cc-9bf0-3eb5ca0626d4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "315f45d3-3c92-462c-8207-b19304ff5328",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "19f32427-0d4c-4744-910f-9d2ba8df68ef",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fa1f0214-b60b-47c0-984f-d540e6ae2756",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fe112584-6e16-4b3a-87d7-3aad72286e38",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

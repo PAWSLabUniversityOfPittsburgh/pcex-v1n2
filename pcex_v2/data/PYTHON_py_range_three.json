@@ -1,0 +1,206 @@
+{
+  "id" : "213818e5-b6cf-48a7-8d20-02525e67efda",
+  "language" : "PYTHON",
+  "activityName" : "py_range_three",
+  "activityGoals" : [ {
+    "id" : "bdc3c939-fb9f-4db7-b483-19cb04ae4e08",
+    "name" : "Printing Sequence of Numbers with a Gap Between Adjacent Values (Case 1) ",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_range_three",
+    "fileName" : "py_range3_1.py",
+    "goalDescription" : "Construct a program that prints a sequence of numbers from 1 (inclusive) to 16 (exclusive) in increments of 4.",
+    "correctOutput" : "1\n5\n9\n13",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "1eefabb8-06c6-4541-9b6a-b26b9e512e5a",
+      "number" : 1,
+      "content" : "#Step 1: Iterate through the numbers in the sequence",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "65f1ca85-cc5a-4732-807d-5471cf91b109",
+      "number" : 2,
+      "content" : "for num in range(1, 15, 4): ",
+      "commentList" : [ "We need to repeat printing the numbers that are in a sequence from 1 (inclusive) to 16 (exclusive). To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop a certain number of times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop.<br><br>We use the range function because it generates a sequence of numbers for the for loop. Here, we want a sequence of every fourth number beginning with 1 and continuing up to but not including 15. We get this sequence by calling the function range(1,15,4).", "The last number in the range function specifies how much to increase each successive integer in the sequence, if this is omitted then step defaults to 1. Since we want to print only every fourth number, we set the step to 4.<br><br>Note that all statements inside the loop need to be indented with respect to the loop header." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9bd9d8fb-46d4-4692-b44c-a3a2822e41f8",
+      "number" : 3,
+      "content" : "    #Step 1.1: Print each number in the sequence",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "682e7a04-b023-4119-b9fc-290befd03d80",
+      "number" : 4,
+      "content" : "    print(num)",
+      "commentList" : [ "This statement prints each number in the sequence to the default standard output stream. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    } ],
+    "distractorList" : [ {
+      "id" : "e88f59a5-5a66-4f01-8055-6c515614cf5d",
+      "line" : {
+        "id" : "500ff065-46b0-4532-8110-0ebf4e495382",
+        "number" : 0,
+        "content" : "for num in range(1, 16, 1):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "30d913ed-3073-48fb-81bc-9c4f72bf3f80",
+      "line" : {
+        "id" : "6a1ff08f-8982-49fc-8050-b4e11575fc59",
+        "number" : 0,
+        "content" : "for num in range(1, 16, 2):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "da1e6435-e81e-481d-bc3f-d6103219e4b7",
+      "line" : {
+        "id" : "04bd569e-3e18-49c3-8214-dad6c7a33d69",
+        "number" : 0,
+        "content" : "for num in range(1, 17, 4):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "4c14420f-ab42-4bf3-a4fe-e394612a6aa1",
+      "line" : {
+        "id" : "9a5ade77-c01e-41aa-b0a4-a32f1ff58878",
+        "number" : 0,
+        "content" : "for num in range(4, 1, 15):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "70ee5020-8e24-4b87-a85c-13f7ae4fd381",
+      "line" : {
+        "id" : "65f1ca85-cc5a-4732-807d-5471cf91b109",
+        "number" : 2,
+        "content" : "for num in range(1, 15, 4): ",
+        "commentList" : [ "We need to repeat printing the numbers that are in a sequence from 1 (inclusive) to 16 (exclusive). To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop a certain number of times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop.<br><br>We use the range function because it generates a sequence of numbers for the for loop. Here, we want a sequence of every fourth number beginning with 1 and continuing up to but not including 15. We get this sequence by calling the function range(1,15,4).", "The last number in the range function specifies how much to increase each successive integer in the sequence, if this is omitted then step defaults to 1. Since we want to print only every fourth number, we set the step to 4.<br><br>Note that all statements inside the loop need to be indented with respect to the loop header." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We need to repeat printing the numbers that are in a sequence from 1 (inclusive) to 16 (exclusive). To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop a certain number of times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop.<br><br>We use the range function because it generates a sequence of numbers for the for loop. Here, we want a sequence of every fourth number beginning with 1 and continuing up to but not including 15. We get this sequence by calling the function range(1,15,4).", "The last number in the range function specifies how much to increase each successive integer in the sequence, if this is omitted then step defaults to 1. Since we want to print only every fourth number, we set the step to 4.<br><br>Note that all statements inside the loop need to be indented with respect to the loop header." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "76ce5cab-6422-47f5-871f-80a04fa12a0a",
+    "name" : "Printing Sequence of Numbers with a Gap Between Adjacent Values (Case 2) ",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_range_three",
+    "fileName" : "py_range3_2.py",
+    "goalDescription" : "Construct a program that prints a sequence of numbers from 7 (inclusive) to 35 (inclusive) in increments of 7.",
+    "correctOutput" : "7\n14\n21\n28\n35",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "b655eb3d-e955-4f41-8f73-c84f04263ba0",
+      "number" : 1,
+      "content" : "#Step 1: Iterate through the numbers in the sequence",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "1ff4ac89-d186-4366-9c2b-c68bf12032dc",
+      "number" : 2,
+      "content" : "for num in range(7, 36, 7): ",
+      "commentList" : [ "We need to repeat printing the numbers that are in a sequence from 7 (inclusive) to 35 (inclusive). To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop a certain number of times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop.<br><br>Here, we want a sequence of every seventh number beginning with 7 and continuing up to but not including 36. We get this sequence by calling the function range(7,36,7).", "The last number in the range function specifies how much to increase each successive integer in the sequence, if this is omitted then step defaults to 1. Since we want to print only every seventh number, we set the step to 7.<br><br>Note that all statements inside the loop need to be indented with respect to the loop header." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ee52b030-efe2-4a11-9fbc-375f0dbd97fd",
+      "number" : 3,
+      "content" : "    #Step 1.1: Print each number in the sequence",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "738e6d4e-324a-4ac7-875f-a0a109dad8a4",
+      "number" : 4,
+      "content" : "    print(num)",
+      "commentList" : [ "This statement prints each number in the sequence to the default standard output stream. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    } ],
+    "distractorList" : [ {
+      "id" : "ab9fc869-a1e1-4dac-9799-965c71370c99",
+      "line" : {
+        "id" : "b4bae97f-ce3c-4233-a9e0-4a7094e68339",
+        "number" : 0,
+        "content" : "for num in range(7, 35, 7):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "ded275dd-ad3d-4bd4-a0f8-fbab9a31db27",
+      "line" : {
+        "id" : "dc255d89-1cbc-43a4-9b00-4a8ce520e53f",
+        "number" : 0,
+        "content" : "for num in range(7, 37, 6):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "c57a7007-4310-41d1-bd8a-c631d6da3783",
+      "line" : {
+        "id" : "21a57922-6745-46bc-8a3c-54757adb7668",
+        "number" : 0,
+        "content" : "for num in range(35, 7, 7):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "e6ca93be-fdb4-4e85-a556-e9b9c1667c42",
+      "line" : {
+        "id" : "29b51c2e-556c-452f-9427-f1283a41168c",
+        "number" : 0,
+        "content" : "for num in range(7, 7, 36):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "22bb1fb8-924a-448a-82dc-b4e7912ec7a2",
+      "line" : {
+        "id" : "1ff4ac89-d186-4366-9c2b-c68bf12032dc",
+        "number" : 2,
+        "content" : "for num in range(7, 36, 7): ",
+        "commentList" : [ "We need to repeat printing the numbers that are in a sequence from 7 (inclusive) to 35 (inclusive). To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop a certain number of times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop.<br><br>Here, we want a sequence of every seventh number beginning with 7 and continuing up to but not including 36. We get this sequence by calling the function range(7,36,7).", "The last number in the range function specifies how much to increase each successive integer in the sequence, if this is omitted then step defaults to 1. Since we want to print only every seventh number, we set the step to 7.<br><br>Note that all statements inside the loop need to be indented with respect to the loop header." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We need to repeat printing the numbers that are in a sequence from 7 (inclusive) to 35 (inclusive). To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop a certain number of times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop.<br><br>Here, we want a sequence of every seventh number beginning with 7 and continuing up to but not including 36. We get this sequence by calling the function range(7,36,7).", "The last number in the range function specifies how much to increase each successive integer in the sequence, if this is omitted then step defaults to 1. Since we want to print only every seventh number, we set the step to 7.<br><br>Note that all statements inside the loop need to be indented with respect to the loop header." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "c720cb0a-bb6e-47aa-9412-78adf999dd17",
+      "alternativeTileIds" : "b4bae97f-ce3c-4233-a9e0-4a7094e68339",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "991cf398-8867-40dd-8ddd-018eb2943d2e",
+      "alternativeTileIds" : "21a57922-6745-46bc-8a3c-54757adb7668",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a96004d1-0615-45b2-87c7-3791f4d7043d",
+      "alternativeTileIds" : "dc255d89-1cbc-43a4-9b00-4a8ce520e53f",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d1f947f6-1d6a-4cf1-8506-7e35d92bc131",
+      "alternativeTileIds" : "29b51c2e-556c-452f-9427-f1283a41168c",
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

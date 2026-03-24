@@ -1,0 +1,1039 @@
+{
+  "id" : "49bfcc86-a0a8-44fb-9fd1-d3aa1be70c62",
+  "language" : "PYTHON",
+  "activityName" : "py_json_conditionals_1",
+  "activityGoals" : [ {
+    "id" : "ff47e219-a4b9-401d-ba3e-8a738351fd9f",
+    "name" : "JSON Conditionals 1",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_json_conditionals_1",
+    "fileName" : "py_json_conditionals_1_ex.py",
+    "goalDescription" : "Display names of food items in a restaurant that have a beef as an ingredient from Mexican Cuisine. Assume you're provided a json of all food items in a restaurant",
+    "correctOutput" : "Traceback (most recent call last):\n  File \"<string>\", line 17, in <module>\nNameError: name 'beef_mexican_items' is not defined",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "ee300113-73fe-4f32-8dd0-1b735871ded0",
+      "number" : 1,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c2337970-e7a5-4b92-b59a-0545bc77dbbd",
+      "number" : 2,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "be10f1b2-391f-4519-931a-0bbee898a0b1",
+      "number" : 3,
+      "content" : "import json\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f3311bba-ac92-4ec1-be36-43e006c74bb6",
+      "number" : 4,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "5416608d-2f4f-4227-8c73-44a2783c4106",
+      "number" : 5,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "fd49da9a-7db4-4963-aeb8-788f84042b87",
+      "number" : 6,
+      "content" : "restaurant_data = [\r",
+      "commentList" : [ "This line initializes a variable named 'restaurant_data' that holds a list of dictionaries, where each dictionary represents a food item in the restaurant.", "The syntax 'restaurant_data = [...]' indicates that you are creating a list (denoted by the square brackets) and assigning it to the variable 'restaurant_data'.", " Each item in the list is a dictionary, which is a collection of key-value pairs." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "5f075f7f-8d4e-4325-9633-fed2000d5a8c",
+      "number" : 7,
+      "content" : "    {\"_id\": 1, \"name\": \"Taco\", \"cuisine\": \"Mexican\", \"ingredients\": [\"beef\", \"tortilla\", \"cheese\"]},\r",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "f7fc74f6-ac44-4afc-bac0-9d62a47da92b",
+      "number" : 8,
+      "content" : "    {\"_id\": 2, \"name\": \"Burrito\", \"cuisine\": \"Mexican\", \"ingredients\": [\"chicken\", \"rice\", \"beans\"]},\r",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c2e216d0-2533-4291-aacc-521272527a19",
+      "number" : 9,
+      "content" : "    {\"_id\": 3, \"name\": \"Quesadilla\", \"cuisine\": \"Mexican\", \"ingredients\": [\"beef\", \"cheese\", \"tortilla\"]},\r",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "07881055-ccbb-4eff-aeed-a8b4c98449cb",
+      "number" : 10,
+      "content" : "    {\"_id\": 4, \"name\": \"Pasta\", \"cuisine\": \"Italian\", \"ingredients\": [\"tomato\", \"cheese\"]},\r",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "5b038287-65f2-4d6b-80dd-1dbb208dc45e",
+      "number" : 11,
+      "content" : "]\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d86819ff-819b-4593-ada5-b4bfa7e754d2",
+      "number" : 12,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a7c9beae-bc53-4440-add4-4b6fe43851d8",
+      "number" : 13,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6d96108f-3b32-4139-8ef7-0d98af42965f",
+      "number" : 14,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b3cbe89b-582a-4974-bb0c-0329b6bacc77",
+      "number" : 15,
+      "content" : "for _item in restaurant_data:\r",
+      "commentList" : [ "This line initiates a for loop that iterates over each item in the 'restaurant_data' list.", " The variable '_item' represents the current food item being processed during each iteration.", "The syntax 'for _item in restaurant_data:' is a standard way to loop through elements in a list in Python. ", "The 'for' keyword starts the loop, '_item' is a temporary variable that takes the value of each element in 'restaurant_data' one at a time, and 'in' indicates that we are iterating over the elements of the list." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "93acfb61-9586-4f20-9a73-115ba3f0fa5c",
+      "number" : 16,
+      "content" : "    if _item[\"cuisine\"] == \"Mexican\" and \"beef\" in _item[\"ingredients\"]:\r",
+      "commentList" : [ "This line checks two conditions: whether the cuisine of the current food item is 'Mexican' and whether 'beef' is one of its ingredients.", "This is crucial for filtering the food items to meet the problem's requirements.", "The syntax uses the equality operator '==' to compare the value of the 'cuisine' key in the dictionary '_item' with the string 'Mexican'.", "The 'in' keyword checks for membership, verifying if 'beef' exists within the list found at the 'ingredients' key of '_item'." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b18f8c23-b226-4353-ad82-ef213fe59f90",
+      "number" : 17,
+      "content" : "        beef_mexican_items.append(_item[\"name\"]) \r",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "92897340-2ab1-4fdb-ab67-0038fbde5464",
+      "number" : 18,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "aafe9dc8-c764-41bc-807d-d18bf5471033",
+      "number" : 19,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9beac40f-9e31-453f-8759-84f7056798ce",
+      "number" : 20,
+      "content" : "print(beef_mexican_items)\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "5f17098c-3eef-49c5-9476-f1451fc358e3",
+      "number" : 21,
+      "content" : "",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "dae7f38b-1fe0-4f1d-a21f-68e1422b9206",
+    "name" : "JSON Conditionals 1",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_json_conditionals_1",
+    "fileName" : "py_json_conditionals_1_ch.py",
+    "goalDescription" : "A customer is looking for a restaurant that has at least 1 review and mexican cuisine, with spicy food.  I should have at least tables with 2 seating and has a number of maximum allowed reservation exactly at 30. Write a python code when you're assumed to be given a dataset of restaurants in json assigned to a variable",
+    "correctOutput" : "[{'name': 'Taco Fiesta', 'reviews': 5, 'cuisine': 'Mexican', 'spicy_food': True, 'seating': [2, 4, 6], 'max_reservation': 30}, {'name': 'Salsa Heaven', 'reviews': 3, 'cuisine': 'Mexican', 'spicy_food': True, 'seating': [2, 4, 8], 'max_reservation': 30}]",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "b5e20f9f-6f70-4dd7-877b-3b3bddd83538",
+      "number" : 1,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d6ee4ae5-3ff9-4c00-a35e-2291bfa8ca9e",
+      "number" : 2,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "3b20d253-09e2-40da-b6ca-eb7e9bede49d",
+      "number" : 3,
+      "content" : "import json\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6898fd92-fceb-4474-8e44-418ad4d8becd",
+      "number" : 4,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "436c523c-1d7c-4176-acb4-8bcea17493b3",
+      "number" : 5,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2f61bde7-fa68-4cc7-ad3c-f0a26fc9870c",
+      "number" : 6,
+      "content" : "restaurants_json = [\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "cafd87e9-c608-4bb1-bd06-bb174282440b",
+      "number" : 7,
+      "content" : "    {\r",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "faebd95d-2bdb-4497-8ef3-1cb72e882d8c",
+      "number" : 8,
+      "content" : "        \"name\": \"Taco Fiesta\",\r",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ee45bc96-acd0-464f-93d9-4523e54099ae",
+      "number" : 9,
+      "content" : "        \"reviews\": 5,\r",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "960eb1f1-b480-44b0-beaa-305c983558c6",
+      "number" : 10,
+      "content" : "        \"cuisine\": \"Mexican\",\r",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "de40ca3d-8d33-4545-b320-183908263164",
+      "number" : 11,
+      "content" : "        \"spicy_food\": True,\r",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c11f33c1-a57c-48a3-a80d-04a05f24d86a",
+      "number" : 12,
+      "content" : "        \"seating\": [2, 4, 6],\r",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "45ce275a-1e64-46ab-a878-44659d3ab348",
+      "number" : 13,
+      "content" : "        \"max_reservation\": 30\r",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "73b1c2fc-c509-4c6c-b765-da4bf4fb2e81",
+      "number" : 14,
+      "content" : "    },\r",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "86c7cc9b-ce00-457a-a913-4baf1638d919",
+      "number" : 15,
+      "content" : "    {\r",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a54f84b1-4eba-4a02-b469-1416a23c1fe1",
+      "number" : 16,
+      "content" : "        \"name\": \"Burrito King\",\r",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "17ffee8f-cef6-414f-9f3e-37253e723be1",
+      "number" : 17,
+      "content" : "        \"reviews\": 10,\r",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "fa2968e8-0486-41fd-a434-3bd6780ec3f4",
+      "number" : 18,
+      "content" : "        \"cuisine\": \"Mexican\",\r",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2c651098-ac84-42e4-9615-c7dade8dbd5e",
+      "number" : 19,
+      "content" : "        \"spicy_food\": False,\r",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "aa3818cb-4d5d-4f7a-833d-b36bf53e6911",
+      "number" : 20,
+      "content" : "        \"seating\": [2, 4],\r",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ddde6ee3-1fb1-4200-bdd0-ef36f71698b5",
+      "number" : 21,
+      "content" : "        \"max_reservation\": 30\r",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0a97569d-ba4a-490d-9741-b5e1f1e8d05a",
+      "number" : 22,
+      "content" : "    },\r",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "3ce8d77d-afaf-4585-80ea-f2c2cf1794c0",
+      "number" : 23,
+      "content" : "    {\r",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "275110be-707c-4015-bf5d-acbb2b8bfc3a",
+      "number" : 24,
+      "content" : "        \"name\": \"Salsa Heaven\",\r",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "060ceedd-f76d-4fe9-ab4d-58ff1ad1e310",
+      "number" : 25,
+      "content" : "        \"reviews\": 3,\r",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "91ee599a-7ed1-42de-b6f1-73f1404f5439",
+      "number" : 26,
+      "content" : "        \"cuisine\": \"Mexican\",\r",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a391615d-13f5-4078-a75b-d1e028b8c831",
+      "number" : 27,
+      "content" : "        \"spicy_food\": True,\r",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "20b7ed08-c867-49a0-87fe-0b2f48178031",
+      "number" : 28,
+      "content" : "        \"seating\": [2, 4, 8],\r",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3e85b857-1657-4621-a624-7ea2edb0886f",
+      "number" : 29,
+      "content" : "        \"max_reservation\": 30\r",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "692fff02-42dd-4e52-bbbe-e01b6a65401f",
+      "number" : 30,
+      "content" : "    },\r",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "fd782468-b73d-4ef1-8dda-bf02b5af2a5b",
+      "number" : 31,
+      "content" : "    {\r",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "fc6ac0e2-4614-4e53-8b60-deb3caa6008b",
+      "number" : 32,
+      "content" : "        \"name\": \"Pasta Palace\",\r",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f1cf32a4-faca-497f-9754-c8dce3b08edd",
+      "number" : 33,
+      "content" : "        \"reviews\": 8,\r",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3b098dcb-d90a-4873-abe3-255854702b46",
+      "number" : 34,
+      "content" : "        \"cuisine\": \"Italian\",\r",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c68c6237-fdfe-41a9-b2cc-05f1648d1968",
+      "number" : 35,
+      "content" : "        \"spicy_food\": False,\r",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e6b1de67-8548-460a-b527-390f973aa3fd",
+      "number" : 36,
+      "content" : "        \"seating\": [2, 4],\r",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "dd28a37b-46da-4202-b3c3-80b2de101fba",
+      "number" : 37,
+      "content" : "        \"max_reservation\": 20\r",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "75a154df-b193-4dad-a276-798e821a7c44",
+      "number" : 38,
+      "content" : "    }\r",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d7567c63-998d-45f0-96ab-123a2a666aca",
+      "number" : 39,
+      "content" : "]\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "658fd96f-c728-4526-8e5c-87f4d1061ddd",
+      "number" : 40,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f1049edd-73b2-48c4-a49c-d6597c5cb8a7",
+      "number" : 41,
+      "content" : "filtered_restaurants = []\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "62673de0-c0fd-4e20-b15e-7f4a84da1a38",
+      "number" : 42,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a310cae4-8c8c-4fcd-b775-e45c3ff6f284",
+      "number" : 43,
+      "content" : "for r in restaurants_json:\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2e6f9456-26d7-4c23-bce8-753487e7cf79",
+      "number" : 44,
+      "content" : "    if r[\"reviews\"] >= 1:\r",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "02d9eed9-be0d-47bd-8095-39d05ae3a5e4",
+      "number" : 45,
+      "content" : "        if r[\"cuisine\"].lower() == \"mexican\":\r",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "be01f53c-3cf6-4f27-b312-fe608cca64e4",
+      "number" : 46,
+      "content" : "            if r[\"spicy_food\"]:\r",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "73970c11-3fb4-4633-ac84-8447a63dc739",
+      "number" : 47,
+      "content" : "                if 2 in r[\"seating\"]:\r",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "fb53f9ea-4ae5-4681-be92-e17c9987ee72",
+      "number" : 48,
+      "content" : "                        if r[\"max_reservation\"] <= 30:\r",
+      "commentList" : [ ],
+      "indentLevel" : 6
+    }, {
+      "id" : "66f19b55-45a0-470b-b0bb-20704c2b563a",
+      "number" : 49,
+      "content" : "                            filtered_restaurants.append(r)\r",
+      "commentList" : [ ],
+      "indentLevel" : 7
+    }, {
+      "id" : "938f341f-d89d-45c8-b8e5-9038fc8b8138",
+      "number" : 50,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "129c34e7-0f0d-4250-9d07-2a2277450efc",
+      "number" : 51,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "1fa29c0a-abef-4ad1-89ea-50f65b0da08a",
+      "number" : 52,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "5fdef036-e02c-474a-a3bb-bb5c11e131ee",
+      "number" : 53,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6ddec5ec-b3d0-4b68-9946-d584dd18dc26",
+      "number" : 54,
+      "content" : "print(filtered_restaurants)\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "1989f14f-c636-4b51-9b8f-19583e7b261d",
+      "number" : 55,
+      "content" : "",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "06350099-864b-4dc3-8e6a-a38565377134",
+      "line" : {
+        "id" : "54814b08-9ff7-47cb-808e-2c8fa9ab2ba6",
+        "number" : 0,
+        "content" : "if r['reviews'] > 0",
+        "commentList" : [ "You might think that using '>' instead of '>=' is sufficient because you want to filter out restaurants with no reviews. However, this would exclude restaurants that have exactly 1 review, which is the minimum requirement stated in the problem. By using '>', you would miss valid options that meet the criteria, leading to an incomplete list of filtered restaurants. The correct line ensures that any restaurant with at least 1 review is included, while your distractor would incorrectly filter out valid entries." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "You might think that using '>' instead of '>=' is sufficient because you want to filter out restaurants with no reviews. However, this would exclude restaurants that have exactly 1 review, which is the minimum requirement stated in the problem. By using '>', you would miss valid options that meet the criteria, leading to an incomplete list of filtered restaurants. The correct line ensures that any restaurant with at least 1 review is included, while your distractor would incorrectly filter out valid entries." ]
+    }, {
+      "id" : "b0e1a848-4f65-4f08-b853-3f30fd6da6ee",
+      "line" : {
+        "id" : "7af3cc18-543e-4d75-ad2c-36ff7bd742f1",
+        "number" : 0,
+        "content" : "if r['reviews'] == 1",
+        "commentList" : [ "You might think that checking for '==' 1 is the right approach because you want to find restaurants with reviews. However, this would exclude any restaurant that has more than 1 review, which is not what the problem statement requires. The requirement is to include any restaurant with at least 1 review, not just those with exactly 1. This distractor would lead to a significant loss of valid options, as it restricts the results too much." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "You might think that checking for '==' 1 is the right approach because you want to find restaurants with reviews. However, this would exclude any restaurant that has more than 1 review, which is not what the problem statement requires. The requirement is to include any restaurant with at least 1 review, not just those with exactly 1. This distractor would lead to a significant loss of valid options, as it restricts the results too much." ]
+    }, {
+      "id" : "d6bd6511-9470-47c1-ab0c-01670e690889",
+      "line" : {
+        "id" : "fa5611d9-b185-4fa1-a7d6-cb95db7a3f67",
+        "number" : 0,
+        "content" : "if r['reviews'] >= 0",
+        "commentList" : [ "You might think that checking for '>= 0' is a safe choice since it includes all restaurants. However, this would allow restaurants with 0 reviews to pass through the filter, which contradicts the requirement of having at least 1 review. This distractor would lead to invalid results, as it does not enforce the necessary condition for reviews. The correct line specifically ensures that only restaurants with at least 1 review are considered, which is crucial for meeting the customer's needs." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "You might think that checking for '>= 0' is a safe choice since it includes all restaurants. However, this would allow restaurants with 0 reviews to pass through the filter, which contradicts the requirement of having at least 1 review. This distractor would lead to invalid results, as it does not enforce the necessary condition for reviews. The correct line specifically ensures that only restaurants with at least 1 review are considered, which is crucial for meeting the customer's needs." ]
+    }, {
+      "id" : "91f9c23f-a88a-405f-afb2-834c60188e3e",
+      "line" : {
+        "id" : "67ff87b2-57f6-4ed2-9175-b86f1bbaec0d",
+        "number" : 0,
+        "content" : "if r['reviews'] > 1",
+        "commentList" : [ "You might think that using '>' 1 is a good way to ensure quality by filtering for restaurants with more than one review. However, this would completely exclude any restaurant that has exactly 1 review, which is the minimum requirement. This distractor would lead to a situation where valid restaurants are overlooked, as it does not satisfy the condition of having at least 1 review. The correct line allows for any restaurant with 1 or more reviews, ensuring that you meet the customer's criteria." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "You might think that using '>' 1 is a good way to ensure quality by filtering for restaurants with more than one review. However, this would completely exclude any restaurant that has exactly 1 review, which is the minimum requirement. This distractor would lead to a situation where valid restaurants are overlooked, as it does not satisfy the condition of having at least 1 review. The correct line allows for any restaurant with 1 or more reviews, ensuring that you meet the customer's criteria." ]
+    }, {
+      "id" : "dc7dadc5-22d7-4fb5-a702-6d9c52c32c2c",
+      "line" : {
+        "id" : "5766a988-d8fb-4e3b-ba58-09283820c5fd",
+        "number" : 0,
+        "content" : "and not r['spicy_food']",
+        "commentList" : [ "You might think that using 'not' in this context would filter out restaurants that do not serve spicy food, which seems logical if you misinterpret the requirement. However, the problem statement specifically asks for restaurants that do serve spicy food. If you use 'not r['spicy_food']', the program would incorrectly filter out all restaurants that are spicy, leading to an empty list or missing valid options. This distractor misinterprets the requirement by suggesting that you want to exclude spicy food instead of including it. The correct line ensures that only restaurants with spicy food are included, which is essential for meeting the customer's request." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "You might think that using 'not' in this context would filter out restaurants that do not serve spicy food, which seems logical if you misinterpret the requirement. However, the problem statement specifically asks for restaurants that do serve spicy food. If you use 'not r['spicy_food']', the program would incorrectly filter out all restaurants that are spicy, leading to an empty list or missing valid options. This distractor misinterprets the requirement by suggesting that you want to exclude spicy food instead of including it. The correct line ensures that only restaurants with spicy food are included, which is essential for meeting the customer's request." ]
+    }, {
+      "id" : "7e9d81d2-07f4-45d8-948a-33339b1c6469",
+      "line" : {
+        "id" : "b2876a75-5311-4f75-b3c9-aa492e5274de",
+        "number" : 0,
+        "content" : "and r['spicy_food'] == false",
+        "commentList" : [ "You might think that checking for 'false' would be a way to ensure that the restaurant does not serve spicy food, which is a common misunderstanding when dealing with boolean values. However, the requirement is to find restaurants that do serve spicy food, so using '== false' would exclude all the restaurants that meet the criteria. This distractor would lead to an incorrect filtering of the dataset, as it would only return restaurants that do not serve spicy food, which is the opposite of what is needed. The correct line checks for 'true', ensuring that only restaurants with spicy food are included." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "You might think that checking for 'false' would be a way to ensure that the restaurant does not serve spicy food, which is a common misunderstanding when dealing with boolean values. However, the requirement is to find restaurants that do serve spicy food, so using '== false' would exclude all the restaurants that meet the criteria. This distractor would lead to an incorrect filtering of the dataset, as it would only return restaurants that do not serve spicy food, which is the opposite of what is needed. The correct line checks for 'true', ensuring that only restaurants with spicy food are included." ]
+    }, {
+      "id" : "69ed7a75-2cd9-4c3e-ad18-335c1ef88001",
+      "line" : {
+        "id" : "65748c88-0056-4e7e-8562-5a669fa58e9d",
+        "number" : 0,
+        "content" : "and r['spicy_food'] == 'yes'",
+        "commentList" : [ "You might think that the value for 'spicy_food' could be a string like 'yes' or 'no', which is a common misconception when dealing with boolean values. However, in the provided dataset, 'spicy_food' is a boolean value (true or false). Using '== 'yes'' would not match any of the boolean values and would result in an empty list. This distractor misinterprets the data type, leading to a failure in filtering the restaurants correctly. The correct line uses the boolean value 'true' to accurately filter for restaurants that serve spicy food." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "You might think that the value for 'spicy_food' could be a string like 'yes' or 'no', which is a common misconception when dealing with boolean values. However, in the provided dataset, 'spicy_food' is a boolean value (true or false). Using '== 'yes'' would not match any of the boolean values and would result in an empty list. This distractor misinterprets the data type, leading to a failure in filtering the restaurants correctly. The correct line uses the boolean value 'true' to accurately filter for restaurants that serve spicy food." ]
+    }, {
+      "id" : "82349067-e3b9-44c9-8d06-5ee714854733",
+      "line" : {
+        "id" : "254ddf48-ed90-47e4-8f29-8aa3e3dfad78",
+        "number" : 0,
+        "content" : "and r['spicy_food'] != true",
+        "commentList" : [ "You might think that using '!=' would be a way to filter out restaurants that do not serve spicy food, which is a common error in logic. However, the requirement is to find restaurants that do serve spicy food, so using '!= true' would exclude all the restaurants that meet the criteria. This distractor would lead to an incorrect filtering of the dataset, as it would only return restaurants that do not serve spicy food. The correct line checks for 'true', ensuring that only restaurants with spicy food are included, which is essential for fulfilling the customer's request." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "You might think that using '!=' would be a way to filter out restaurants that do not serve spicy food, which is a common error in logic. However, the requirement is to find restaurants that do serve spicy food, so using '!= true' would exclude all the restaurants that meet the criteria. This distractor would lead to an incorrect filtering of the dataset, as it would only return restaurants that do not serve spicy food. The correct line checks for 'true', ensuring that only restaurants with spicy food are included, which is essential for fulfilling the customer's request." ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "db267086-92ae-4adb-8c0c-2c5ff1917164",
+      "line" : {
+        "id" : "2e6f9456-26d7-4c23-bce8-753487e7cf79",
+        "number" : 44,
+        "content" : "    if r[\"reviews\"] >= 1:\r",
+        "commentList" : [ ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ ]
+    }, {
+      "id" : "ea781ed3-c1c0-47b9-b9d5-a3da3ee1a87b",
+      "line" : {
+        "id" : "be01f53c-3cf6-4f27-b312-fe608cca64e4",
+        "number" : 46,
+        "content" : "            if r[\"spicy_food\"]:\r",
+        "commentList" : [ ],
+        "indentLevel" : 3
+      },
+      "helpList" : [ ]
+    } ],
+    "alternatives" : [ {
+      "id" : "ac7f8fe7-cd7f-4b13-8c4d-769a738a5150",
+      "alternativeTileIds" : "b2876a75-5311-4f75-b3c9-aa492e5274de,65748c88-0056-4e7e-8562-5a669fa58e9d",
+      "output" : "  File \"<string>\", line 44\n    and r['spicy_food'] == false\n    ^^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "d3bd4390-75fc-44e2-a85f-b0f2aa88f042",
+      "alternativeTileIds" : "65748c88-0056-4e7e-8562-5a669fa58e9d,b2876a75-5311-4f75-b3c9-aa492e5274de",
+      "output" : "  File \"<string>\", line 44\n    and r['spicy_food'] == 'yes'\n    ^^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "b4c2d2f9-b42a-4df7-a5fe-c004c2c03a0d",
+      "alternativeTileIds" : "b2876a75-5311-4f75-b3c9-aa492e5274de,be01f53c-3cf6-4f27-b312-fe608cca64e4",
+      "output" : "  File \"<string>\", line 44\n    and r['spicy_food'] == false\n    ^^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "718eae8d-5495-40b4-8e7d-fc042cf01399",
+      "alternativeTileIds" : "be01f53c-3cf6-4f27-b312-fe608cca64e4,b2876a75-5311-4f75-b3c9-aa492e5274de",
+      "output" : "  File \"<string>\", line 45\n    if r['cuisine'].lower() == 'mexican':\n                                         ^\nIndentationError: unindent does not match any outer indentation level",
+      "userInput" : ""
+    }, {
+      "id" : "655ebf3b-9a4e-4f2d-b1db-695bf6122cc1",
+      "alternativeTileIds" : "65748c88-0056-4e7e-8562-5a669fa58e9d,be01f53c-3cf6-4f27-b312-fe608cca64e4",
+      "output" : "  File \"<string>\", line 44\n    and r['spicy_food'] == 'yes'\n    ^^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "83cdda28-45a0-4a95-bd2b-486b7bc28856",
+      "alternativeTileIds" : "be01f53c-3cf6-4f27-b312-fe608cca64e4,65748c88-0056-4e7e-8562-5a669fa58e9d",
+      "output" : "  File \"<string>\", line 45\n    if r['cuisine'].lower() == 'mexican':\n                                         ^\nIndentationError: unindent does not match any outer indentation level",
+      "userInput" : ""
+    }, {
+      "id" : "3fc5e854-5d8b-4432-841b-c5b4462be37d",
+      "alternativeTileIds" : "b2876a75-5311-4f75-b3c9-aa492e5274de,67ff87b2-57f6-4ed2-9175-b86f1bbaec0d",
+      "output" : "  File \"<string>\", line 44\n    and r['spicy_food'] == false\n    ^^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "b5887f2f-1201-403f-a374-a9885a084301",
+      "alternativeTileIds" : "67ff87b2-57f6-4ed2-9175-b86f1bbaec0d,b2876a75-5311-4f75-b3c9-aa492e5274de",
+      "output" : "  File \"<string>\", line 44\n    if r['reviews'] > 1\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "f3e6d6f4-3db1-41c6-b2e9-9ab8eb72b086",
+      "alternativeTileIds" : "65748c88-0056-4e7e-8562-5a669fa58e9d,67ff87b2-57f6-4ed2-9175-b86f1bbaec0d",
+      "output" : "  File \"<string>\", line 44\n    and r['spicy_food'] == 'yes'\n    ^^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "710a3451-d81c-4cc1-bccd-2f2ff8ccd36b",
+      "alternativeTileIds" : "67ff87b2-57f6-4ed2-9175-b86f1bbaec0d,65748c88-0056-4e7e-8562-5a669fa58e9d",
+      "output" : "  File \"<string>\", line 44\n    if r['reviews'] > 1\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "ca0ef6ca-dadf-4b64-8137-dbbc4713d741",
+      "alternativeTileIds" : "be01f53c-3cf6-4f27-b312-fe608cca64e4,67ff87b2-57f6-4ed2-9175-b86f1bbaec0d",
+      "output" : "  File \"<string>\", line 45\n    if r['cuisine'].lower() == 'mexican':\n                                         ^\nIndentationError: unindent does not match any outer indentation level",
+      "userInput" : ""
+    }, {
+      "id" : "84e703ae-8522-43b9-a83c-b2b2fe65b312",
+      "alternativeTileIds" : "67ff87b2-57f6-4ed2-9175-b86f1bbaec0d,be01f53c-3cf6-4f27-b312-fe608cca64e4",
+      "output" : "  File \"<string>\", line 44\n    if r['reviews'] > 1\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "62e0bb53-c09e-47c1-8de6-a9c7371c10b7",
+      "alternativeTileIds" : "b2876a75-5311-4f75-b3c9-aa492e5274de,54814b08-9ff7-47cb-808e-2c8fa9ab2ba6",
+      "output" : "  File \"<string>\", line 44\n    and r['spicy_food'] == false\n    ^^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "275b4d1d-c3ad-4d61-930b-e0459abf0081",
+      "alternativeTileIds" : "54814b08-9ff7-47cb-808e-2c8fa9ab2ba6,b2876a75-5311-4f75-b3c9-aa492e5274de",
+      "output" : "  File \"<string>\", line 44\n    if r['reviews'] > 0\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "2a86d181-0d72-45d7-9082-413f22c47f1a",
+      "alternativeTileIds" : "65748c88-0056-4e7e-8562-5a669fa58e9d,54814b08-9ff7-47cb-808e-2c8fa9ab2ba6",
+      "output" : "  File \"<string>\", line 44\n    and r['spicy_food'] == 'yes'\n    ^^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "81930bdf-318a-47a3-90b6-9f4788d31b36",
+      "alternativeTileIds" : "54814b08-9ff7-47cb-808e-2c8fa9ab2ba6,65748c88-0056-4e7e-8562-5a669fa58e9d",
+      "output" : "  File \"<string>\", line 44\n    if r['reviews'] > 0\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "622c5bd1-efee-4ea6-97e3-0bfda6704d58",
+      "alternativeTileIds" : "be01f53c-3cf6-4f27-b312-fe608cca64e4,54814b08-9ff7-47cb-808e-2c8fa9ab2ba6",
+      "output" : "  File \"<string>\", line 45\n    if r['cuisine'].lower() == 'mexican':\n                                         ^\nIndentationError: unindent does not match any outer indentation level",
+      "userInput" : ""
+    }, {
+      "id" : "ad26f3e8-aa2b-41d8-b19b-c296400cb008",
+      "alternativeTileIds" : "54814b08-9ff7-47cb-808e-2c8fa9ab2ba6,be01f53c-3cf6-4f27-b312-fe608cca64e4",
+      "output" : "  File \"<string>\", line 44\n    if r['reviews'] > 0\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "ae16607f-b9b7-4760-a4c1-4e422e0797fb",
+      "alternativeTileIds" : "67ff87b2-57f6-4ed2-9175-b86f1bbaec0d,54814b08-9ff7-47cb-808e-2c8fa9ab2ba6",
+      "output" : "  File \"<string>\", line 44\n    if r['reviews'] > 1\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "cbe80dcc-d39b-490f-ab32-f8d470d8dfcd",
+      "alternativeTileIds" : "54814b08-9ff7-47cb-808e-2c8fa9ab2ba6,67ff87b2-57f6-4ed2-9175-b86f1bbaec0d",
+      "output" : "  File \"<string>\", line 44\n    if r['reviews'] > 0\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "4dfb5b0a-192c-4ca4-9c5f-955849ee2ccf",
+      "alternativeTileIds" : "b2876a75-5311-4f75-b3c9-aa492e5274de,254ddf48-ed90-47e4-8f29-8aa3e3dfad78",
+      "output" : "  File \"<string>\", line 44\n    and r['spicy_food'] == false\n    ^^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "d637d888-9a10-4d46-9445-29acbae51cfb",
+      "alternativeTileIds" : "254ddf48-ed90-47e4-8f29-8aa3e3dfad78,b2876a75-5311-4f75-b3c9-aa492e5274de",
+      "output" : "  File \"<string>\", line 44\n    and r['spicy_food'] != true\n    ^^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "dcde47e5-b43b-491f-861c-3155ebe5b808",
+      "alternativeTileIds" : "65748c88-0056-4e7e-8562-5a669fa58e9d,254ddf48-ed90-47e4-8f29-8aa3e3dfad78",
+      "output" : "  File \"<string>\", line 44\n    and r['spicy_food'] == 'yes'\n    ^^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "4313c894-50ce-40d4-9fb2-40ca98af0a4b",
+      "alternativeTileIds" : "254ddf48-ed90-47e4-8f29-8aa3e3dfad78,65748c88-0056-4e7e-8562-5a669fa58e9d",
+      "output" : "  File \"<string>\", line 44\n    and r['spicy_food'] != true\n    ^^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "4aef720a-bc52-4515-a97b-b432cb1592df",
+      "alternativeTileIds" : "be01f53c-3cf6-4f27-b312-fe608cca64e4,254ddf48-ed90-47e4-8f29-8aa3e3dfad78",
+      "output" : "  File \"<string>\", line 45\n    if r['cuisine'].lower() == 'mexican':\n                                         ^\nIndentationError: unindent does not match any outer indentation level",
+      "userInput" : ""
+    }, {
+      "id" : "9feef1a7-dfc5-4b69-b6ef-4bca456aaeeb",
+      "alternativeTileIds" : "254ddf48-ed90-47e4-8f29-8aa3e3dfad78,be01f53c-3cf6-4f27-b312-fe608cca64e4",
+      "output" : "  File \"<string>\", line 44\n    and r['spicy_food'] != true\n    ^^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "a6be4569-4a00-41e6-a4e3-71c78f93d29f",
+      "alternativeTileIds" : "67ff87b2-57f6-4ed2-9175-b86f1bbaec0d,254ddf48-ed90-47e4-8f29-8aa3e3dfad78",
+      "output" : "  File \"<string>\", line 44\n    if r['reviews'] > 1\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "21add7f4-6535-4650-b50e-5455dc435c87",
+      "alternativeTileIds" : "254ddf48-ed90-47e4-8f29-8aa3e3dfad78,67ff87b2-57f6-4ed2-9175-b86f1bbaec0d",
+      "output" : "  File \"<string>\", line 44\n    and r['spicy_food'] != true\n    ^^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "0f97d9f8-e992-4778-8cfe-2fe2218e387a",
+      "alternativeTileIds" : "54814b08-9ff7-47cb-808e-2c8fa9ab2ba6,254ddf48-ed90-47e4-8f29-8aa3e3dfad78",
+      "output" : "  File \"<string>\", line 44\n    if r['reviews'] > 0\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "5bbe1320-aace-405a-b51c-579e5e54e74a",
+      "alternativeTileIds" : "254ddf48-ed90-47e4-8f29-8aa3e3dfad78,54814b08-9ff7-47cb-808e-2c8fa9ab2ba6",
+      "output" : "  File \"<string>\", line 44\n    and r['spicy_food'] != true\n    ^^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "e4895871-dcb2-4bfa-a307-30119e81a427",
+      "alternativeTileIds" : "b2876a75-5311-4f75-b3c9-aa492e5274de,7af3cc18-543e-4d75-ad2c-36ff7bd742f1",
+      "output" : "  File \"<string>\", line 44\n    and r['spicy_food'] == false\n    ^^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "48934d3b-0981-46c3-9165-905b4caf4311",
+      "alternativeTileIds" : "7af3cc18-543e-4d75-ad2c-36ff7bd742f1,b2876a75-5311-4f75-b3c9-aa492e5274de",
+      "output" : "  File \"<string>\", line 44\n    if r['reviews'] == 1\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "f9970fc9-e5d8-407e-817a-0aa80347c5e8",
+      "alternativeTileIds" : "65748c88-0056-4e7e-8562-5a669fa58e9d,7af3cc18-543e-4d75-ad2c-36ff7bd742f1",
+      "output" : "  File \"<string>\", line 44\n    and r['spicy_food'] == 'yes'\n    ^^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "ab8c6459-e8e1-420b-b3c6-5c14dc8198d5",
+      "alternativeTileIds" : "7af3cc18-543e-4d75-ad2c-36ff7bd742f1,65748c88-0056-4e7e-8562-5a669fa58e9d",
+      "output" : "  File \"<string>\", line 44\n    if r['reviews'] == 1\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "8ce577ed-3c33-46d0-9c73-9f106a4ebe52",
+      "alternativeTileIds" : "be01f53c-3cf6-4f27-b312-fe608cca64e4,7af3cc18-543e-4d75-ad2c-36ff7bd742f1",
+      "output" : "  File \"<string>\", line 45\n    if r['cuisine'].lower() == 'mexican':\n                                         ^\nIndentationError: unindent does not match any outer indentation level",
+      "userInput" : ""
+    }, {
+      "id" : "88fb9d63-f5c4-4ac4-a8c6-e29522db811d",
+      "alternativeTileIds" : "7af3cc18-543e-4d75-ad2c-36ff7bd742f1,be01f53c-3cf6-4f27-b312-fe608cca64e4",
+      "output" : "  File \"<string>\", line 44\n    if r['reviews'] == 1\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "45b00f8a-9ee1-452f-bee7-322eafd42463",
+      "alternativeTileIds" : "67ff87b2-57f6-4ed2-9175-b86f1bbaec0d,7af3cc18-543e-4d75-ad2c-36ff7bd742f1",
+      "output" : "  File \"<string>\", line 44\n    if r['reviews'] > 1\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "11712ac4-67f9-4f62-86be-6139b145ba0b",
+      "alternativeTileIds" : "7af3cc18-543e-4d75-ad2c-36ff7bd742f1,67ff87b2-57f6-4ed2-9175-b86f1bbaec0d",
+      "output" : "  File \"<string>\", line 44\n    if r['reviews'] == 1\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "62e19ba6-5886-493d-8948-6929943d654f",
+      "alternativeTileIds" : "54814b08-9ff7-47cb-808e-2c8fa9ab2ba6,7af3cc18-543e-4d75-ad2c-36ff7bd742f1",
+      "output" : "  File \"<string>\", line 44\n    if r['reviews'] > 0\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "4b24e7a6-439a-4008-aa56-9ae920f0a45f",
+      "alternativeTileIds" : "7af3cc18-543e-4d75-ad2c-36ff7bd742f1,54814b08-9ff7-47cb-808e-2c8fa9ab2ba6",
+      "output" : "  File \"<string>\", line 44\n    if r['reviews'] == 1\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "09ef8431-4edf-4ac4-bc19-a89dabe78793",
+      "alternativeTileIds" : "254ddf48-ed90-47e4-8f29-8aa3e3dfad78,7af3cc18-543e-4d75-ad2c-36ff7bd742f1",
+      "output" : "  File \"<string>\", line 44\n    and r['spicy_food'] != true\n    ^^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "de742ca3-0c3e-487e-82f1-e934be04baf2",
+      "alternativeTileIds" : "7af3cc18-543e-4d75-ad2c-36ff7bd742f1,254ddf48-ed90-47e4-8f29-8aa3e3dfad78",
+      "output" : "  File \"<string>\", line 44\n    if r['reviews'] == 1\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "65395989-aff0-41ca-a8b3-dd2462dc578c",
+      "alternativeTileIds" : "b2876a75-5311-4f75-b3c9-aa492e5274de,2e6f9456-26d7-4c23-bce8-753487e7cf79",
+      "output" : "  File \"<string>\", line 44\n    and r['spicy_food'] == false\n    ^^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "fd99ab00-75b2-4dee-9812-d2d2dcf59ed7",
+      "alternativeTileIds" : "2e6f9456-26d7-4c23-bce8-753487e7cf79,b2876a75-5311-4f75-b3c9-aa492e5274de",
+      "output" : "  File \"<string>\", line 46\n    and r['spicy_food'] == false\nIndentationError: expected an indented block after 'if' statement on line 45",
+      "userInput" : ""
+    }, {
+      "id" : "1911a070-7237-4177-9ce7-24378e82add6",
+      "alternativeTileIds" : "65748c88-0056-4e7e-8562-5a669fa58e9d,2e6f9456-26d7-4c23-bce8-753487e7cf79",
+      "output" : "  File \"<string>\", line 44\n    and r['spicy_food'] == 'yes'\n    ^^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "104ff187-0a41-4b99-ac66-c8d9004eb588",
+      "alternativeTileIds" : "2e6f9456-26d7-4c23-bce8-753487e7cf79,65748c88-0056-4e7e-8562-5a669fa58e9d",
+      "output" : "  File \"<string>\", line 46\n    and r['spicy_food'] == 'yes'\nIndentationError: expected an indented block after 'if' statement on line 45",
+      "userInput" : ""
+    }, {
+      "id" : "245d13f8-287d-4f61-a3ab-1f9be8bb3cf5",
+      "alternativeTileIds" : "be01f53c-3cf6-4f27-b312-fe608cca64e4,2e6f9456-26d7-4c23-bce8-753487e7cf79",
+      "output" : "  File \"<string>\", line 45\n    if r['cuisine'].lower() == 'mexican':\n                                         ^\nIndentationError: unindent does not match any outer indentation level",
+      "userInput" : ""
+    }, {
+      "id" : "4daf2d31-1bdc-4c8b-b978-0028d1fc643d",
+      "alternativeTileIds" : "67ff87b2-57f6-4ed2-9175-b86f1bbaec0d,2e6f9456-26d7-4c23-bce8-753487e7cf79",
+      "output" : "  File \"<string>\", line 44\n    if r['reviews'] > 1\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "826e3380-7008-4718-9534-fd7d7c27a21a",
+      "alternativeTileIds" : "2e6f9456-26d7-4c23-bce8-753487e7cf79,67ff87b2-57f6-4ed2-9175-b86f1bbaec0d",
+      "output" : "  File \"<string>\", line 46\n    if r['reviews'] > 1\nIndentationError: expected an indented block after 'if' statement on line 45",
+      "userInput" : ""
+    }, {
+      "id" : "3dcc133a-9f16-4b89-afe0-e38c6088006f",
+      "alternativeTileIds" : "54814b08-9ff7-47cb-808e-2c8fa9ab2ba6,2e6f9456-26d7-4c23-bce8-753487e7cf79",
+      "output" : "  File \"<string>\", line 44\n    if r['reviews'] > 0\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "aaf397fd-55de-4447-a5e7-e3bec22da050",
+      "alternativeTileIds" : "2e6f9456-26d7-4c23-bce8-753487e7cf79,54814b08-9ff7-47cb-808e-2c8fa9ab2ba6",
+      "output" : "  File \"<string>\", line 46\n    if r['reviews'] > 0\nIndentationError: expected an indented block after 'if' statement on line 45",
+      "userInput" : ""
+    }, {
+      "id" : "e4d718e7-42a2-4c03-8278-104a0ba38e57",
+      "alternativeTileIds" : "254ddf48-ed90-47e4-8f29-8aa3e3dfad78,2e6f9456-26d7-4c23-bce8-753487e7cf79",
+      "output" : "  File \"<string>\", line 44\n    and r['spicy_food'] != true\n    ^^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "08232a03-da8b-42bb-a7e4-3752e6df8a9e",
+      "alternativeTileIds" : "2e6f9456-26d7-4c23-bce8-753487e7cf79,254ddf48-ed90-47e4-8f29-8aa3e3dfad78",
+      "output" : "  File \"<string>\", line 46\n    and r['spicy_food'] != true\nIndentationError: expected an indented block after 'if' statement on line 45",
+      "userInput" : ""
+    }, {
+      "id" : "19d9b838-6cfa-490f-b4bf-eb4b93c11e1d",
+      "alternativeTileIds" : "7af3cc18-543e-4d75-ad2c-36ff7bd742f1,2e6f9456-26d7-4c23-bce8-753487e7cf79",
+      "output" : "  File \"<string>\", line 44\n    if r['reviews'] == 1\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "57e1b210-01fc-4847-8823-6fbbf4ae0d08",
+      "alternativeTileIds" : "2e6f9456-26d7-4c23-bce8-753487e7cf79,7af3cc18-543e-4d75-ad2c-36ff7bd742f1",
+      "output" : "  File \"<string>\", line 46\n    if r['reviews'] == 1\nIndentationError: expected an indented block after 'if' statement on line 45",
+      "userInput" : ""
+    }, {
+      "id" : "1d0170c6-86b1-4bda-aee1-2ac6a7d15c01",
+      "alternativeTileIds" : "b2876a75-5311-4f75-b3c9-aa492e5274de,fa5611d9-b185-4fa1-a7d6-cb95db7a3f67",
+      "output" : "  File \"<string>\", line 44\n    and r['spicy_food'] == false\n    ^^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "92d52365-b0be-4fc0-b848-a2f4bd3ac197",
+      "alternativeTileIds" : "fa5611d9-b185-4fa1-a7d6-cb95db7a3f67,b2876a75-5311-4f75-b3c9-aa492e5274de",
+      "output" : "  File \"<string>\", line 44\n    if r['reviews'] >= 0\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "9234616b-4161-4c13-923d-e21fe6470f35",
+      "alternativeTileIds" : "65748c88-0056-4e7e-8562-5a669fa58e9d,fa5611d9-b185-4fa1-a7d6-cb95db7a3f67",
+      "output" : "  File \"<string>\", line 44\n    and r['spicy_food'] == 'yes'\n    ^^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "5776384a-949d-47a7-97b2-ab5fdffd6253",
+      "alternativeTileIds" : "fa5611d9-b185-4fa1-a7d6-cb95db7a3f67,65748c88-0056-4e7e-8562-5a669fa58e9d",
+      "output" : "  File \"<string>\", line 44\n    if r['reviews'] >= 0\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "fc4a76d5-cbcd-40b5-b2a7-44ac3412ef44",
+      "alternativeTileIds" : "be01f53c-3cf6-4f27-b312-fe608cca64e4,fa5611d9-b185-4fa1-a7d6-cb95db7a3f67",
+      "output" : "  File \"<string>\", line 45\n    if r['cuisine'].lower() == 'mexican':\n                                         ^\nIndentationError: unindent does not match any outer indentation level",
+      "userInput" : ""
+    }, {
+      "id" : "9b5a9f66-1aaa-4a70-995e-64ed2278445c",
+      "alternativeTileIds" : "fa5611d9-b185-4fa1-a7d6-cb95db7a3f67,be01f53c-3cf6-4f27-b312-fe608cca64e4",
+      "output" : "  File \"<string>\", line 44\n    if r['reviews'] >= 0\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "5153d3be-51e4-484a-8022-5fd30fa0e6c6",
+      "alternativeTileIds" : "67ff87b2-57f6-4ed2-9175-b86f1bbaec0d,fa5611d9-b185-4fa1-a7d6-cb95db7a3f67",
+      "output" : "  File \"<string>\", line 44\n    if r['reviews'] > 1\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "6f36c087-4067-4b8c-9d3c-f387c93c626a",
+      "alternativeTileIds" : "fa5611d9-b185-4fa1-a7d6-cb95db7a3f67,67ff87b2-57f6-4ed2-9175-b86f1bbaec0d",
+      "output" : "  File \"<string>\", line 44\n    if r['reviews'] >= 0\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "c9b7eb04-cd2d-403b-8c96-86a5e30dd734",
+      "alternativeTileIds" : "54814b08-9ff7-47cb-808e-2c8fa9ab2ba6,fa5611d9-b185-4fa1-a7d6-cb95db7a3f67",
+      "output" : "  File \"<string>\", line 44\n    if r['reviews'] > 0\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "ecaeb689-881f-476c-aadf-28381e39a297",
+      "alternativeTileIds" : "fa5611d9-b185-4fa1-a7d6-cb95db7a3f67,54814b08-9ff7-47cb-808e-2c8fa9ab2ba6",
+      "output" : "  File \"<string>\", line 44\n    if r['reviews'] >= 0\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "3e5e404f-9e78-473c-8be4-9c47ed103343",
+      "alternativeTileIds" : "254ddf48-ed90-47e4-8f29-8aa3e3dfad78,fa5611d9-b185-4fa1-a7d6-cb95db7a3f67",
+      "output" : "  File \"<string>\", line 44\n    and r['spicy_food'] != true\n    ^^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "6c3516aa-3072-4096-a477-54d31fa5ea09",
+      "alternativeTileIds" : "fa5611d9-b185-4fa1-a7d6-cb95db7a3f67,254ddf48-ed90-47e4-8f29-8aa3e3dfad78",
+      "output" : "  File \"<string>\", line 44\n    if r['reviews'] >= 0\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "4a2a76ae-5cda-4691-a18e-9f99bd400bc5",
+      "alternativeTileIds" : "7af3cc18-543e-4d75-ad2c-36ff7bd742f1,fa5611d9-b185-4fa1-a7d6-cb95db7a3f67",
+      "output" : "  File \"<string>\", line 44\n    if r['reviews'] == 1\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "598c3da2-8326-4925-8860-117fa122b289",
+      "alternativeTileIds" : "fa5611d9-b185-4fa1-a7d6-cb95db7a3f67,7af3cc18-543e-4d75-ad2c-36ff7bd742f1",
+      "output" : "  File \"<string>\", line 44\n    if r['reviews'] >= 0\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "6dad25d1-36e0-4978-8b9d-397d1d8e0f30",
+      "alternativeTileIds" : "2e6f9456-26d7-4c23-bce8-753487e7cf79,fa5611d9-b185-4fa1-a7d6-cb95db7a3f67",
+      "output" : "  File \"<string>\", line 46\n    if r['reviews'] >= 0\nIndentationError: expected an indented block after 'if' statement on line 45",
+      "userInput" : ""
+    }, {
+      "id" : "ee3322ff-9918-46b9-9469-b4e90b838735",
+      "alternativeTileIds" : "fa5611d9-b185-4fa1-a7d6-cb95db7a3f67,2e6f9456-26d7-4c23-bce8-753487e7cf79",
+      "output" : "  File \"<string>\", line 44\n    if r['reviews'] >= 0\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "c5281de3-c0ec-4c66-8653-1fedfdfaf2c6",
+      "alternativeTileIds" : "b2876a75-5311-4f75-b3c9-aa492e5274de,5766a988-d8fb-4e3b-ba58-09283820c5fd",
+      "output" : "  File \"<string>\", line 44\n    and r['spicy_food'] == false\n    ^^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "e4b7af7f-3e60-4b94-be83-81cb55003056",
+      "alternativeTileIds" : "5766a988-d8fb-4e3b-ba58-09283820c5fd,b2876a75-5311-4f75-b3c9-aa492e5274de",
+      "output" : "  File \"<string>\", line 44\n    and not r['spicy_food']\n    ^^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "2db16577-6e12-429a-86fd-a1aa37a1c19a",
+      "alternativeTileIds" : "65748c88-0056-4e7e-8562-5a669fa58e9d,5766a988-d8fb-4e3b-ba58-09283820c5fd",
+      "output" : "  File \"<string>\", line 44\n    and r['spicy_food'] == 'yes'\n    ^^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "1693202a-2f27-456a-b1dd-102ba4e12b1c",
+      "alternativeTileIds" : "5766a988-d8fb-4e3b-ba58-09283820c5fd,65748c88-0056-4e7e-8562-5a669fa58e9d",
+      "output" : "  File \"<string>\", line 44\n    and not r['spicy_food']\n    ^^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "6931b1ad-1c9f-4c9d-8fcf-906d80169ebf",
+      "alternativeTileIds" : "be01f53c-3cf6-4f27-b312-fe608cca64e4,5766a988-d8fb-4e3b-ba58-09283820c5fd",
+      "output" : "  File \"<string>\", line 45\n    if r['cuisine'].lower() == 'mexican':\n                                         ^\nIndentationError: unindent does not match any outer indentation level",
+      "userInput" : ""
+    }, {
+      "id" : "397ca5e7-5642-4556-a555-92644f7569bd",
+      "alternativeTileIds" : "5766a988-d8fb-4e3b-ba58-09283820c5fd,be01f53c-3cf6-4f27-b312-fe608cca64e4",
+      "output" : "  File \"<string>\", line 44\n    and not r['spicy_food']\n    ^^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "16cd73c3-fb32-4ab2-a3ff-1c8aac6b0cfe",
+      "alternativeTileIds" : "67ff87b2-57f6-4ed2-9175-b86f1bbaec0d,5766a988-d8fb-4e3b-ba58-09283820c5fd",
+      "output" : "  File \"<string>\", line 44\n    if r['reviews'] > 1\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "708adc2c-40ea-41d5-9f85-185d33d92c63",
+      "alternativeTileIds" : "5766a988-d8fb-4e3b-ba58-09283820c5fd,67ff87b2-57f6-4ed2-9175-b86f1bbaec0d",
+      "output" : "  File \"<string>\", line 44\n    and not r['spicy_food']\n    ^^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "5817faeb-2b85-415a-ac81-78c4486cec3d",
+      "alternativeTileIds" : "54814b08-9ff7-47cb-808e-2c8fa9ab2ba6,5766a988-d8fb-4e3b-ba58-09283820c5fd",
+      "output" : "  File \"<string>\", line 44\n    if r['reviews'] > 0\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "d4a2e120-e9e6-4518-b916-69884d0461c9",
+      "alternativeTileIds" : "5766a988-d8fb-4e3b-ba58-09283820c5fd,54814b08-9ff7-47cb-808e-2c8fa9ab2ba6",
+      "output" : "  File \"<string>\", line 44\n    and not r['spicy_food']\n    ^^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "8a468c2b-a298-4d29-ba0c-11a8c7e90e8d",
+      "alternativeTileIds" : "254ddf48-ed90-47e4-8f29-8aa3e3dfad78,5766a988-d8fb-4e3b-ba58-09283820c5fd",
+      "output" : "  File \"<string>\", line 44\n    and r['spicy_food'] != true\n    ^^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "0b086db6-d740-4e02-8ed0-0274ef1e7b18",
+      "alternativeTileIds" : "5766a988-d8fb-4e3b-ba58-09283820c5fd,254ddf48-ed90-47e4-8f29-8aa3e3dfad78",
+      "output" : "  File \"<string>\", line 44\n    and not r['spicy_food']\n    ^^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "e1f9356e-b874-47b6-90a4-27cfe937a163",
+      "alternativeTileIds" : "7af3cc18-543e-4d75-ad2c-36ff7bd742f1,5766a988-d8fb-4e3b-ba58-09283820c5fd",
+      "output" : "  File \"<string>\", line 44\n    if r['reviews'] == 1\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "1ef73c81-1d66-474f-9761-7337e69f6946",
+      "alternativeTileIds" : "5766a988-d8fb-4e3b-ba58-09283820c5fd,7af3cc18-543e-4d75-ad2c-36ff7bd742f1",
+      "output" : "  File \"<string>\", line 44\n    and not r['spicy_food']\n    ^^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "2a0af79d-401b-4c3c-ba32-7fa110b82cc1",
+      "alternativeTileIds" : "2e6f9456-26d7-4c23-bce8-753487e7cf79,5766a988-d8fb-4e3b-ba58-09283820c5fd",
+      "output" : "  File \"<string>\", line 46\n    and not r['spicy_food']\nIndentationError: expected an indented block after 'if' statement on line 45",
+      "userInput" : ""
+    }, {
+      "id" : "ae6d7b0c-b57e-4aba-abdb-c6877609c70e",
+      "alternativeTileIds" : "5766a988-d8fb-4e3b-ba58-09283820c5fd,2e6f9456-26d7-4c23-bce8-753487e7cf79",
+      "output" : "  File \"<string>\", line 44\n    and not r['spicy_food']\n    ^^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "bfc23127-388b-4f02-8b67-6fbd8660a187",
+      "alternativeTileIds" : "fa5611d9-b185-4fa1-a7d6-cb95db7a3f67,5766a988-d8fb-4e3b-ba58-09283820c5fd",
+      "output" : "  File \"<string>\", line 44\n    if r['reviews'] >= 0\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    }, {
+      "id" : "6e7f7efb-e1cb-450f-aa7d-6e691dda531a",
+      "alternativeTileIds" : "5766a988-d8fb-4e3b-ba58-09283820c5fd,fa5611d9-b185-4fa1-a7d6-cb95db7a3f67",
+      "output" : "  File \"<string>\", line 44\n    and not r['spicy_food']\n    ^^^\nIndentationError: expected an indented block after 'for' statement on line 43",
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

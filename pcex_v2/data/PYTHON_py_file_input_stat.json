@@ -1,0 +1,1237 @@
+{
+  "id" : "58cdc893-f91c-4b3f-807d-20a11b0d0794",
+  "language" : "PYTHON",
+  "activityName" : "py_file_input_stat",
+  "activityGoals" : [ {
+    "id" : "62afd777-227e-477a-816f-8c093cacf43c",
+    "name" : "Reporting File Information (Case 1) ",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_file_input_stat",
+    "fileName" : "py_input_stat1.py",
+    "goalDescription" : " Construct a program that receives the full path to an input file from the user, reads that file and reports the number of lines, the longest line, the number of words on each line, and the length of the longest word on each line. Make sure that the program handles each specific exception that could occur.",
+    "correctOutput" : "Enter the full path of a file: \n Line 1 has 5 tokens (longest = 11)\nLine 2 has 8 tokens (longest = 6)\nLine 3 has 6 tokens (longest = 6)\nLine 4 has 3 tokens (longest = 13)\nLongest line:the jaws that bite, the claws that catch,\n",
+    "userInputList" : [ "/Users/input_stat.txt" ],
+    "userInput" : "/Users/input_stat.txt",
+    "lineList" : [ {
+      "id" : "b04e698a-94b5-4748-9b4c-bf0bfe0f19a1",
+      "number" : 1,
+      "content" : "#Step 1: Define the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "faa9f9b4-d719-4bbf-8a91-a78ed6e97979",
+      "number" : 2,
+      "content" : "def get_stat(file_name):",
+      "commentList" : [ "We need to first declare the function that receives a full path for a file, reads that file, and reports some information related to that file. The given full file path is referred by variable file_name.<br><br>Note that all statements following the header line are indented." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ddc4db4c-2621-496b-ab27-826f7c07e5fb",
+      "number" : 3,
+      "content" : "    #Step 1.1: Assign initial value to variable that we need for reporting the file information",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "6cff782f-55a8-45eb-85b3-e2a59783bf8f",
+      "number" : 4,
+      "content" : "    num_lines = 0",
+      "commentList" : [ "We need this variable to track the line numbers. We set it to 0 because we have not started processing the lines yet." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "8277d078-ae9b-4fd1-8c8a-7806f4b4a0e4",
+      "number" : 5,
+      "content" : "    longest_line = \"\"",
+      "commentList" : [ "We need this variable to track the longest line. This statement sets variable longest_line to the empty string. Later, we will update the content of this variable as we iterate through the lines in the file." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "808d0c0d-aeb1-4e53-b36e-5a89b57949c1",
+      "number" : 6,
+      "content" : "    #Step 1.2: Enclose the code that might throw an exception within the try block",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b9d536e7-a615-4ad0-b029-8a30d3d1e939",
+      "number" : 7,
+      "content" : "    try :",
+      "commentList" : [ "The try blocks tries to execute the code within it. The statements in the try block may throw several types of exception.", "If an error is encountered, the try block code execution is stopped and transferred down to the except block(s)." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "1f8c3c94-807a-4324-a000-926a90be1883",
+      "number" : 8,
+      "content" : "        #Step 1.2.1: Open the file and process each line in the file",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1d400664-45d3-442a-8d37-324db1e77b71",
+      "number" : 9,
+      "content" : "        myfile = open( file_name, \"r\")",
+      "commentList" : [ "The open function opens the file. The variable file_name specifies the path to this file. We want to read the file; therefore, we open it in the read mode \"r\".", "We could also call the open function without specifying the mode, because when only the filename is passed, the open function opens the file in read mode." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b95a7079-2760-4e2d-b408-796427492ae6",
+      "number" : 10,
+      "content" : "        for line in myfile:",
+      "commentList" : [ "For reading lines from a file, we can loop over the file object.", "This for loop assigns the name line to each of the lines in the file in turn, from the beginning of the file to the end, and then the statement in the loop body will be executed for each line.", "Note that all statements inside the loop need to be indented with respect to the loop header." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9c8e6d75-26e1-4fb0-a3ef-3e29c0b44dc8",
+      "number" : 11,
+      "content" : "            num_lines += 1",
+      "commentList" : [ "Once we start processing each line, we increment the line number by 1.", "The += operator adds the value on the right-hand side of the assignment operator (i.e., 1) to the current value of the variable on the left-hand side (i.e., value of variable num_lines) and the result is stored in the variable num_lines. Thus, this statement is equivalent to the statement num_lines = num_lines + 1." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "fad01ba7-835f-48fa-a12b-929ddf52ed40",
+      "number" : 12,
+      "content" : "            num_words = len(line.split())",
+      "commentList" : [ "To get the number of words in the line, we need to split the line into words, and count the number of words. We split the line into a list of words by calling the split function. The len() function returns the number of words in the list that is returned by the split function. ", "Note that we don't necessarily need to store the list of words returned by the split function in a variable. To get the number of words in this list, we could use the returned list from the split function directly in the len() function .", "Also, note that, by default, the split function considers any number of whitespace characters as a word boundary." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "21f776ad-7010-4555-8df5-7bb768c7bbac",
+      "number" : 13,
+      "content" : "            #Determine if the line is the longest line so far",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "53099511-0a57-4da9-a2d7-ce05e38072bc",
+      "number" : 14,
+      "content" : "            if (len(line) > len(longest_line)) :",
+      "commentList" : [ "To find the longest line, we need to compare the number of characters in the current line with the number of characters in the longest line we've found so far. If the current line has more characters, then we need to set the variable longest_line to the current line.", "len(line) returns the number of characters in the current line.<br>len(longest_line) returns the number of characters in the longest line we've found so far.", "If the current line has more characters than the longest line we've found so far, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "742ff119-5d4c-4cd5-bc53-5caf33a56d5a",
+      "number" : 15,
+      "content" : "                longest_line = line",
+      "commentList" : [ "This statement sets the longest line to the current line." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "ea0d421a-a9a8-439f-ae5b-ce6a336f9cdf",
+      "number" : 16,
+      "content" : "            #Find the length of the longest word in the line",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "5fe09052-c5a1-4262-8e7b-f00ad5f55e92",
+      "number" : 17,
+      "content" : "            longest_word = 0",
+      "commentList" : [ "We need this variable to find the length of the longest word in the line. We set it to 0 because we have not started processing the words of the line yet." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "4e8fd821-ec7e-461f-b432-bbe9254f0e2d",
+      "number" : 18,
+      "content" : "            for w in line.split() :",
+      "commentList" : [ "We want to iterate over the words in the line and find the length of the longest word. We can use a for loop to iterate through the words in the list of words in the line.", "This for loop assigns the name w to each of the words in the list of words in turn, from left to right, and then the statement in the loop body will be executed for each word.", "Note that we could iterate through the list of words that will be returned by the split function without necessarily having to store that list in a variable. We could use the returned list from the split function directly in the for loop header.", "Also, note that, by default, the split function considers any number of whitespace characters as a word boundary. Also, note that all statements inside the loop need to be indented with respect to the loop header." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "5ef01853-9e86-4427-a66e-f89c35026a31",
+      "number" : 19,
+      "content" : "                if len(w) > longest_word :",
+      "commentList" : [ "To find the length of the longest word, we need to compare the number of characters in the visited word with the number of characters in the longest word that we've found so far. If the visited word has more characters, then we need to set the variable longest_word to the length of the visited word.", "Note that the function len(w) returns the number of characters in the visited word.", "If the visited word has more characters than the longest word that we've found so far, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "fa5f8347-28a9-4f12-8a23-0e1de3012828",
+      "number" : 20,
+      "content" : "                    longest_word = len(w)",
+      "commentList" : [ "This statement sets the length of the longest word to the length of the visited word.", "Note that the function len(w) returns the number of characters in the visited word." ],
+      "indentLevel" : 5
+    }, {
+      "id" : "2b5345f5-dfd6-4f43-900d-46baed1a1a5e",
+      "number" : 21,
+      "content" : "            #Print the line information",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "affd507e-1175-4533-ae28-d863da44649e",
+      "number" : 22,
+      "content" : "            print(\"Line \" + str(num_lines) + \" has \" + str(num_words) + \" tokens (longest = \" + str(longest_word) + \")\")",
+      "commentList" : [ "This statement concatenates the content of the given strings and variables to print the file information. We concatenate the content of these variables using the + operator. Variables num_lines, num_words, and longest_word hold integer values and their values can be concatenated with strings only when they're explicitly converted to a string using the str function.", "Note that the concatenating and printing are done in the same line. That is, we don't have to store the concatenated string to a new variable at first and then print it in the next line.", "Note that the + operator creates a new string from the contents of its operands joined. This string will be printed by the print function and followed by the end-of-line character at the end." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "f8aff08f-3fe7-4332-9fc7-a9482fafdb07",
+      "number" : 23,
+      "content" : "        print(\"Longest line:\" + longest_line)",
+      "commentList" : [ "This statement prints the given text followed by the longest line to the default output stream. The printed text is followed by the end-of-line character at the end.", "Note that we concatenate the content of two strings using the + operator. Also, note that the concatenating and printing are done in the same line. That is, we don't have to store the concatenated string to a new variable at first and then print it in the next line." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5896e103-98a9-4a93-912f-baeefb55e0d0",
+      "number" : 24,
+      "content" : "        #Step 1.2.2: Close the file",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3e7e5960-646d-42dc-a651-2801b4a4333a",
+      "number" : 25,
+      "content" : "        myfile.close()",
+      "commentList" : [ "We're done with reading the file; therefore, we use close() to close it and free up any system resources taken up by the open file." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9ad5dc0b-bf91-412f-b5c8-8da37e44b03e",
+      "number" : 26,
+      "content" : "    #Step 1.3: Handle all possible exceptions that may be thrown in the try block ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "7d31fa36-52f5-4b6b-a571-339637fdee1a",
+      "number" : 27,
+      "content" : "    except FileNotFoundError:",
+      "commentList" : [ "We need to handle the FileNotFoundError. This error occurs when the file could not be found.", "The body of this except block gets executed only if the file could not be found. Otherwise, the body of this except statement is skipped." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "5bf6da29-34ef-4add-bee0-9d567c692a49",
+      "number" : 28,
+      "content" : "        print(\"File not found.\")",
+      "commentList" : [ "This statement prints to the default standard output stream the error that caused the FileNotFoundError. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "eb08f0e1-246f-46df-aac2-cfccaaf13748",
+      "number" : 29,
+      "content" : "    except IOError:",
+      "commentList" : [ "We need to handle the IOError. This error occurs when an error occurs when trying to read/close the file.", "The body of this except block gets executed only if an error occurs when trying to read/close the file. Otherwise, the body of this except statement is skipped." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "fa2f54fa-173e-47df-897f-0a868775cf91",
+      "number" : 30,
+      "content" : "        print(\"Problem with the file!\")",
+      "commentList" : [ "This statement prints to the default standard output stream the error that caused the IOError. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1af3be8e-d39f-47d4-bfc5-f5f1d9e9adba",
+      "number" : 31,
+      "content" : "#Step 2: Call the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "09831e8a-7ef6-40ff-9338-83383ab8bdab",
+      "number" : 32,
+      "content" : "name = input(\"Enter the full path of a file: \" )",
+      "commentList" : [ "We need to read the full file path that the user enters. To do this, we need to use the input() function. This statement prompts the user to enter the full path for a file, then reads the text entered by the user and places it in the variable name. The value that will be stored in variable name is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d2c5fdef-2290-49e5-bf14-4d318ce0dd55",
+      "number" : 33,
+      "content" : "get_stat( name )",
+      "commentList" : [ "This statement calls the get_stat function and passes the name as its arguments. Note that the function call must be done after the function is declared." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "341596e9-9806-41ef-95d2-6e06eac9cef2",
+      "line" : {
+        "id" : "a6f6363e-4b84-4d88-8a08-75fc1e6fc18e",
+        "number" : 0,
+        "content" : "if len(w) > len(longest_line) :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "fd4bfeb4-fe13-44b6-b39e-ae586652259d",
+      "line" : {
+        "id" : "30702495-0175-45af-8d6c-43e3f9bedf71",
+        "number" : 0,
+        "content" : "if w > longest_word :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "9795560c-c01c-468c-8e71-c981696f7154",
+      "line" : {
+        "id" : "8c0d69a3-8c91-4ff8-aa65-7298a71d0d23",
+        "number" : 0,
+        "content" : "longest_word = w",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "dbf0b042-171b-4059-8ce3-d7dc56f2c572",
+      "line" : {
+        "id" : "5fe09052-c5a1-4262-8e7b-f00ad5f55e92",
+        "number" : 17,
+        "content" : "            longest_word = 0",
+        "commentList" : [ "We need this variable to find the length of the longest word in the line. We set it to 0 because we have not started processing the words of the line yet." ],
+        "indentLevel" : 3
+      },
+      "helpList" : [ "We need this variable to find the length of the longest word in the line. We set it to 0 because we have not started processing the words of the line yet." ]
+    }, {
+      "id" : "e207e39a-53ea-4fbb-8a3c-fbe9e1aaf15c",
+      "line" : {
+        "id" : "4e8fd821-ec7e-461f-b432-bbe9254f0e2d",
+        "number" : 18,
+        "content" : "            for w in line.split() :",
+        "commentList" : [ "We want to iterate over the words in the line and find the length of the longest word. We can use a for loop to iterate through the words in the list of words in the line.", "This for loop assigns the name w to each of the words in the list of words in turn, from left to right, and then the statement in the loop body will be executed for each word.", "Note that we could iterate through the list of words that will be returned by the split function without necessarily having to store that list in a variable. We could use the returned list from the split function directly in the for loop header.", "Also, note that, by default, the split function considers any number of whitespace characters as a word boundary. Also, note that all statements inside the loop need to be indented with respect to the loop header." ],
+        "indentLevel" : 3
+      },
+      "helpList" : [ "We want to iterate over the words in the line and find the length of the longest word. We can use a for loop to iterate through the words in the list of words in the line.", "This for loop assigns the name w to each of the words in the list of words in turn, from left to right, and then the statement in the loop body will be executed for each word.", "Note that we could iterate through the list of words that will be returned by the split function without necessarily having to store that list in a variable. We could use the returned list from the split function directly in the for loop header.", "Also, note that, by default, the split function considers any number of whitespace characters as a word boundary. Also, note that all statements inside the loop need to be indented with respect to the loop header." ]
+    }, {
+      "id" : "65c8806f-4806-43e9-bc3a-140a9b33400c",
+      "line" : {
+        "id" : "5ef01853-9e86-4427-a66e-f89c35026a31",
+        "number" : 19,
+        "content" : "                if len(w) > longest_word :",
+        "commentList" : [ "To find the length of the longest word, we need to compare the number of characters in the visited word with the number of characters in the longest word that we've found so far. If the visited word has more characters, then we need to set the variable longest_word to the length of the visited word.", "Note that the function len(w) returns the number of characters in the visited word.", "If the visited word has more characters than the longest word that we've found so far, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+        "indentLevel" : 4
+      },
+      "helpList" : [ "To find the length of the longest word, we need to compare the number of characters in the visited word with the number of characters in the longest word that we've found so far. If the visited word has more characters, then we need to set the variable longest_word to the length of the visited word.", "Note that the function len(w) returns the number of characters in the visited word.", "If the visited word has more characters than the longest word that we've found so far, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ]
+    }, {
+      "id" : "3a6f6834-7bb9-44b4-b756-2fbfe6b8c8c0",
+      "line" : {
+        "id" : "fa5f8347-28a9-4f12-8a23-0e1de3012828",
+        "number" : 20,
+        "content" : "                    longest_word = len(w)",
+        "commentList" : [ "This statement sets the length of the longest word to the length of the visited word.", "Note that the function len(w) returns the number of characters in the visited word." ],
+        "indentLevel" : 5
+      },
+      "helpList" : [ "This statement sets the length of the longest word to the length of the visited word.", "Note that the function len(w) returns the number of characters in the visited word." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "b32e56b7-d0a7-4f14-bf69-63e7e20fc1e4",
+    "name" : "Reporting File Information (Case 2) ",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_file_input_stat",
+    "fileName" : "py_input_stat2.py",
+    "goalDescription" : " Construct a program that receives the full path to an input file from the user, reads that file and reports the number of lines, the longest line, the number of words on each line, and the length of the longest word on each line. Make sure that the program handles each specific exception that could occur. Also, the program must ask the user for a valid file path until the user enters a file path that could be accessed without any exception.",
+    "correctOutput" : "Enter the full path of a file: \nFile not found.\nEnter the full path of a file: \nLine 1 has 5 tokens (longest = 11)\nLine 2 has 8 tokens (longest = 6)\nLine 3 has 6 tokens (longest = 6)\nLine 4 has 3 tokens (longest = 13)\nLongest line:the jaws that bite, the claws that catch,\n",
+    "userInputList" : [ "/Users/input_stat_2.txt", "/Users/input_stat.txt" ],
+    "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt",
+    "lineList" : [ {
+      "id" : "9fc0eba3-5bd2-49ad-9ea5-027785d8bad9",
+      "number" : 1,
+      "content" : "#Step 1: Define the function that gets the valid file path",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2e63b1e6-83f5-47e6-aae8-2201412f73f7",
+      "number" : 2,
+      "content" : "def get_file():",
+      "commentList" : [ "We need to first declare the function that gets the file path from the user. This function asks the user to enter the file path until the user enters a file path that could be accessed without any exception. The function returns the file path that could be accessed without any exception.", "Note that all statements following the header line are indented." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9348dbd8-4968-46a5-924d-fa1caed8ff9b",
+      "number" : 3,
+      "content" : "    valid = False",
+      "commentList" : [ "We need this variable to control when we should stop asking the user to enter the file path. This variable is True when the file path is valid, and False otherwise. We initialize it to False because we have not received the file path yet." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "9b2248e8-c950-432c-8868-646c73a8229e",
+      "number" : 4,
+      "content" : "    while not valid : ",
+      "commentList" : [ "We need to repeat asking the user to enter the file path as long as the user enters a file path that is not valid. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the file path is not valid.", "We check whether the file path is not valid by inverting the condition that checks whether the file path is valid. We invert the condition by using the not operator. Note that the following statement is also correct:<br>while valid == False ", "Note that the not operator takes a single condition and evaluates to True if that condition is False and to False if the condition is True. ", "The body of the while loop is repeated as long as the user enters a file path that is not valid. The loop terminates when the loop condition evaluates to False, that is when the user enters a file path that is valid." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "7417a128-9962-40f3-b7de-29212fb7a384",
+      "number" : 5,
+      "content" : "        try:",
+      "commentList" : [ "The try blocks tries to execute the code within it. The statements in the try block may throw several types of exception.", "If an error is encountered, the try block code execution is stopped and transferred down to the except block(s)." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "005f7886-7563-4f1d-9d1c-c3a5b0bf5c0f",
+      "number" : 6,
+      "content" : "            file_name = input(\"Enter the full path of a file: \")",
+      "commentList" : [ "The input function prompts the user to enter the file path, then reads the text entered by the user and places it in the variable file_name. The value that will be stored in variable file_name is a string." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "c1e7da47-ed28-4209-a20d-3bc62b02693b",
+      "number" : 7,
+      "content" : "            myfile = open( file_name, \"r\") ",
+      "commentList" : [ "The open function opens the file. The variable file_name specifies the path to this file. We want to read the file; therefore, we open it in the read mode \"r\".", "We could also call the open function without specifying the mode, because when only the filename is passed, the open function opens the file in read mode." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "86e0ddec-34a5-43ba-965f-a955cb194928",
+      "number" : 8,
+      "content" : "            myfile.close()",
+      "commentList" : [ "We need to close the file after opening it; therefore, we use close() to close it and free up any system resources taken up by the open file." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "275e43bd-5768-4cc5-8df8-d9b256b385d2",
+      "number" : 9,
+      "content" : "            valid = True",
+      "commentList" : [ "The statement is executed when none of the previous statements in the try block throw an exception. In this case, the input file path is valid and we set variable valid to True." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "4388f958-1a4f-4400-a792-973753fee435",
+      "number" : 10,
+      "content" : "        except FileNotFoundError:",
+      "commentList" : [ "We need to handle the FileNotFoundError. This error occurs when the file could not be found.", "The body of this except block gets executed only if the file could not be found. Otherwise, the body of this except statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c67a8b23-5efb-4331-a529-af4c85e73568",
+      "number" : 11,
+      "content" : "            print(\"File not found.\")",
+      "commentList" : [ "This statement prints to the default standard output stream the error that caused the FileNotFoundError. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "d7ea770e-4e3a-45af-ab0d-94c8e1d949fe",
+      "number" : 12,
+      "content" : "        except IOError:",
+      "commentList" : [ "We need to handle the IOError. This error occurs when an error occurs when trying to read/close the file.", "The body of this except block gets executed only if an error occurs when trying to read/close the file. Otherwise, the body of this except statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "013c877d-d8a3-4382-a7cf-3d40310a14f6",
+      "number" : 13,
+      "content" : "            print(\"Problem with the file!\")",
+      "commentList" : [ "This statement prints to the default standard output stream the error that caused the IOError. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "ea322208-d64a-42fe-92ac-62923b52e40f",
+      "number" : 14,
+      "content" : "    return file_name",
+      "commentList" : [ "Now that we finished validating the file path, we need to return the file path. The return statement, when reached, ends the function call and sends the result back to the caller." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "ab739a06-f41e-41a2-b0d9-675d9235e757",
+      "number" : 15,
+      "content" : "#Step 2: Define the function that processes the file",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9baf2e5f-2bf7-4a40-a62b-9bd385330204",
+      "number" : 16,
+      "content" : "def get_stat(file_name):",
+      "commentList" : [ "We need to first declare the function that receives a full path for a file, reads that file, and reports some information related to that file. The given full file path is referred by variable file_name.<br><br>Note that all statements following the header line are indented." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "13e6fddb-0576-4cf8-b4ba-8dc29322322a",
+      "number" : 17,
+      "content" : "    #Step 2.1: Assign initial value to variable that we need for reporting the file information",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "738c5590-382b-4756-82fd-f461077ab683",
+      "number" : 18,
+      "content" : "    num_lines = 0",
+      "commentList" : [ "We need this variable to track the line numbers. We set it to 0 because we have not started processing the lines yet." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "66f85160-7f84-46e6-927f-f27ae67d15bb",
+      "number" : 19,
+      "content" : "    longest_line = \"\"",
+      "commentList" : [ "We need this variable to track the longest line. This statement sets variable longest_line to the empty string. Later, we will update the content of this variable as we iterate through the lines in the file." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "3c9dee60-c2be-4623-8297-5d04a68bd16e",
+      "number" : 20,
+      "content" : "    #Step 2.2: Enclose the code that might throw an exception within the try block",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "1b137237-d2a9-42b2-829f-dc5f6f863bd7",
+      "number" : 21,
+      "content" : "    try :",
+      "commentList" : [ "The try blocks tries to execute the code within it. The statements in the try block may throw several types of exception.", "If an error is encountered, the try block code execution is stopped and transferred down to the except block(s)." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "10650891-7e49-4d9c-b624-531ef703fae4",
+      "number" : 22,
+      "content" : "        #Step 2.2.1: Open the file and process each line in the file",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "86e5394a-aa17-4280-ba17-b3579a7476b1",
+      "number" : 23,
+      "content" : "        myfile = open( file_name, \"r\")",
+      "commentList" : [ "The open function opens the file. The variable file_name specifies the path to this file. We want to read the file; therefore, we open it in the read mode \"r\".", "We could also call the open function without specifying the mode, because when only the filename is passed, the open function opens the file in read mode." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "44d99b45-e474-41e9-b926-53c92d9fe9b1",
+      "number" : 24,
+      "content" : "        for line in myfile:",
+      "commentList" : [ "For reading lines from a file, we can loop over the file object.", "This for loop assigns the name line to each of the lines in the file in turn, from the beginning of the file to the end, and then the statement in the loop body will be executed for each line.", "Note that all statements inside the loop need to be indented with respect to the loop header." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "616be73e-32b0-4e96-a9ad-b0474569744c",
+      "number" : 25,
+      "content" : "            num_lines += 1",
+      "commentList" : [ "Once we start processing each line, we increment the line number by 1.", "The += operator adds the value on the right-hand side of the assignment operator (i.e., 1) to the current value of the variable on the left-hand side (i.e., value of variable num_lines) and the result is stored in the variable num_lines. Thus, this statement is equivalent to the statement num_lines = num_lines + 1." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "be0331d6-a8a8-4bac-bd9b-5e6f38ae0edb",
+      "number" : 26,
+      "content" : "            num_words = len(line.split())",
+      "commentList" : [ "To get the number of words in the line, we need to split the line into words, and count the number of words. We split the line into a list of words by calling the split function. The len() function returns the number of words in the list that is returned by the split function. ", "Note that we don't necessarily need to store the list of words returned by the split function in a variable. To get the number of words in this list, we could use the returned list from the split function directly in the len() function .", "Also, note that, by default, the split function considers any number of whitespace characters as a word boundary." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "5547bb30-6bbb-41e4-9f26-ff8d7a632a79",
+      "number" : 27,
+      "content" : "            #Determine if the line is the longest line so far",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "32ddcb1c-5415-49c4-b969-a8a25ff53468",
+      "number" : 28,
+      "content" : "            if (len(line) > len(longest_line)) :",
+      "commentList" : [ "To find the longest line, we need to compare the number of characters in the current line with the number of characters in the longest line we've found so far. If the current line has more characters, then we need to set the variable longest_line to the current line.", "len(line) returns the number of characters in the current line.<br>len(longest_line) returns the number of characters in the longest line we've found so far.", "If the current line has more characters than the longest line we've found so far, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "8fd69c46-c44e-4b5b-8f38-043527d63b27",
+      "number" : 29,
+      "content" : "                longest_line = line",
+      "commentList" : [ "This statement sets the longest line to the current line." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "46bfc5d4-1763-4676-9090-e85f972d03df",
+      "number" : 30,
+      "content" : "            #Find the length of the longest word in the line",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "179896e9-c768-45db-9d74-9e8d3e05431b",
+      "number" : 31,
+      "content" : "            longest_word = 0",
+      "commentList" : [ "We need this variable to find the length of the longest word in the line. We set it to 0 because we have not started processing the words of the line yet." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "7500b89d-6b53-4ccd-b8a3-27c9d214a6e6",
+      "number" : 32,
+      "content" : "            for w in line.split() :",
+      "commentList" : [ "We want to iterate over the words in the line and find the length of the longest word. We can use a for loop to iterate through the words in the list of words in the line.", "This for loop assigns the name w to each of the words in the list of words in turn, from left to right, and then the statement in the loop body will be executed for each word.", "Note that we could iterate through the list of words that will be returned by the split function without necessarily having to store that list in a variable. We could use the returned list from the split function directly in the for loop header.", "Also, note that, by default, the split function considers any number of whitespace characters as a word boundary. Also, note that all statements inside the loop need to be indented with respect to the loop header." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "983fb506-d720-49f2-b8f7-eeadf0b070c8",
+      "number" : 33,
+      "content" : "                if len(w) > longest_word :",
+      "commentList" : [ "To find the length of the longest word, we need to compare the number of characters in the visited word with the number of characters in the longest word that we've found so far. If the visited word has more characters, then we need to set the variable longest_word to the length of the visited word.", "Note that the function len(w) returns the number of characters in the visited word.", "If the visited word has more characters than the longest word that we've found so far, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "b719c363-9d0b-484f-9b7e-a03607acf489",
+      "number" : 34,
+      "content" : "                    longest_word = len(w)",
+      "commentList" : [ "This statement sets the length of the longest word to the length of the visited word.", "Note that the function len(w) returns the number of characters in the visited word." ],
+      "indentLevel" : 5
+    }, {
+      "id" : "ee23c9a9-a72a-4ace-b4cc-27c609cd0122",
+      "number" : 35,
+      "content" : "            #Print the line information",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "42c0ad86-06d0-437f-8d18-a56a3ed3623c",
+      "number" : 36,
+      "content" : "            print(\"Line \" + str(num_lines) + \" has \" + str(num_words) + \" tokens (longest = \" + str(longest_word) + \")\")",
+      "commentList" : [ "This statement concatenates the content of the given strings and variables to print the file information. We concatenate the content of these variables using the + operator. Variables num_lines, num_words, and longest_word hold integer values and their values can be concatenated with strings only when they're explicitly converted to a string using the str function.", "Note that the concatenating and printing are done in the same line. That is, we don't have to store the concatenated string to a new variable at first and then print it in the next line.", "Note that the + operator creates a new string from the contents of its operands joined. This string will be printed by the print function and followed by the end-of-line character at the end." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "baf2a3fd-7dbe-4661-b034-849ce88fbf5f",
+      "number" : 37,
+      "content" : "        print(\"Longest line:\" + longest_line)",
+      "commentList" : [ "This statement prints the given text followed by the longest line to the default output stream. The printed text is followed by the end-of-line character at the end.", "Note that we concatenate the content of two strings using the + operator. Also, note that the concatenating and printing are done in the same line. That is, we don't have to store the concatenated string to a new variable at first and then print it in the next line." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "72644020-584e-4be6-9a68-b2c7ab948880",
+      "number" : 38,
+      "content" : "        #Step 2.2.2: Close the file",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "221fef04-fe03-4963-a1b9-3088380ebde2",
+      "number" : 39,
+      "content" : "        myfile.close()",
+      "commentList" : [ "We're done with reading the file; therefore, we use close() to close it and free up any system resources taken up by the open file." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9809d091-e480-4d29-b1d3-04cf3eb9d580",
+      "number" : 40,
+      "content" : "    #Step 2.3: Handle all possible exceptions that may be thrown in the try block ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "11eaac4b-b5bf-4f78-808a-51acc1b9c749",
+      "number" : 41,
+      "content" : "    except FileNotFoundError:",
+      "commentList" : [ "We need to handle the FileNotFoundError. This error occurs when the file could not be found.", "The body of this except block gets executed only if the file could not be found. Otherwise, the body of this except statement is skipped." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c2af1c1d-ade6-4c12-99af-a763bef88b6c",
+      "number" : 42,
+      "content" : "        print(\"File not found.\")",
+      "commentList" : [ "This statement prints to the default standard output stream the error that caused the FileNotFoundError. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "278feab4-64a7-448c-ae96-c75cc58bb3ee",
+      "number" : 43,
+      "content" : "    except IOError:",
+      "commentList" : [ "We need to handle the IOError. This error occurs when an error occurs when trying to read/close the file.", "The body of this except block gets executed only if an error occurs when trying to read/close the file. Otherwise, the body of this except statement is skipped." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "9c656fb7-4276-406d-901f-ae8cb9dc2430",
+      "number" : 44,
+      "content" : "        print(\"Problem with the file!\")",
+      "commentList" : [ "This statement prints to the default standard output stream the error that caused the IOError. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5d5e7379-3add-41fc-b446-9112d13c1b2b",
+      "number" : 45,
+      "content" : "#Step 3: Call the functions",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "bb429bca-26b9-47ad-9308-de60adf7badf",
+      "number" : 46,
+      "content" : "get_stat( get_file() )",
+      "commentList" : [ "This statement first calls the get_file function. Then, it calls the get_stat function passing it the path to the file that the user entered.", "Note that we do not necessarily have to store the value returned from the get_file function call in a variable. We could use the file returned from this function call directly in the get_stat function.", "Note that the function call must be done after the function is declared." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "0ba40b22-0a96-49f5-9903-67aeba0c14f5",
+      "line" : {
+        "id" : "e9cb7352-9048-4e37-bd46-bd8748305d91",
+        "number" : 0,
+        "content" : "while valid :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "25d1391b-00d6-4d71-a10b-0bef5c2f48a6",
+      "line" : {
+        "id" : "2095089d-3192-42bb-8c59-0bbe10260d7a",
+        "number" : 0,
+        "content" : "if not valid :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "814fc3ea-0a91-47da-b738-a8316980956b",
+      "line" : {
+        "id" : "786743ef-8189-48b1-b935-d96daa1e578d",
+        "number" : 0,
+        "content" : "if valid == False :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "a82bd2db-3241-4141-a5b0-fbbe8bbe57fc",
+      "line" : {
+        "id" : "9b2248e8-c950-432c-8868-646c73a8229e",
+        "number" : 4,
+        "content" : "    while not valid : ",
+        "commentList" : [ "We need to repeat asking the user to enter the file path as long as the user enters a file path that is not valid. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the file path is not valid.", "We check whether the file path is not valid by inverting the condition that checks whether the file path is valid. We invert the condition by using the not operator. Note that the following statement is also correct:<br>while valid == False ", "Note that the not operator takes a single condition and evaluates to True if that condition is False and to False if the condition is True. ", "The body of the while loop is repeated as long as the user enters a file path that is not valid. The loop terminates when the loop condition evaluates to False, that is when the user enters a file path that is valid." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "We need to repeat asking the user to enter the file path as long as the user enters a file path that is not valid. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the file path is not valid.", "We check whether the file path is not valid by inverting the condition that checks whether the file path is valid. We invert the condition by using the not operator. Note that the following statement is also correct:<br>while valid == False ", "Note that the not operator takes a single condition and evaluates to True if that condition is False and to False if the condition is True. ", "The body of the while loop is repeated as long as the user enters a file path that is not valid. The loop terminates when the loop condition evaluates to False, that is when the user enters a file path that is valid." ]
+    }, {
+      "id" : "a6ed6fe2-ed98-42ef-9a10-39d550c19477",
+      "line" : {
+        "id" : "86e0ddec-34a5-43ba-965f-a955cb194928",
+        "number" : 8,
+        "content" : "            myfile.close()",
+        "commentList" : [ "We need to close the file after opening it; therefore, we use close() to close it and free up any system resources taken up by the open file." ],
+        "indentLevel" : 3
+      },
+      "helpList" : [ "We need to close the file after opening it; therefore, we use close() to close it and free up any system resources taken up by the open file." ]
+    }, {
+      "id" : "34a12649-4eec-4db4-a6b8-3062414ea2bd",
+      "line" : {
+        "id" : "275e43bd-5768-4cc5-8df8-d9b256b385d2",
+        "number" : 9,
+        "content" : "            valid = True",
+        "commentList" : [ "The statement is executed when none of the previous statements in the try block throw an exception. In this case, the input file path is valid and we set variable valid to True." ],
+        "indentLevel" : 3
+      },
+      "helpList" : [ "The statement is executed when none of the previous statements in the try block throw an exception. In this case, the input file path is valid and we set variable valid to True." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "74d5e879-cc05-48fa-8ccb-315a1bafde19",
+      "alternativeTileIds" : "86e0ddec-34a5-43ba-965f-a955cb194928,275e43bd-5768-4cc5-8df8-d9b256b385d2,9b2248e8-c950-432c-8868-646c73a8229e",
+      "output" : "  File \"<string>\", line 4\n    myfile.close()\n    ^\nIndentationError: unexpected indent",
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "da5d7e7f-93e6-456a-ab62-5e5d697f6ca1",
+      "alternativeTileIds" : "86e0ddec-34a5-43ba-965f-a955cb194928,9b2248e8-c950-432c-8868-646c73a8229e,275e43bd-5768-4cc5-8df8-d9b256b385d2",
+      "output" : "  File \"<string>\", line 4\n    myfile.close()\n    ^\nIndentationError: unexpected indent",
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "ff14bed4-2cf2-4467-87e6-e4b662580f2c",
+      "alternativeTileIds" : "",
+      "output" : "",
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "44b1b5c6-ff4f-4065-8315-4e2e99e1b032",
+      "alternativeTileIds" : "275e43bd-5768-4cc5-8df8-d9b256b385d2,9b2248e8-c950-432c-8868-646c73a8229e,86e0ddec-34a5-43ba-965f-a955cb194928",
+      "output" : "  File \"<string>\", line 4\n    valid = True\n    ^\nIndentationError: unexpected indent",
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "c648baea-e0cb-45cc-94a1-f6899255dd46",
+      "alternativeTileIds" : "275e43bd-5768-4cc5-8df8-d9b256b385d2,86e0ddec-34a5-43ba-965f-a955cb194928,9b2248e8-c950-432c-8868-646c73a8229e",
+      "output" : "  File \"<string>\", line 4\n    valid = True\n    ^\nIndentationError: unexpected indent",
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "29dae39a-924a-46cc-b0b2-106374d9fa9a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "561da37a-e6b0-4526-930b-f27108705ee7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "859f71bf-33f9-46be-bb63-6ccb6d0f0cb5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "cb1b7654-077b-4c89-b378-c114d4a2ac08",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "9d07f8b5-2de4-4cb0-9b53-1f24d4a7a077",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "a125a102-8fc9-4396-b4d5-49fbc0a88ff2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "03c1765d-ab63-4313-8dec-5f67bffa19be",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "e4284781-e427-4904-84c4-40a2553fe715",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "34c5a197-3490-4704-807b-f4b7687ad186",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "63d1247e-0fe0-466d-97a5-2b37f9206a4a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "aba8f6d0-c5ae-4050-9b79-67b59561ac26",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "6fcb6de7-b8b0-483e-a0f3-b5cf606ec991",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "7847de0f-1485-4941-9dc8-4ff6bd0f74e9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "f60f56ec-8b04-49dc-90aa-ba173279cbf2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "5cd67a55-94d5-488a-b215-7d74c6c28a9e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "4192bed3-84bb-4014-9a09-acd6a4d0ddd0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "6808ec06-fd92-4c74-94af-991ce779535f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "aae04528-4b66-49ed-9cf3-48f1163bfbed",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "0503ef38-f503-4442-a1ac-366923214c83",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "a9295d80-4da1-4592-960e-16913339802c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "4f2665e8-dca8-42a7-a2bf-8fa25fc9ad45",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "f112b633-13aa-4e49-8aa4-7490b2754616",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "1613df80-1178-4f42-bdc2-7b4eaa4a72a6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "438c708f-ce82-42e0-8d2e-badc426454a9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "9097df69-d021-4149-bbfc-0e9468882429",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "8b4bdb9c-f726-49e7-97a4-c66eaf3737fa",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "88594895-bf5a-49ee-b596-ed6416f401d9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "f5cf17fd-6be7-45cc-8da7-824dcab2a616",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "d05c1fc2-60cd-4be2-ad8b-ff0e1b02ba67",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "cd66d467-3f43-4234-8e1d-7d419f5a764c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "cfc8dbd0-4286-43ed-979a-934197883c57",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "d3314fc8-55e2-4477-b1d1-a030dfac2382",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "ba497ce5-0c2c-472a-89a9-54812a8f4ca7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "a9fb07a8-2f8f-4d11-bd95-3a1882e4da11",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "71171f6f-1da9-4582-b698-2da2b2bb825e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "51f47c13-1661-4cbb-95f2-d670b8ec8748",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "cfba8e5a-b498-4d47-8699-a40877eecd42",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "cb429667-8c46-4dea-bcf3-5d7ecb066b58",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "838be33a-4833-4738-8d38-961f5dd010ba",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "f0406be3-60df-4cbd-b965-68519c0e15e0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "8c0a4cac-7bd1-437c-98f0-09da6061964a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "8d49fd86-91bf-4c44-af88-0424581f59cc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "265ec2fd-d48a-41b2-917d-02fffd88a29e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "5260b7b5-8ca6-4b08-bc26-a26966f80840",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "086ef5d8-846c-498f-a480-3df53d5d67d6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "f2278118-9a84-4183-9f01-3b33491e2dd9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "19017b92-08b3-4009-b8df-cb3e5a288d61",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "b4bf1727-5ec3-40ae-bea4-d46b9c861711",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "8167117f-9dd9-4a98-aa7c-1e4d26e9484b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "2c3913ca-daa2-4ede-b177-4579a66c3a5c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "965720c6-ec0f-4866-9f07-a936845c466e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "3711f870-cda2-4228-99c3-7031c64c1666",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "5ae80d1f-e1ec-4b52-b716-0a1a7eff13ec",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "e35bfddd-31f0-4057-a598-5a14969f2776",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "4a32f9df-dcb0-4fd4-bfae-167c1c1d6dda",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "ab795ed8-4d4a-488e-a377-6d2c6d24560d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "fe1700d8-d44d-462b-953d-c30b9e559eb1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "91ce5967-b8f2-4b1a-b6f9-ffb05cda052b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "8cecf7f1-6f4d-497d-b82f-48dbaf87894a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "94dd148a-1d8c-4509-a01a-bdb82898189b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "27069d1f-31ff-444e-b78f-01b6d24857ef",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "580e888f-25b9-4b77-b6df-127d94d95711",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "12e22112-6720-457c-bbdc-9a98d1793e1c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "3c9d506c-498c-4196-be52-bb5e6e824a55",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "63e26444-2d1e-4f47-99fb-d8deb212888c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "d7e2db02-1b3f-40b9-879c-65f7bc71a018",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "0e549528-e659-41b3-965b-582c6d990d7b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "266bac06-49e9-47fd-822e-e4a8c953784d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "746d482e-453f-4c1d-8b5f-c89c79daafb2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "1259b901-7a69-452b-af37-18f549c0107d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "3726932f-adbd-439a-b4b9-508cdb9a42ef",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "69380943-89c0-4943-96fa-b14c9984a867",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "8d4572c2-dc5e-4357-a32e-02449d78cb76",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "509d144c-13f2-4315-92e6-3ea6521e3aa8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "903a04c0-7718-4e53-b445-24b9a6d3378f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "70d6e60f-db50-4f36-8577-5b150e4ee5fc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "d273a4f3-f155-4aa9-b16e-ddc96a6a9aeb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "b0f87fab-2211-4e44-8501-e3dde04943e6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "3c184545-2a24-4dc1-bd64-d41bc40f8fe7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "b80c255d-1c0f-4b3d-909a-a8b3d1b72c47",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "2c13964a-5b9c-4c4e-bbc6-c754ad2a34ae",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "d844289d-ac13-4ed2-9d48-1e5d60714fca",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "dcbf7394-34a6-44a2-a24f-97928e37b24a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "6ed367ff-07d9-43a4-bc27-3f6798eb30e0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "6ba906b4-4ff7-4fee-a569-3e0055b77675",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "d806cab9-844c-4fe9-bc3a-e73bb5a49537",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "132e10a2-f113-42bc-81a7-0e3c26fef54b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "a5ad8c21-3332-4490-b6f7-5bb4f32be41a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "3a0c8143-16c3-4201-8d16-637fd1e35a6d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "455b2eb6-117c-48b7-9e4e-03ec0c186cb2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "8fd3c701-26d7-4afa-9ba4-ef4208fc48af",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "ce256325-0883-4a96-86cb-889929b14225",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "8e9b94ea-4226-47ca-8a6b-ea54eed60217",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "11ba67fa-fb80-4e2a-8d95-9313c0974728",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "86cbe38a-8f34-4a95-8639-662344f3d412",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "b793e582-e79f-4d40-9040-b3d9674f951d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "883159ec-426b-4890-9d0a-77f432c140c1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "74e3be2d-1012-4c06-9fa7-5f791d12b7c5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "6c76ac3d-6c61-4e57-a180-26564e27f860",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "873c9191-9c07-45fb-909d-c360ac04abf2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "e47d55e9-f354-404b-a14b-626866c71da8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "67f1cd8b-f4fa-4dec-884d-dd0b09465f8c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "b95d9c35-d128-4f2a-bece-5e3d5e68f1cf",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "74b7c09e-f794-48f3-a090-d89e03f73912",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "ce78455d-5144-4bb7-9bae-bf5372ba646b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "188a6f42-9c04-4a96-a59c-6af17d6cc21d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "fbf8b913-c0cc-4457-a92e-cbdfe478da80",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "bde3686a-ae4c-4eff-bd36-15bfe3283c96",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "e0144161-ac29-4f2b-ac16-38b6ee00c6cb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "10baacbf-8a6a-4c11-9fed-8525f3e25fdf",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "fdcf9ada-cd36-451c-83f3-eca99cb092b2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "4c552219-012c-4592-9348-db8f750b3bab",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "03470a8e-e4e1-40a3-b101-27077d134407",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    }, {
+      "id" : "3a1b0e28-5e8d-433c-b89a-2b90f2fa7187",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "/Users/input_stat_2.txt /Users/input_stat.txt"
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

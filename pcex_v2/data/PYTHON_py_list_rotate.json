@@ -1,0 +1,2805 @@
+{
+  "id" : "4fb54fe9-3585-46b5-883a-09fa0d9a8556",
+  "language" : "PYTHON",
+  "activityName" : "py_list_rotate",
+  "activityGoals" : [ {
+    "id" : "3d7e0777-762c-4acc-a215-e64726a6526a",
+    "name" : "Rotating the List Values to the Left by One Position",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_list_rotate",
+    "fileName" : "py_list_rotate_left.py",
+    "goalDescription" : "Construct a program that has a function that receives a list of values and returns the list rotated to the left by 1 position so that the value at the front of the list goes to the back and the order of the other values stays the same. For example, if the list is [1, 2, 3, 4, 5, 6], the program will change it to [2, 3, 4, 5, 6, 1].",
+    "correctOutput" : "Original list: [3, 8, 9, 8, 7, 5]\nRotated list: [8, 9, 8, 7, 5, 3]",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "73e4e6e7-0694-47ba-a93a-e862c35aa207",
+      "number" : 1,
+      "content" : "#Step 1: Define the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6ba98c74-2fd5-4279-80df-c2fa05d0d2c2",
+      "number" : 2,
+      "content" : "def rotate_left(lst):",
+      "commentList" : [ "We need to first declare the function so that we can call it later. The following lines declare the function rotate_left that takes a list, rotates the list to the left by one position, and returns the rotated list.<br><br>Note that all statements following the header line are indented." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "74d0c37b-66ce-4fdb-a36c-f7c79323f2c7",
+      "number" : 3,
+      "content" : "    #Step 1.1: Store the value at the front in a local variable",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d253eadc-290c-4964-82d0-0bf2be0308ac",
+      "number" : 4,
+      "content" : "    first = lst[0] ",
+      "commentList" : [ "The value at the front of the list is supposed to go to the back of the list, and the other values are supposed to rotate forward. We can make the task easier by storing the value at the front of the list into a local variable and then shift the other values to the left by one position.<br><br>This statement stores the element at index 0 (i.e., value at the front of the list) in the variable first. We will use variable first later to move the value at the front to the back of the list." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "8b35ebde-c15b-40af-8551-82bb884b2ac4",
+      "number" : 5,
+      "content" : "    #Step 1.2: Rotate the remaining values of the list to the left ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "9390827d-d33b-4091-b699-59025e7df703",
+      "number" : 6,
+      "content" : "    for i in range(len(lst)-1):",
+      "commentList" : [ "With value at the front safely tucked away, we now have to shift the remaining values to the left by one position. We could break down the overall task into shifting operations, each of which is a simple assignment statement.<br><br>Because of repeated shift operations on the list elements, we’d want to write this with a for loop. We’ll replace the element at index i with the value currently stored in the element at index i+1, this will shift the value at index i+1 to the left, by one position.", "Note that, instead of range(len(lst)), we need to use range(len(lst)-1)). The reason is that in the assignment statement in the loop body we always move the element one position ahead of the element at the current index. So, to shift all the remaining elements, we need to iterate through indexes that start at 0 with every integer number up to but not including len(lst)-1.", "Note that len(lst) returns the number of the values in the list. Also, note that all statements inside the loop need to be indented with respect to the loop header." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e081c392-31f8-49b0-be5e-b272417244ef",
+      "number" : 7,
+      "content" : "        lst[i] = lst[i + 1]",
+      "commentList" : [ "We need to shift value at index i+1 to value at index i. We do this by setting the value at index i to the value at index i+1." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f8132e71-dec0-481e-af58-9f6f66d060d1",
+      "number" : 8,
+      "content" : "    #Step 1.3: Move the value at the front to the back of the list",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d16d3e8c-5e01-4341-b8b1-f220328c0ccd",
+      "number" : 9,
+      "content" : "    lst[len(lst)-1] = first    ",
+      "commentList" : [ "After shifting the values to the left, we’ve made room at the end of the list for the value that used to be at the front of the list (which is currently stored in a local variable called first). This statement copies the value of variable first to the index of the last element in the list.", "Note that len(lst)-1 is the index of the last element in the list." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d2aee646-6a0b-44eb-8a28-7212456cbb45",
+      "number" : 10,
+      "content" : "    return lst",
+      "commentList" : [ "Now that we finished rotating the list elements, we need to return the rotated list. The return statement, when reached, ends the function call and sends the result back to the caller." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "6fc217bb-45cc-4e11-908a-6460f94692d0",
+      "number" : 11,
+      "content" : "#Step 2: Call the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2a797278-3b60-409d-8508-f50ca706ffc1",
+      "number" : 12,
+      "content" : "values =  [3, 8, 9, 8, 7, 5]",
+      "commentList" : [ "We define the list referred by variable values to hold specified numbers. We initialize the list by separating elements with a comma and enclosing the collection in square brackets [ ]." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b11dad4a-ee16-4cd2-8276-744d21069b5c",
+      "number" : 13,
+      "content" : "print(\"Original list:\", values)",
+      "commentList" : [ "This statement prints to the default standard output stream the text \"Original list:\" followed by the content of the list.<br>The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end.", "Note that we can see the content of the list by calling the print function and passing the list to that." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "bf59ddb8-c1fd-45b5-8cd0-0c88bc722e95",
+      "number" : 14,
+      "content" : "print(\"Rotated list: \", rotate_left(values))",
+      "commentList" : [ "This statement prints to the default standard output stream the text \"Rotated list: \" followed by the content of the list returned from the function call.<br><br>Note that any changes that were made to the list within the rotate_left function affect the original list in the calling function. That is, after the function call, the list referred by variables values will be changed to the rotated list.", "Note that we do not necessarily have to store the returned list from the function call in a variable. We could use the list returned from the function call directly in the print function.", "Note that the function call must be done after the function is declared. Also note that we can see the content of the list by calling the print function and passing the list to that." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "cdc8e115-7364-4f49-9691-2b459b851651",
+      "line" : {
+        "id" : "e39d9692-76f9-4d3e-9cf8-a91013503f6e",
+        "number" : 0,
+        "content" : "lst[i] = lst[i - 1]",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "d8a74e52-0f78-4d9a-b539-56d6a03497fc",
+      "line" : {
+        "id" : "df179d3e-7892-4685-97d1-b99b3b5d26f7",
+        "number" : 0,
+        "content" : "lst[i - 1] = lst[i]",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "98d5d3ad-5f11-4edc-a694-a3aeac6cf84a",
+      "line" : {
+        "id" : "6172610c-24e2-4b58-92cb-6e1a2ac241cc",
+        "number" : 0,
+        "content" : "lst[i + 1] = lst[i]",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "cacc187c-5f44-4160-8d72-d94dc5dcefef",
+      "line" : {
+        "id" : "cc9782df-fd4a-47cf-9cc3-89375cc19fa3",
+        "number" : 0,
+        "content" : "for i in range(len(lst)):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "1b6f2bc3-b787-423d-b3a3-5cb25de61fe0",
+      "line" : {
+        "id" : "d56ee705-cc60-454a-a0f8-52a13823cc0a",
+        "number" : 0,
+        "content" : "for i in range(1, len(lst)):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "bccb2d26-b0d9-4702-94c0-2ccb9abab0e4",
+      "line" : {
+        "id" : "9390827d-d33b-4091-b699-59025e7df703",
+        "number" : 6,
+        "content" : "    for i in range(len(lst)-1):",
+        "commentList" : [ "With value at the front safely tucked away, we now have to shift the remaining values to the left by one position. We could break down the overall task into shifting operations, each of which is a simple assignment statement.<br><br>Because of repeated shift operations on the list elements, we’d want to write this with a for loop. We’ll replace the element at index i with the value currently stored in the element at index i+1, this will shift the value at index i+1 to the left, by one position.", "Note that, instead of range(len(lst)), we need to use range(len(lst)-1)). The reason is that in the assignment statement in the loop body we always move the element one position ahead of the element at the current index. So, to shift all the remaining elements, we need to iterate through indexes that start at 0 with every integer number up to but not including len(lst)-1.", "Note that len(lst) returns the number of the values in the list. Also, note that all statements inside the loop need to be indented with respect to the loop header." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "With value at the front safely tucked away, we now have to shift the remaining values to the left by one position. We could break down the overall task into shifting operations, each of which is a simple assignment statement.<br><br>Because of repeated shift operations on the list elements, we’d want to write this with a for loop. We’ll replace the element at index i with the value currently stored in the element at index i+1, this will shift the value at index i+1 to the left, by one position.", "Note that, instead of range(len(lst)), we need to use range(len(lst)-1)). The reason is that in the assignment statement in the loop body we always move the element one position ahead of the element at the current index. So, to shift all the remaining elements, we need to iterate through indexes that start at 0 with every integer number up to but not including len(lst)-1.", "Note that len(lst) returns the number of the values in the list. Also, note that all statements inside the loop need to be indented with respect to the loop header." ]
+    }, {
+      "id" : "d047c9c7-84f4-44a8-a31e-48e205d03301",
+      "line" : {
+        "id" : "e081c392-31f8-49b0-be5e-b272417244ef",
+        "number" : 7,
+        "content" : "        lst[i] = lst[i + 1]",
+        "commentList" : [ "We need to shift value at index i+1 to value at index i. We do this by setting the value at index i to the value at index i+1." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need to shift value at index i+1 to value at index i. We do this by setting the value at index i to the value at index i+1." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "cb19d8c1-20a1-4a23-b345-757ce01e9203",
+    "name" : "Rotating the List Values to the Left by Two Position",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_list_rotate",
+    "fileName" : "py_list_rotate_left_twice.py",
+    "goalDescription" : "Construct a program that has a function that receives a list of values and returns the list rotated to the left by 2 position so that the value at the front of the list goes to the second last position, the second value of the list goes to the back, and the order of the other values stays the same. For example, if the list is [1, 2, 3, 4, 5, 6], the program will change it to [3, 4, 5, 6, 1, 2].",
+    "correctOutput" : "Original list: [3, 8, 9, 8, 7, 5]\nRotated list: [9, 8, 7, 5, 3, 8]",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "7c140ecd-09dd-424b-b2c4-84d96e5b8b89",
+      "number" : 1,
+      "content" : "#Step 1: Define the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e4f8141f-5541-4aaa-bd24-087dd0c4d747",
+      "number" : 2,
+      "content" : "def rotate_left_by_2(lst):",
+      "commentList" : [ "We need to first declare the function so that we can call it later. The following lines declare the function rotate_left_by_2 that takes a list, rotates the list to the left by 2 position, and returns the rotated list.<br><br>Note that all statements following the header line are indented." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "21ab26a8-6a11-4702-8f49-000aaeea92b5",
+      "number" : 3,
+      "content" : "    #Step 1.1: Store the first two values of the list in local variables",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "df3043ab-9eb3-4bdc-99dc-17b40d351bd4",
+      "number" : 4,
+      "content" : "    first = lst[0] ",
+      "commentList" : [ "The first two values are supposed to go to back of the list, and the other values are supposed to rotate forward. We can make the task easier by storing the two values at the front of the list into local variables and then shift the other values to the left by two position.<br><br>This statement stores the element at index 0 (i.e., value at the front of the list) in the variable first. We will use variable first later to move the value at the front to the second last position of the list." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e5f15b6a-7bcd-431d-a243-1164c126b29a",
+      "number" : 5,
+      "content" : "    second = lst[1]",
+      "commentList" : [ "The first two values are supposed to go to back of the list, and the other values are supposed to rotate forward. We can make the task easier by storing the two values at the front of the list into local variables and then shift the other values to the left by two position.<br><br>This statement stores the element at index 1 (i.e., second value of the list) in the variable second. We will use variable second later to move the second value of the list to the back of the list." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "5e4dac06-813d-45c3-b9d4-99f5dbb4b395",
+      "number" : 6,
+      "content" : "    #Step 1.2: Rotate the remaining values of the list to the left by 2 position",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "ab716f27-9310-40d8-b8ca-dc88e34b59a8",
+      "number" : 7,
+      "content" : "    for i in range(len(lst)-2):",
+      "commentList" : [ "With first and second value safely tucked away, we now have to shift the remaining values to the left by 2 position. We could break down the overall task into shifting operations, each of which is a simple assignment statement. Because of repeated shift operations on the list values, we’d want to write this with a for loop. We’ll replace the element at index i with the value currently stored at index i+2, this will shift the value at index i+2 to the left, by two position.", "Note that, instead of range(len(lst)), we need to use range(len(lst)-2)). The reason is that in the assignment statement in the loop body we always move the value two position ahead of the value at the current index. So, to shift all the remaining values, we need to iterate through indexes that start at 0 with every integer number up to but not including len(lst)-2.", "Note that len(lst) returns the number of the values in the list. Also, note that all statements inside the loop need to be indented with respect to the loop header." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "41e9b779-253d-405b-b400-f58d3702b015",
+      "number" : 8,
+      "content" : "        lst[i] = lst[i + 2]",
+      "commentList" : [ "We need to shift value at index i+2 to value at index i. We do this by setting the value at index i to the value at index i+2." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ac51d66b-c49c-4b09-985c-5945e995f1c4",
+      "number" : 9,
+      "content" : "    #Step 1.3: Move the first two values of the list to the back of the list",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d1cdf90c-bc5b-4a4d-a79d-16579d18050b",
+      "number" : 10,
+      "content" : "    lst[len(lst)-2] = first ",
+      "commentList" : [ "After shifting the values to the left, we’ve made room at the end of the list for the first value that used to be at the front of the list (which is currently stored in local variable called first). This statement copies the value of variable first to the index of the second last element in the list.", "Note that len(lst)-2 is the index of the second last element in the list." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "9e472377-45ab-4adf-af8f-05e3a70566e3",
+      "number" : 11,
+      "content" : "    lst[len(lst)-1] = second",
+      "commentList" : [ "After shifting the values to the left, we’ve made room at the end of the list for the second value that used to be at the front of the list (which is currently stored in local variable called second). This statement copies the value of variable second to the index of the last element in the list.", "Note that len(lst)-1 is the index of the last element in the list." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "763d7268-a5a3-4301-81cc-b92c13971849",
+      "number" : 12,
+      "content" : "    return lst",
+      "commentList" : [ "Now that we finished rotating the list values, we need to return the rotated list. The return statement, when reached, ends the function call and sends the result back to the caller." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "437cff4c-b9f2-4fcd-b8b5-d460684a1c19",
+      "number" : 13,
+      "content" : "#Step 2: Call the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "5b101cac-fd0c-4c6d-b6e3-862593050ce4",
+      "number" : 14,
+      "content" : "values = [3, 8, 9, 8, 7, 5]",
+      "commentList" : [ "We define the list referred by variable values to hold specified numbers. We initialize the list by separating values with a comma and enclosing the collection in square brackets [ ]." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2549acdf-3543-4cbc-b211-5e2c06fc75cf",
+      "number" : 15,
+      "content" : "print(\"Original list:\", values)",
+      "commentList" : [ "This statement prints to the default standard output stream the text \"Original list:\" followed by the content of the list.<br>The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end.", "Note that we can see the content of the list by calling the print function and passing the list to that." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "23712046-3048-42c5-b93a-2fbbd1e6f870",
+      "number" : 16,
+      "content" : "print(\"Rotated list: \", rotate_left_by_2(values))",
+      "commentList" : [ "This statement prints to the default standard output stream the text \"Rotated list: \" followed by the content of the list returned from the function call.<br><br>Note that any changes that were made to the list within the rotate_left_by_2 function affect the original list in the calling function. That is, after the function call, the list referred by variables values will be changed to the rotated list.", "Note that we do not necessarily have to store the returned list from the function call in a variable. We could use the list returned from the function call directly in the print function.", "The function call must be done after the function is declared. Also note that we can see the content of the list by calling the print function and passing the list to that." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "3f000183-ea33-43cb-82a5-3dcd88b9ac70",
+      "line" : {
+        "id" : "081fdf0c-880b-471f-98a4-caf89472275d",
+        "number" : 0,
+        "content" : "lst[i] = lst[i - 2]",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "5ca92715-9e13-4abc-b696-d91a01779271",
+      "line" : {
+        "id" : "02619b65-9a38-4ed5-91ef-0fbc2e444685",
+        "number" : 0,
+        "content" : "lst[i - 2] = lst[i]",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "1828471a-cf8d-4333-bdfb-566d701d097d",
+      "line" : {
+        "id" : "a4485e24-0615-4016-adfd-127ca4af2cd3",
+        "number" : 0,
+        "content" : "lst[i + 2] = lst[i]",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "6fac395f-8c4e-46b4-9b0d-7c733879c866",
+      "line" : {
+        "id" : "23cc6f3d-860d-4e2b-8253-81cb41d207a2",
+        "number" : 0,
+        "content" : "lst[len(lst)-1] = first",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "988679e7-14ce-43fb-aab2-a123a7a41673",
+      "line" : {
+        "id" : "da72e6c5-f934-4515-8b46-8724dcc8f726",
+        "number" : 0,
+        "content" : "lst[len(lst)-2] = second",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "94a8941c-278c-43ab-824c-94f5205e9a70",
+      "line" : {
+        "id" : "41e9b779-253d-405b-b400-f58d3702b015",
+        "number" : 8,
+        "content" : "        lst[i] = lst[i + 2]",
+        "commentList" : [ "We need to shift value at index i+2 to value at index i. We do this by setting the value at index i to the value at index i+2." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need to shift value at index i+2 to value at index i. We do this by setting the value at index i to the value at index i+2." ]
+    }, {
+      "id" : "7acb5301-c884-4e7f-8b6c-694dfe268b39",
+      "line" : {
+        "id" : "d1cdf90c-bc5b-4a4d-a79d-16579d18050b",
+        "number" : 10,
+        "content" : "    lst[len(lst)-2] = first ",
+        "commentList" : [ "After shifting the values to the left, we’ve made room at the end of the list for the first value that used to be at the front of the list (which is currently stored in local variable called first). This statement copies the value of variable first to the index of the second last element in the list.", "Note that len(lst)-2 is the index of the second last element in the list." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "After shifting the values to the left, we’ve made room at the end of the list for the first value that used to be at the front of the list (which is currently stored in local variable called first). This statement copies the value of variable first to the index of the second last element in the list.", "Note that len(lst)-2 is the index of the second last element in the list." ]
+    }, {
+      "id" : "3334ee5d-a3a6-4033-8450-f6f9329237ee",
+      "line" : {
+        "id" : "9e472377-45ab-4adf-af8f-05e3a70566e3",
+        "number" : 11,
+        "content" : "    lst[len(lst)-1] = second",
+        "commentList" : [ "After shifting the values to the left, we’ve made room at the end of the list for the second value that used to be at the front of the list (which is currently stored in local variable called second). This statement copies the value of variable second to the index of the last element in the list.", "Note that len(lst)-1 is the index of the last element in the list." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "After shifting the values to the left, we’ve made room at the end of the list for the second value that used to be at the front of the list (which is currently stored in local variable called second). This statement copies the value of variable second to the index of the last element in the list.", "Note that len(lst)-1 is the index of the last element in the list." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "3742e2fd-2370-43ae-b643-11a79d99d65c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d23295ed-db07-47be-bd39-8a955dc23af4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f35d3760-e173-4eae-b32c-a880bdf6c269",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a0f5f5f9-254b-4792-ba56-56747d92f450",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2c9feb02-32bc-42c7-98cd-1709bfa814ee",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c49efb3f-0976-4199-81ee-385a5b213d28",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "25bb0c80-994e-4448-a0e7-228fd607e24e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2f32ae93-1786-455e-821f-3a0b176dbf5a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b0efbe6b-d568-42a8-8989-17b6afc49faf",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "dfde6395-cc24-4c6e-b419-2c3304c27993",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6f3d0264-553e-4657-9a2b-cb80bfd33138",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "477536d9-4910-4f95-b4f4-7519f7abef1f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0fe00c7a-3d61-4fc5-9f78-f20b6d699540",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "51e4fa77-8b62-4075-b055-f265d0588b08",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3e40d4df-37e6-4500-9ee7-88fa7eec7558",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "88593fcd-91e3-4017-948a-0e50f9f44e13",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3c2d1b3a-ee8d-4128-becf-ad8665ce88f8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7e79b4f7-3cbe-452f-a277-080fb9d3596b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "33b69fc1-0c41-46e7-b5fd-838ea5caba46",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1f624ec0-16a7-4a0f-8019-4692edbdb9e3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9a4e9200-1bdc-4709-80d3-ab7e88a343c3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "82936cbe-0b31-40b8-80d5-6e0472faad37",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fa354b12-5829-4c21-a051-f4798e798e83",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "886e66b8-85a2-459f-bbd1-378fece56c15",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "37023c95-56f9-4631-9439-7b8e9f673040",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2fb828b7-8e3f-43eb-93f1-88935b83039c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a2651ab6-941e-44f7-a72f-05b36f898aa2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3b3bdcba-9ba0-429b-ba8e-176f58e51fa5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "00c04c6b-2b4d-4886-a80e-c72c8a3c2a48",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9f444153-495c-4491-a717-8120765e221c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5bd54c2a-64a2-4379-ad22-50627dde9745",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fc62f72c-a240-4e5b-b906-07f29ffba03d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "30bf4160-a682-4dcb-a954-97c8b4ee9b50",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3d6185da-98ce-4538-ad49-93833b69354e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "472abbce-328b-461b-8c47-57b23f33c178",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8c271fa4-a028-46f4-9639-83321651acd8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ebf66c0d-5970-428d-88b9-39654c0cd6d0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "93e35878-d7fa-4236-ada0-b1da4dc7ec66",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9bdcb656-e005-4d21-8713-c4a6ba567753",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ed7211d8-33bc-49f7-8981-39db3d1c14a7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "90da758d-094b-4ed3-87ea-cda8dfb891b7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "56d721f0-7006-4515-bae9-b947ada7dd20",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b01f9c9a-fe01-4df8-9afa-250a399b2349",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "08eaf2ec-049a-449d-927b-ff33ab4429d2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3240b6be-6fe5-4c95-b01a-e7becd215aeb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "350d66f6-319d-4690-b810-38593c440fc4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "52642ce4-18e6-44a9-9990-db6f1e9c1195",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "501372e6-7b77-4888-972d-e8c8f3b0ab42",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ecdcd0ff-9a59-422a-8616-c1ac0f8e7bf5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "df5097a8-81f4-498d-af16-70e08d82497f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0bc8cd64-340d-453b-90c6-103c73801f4a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "330586d6-318f-4c16-b4f5-f7ac755daa72",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7ee2fd3d-9767-4e7d-961d-530eb9bbc963",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3b2f887d-83a5-4e88-b50f-ce1bf51e6b0a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e1118a99-e7fc-416e-9b76-63e1822bd2e0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f08cd41b-6ea9-497c-87c5-d6023cf46c99",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a77ea3ad-4eae-46b0-949c-129ed7e50f77",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5e563213-8227-474d-b436-72403a338936",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2ead7e28-fce8-410a-8755-4261b0a20a84",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0bff09cf-057f-414d-87f2-dd6b88d77593",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4108e1f3-741a-4981-bafd-aa59ee356109",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1cb6d5f1-b8e4-494c-b696-c3252924e07e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e02fc9a2-766d-48da-8075-72d89965c575",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9707d64e-e652-4163-8b04-0d5cba161f40",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "33b6846b-bd9b-4428-bd83-863d24a74155",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7802dc82-da39-497c-8c20-79fa4db15762",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a29a8490-eda8-47aa-b673-e07db3692762",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7254acfb-4505-43e9-a9ff-3d8e81d654ab",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "34e50fd3-71c4-45c8-82ee-161bd61fcf6b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "dc323bc1-8d06-4217-904a-44fec985145b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b3e33637-4cb7-4c86-952f-f291c1f6857f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ad5b7d22-f2ab-4917-8f25-19c97acc52d3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "326b4b59-3ced-42f1-b44e-7890edef53ba",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a2cb3192-0f37-43a4-b5c6-15089cecee60",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5e8825e9-f749-4195-900f-b0d7f9b12898",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8af9d6ad-f963-48a0-bcdf-58899be27f08",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2a83d39a-ce08-4a62-b2f6-6957db209f30",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "22079aa2-5e65-42ec-bcca-e5ecd7ed4f68",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "dd9f758e-830d-4426-927b-3cbe8a2b4b7e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e7336064-833d-4cfe-b629-55ec306c5869",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f6770c2f-d78b-4321-ac0b-466449290061",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d186be8d-3517-4256-af32-857d8425e31b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fe65d789-9b2f-4d3e-af2b-6df82462597c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "89098dfd-36ba-4f2d-a256-230311ee034f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1077b797-b7f9-414e-abd1-a85eb30c10d9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d37138ab-ad7b-4fde-8aa8-f66401d1e1fe",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6eeeeb7a-7609-4779-8947-252b5c40e62d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1c2c4bd5-a707-491f-9255-0c0981a85d64",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6f7ed0e4-3cd7-410d-ac56-d0be264913b2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6915b43b-6bf8-44b2-ab53-f8b6b6fea217",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0cbedd69-3274-4b92-a833-8cdf1c022706",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e51ce706-8def-4843-8097-d3485e80926c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5e04fbda-0b58-41c6-9105-36962fdc88b6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "593cb908-ebb5-4e59-9739-18613d2d88e2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ccdd73d2-663f-493e-8970-7fb51b53328e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3ccda7a5-f4dd-4add-8cbf-1ef2d5d159a3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7c3fa591-e666-4067-a31e-9dea3dffffc3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "00c50563-15d5-497d-a10f-8a7f2c9c626b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ef675e84-2e5d-4d54-951d-245bf8c4cbc8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a5737de3-f118-4002-8941-55478c23a47a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f0b2fce7-ccf8-4221-9e20-6722764dcea1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d4a28b4c-4110-4fe6-a872-1562fc46a44e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "021650ff-1824-4d8f-8e7a-259ca7ce1075",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3256c5f5-c5eb-4ac4-b896-de52b40ec38e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "15cddffe-7ca6-4200-82ce-fbbc51dae3eb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "060941b8-8034-4ec8-bfdb-b08b3426fcb8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4e5911dc-74ca-47ba-9980-58b7906761ae",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "dc454c24-50cf-467c-bb84-b2787349ef69",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b402b779-5417-4208-8f0c-8134abed7500",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a521c135-17ba-4cb3-89e3-6bdfb4e70b35",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a8234ca6-7a65-41d2-9d30-2f081eb87691",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e7e36ef2-a415-472f-a258-1d7c82e7b13c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b54f9a25-1248-425c-8fe3-e4e222df15a0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3beee6d7-9dcc-4018-bb93-fe16d1844edd",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "78ccc181-ed16-4418-b3a1-8d9133235140",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e8b13b9d-73fb-4ffb-b096-5fd480b8a632",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2a58a6dd-23a1-42ed-a6ee-194fd1bcd76c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ef3b4e58-c1e3-4874-a437-1b9a5bab92e3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e50c5bbd-0def-4c31-b417-96b7f6a36dcb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "eeb1a068-4260-4a76-a5e4-24c6e564e07b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ab841ea3-6ada-46cf-aeeb-2c1ac7fa23df",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "52481f06-c9bd-48f6-9582-826d14e4b7f2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8b847ce2-2f49-4659-8a15-9ee89df92581",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8a41cc7d-bf82-4d1e-857c-d0a80dc7e08a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e04d5455-799c-44eb-86b3-7dad88da815e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "57ca84e4-5c89-4d6f-9a04-4c603428686a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "60b26f0c-6bbb-443a-892d-35ea2d9e6946",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "bcd31cfa-d706-4340-b7ef-21d5ba1f343a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d08de458-b3ed-4831-89ff-b4614534d6fe",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5adc9bde-6b26-4db2-ae96-e1c320de1222",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "31b26cef-a834-4f34-b3dc-d2b3f01bfa0a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "94d06bb6-7279-4a54-a627-f8c83c477e43",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ff75fa19-2661-47c2-8ac7-057216510c87",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c71cd2dc-5a36-4c64-9671-b1586ee95f81",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1ce5752a-97c6-4ac9-a0c0-13c9cba003dc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c098c6e6-85bf-412c-bfba-fa0ad6fa7937",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3148e83d-c017-4a3c-8bea-bddd074dc02c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "328b1fa3-1e81-436b-8908-a9518d4dfe74",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0c6c0bc6-ead0-4946-8486-623885fb9826",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4337f9d9-9233-4302-a453-38b3449dc0da",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "878ec7b6-0fc8-4cad-b05f-fb0cdc370797",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "90a486de-a077-42f8-87a4-e4c64042b526",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fe2d1c91-5ad2-4686-9aa9-a66f354f20ae",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fba9aea8-071c-4299-b77a-0b4cbf7b1ed8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "71a0ea59-cf84-4551-9113-0647eee55e01",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b236ab61-9737-4ab2-bf01-602bc9e752dc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "65f9ccae-54d0-43ef-a82d-60163f550e77",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "353f571f-f7f5-476a-8e54-000434951be9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "bd48c9ff-720a-48ab-8519-0aa0a55a806b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1970c543-d8dc-4d4d-91bb-bd9bf101689b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "acd4fc6a-aa41-4d36-8a50-508cfe120d3f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "aa9d5d3a-205f-4da3-92bd-c51404e3207a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9c243f80-caf6-4f57-bd05-b2eb578eb1aa",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "319452ea-720d-4f33-af3d-3e9c7ec09621",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "995228dc-8624-45aa-894d-d58f71a1b882",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c72668fe-af99-459e-b0cf-e66a05615d7a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "246abbea-4c89-4727-aa7b-929d401717ed",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "96b71b14-1e1f-4bab-9eb8-417fbdfc0582",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "44c00668-c362-4c67-b7b7-82895a67ffb2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1ba2c918-9d80-416b-9559-aee6598fb7ec",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "867c2a80-06c7-4e3f-a951-5d392d85faec",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4d7874ba-9353-4929-896e-dea112ada8ae",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "41a96969-89d4-493b-867a-323d4f6cbc22",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1a32c981-c065-461d-8d7b-fcde6131b12a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "bf8940db-dfda-4f3b-ac9b-1f3963e1df65",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "919412ea-66e1-445a-b9b5-ed75f7063282",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d927de20-0b82-464b-b598-bf22d98f1f3a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2a73824f-77ab-4432-82ac-05252ba3ab06",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "aad7f6ac-d39b-4328-a58e-0a1741afb492",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f0ab5236-7e69-4a80-8540-ac6c1d82e9c2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3b4d5f45-3744-4e46-a13b-44aaf591968b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c319ef69-a877-4564-888e-175f2bec0723",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "65bb206b-71bb-45bd-b56c-406e7faac883",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "df9939cb-9ee3-4650-a344-0d29acd3c662",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "492c1c46-eb39-4bc4-9cda-8a77cc711884",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9e4e8b49-faee-4dde-832c-7f5104c61aa1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3e43f96f-84b2-42c5-8400-0f3d1d717f1c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b63853e4-b554-4522-988e-f2dcc4673783",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a1ba8267-063a-4524-bb4e-b515b525d165",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "397a008e-a367-43ac-94d1-836ea050eff7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b67959bb-a909-4070-b51c-3ce1cdb8987c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8be8eb59-eb13-4c09-a16c-494d49457d06",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9eea697d-481c-4109-bd7c-8d78e374c022",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "95be2bbf-6ab4-48da-b1df-1d3b34925cc5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b83797a4-ecca-4c1f-bff9-a0a6824faca9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "24581880-2d3f-40a7-8aee-5bec25957955",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2dbbe5ba-29cd-4d80-81e9-6e561a257084",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "993f310b-dc60-406a-8dda-f541805b88f9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c52cd986-490c-4246-a9af-d0ae2d7e25a5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "904f104a-1e44-438c-8e5d-0f959334eaff",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ba7b4e28-9311-4697-904a-8ca9f818a0f9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c5f887a0-cd42-4285-909c-df9b4d01e4c7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "40af2f46-a3c8-413d-811a-8b20c3c41b93",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c95d14f0-e6af-4083-99f9-c5d4a114da8b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "863b2741-d4b3-43f4-96b8-3dc03508c7ae",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "04a28b1d-034e-44c4-9a73-f74a503e361f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5081d303-e5bb-467c-a0a0-aacc8406a609",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5b2c0673-78fa-457e-9702-51ca5c4cfa9a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "61eedbeb-de05-4097-9b4e-4cc085d3dd3c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8aa98a00-f446-46fe-bb44-9e7e02586795",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4b07f7fc-6c1a-404c-a1d1-4275626f5c33",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "15effe7d-f637-45de-af90-8657899e9d71",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "454eb4f8-1b32-4cf2-a02e-e1f283a5d27a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "092eff5f-b552-41dc-bb8a-92ec55ea4a35",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7abab169-956b-421a-a618-7a48a6438411",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2ad8c440-b63b-4098-9cbb-bf1eddb35202",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "de64240b-a4cf-454f-b65e-488a9c35fc67",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "674937fe-631a-471e-a72b-30c4eda132ac",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "21bf9f8a-8fa4-4527-a6df-a638d029e912",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "cf1e33ac-451a-43af-8214-9b16518fa8d3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b54be727-78de-42bb-9137-b4154571bce8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "afb9b46c-20ba-46b8-a085-18dfcee35c81",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "247c12a3-e808-4d9f-b347-f662ca9b9227",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0c230ff0-d392-4514-95b8-621df898737b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "aaaaf6bd-e127-4dbc-bc48-583569d293fe",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "25e92357-c19b-43a8-8c7c-8cb55087fe51",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6be19929-cdf5-473f-9450-6e794824a3c1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f163e5eb-a691-4506-ab00-0016b68096e9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d58ff1c7-0c91-4f86-91d9-fe58573a3aaf",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "80c151e8-8a9b-46f4-90c8-0f8d30c6b9ea",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f878e141-a8cb-4dc9-82e9-2e2b7bef49e6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "259c580e-0a47-4774-9bd7-5163ba25490e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "dc2fc1eb-4ad2-4255-8c5b-f321097c6328",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8f9eb3ca-6166-4dde-8e30-92b9aef87c28",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fb62f6ca-0c1a-4e0c-abc3-81beae1824ef",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a99bcac3-8af2-4fca-afb9-a9a7ef7a6513",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2ac99e3b-3190-4fc2-91f4-2621d683a731",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b3897d4d-889a-46ce-87c7-60bb75b991c5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5c5210dc-7e65-4cc0-b5cf-0b554efff5f2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5ed3ad9c-1272-42d5-b7db-8ae63b42951b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b860bec2-df74-420c-9d66-e4ca41413e3e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "330bfa18-7deb-4d1b-bd97-5053ba803201",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6fbfbd9c-6962-4d63-8430-3d94aaa8cccf",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f9acf248-9c94-4b78-8fc9-ba3c080f2be0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3d585872-2909-43c4-b8aa-63ff2ad2d8cb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b6cb9e04-1b4e-40f2-9551-bd00d54176f3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8d078592-2f20-476e-85c7-342a0712670f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "43ae31f2-a6bf-4b39-8beb-b578283143f8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "84da5f42-c354-41be-998f-613fe72ebe98",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ef195789-20f4-41d7-be0d-6c462eea6c69",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "78cfc773-01a8-46cc-92ae-78ec9f4a133e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2b088d3f-017b-42fd-90e9-d6e6e328e5e1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "24ca8003-9fb7-4f5c-802e-c1a764dc136c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "be0d0728-4c29-4f97-ab78-86dd746cf683",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "61dd0dda-40e6-4260-a600-e82da2ee1bdd",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7dee42d7-1c55-4bbd-a679-edc1ba37f494",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9ca92130-2efb-4d05-8585-e8747192b0b9",
+      "alternativeTileIds" : "d1cdf90c-bc5b-4a4d-a79d-16579d18050b,41e9b779-253d-405b-b400-f58d3702b015,9e472377-45ab-4adf-af8f-05e3a70566e3",
+      "output" : "  File \"<string>\", line 8\n    lst[len(lst)-2] = first \n      ^\nIndentationError: expected an indented block",
+      "userInput" : ""
+    }, {
+      "id" : "8b49cd31-8e98-44df-96d9-ff70814fabf3",
+      "alternativeTileIds" : "d1cdf90c-bc5b-4a4d-a79d-16579d18050b,9e472377-45ab-4adf-af8f-05e3a70566e3,41e9b779-253d-405b-b400-f58d3702b015",
+      "output" : "  File \"<string>\", line 8\n    lst[len(lst)-2] = first \n      ^\nIndentationError: expected an indented block",
+      "userInput" : ""
+    }, {
+      "id" : "2a4257ab-8180-494d-9fd2-63af672cb5e7",
+      "alternativeTileIds" : "9e472377-45ab-4adf-af8f-05e3a70566e3,d1cdf90c-bc5b-4a4d-a79d-16579d18050b,41e9b779-253d-405b-b400-f58d3702b015",
+      "output" : "  File \"<string>\", line 8\n    lst[len(lst)-1] = second\n      ^\nIndentationError: expected an indented block",
+      "userInput" : ""
+    }, {
+      "id" : "869eb063-fb62-4b5e-bb4f-2359d2f43a3a",
+      "alternativeTileIds" : "9e472377-45ab-4adf-af8f-05e3a70566e3,41e9b779-253d-405b-b400-f58d3702b015,d1cdf90c-bc5b-4a4d-a79d-16579d18050b",
+      "output" : "  File \"<string>\", line 8\n    lst[len(lst)-1] = second\n      ^\nIndentationError: expected an indented block",
+      "userInput" : ""
+    }, {
+      "id" : "4f127871-6efe-44c5-98d6-59a6b0f7bbde",
+      "alternativeTileIds" : "41e9b779-253d-405b-b400-f58d3702b015,9e472377-45ab-4adf-af8f-05e3a70566e3,d1cdf90c-bc5b-4a4d-a79d-16579d18050b",
+      "output" : "Original list: [3, 8, 9, 8, 7, 5]\nRotated list: [9, 8, 7, 5, 3, 8]",
+      "userInput" : ""
+    }, {
+      "id" : "3c433671-422d-4e23-ad78-12db6bf4edd7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0ab208f8-d6d9-480f-8425-3e2bcf1af3e0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5767df97-2037-42ff-a04a-d222398cf3d4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e16b9c2c-c207-4ac3-a7bc-d42e15b04622",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0a4a883c-3566-4035-9fad-ffa66d465289",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8785bace-563f-40d5-8e3b-549a94dd19b4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8eba30b4-2ec5-46d1-9fbf-e4a436140ffe",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "851f57b7-9477-426e-957a-354ab3bfdc70",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ba82e0d3-146c-49a0-8b84-572e8ca9d640",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "da5a14f6-418e-4cc8-8be7-71d27106f4fb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a6a22a28-8639-442d-b66c-b3e119ecc542",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "23a1c649-519d-4170-8dd3-44c091d9c928",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ce53fa1b-c060-4c32-ba42-57997445fd41",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3d3441f7-c958-4b66-b89f-1e8a5219f444",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "277a3dde-a19e-4daa-b7b5-82e258fcbdd2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "123f41bb-c0e2-4853-8158-fcea93a801fb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9ca2987c-dd9c-49fa-976f-6cf86e618e9c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8772433f-33fe-46a4-9c1a-0307ce313da8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "10d632ed-f6af-47a6-a7d4-e12ccfdcb0b2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "083af65f-5b74-44b6-be01-65f62a872e2d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "59d695bb-1721-4cd6-8396-5014e5a61714",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8445e908-3d5f-4411-8410-c8467939e1ca",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ea0e9093-97bf-4a40-bc79-35c4591567b1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4a04897f-9d1a-4be5-8db9-a3b217a8135b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0b75309b-5de7-4a53-a9cf-ffd726141253",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4c593b62-c8e9-43d3-b8b4-8c15a343a0d4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "dedb5c70-2ff5-4326-a3ef-9a243d4ae8dc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "48b579c6-1e21-403b-9505-d1fe392551db",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4462aa64-8568-45fe-8ad5-19529569658b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "862f422c-a6fe-4352-af8c-3cdd2870abbe",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "91d14ee8-95ac-4469-ae46-d6ddeec9207b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "830020e2-0051-4bf9-93bc-d76a43fa79d3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "af1e0c27-61e4-4e46-a4fa-d0b65c71f496",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "67811b48-fd63-4c6a-85e8-f9ac0c351288",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "071ca72a-b3d9-46a3-a84f-30a71b3b0612",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3b61fefc-7898-4653-aaea-6e516b4753f4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6e6164a8-184c-4ba1-b466-0ba004617ba1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "17bbc123-6b85-4a8e-8608-21252e9338bc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2ecfb30d-45a0-47ac-8a8d-1eb763a0ba3f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b463e055-491a-426a-b3cd-c8c0cf5d7dbf",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "99557840-e30b-4cc8-a363-6bdd466836d8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d903a0fe-af63-48e4-a59a-afa970049135",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ac7072e7-a8db-41fd-a46a-f1292fa2bc80",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "71b09317-5705-4a93-ad5d-39587b2bee04",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "767f1997-c2c6-4be8-84c6-5c0eb90d8555",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7dff148f-373c-4db4-8e02-2f4707c5f9ff",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5bbed7be-0385-494a-b24b-dd5e821512f6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "872be966-8793-4533-a520-7feb4259ddd7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0807d6f8-c953-4a74-9ee4-382d88f05f18",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c3302e6d-c667-4cbc-a3f1-925ec58a7731",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1e0f606a-400d-4dd7-91c1-bc72e2f5b184",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0bff4d96-b408-4681-bc8b-1e6c158c8124",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3b5de5dd-1262-4550-82b7-74b326893bfb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9293a967-8f51-4d17-8bd3-ae8428d3e21d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "44d64bb1-7a4b-4509-b575-f07d817e6397",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "05580f07-531a-49d6-bfd7-ff4fa83ac42e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0e7ff37b-62b2-4f49-9484-454c1ebf3982",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "77888233-8171-4958-99f7-8011356b7e78",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2397034f-2962-4ba0-b721-87dde92cb462",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5ee8175b-a8df-44e3-98bd-5bf875929106",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1ed9e653-80bc-496d-b804-0762d6309066",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "891e5c03-46ac-4929-83cb-6387c01f2ff6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "cca2adb4-7a42-4f57-b23b-8ae241e14230",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "81bba038-5d82-4b97-8def-724cf8516746",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "83eeae25-ac90-4825-b04c-7f6e97f4b6a3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9da9e1e3-0144-42de-a77c-d80054982f3a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5f8ae52d-978c-47de-ba62-58972236c351",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b895b9ae-969a-4200-a745-c7da4cb84304",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ab94818d-8c77-46d4-9928-ee3e1159e9b2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e7070052-fe85-40ad-b871-4bc67350968c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fe3e6a95-9c30-47f1-9999-ab3950ea0154",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "07df9efc-b4cf-4739-8f79-622e7135edad",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8ea36f40-bd27-4b21-8415-006ddca08b6b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b6dab36f-754d-491b-8edc-4e9a78c9f9e8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "bf1b6d37-4c52-48f5-b1cd-5d06737c6924",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "af1fb3ee-23a1-42b0-9bc9-52cc7cb846ef",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8cd4b1d1-7eba-428e-a064-bca95a20d6f6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d99f080d-6bb4-41ad-b653-43b080b9e536",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e12b78b7-d59d-411d-991a-07d66e19f5ad",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "47104c5f-41e7-4fa8-a218-51a5988d4399",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1a448587-2839-4492-8fa1-9474135e4fa2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "943c7e31-a2a1-4236-a2a5-f00709b68001",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e975a034-fb6d-425f-8726-8320ca1cb876",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d6cfbf38-297f-483b-9915-14c7f66a2a00",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  }, {
+    "id" : "4f59faca-7930-4208-90da-e27d8e99a340",
+    "name" : "Rotating the List Values to the Right by One Position",
+    "order" : 2,
+    "language" : "PYTHON",
+    "activityName" : "py_list_rotate",
+    "fileName" : "py_list_rotate_right.py",
+    "goalDescription" : "Construct a program that has a function that receives a list of values and returns the list rotated to the right by one position so that the value that is currently at the end of the list is moved to the front, shifting the remaining values to the right. For example, if the list is [1, 2, 3, 4, 5, 6], the program will change it to [6, 1, 2, 3, 4, 5].",
+    "correctOutput" : "Original list: [3, 8, 9, 8, 7, 5]\nRotated list: [5, 3, 8, 9, 8, 7]",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "94df2f95-7e4c-46cd-8eda-e6bed377846f",
+      "number" : 1,
+      "content" : "#Step 1: Define the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0a352c76-1084-4d50-afac-8a448b4271c3",
+      "number" : 2,
+      "content" : "def rotate_right(lst):",
+      "commentList" : [ "We need to first declare the function so that we can call it later. The following lines declare the function rotate_right that takes a list, rotates the list to the right by one position, and returns the rotated list.<br><br>Note that all statements following the header line are indented." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0104a3c3-5cb5-407b-8aef-bfb347bb4a24",
+      "number" : 3,
+      "content" : "    #Step 1.1: Store the value at the end of the list in a local variable",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a303b1ab-247b-43db-976b-5b54cf5a92a3",
+      "number" : 4,
+      "content" : "    last = lst[len(lst)-1]",
+      "commentList" : [ "The value at the end of the list is supposed to go to the front of the list, and the other values are supposed to rotate backward. We can make the task easier by storing the value at the end of the list into a local variable and then shift the other values to the right by one position.<br><br>This statement stores the value at the end of the list that is located at the index len(lst)-1 in the variable last. We will use variable last later to move the value at the end to the front of the list.", "The function call len(lst) returns the number of the values in the list." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a24d4679-5925-467b-bd1d-6b7accf76ce4",
+      "number" : 5,
+      "content" : "    #Step 1.2: Rotate the remaining values of the list to the right ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "1be5bcb2-2f44-4ea7-b135-b23de2328ef7",
+      "number" : 6,
+      "content" : "    for i in range(len(lst)-1, 0, -1):",
+      "commentList" : [ "With value at the end safely tucked away, we now have to shift the remaining values to the right by one position. We could break down the overall task into shifting operations, each of which is a simple assignment statement. Because of repeated shift operations on the list values, we’d want to write this with a for loop. We’ll replace the value at index i with the value currently stored at index i-1, this will shift the value at index i-1 to the right, by one position.<br><br>To properly shift the values to the right, we have to run the loop in reverse order (from right to left instead of left to right). We need to use the range function to get a sequence of list indexes in the reverse order, starting at the last index and going down to 0 (exclusive).", "We get this sequence by calling the function range(len(lst)-1, 0, -1). The reason that we do not want to include the index 0 is that in the assignment statement in the loop body we always move the value one position before the current index. That is, when we get into index 1 in the sequence, we move the value at index 0 to index 1.", "Note that len(lst) returns the number of the values in the list. Also note that all statements inside the loop need to be indented with respect to the loop header." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "77efaa82-e8ea-4868-9674-679edf052fb1",
+      "number" : 7,
+      "content" : "        lst[i] = lst[i - 1]",
+      "commentList" : [ "We need to shift value at index i-1 to value at index i. We do this by setting the value at index i to the value at index i-1." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "bd2752e5-65d4-41eb-9e11-99d80d114ceb",
+      "number" : 8,
+      "content" : "    #Step 1.3: Move the value at the end to the front of the list",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "81384643-0970-4705-b0fb-16179dd42d60",
+      "number" : 9,
+      "content" : "    lst[0] = last",
+      "commentList" : [ "After shifting the values to the right, we’ve made room at the front of the list for the value that used to be at the end of the list (which is currently stored in a local variable called last). This statement copies the value of variable last to the index 0 in the list.", "Note that 0 is the index of the first value in the list." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "61ad6d3c-2f1e-447d-99d2-60b8644a6a9e",
+      "number" : 10,
+      "content" : "    return lst",
+      "commentList" : [ "Now that we finished rotating the list values, we need to return the rotated list. The return statement, when reached, ends the function call and sends the result back to the caller." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "af05b48b-5c10-4b6d-b15c-869df92f34a9",
+      "number" : 11,
+      "content" : "#Step 2: Call the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f732fea0-4243-4cf5-8355-9578457a309b",
+      "number" : 12,
+      "content" : "values = [3, 8, 9, 8, 7, 5]",
+      "commentList" : [ "We define the list referred by variable values to hold specified numbers. We initialize the list by separating values with a comma and enclosing the collection in square brackets [ ]." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2aedf17e-1331-40de-a289-79f248f974ef",
+      "number" : 13,
+      "content" : "print(\"Original list:\", values)",
+      "commentList" : [ "This statement prints to the default standard output stream the text \"Original list:\" followed by the content of the list.<br>The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end.", "Note that we can see the content of the list by calling the print function and passing the list to that." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "86f255db-f9de-48c6-8e17-71c86ae37018",
+      "number" : 14,
+      "content" : "print(\"Rotated list: \", rotate_right(values))",
+      "commentList" : [ "This statement prints to the default standard output stream the text \"Rotated list: \" followed by the content of the list returned from the function call.<br><br>Note that any changes that were made to the list within the rotate_right function affect the original list in the calling function. That is, after the function call, the list referred by variables values will be changed to the rotated list.", "Note that we do not necessarily have to store the returned list from the function call in a variable. We could use the list returned from the function call directly in the print function.", "The function call must be done after the function is declared. Also note that we can see the content of the list by calling the print function and passing the list to that." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "aee8439a-a454-4b72-88d6-d084460314c6",
+      "line" : {
+        "id" : "00e9ae68-5845-424c-8a67-94aa3bc5ab8b",
+        "number" : 0,
+        "content" : "lst[i] = lst[i + 1]",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "f3aa56e5-dee4-4e0d-9ee7-196ca9268a9b",
+      "line" : {
+        "id" : "57d2184e-633c-4d6e-a38a-810e8cd64f31",
+        "number" : 0,
+        "content" : "lst[i - 1] = lst[i]",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "b61e9c11-12f3-42f5-9a4a-b7b2b67ab1c6",
+      "line" : {
+        "id" : "9e569c9b-e0a5-4b4b-a8fa-3a38adacefb9",
+        "number" : 0,
+        "content" : "for i in range(len(lst)-1):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "637c0732-948a-443e-b11c-c886347c8fa3",
+      "line" : {
+        "id" : "d8815bff-e4e7-4b31-86cd-8ddd148e0a10",
+        "number" : 0,
+        "content" : "for i in range(len(lst)):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "58f72b79-df78-4977-b638-6a8c4c34fe99",
+      "line" : {
+        "id" : "a867e6a0-5758-422c-aab2-7eb1e4e98628",
+        "number" : 0,
+        "content" : "for i in range(len(lst)-1, -1, -1):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "5ca32bac-cbbd-433c-8c6b-a0f65ba84ead",
+      "line" : {
+        "id" : "1be5bcb2-2f44-4ea7-b135-b23de2328ef7",
+        "number" : 6,
+        "content" : "    for i in range(len(lst)-1, 0, -1):",
+        "commentList" : [ "With value at the end safely tucked away, we now have to shift the remaining values to the right by one position. We could break down the overall task into shifting operations, each of which is a simple assignment statement. Because of repeated shift operations on the list values, we’d want to write this with a for loop. We’ll replace the value at index i with the value currently stored at index i-1, this will shift the value at index i-1 to the right, by one position.<br><br>To properly shift the values to the right, we have to run the loop in reverse order (from right to left instead of left to right). We need to use the range function to get a sequence of list indexes in the reverse order, starting at the last index and going down to 0 (exclusive).", "We get this sequence by calling the function range(len(lst)-1, 0, -1). The reason that we do not want to include the index 0 is that in the assignment statement in the loop body we always move the value one position before the current index. That is, when we get into index 1 in the sequence, we move the value at index 0 to index 1.", "Note that len(lst) returns the number of the values in the list. Also note that all statements inside the loop need to be indented with respect to the loop header." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "With value at the end safely tucked away, we now have to shift the remaining values to the right by one position. We could break down the overall task into shifting operations, each of which is a simple assignment statement. Because of repeated shift operations on the list values, we’d want to write this with a for loop. We’ll replace the value at index i with the value currently stored at index i-1, this will shift the value at index i-1 to the right, by one position.<br><br>To properly shift the values to the right, we have to run the loop in reverse order (from right to left instead of left to right). We need to use the range function to get a sequence of list indexes in the reverse order, starting at the last index and going down to 0 (exclusive).", "We get this sequence by calling the function range(len(lst)-1, 0, -1). The reason that we do not want to include the index 0 is that in the assignment statement in the loop body we always move the value one position before the current index. That is, when we get into index 1 in the sequence, we move the value at index 0 to index 1.", "Note that len(lst) returns the number of the values in the list. Also note that all statements inside the loop need to be indented with respect to the loop header." ]
+    }, {
+      "id" : "8e15768a-4279-4bc9-a39a-93e8d75966a1",
+      "line" : {
+        "id" : "77efaa82-e8ea-4868-9674-679edf052fb1",
+        "number" : 7,
+        "content" : "        lst[i] = lst[i - 1]",
+        "commentList" : [ "We need to shift value at index i-1 to value at index i. We do this by setting the value at index i to the value at index i-1." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need to shift value at index i-1 to value at index i. We do this by setting the value at index i to the value at index i-1." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "d5426cc5-f895-45d9-957d-23325aba1edf",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6c493925-0c17-458e-9e71-871317801a2b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3ef3c179-f87c-420e-9a8d-2d9415dfa43b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7cd1e9d8-ded6-4f85-8779-98e247d34f57",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "947ebc8c-e851-48aa-8804-6128853bbd27",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2cbb02ea-e5d2-4db4-acc6-e3dd437e3147",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "91114a86-9493-441f-9132-452ebae31f61",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "12f738cd-bfab-40ef-9bb6-a70e9e525c01",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "36144ec1-0e4e-49b1-8a2f-387d489e94a7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ae2383de-11f6-4dc6-8cd5-593a9e796327",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5d9c0440-1a29-44ef-a2f8-27791fc3c4c1",
+      "alternativeTileIds" : "77efaa82-e8ea-4868-9674-679edf052fb1,1be5bcb2-2f44-4ea7-b135-b23de2328ef7",
+      "output" : "  File \"<string>\", line 6\n    lst[i] = lst[i - 1]\n    ^\nIndentationError: unexpected indent",
+      "userInput" : ""
+    }, {
+      "id" : "d7a7ef5c-32d5-47e7-92e2-f5bdb76485f1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c7922e3c-c09d-48fc-ad1a-4fc19a76fc0d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fd87bf33-08f8-48d4-8df8-623e1fdc6a22",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b00f04c0-c2a3-4e7a-81ae-27ec6215dbe9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b0294458-1271-4841-a58a-6a597e9db5b0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "578879be-be48-4066-8b3d-56ec4e3960ad",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9ba74ea6-de77-4db7-81bc-2b33897029d8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "cbbab256-d8ed-45d9-b9ba-a6f61815c4be",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b4230aaf-a511-49f5-ad32-44160c9f2255",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "97f528ff-25d2-4b1b-be19-a56b5fded8bf",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ce3ca784-07b5-4677-94a3-68f4036e23b7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1b2eeab4-3471-4242-bba2-3d1e39def52b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0ee8bfe9-0e79-4b0d-a14a-d20e11282297",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5149f013-4372-48b7-9f50-fb8021bcf93d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6f8e03b7-39c0-45fe-bf3e-3013a37338b6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e0fb89c3-5d77-4927-bb4b-b45752f4ffd4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3a57a906-2ff3-4608-9554-33db1e322c7c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "326e5bc7-27b0-4fc7-878d-b0c7f64cb4db",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "60b8f820-0dea-438c-aa28-12ce6121e09b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4b8bd69a-9e21-4689-b72b-3e422267b6ad",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8a5b1bf4-2906-48dd-8cab-60d87b48d3d2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f03c1b32-c398-444b-820e-d7ffb53d2a69",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7970b9d7-b142-40c0-bbd5-685ad6fdcd00",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0d031dc2-42b6-47ed-8825-1c5d85efd2b1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4631b4b7-685a-47ad-a9b7-c450d54d669a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0702669b-8361-4ac3-be04-8a7204f1e503",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "671a666e-d5b2-43ff-80be-14ca6c29025a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0615cecf-b2c0-4e0f-a0a2-3a67fd8b5834",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0d2e29c6-7cbf-4020-b1d9-8a43aee35f05",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6695a44b-a7fe-40af-980a-e1606a5ab9c3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  }, {
+    "id" : "74e7d67c-1206-4acb-bbdd-d0fd5ef2f52c",
+    "name" : "Rotating the List Values to the Right by Two Position",
+    "order" : 3,
+    "language" : "PYTHON",
+    "activityName" : "py_list_rotate",
+    "fileName" : "py_list_rotate_right_twice.py",
+    "goalDescription" : "Construct a program that has a function that receives a list of values and returns the list rotated to the right by 2 position so that the value that is currently at the end of the list is moved to the second position, the second last value of the list is moved to the front of the list, and the remaining values are shifted to the right. For example, if the list is [1, 2, 3, 4, 5, 6], the program will change it to [5, 6, 1, 2, 3, 4].",
+    "correctOutput" : "Original list: [3, 8, 9, 8, 7, 5]\nRotated list: [7, 5, 3, 8, 9, 8]",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "1f68d301-69e9-424b-b207-a1256d7caced",
+      "number" : 1,
+      "content" : "#Step 1: Define the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d5c71073-364e-409e-a786-5269a13e271f",
+      "number" : 2,
+      "content" : "def rotate_right_by_2(lst):",
+      "commentList" : [ "We need to first declare the function so that we can call it later. The following lines declare the function rotate_right_by_2 that takes a list, rotates the list to the right by two position, and returns the rotated list.<br><br>Note that all statements following the header line are indented." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "03ea10ee-df94-49b9-ba41-f75acaed6875",
+      "number" : 3,
+      "content" : "    #Step 1.1: Store the last two values of the list in local variables",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "1f4f3984-39c0-4ea2-b643-47d58b3ac663",
+      "number" : 4,
+      "content" : "    last = lst[len(lst)-1]",
+      "commentList" : [ "The last two values of the list are supposed to go to the front of the list, and the other values are supposed to rotate backward. We can make the task easier by storing the values at the end of the list into local variables and then shift the other values to the right by two position.<br><br>This statement stores the value at the end of the list that is located at index len(lst)-1 in the variable last. We will use variable last later to move the value at the end to the second position of the list.", "The function call len(lst) returns the number of the values in the list." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "35a5c01b-cd1b-480d-89bb-1be01bcf380f",
+      "number" : 5,
+      "content" : "    second_last = lst[len(lst)-2]",
+      "commentList" : [ "The last two values of the list are supposed to go to the front of the list, and the other values are supposed to rotate backward. We can make the task easier by storing the values at the end of the list into local variables and then shift the other values to the right by two position.<br><br>This statement stores the second last value that is located at index len(lst)-2 in the variable second_last. We will use variable second_last later to move the second last value to the first position of the list.", "The function call len(lst) returns the number of the values in the list." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "7336032c-e7f0-4195-8594-3359c3b8ee66",
+      "number" : 6,
+      "content" : "    #Step 1.2: Rotate the remaining values of the list to the right by 2 position",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "53efc7c5-c4e6-4442-8d9f-c27f8c89c94d",
+      "number" : 7,
+      "content" : "    for i in range(len(lst)-1, 1, -1):",
+      "commentList" : [ "With last two values safely tucked away, we now have to shift the remaining values to the right by two position. We could break down the overall task into shifting operations, each of which is a simple assignment statement. Because of repeated shift operations on the list values, we’d want to write this with a for loop. We’ll replace the value at index i with the value currently stored at index i-2, this will shifts value at index i-2 to the right, by two position.<br><br>To properly shift the values to the right, we have to run the loop in reverse order (from right to left instead of left to right). We need to use the range function to get a sequence of list indexes in the reverse order, starting at the last index and going down to 1 (exclusive). We get this sequence by calling the function range(len(lst)-1, 1, -1).", "Note that the reason that we end at index 2 is that in the assignment statement in the loop body we always move the value two position before the current index. That is, when we get into index 2 in the sequence, we move the value at index 0 to index 2.", "Note that len(lst) returns the number of the values in the list. Also note that all statements inside the loop need to be indented with respect to the loop header." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "666bf59c-2411-4e9a-9cb6-48fa13da5b24",
+      "number" : 8,
+      "content" : "        lst[i] = lst[i - 2]",
+      "commentList" : [ "We need to shift value at index i-2 to value at index i. We do this by setting the value at index i to the value at index i-2." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "548d07d9-f848-473f-8ed2-15f541aa72ab",
+      "number" : 9,
+      "content" : "    #Step 1.3: Move the last two values of the list to the front of the list",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a9c9a9d9-ce1f-445f-861e-44ad99262ca1",
+      "number" : 10,
+      "content" : "    lst[0] = second_last",
+      "commentList" : [ "After shifting the values to the right, we’ve made room at the front of the list for the value that used to be at the second last position of the list (which is currently stored in a local variable called second_last). This statement copies the value of variable second_last to index 0 in the list.", "Note that 0 is the index of the first element in the list." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "37618571-520c-43bd-be79-39bd19f4b805",
+      "number" : 11,
+      "content" : "    lst[1] = last",
+      "commentList" : [ "After shifting the values to the right, we’ve made room at the front of the list for the value that used to be at the last position of the list (which is currently stored in a local variable called last). This statement copies the value of variable last to the index of the second element in the list.", "Note that 1 is the index of the second element in the list." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "bbce581f-4ae2-4cd4-a6b3-776143c36d72",
+      "number" : 12,
+      "content" : "    return lst",
+      "commentList" : [ "Now that we finished rotating the list values, we need to return the rotated list. The return statement, when reached, ends the function call and sends the result back to the caller." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "2765ace4-d739-4ff4-96e9-3c76baf2ffb1",
+      "number" : 13,
+      "content" : "#Step 2: Call the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "35271ee2-d855-465a-92ed-ced4f5c48057",
+      "number" : 14,
+      "content" : "values = [3, 8, 9, 8, 7, 5]",
+      "commentList" : [ "We define the list referred by variable values to hold specified numbers. We initialize the list by separating values with a comma and enclosing the collection in square brackets [ ]." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ad8030f5-19ed-4977-98f3-6b309c842c9e",
+      "number" : 15,
+      "content" : "print(\"Original list:\", values)",
+      "commentList" : [ "This statement prints to the default standard output stream the text \"Original list:\" followed by the content of the list.<br>The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end.", "Note that we can see the content of the list by calling the print function and passing the list to that." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f47d882d-7fb6-4ca2-89a0-1697a6e58322",
+      "number" : 16,
+      "content" : "print(\"Rotated list: \", rotate_right_by_2(values))",
+      "commentList" : [ "This statement prints to the default standard output stream the text \"Rotated list: \" followed by the content of the list returned from the function call.<br><br>Note that any changes that were made to the list within the rotate_right_by_2 function affect the original list in the calling function. That is, after the function call, the list referred by variables values will be changed to the rotated list.", "Note that we do not necessarily have to store the returned list from the function call in a variable. We could use the list returned from the function call directly in the print function.", "The function call must be done after the function is declared. Also note that we can see the content of the list by calling the print function and passing the list to that." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "30c928d5-3d53-4f9a-9ab3-03572daa03c0",
+      "line" : {
+        "id" : "6592fa80-23a4-48e0-a772-6a0c46611c36",
+        "number" : 0,
+        "content" : "lst[i] = lst[i +2]",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "160c636c-cd9e-4ada-a8fd-5047a1b0bfb8",
+      "line" : {
+        "id" : "cc4b8887-1d3c-4d2d-9a43-95457e1d9105",
+        "number" : 0,
+        "content" : "lst[i - 2] = lst[i]",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "4101ec40-0939-4eea-985c-af2f2219b339",
+      "line" : {
+        "id" : "391d70f3-210e-439a-a007-cced9001f63c",
+        "number" : 0,
+        "content" : "lst[i + 2] = lst[i]",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "07d9dd52-58b3-4986-963c-664373d9f73a",
+      "line" : {
+        "id" : "c677b02c-ff1d-4d36-a81a-4bdf4239c01c",
+        "number" : 0,
+        "content" : "for i in range(len(lst)-1, 0, -1):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "cec84702-b22f-495e-a0fe-a0cfb9bad1bd",
+      "line" : {
+        "id" : "c7896d0b-56b1-4b32-b643-36fc81c0dca7",
+        "number" : 0,
+        "content" : "for i in range(len(lst)-1, 1, -2):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "f8690701-fa07-40f0-aeb4-7b2216a25f13",
+      "line" : {
+        "id" : "53efc7c5-c4e6-4442-8d9f-c27f8c89c94d",
+        "number" : 7,
+        "content" : "    for i in range(len(lst)-1, 1, -1):",
+        "commentList" : [ "With last two values safely tucked away, we now have to shift the remaining values to the right by two position. We could break down the overall task into shifting operations, each of which is a simple assignment statement. Because of repeated shift operations on the list values, we’d want to write this with a for loop. We’ll replace the value at index i with the value currently stored at index i-2, this will shifts value at index i-2 to the right, by two position.<br><br>To properly shift the values to the right, we have to run the loop in reverse order (from right to left instead of left to right). We need to use the range function to get a sequence of list indexes in the reverse order, starting at the last index and going down to 1 (exclusive). We get this sequence by calling the function range(len(lst)-1, 1, -1).", "Note that the reason that we start from index 2 is that in the assignment statement in the loop body we always move the value two position before the current index. That is, when we get into index 2 in the sequence, we move the value at index 0 to index 2.", "Note that len(lst) returns the number of the values in the list. Also note that all statements inside the loop need to be indented with respect to the loop header." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "With last two values safely tucked away, we now have to shift the remaining values to the right by two position. We could break down the overall task into shifting operations, each of which is a simple assignment statement. Because of repeated shift operations on the list values, we’d want to write this with a for loop. We’ll replace the value at index i with the value currently stored at index i-2, this will shifts value at index i-2 to the right, by two position.<br><br>To properly shift the values to the right, we have to run the loop in reverse order (from right to left instead of left to right). We need to use the range function to get a sequence of list indexes in the reverse order, starting at the last index and going down to 1 (exclusive). We get this sequence by calling the function range(len(lst)-1, 1, -1).", "Note that the reason that we start from index 2 is that in the assignment statement in the loop body we always move the value two position before the current index. That is, when we get into index 2 in the sequence, we move the value at index 0 to index 2.", "Note that len(lst) returns the number of the values in the list. Also note that all statements inside the loop need to be indented with respect to the loop header." ]
+    }, {
+      "id" : "3f66ae4c-08d5-4317-b221-4f38ae576914",
+      "line" : {
+        "id" : "666bf59c-2411-4e9a-9cb6-48fa13da5b24",
+        "number" : 8,
+        "content" : "        lst[i] = lst[i - 2]",
+        "commentList" : [ "We need to shift value at index i-2 to value at index i. We do this by setting the value at index i to the value at index i-2." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need to shift value at index i-2 to value at index i. We do this by setting the value at index i to the value at index i-2." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "641ec6d5-1e45-40a6-ac5d-8649ddf39e1c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f0955461-db2e-4643-9808-a67cdb847530",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "77a1f65d-a3cd-41ea-97cb-b1f42d86d532",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b94c9e82-0fde-42b9-ac33-45ff1ae6b2c7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "04a65baa-6f9b-44b0-b834-4e0fe08a5463",
+      "alternativeTileIds" : "666bf59c-2411-4e9a-9cb6-48fa13da5b24,53efc7c5-c4e6-4442-8d9f-c27f8c89c94d",
+      "output" : "  File \"<string>\", line 7\n    lst[i] = lst[i - 2]\n    ^\nIndentationError: unexpected indent",
+      "userInput" : ""
+    }, {
+      "id" : "799f7c20-f25d-43a2-a39d-c53544a9337d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ea0773c2-d680-4f25-9735-9e8360d18b75",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6770fe12-1614-4393-bec8-8912e41f5f01",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "348277de-04a7-499f-8145-929d53d53084",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6b6d0658-4186-4d23-8f80-50eea3c34275",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "af6ff355-5330-40be-aec7-edc7abf4e697",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e7be02d5-2787-4833-ba93-887ccea06573",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9a62e4e0-1117-4c6b-94ef-ff41a5ff4b25",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a40bfc82-9d53-4999-82cc-f89df712000e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7d920c06-6510-4be3-9ab9-d5b510892fe6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3ec99db0-7dab-4879-a00b-390477d356d2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "eaefb868-2b29-41c4-b633-6fc0c71b7af8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1093427e-e638-4cab-b055-032182628ae4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4fcc99a5-55f3-4a33-a0e1-3824e3ca4d43",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fc474bee-4203-4d01-baa6-fe2ba6cf8919",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5d497475-9012-4c41-bdf6-640587d2cd6e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4bdbc568-5857-49b1-9dbe-22da162d7a06",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4be1c0ff-9a32-4080-8bd9-b531706888ec",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "32eea7fd-ad93-4290-98cb-d7e07eaea55d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "dc96f06c-c83b-4cc5-9452-5fb54011c14a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4cf7642e-3e57-4b84-a6a5-77222c87bac1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "537f8b50-1bd4-4ef7-8801-9a76dd57a1d8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8c51a49e-90c0-4e94-8eb1-7b0453487508",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1a377d72-6442-4d71-bdb3-689d60d5ba65",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5ae30904-37e5-4010-b588-239256ddfaa0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "bedc7435-efa2-4b51-9ae8-1fc0ace6a2a6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4807a1cd-cb3d-4279-ac6e-3903b72c7cfa",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "af40ae67-e728-4253-9744-d7eaec5fafb0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c711b843-eab1-46da-b72a-efed42becc81",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "36b45bf8-4fcd-4696-8fc0-e4d85f88dcb8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f04e4184-4a0f-489c-87e7-64b115596903",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6489d9a9-8cba-476d-ac1a-29c049cfd6b1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "341e56a7-4c29-481f-a2b6-3468049c8637",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1fd597e4-43ab-43e4-b8db-9d1120858d8e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "db5c1d0b-4394-473f-ad3b-fab0931102d2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e616f0a0-304d-40e8-a9a5-2689bd34f8db",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

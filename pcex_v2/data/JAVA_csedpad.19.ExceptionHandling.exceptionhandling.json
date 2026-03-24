@@ -1,0 +1,124 @@
+{
+  "id" : "7588df1e-556b-41c5-999f-83c483052ca6",
+  "language" : "JAVA",
+  "activityName" : "csedpad.19.ExceptionHandling.exceptionhandling",
+  "activityGoals" : [ {
+    "id" : "4a57fccb-8d5d-471c-8566-0ac1ee40bb25",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.19.ExceptionHandling.exceptionhandling",
+    "fileName" : "Arithmetic.java",
+    "goalDescription" : "Your bank account balance suddenly becomes zero and you are trying to find out what proportion of the current balance",
+    "correctOutput" : "/Arithmetic.java:9: error: cannot find symbol\n      int usable_money = bikeCost / bankAccountbalance;\n                                    ^\n  symbol:   variable bankAccountbalance\n  location: class Arithmetic\n1 error\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "15a8b194-eaea-41c9-8337-09d37305e03c",
+      "number" : 1,
+      "content" : "public class Arithmetic {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d0feb2da-ec1d-4ab7-b302-b2d74914e67f",
+      "number" : 2,
+      "content" : "  public static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "6c0d29d2-88e7-4640-bf5f-7c5ed258ac4f",
+      "number" : 3,
+      "content" : "//Declare two variables called bankAccountBalance and bikeCost to specify the balance of the account and the cost of the bike for purchase.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "29cafa6d-384a-4840-af92-ccfd8fe8dfe0",
+      "number" : 4,
+      "content" : "    int bikeCost = 100;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a887daeb-3e32-4458-9726-ec0b343078c5",
+      "number" : 5,
+      "content" : "    int bankAccountBalance = 0;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5fa4e4bb-2d05-4da1-a3c7-b4650f61da74",
+      "number" : 6,
+      "content" : "//Within a try block perform a division operation to find what porpotion of bank account balance you can use.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7250d1a7-18b7-4106-8913-6a4141546c35",
+      "number" : 7,
+      "content" : "    try {",
+      "commentList" : [ "Tries executing code, providing opportunity to catch and handle errors question_1: Please explain what the following block of code does? answer_1: Tries executing code, providing opportunity to catch and handle errors" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "daf49436-c249-45bf-a0c0-96a8edc88879",
+      "number" : 8,
+      "content" : "//Perform the division operation to find what porpotion of bank account balance you can use.",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "1f7477fe-9232-43cf-8540-729bdc85a27c",
+      "number" : 9,
+      "content" : "      int usable_money = bikeCost / bankAccountbalance;",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "74008d4d-5b5d-4cd6-8c49-ba496c9fb2d9",
+      "number" : 10,
+      "content" : "      System.out.println(\"Result = \" + usable_money);",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "f3b8711f-2825-46fb-a11c-e86b5e374d28",
+      "number" : 11,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a09ea87f-a1d3-4d75-9b97-a59deeb58b86",
+      "number" : 12,
+      "content" : "//Catch any exceptions thrown by the previous division operation and print out the error result.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5b103dac-5c01-429e-a487-6a3201fe7e99",
+      "number" : 13,
+      "content" : "    catch (ArithmeticException e) {",
+      "commentList" : [ "Arithmetic Exception is thrown when we try to divide a cost of a bike by bankAccountBalance which is zero. question_1: Please explain what the following code block does?. answer_1: Arithmetic Exception is thrown when we try to divide a cost of a bike by bankAccountBalance which is zero." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "197d7a84-d418-43dc-a8bd-eab8a6b8a97d",
+      "number" : 14,
+      "content" : "      System.out.println(\"You cannot buy a bike since your bankAccountbalance is zero\");",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "9dfe1097-6870-4053-92a2-19bac95680fd",
+      "number" : 15,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "adc77a41-fe19-4200-9d8c-f4f9bddafe7f",
+      "number" : 16,
+      "content" : "  }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "331140bf-b876-45d9-ae34-969a56589273",
+      "number" : 17,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

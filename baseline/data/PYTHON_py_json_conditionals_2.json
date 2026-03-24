@@ -1,0 +1,741 @@
+{
+  "id" : "8d89249f-b7e2-4a25-80e2-f62e7aa8e940",
+  "language" : "PYTHON",
+  "activityName" : "py_json_conditionals_2",
+  "activityGoals" : [ {
+    "id" : "d220d5cc-c50c-483d-b6c0-86ce35cf5ee4",
+    "name" : "JSON Conditionals 2",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_json_conditionals_2",
+    "fileName" : "py_json_conditionals_2_ex.py",
+    "goalDescription" : "You're provide a JSON list of different books, find the ones with greater than 300 pages.",
+    "correctOutput" : "['The Great Adventure', 'Epic Saga']",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "51d519b8-a055-47e2-9d81-242bd7a4ada5",
+      "number" : 1,
+      "content" : "import json\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "cdf0cfa4-af10-42fe-abe3-7bab9fd1265c",
+      "number" : 2,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f1864678-30b7-456c-aebc-99ad0a4c1083",
+      "number" : 3,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "fce90010-de1e-4640-a4ac-a936d9ad3a0c",
+      "number" : 4,
+      "content" : "book_data = [\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "fec59680-965c-420e-a11c-b1bf9f04d9ab",
+      "number" : 5,
+      "content" : "    {\"_id\": 1, \"title\": \"The Great Adventure\", \"genre\": \"Fiction\", \"pages\": 350},\r",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "69d2629d-f67e-4ada-8d91-8d8dcf5ac597",
+      "number" : 6,
+      "content" : "    {\"_id\": 2, \"title\": \"Science 101\", \"genre\": \"Non-Fiction\", \"pages\": 250},\r",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "595b790e-a83f-4585-8222-88f39ab76b43",
+      "number" : 7,
+      "content" : "    {\"_id\": 3, \"title\": \"Mystery Night\", \"genre\": \"Fiction\", \"pages\": 290},\r",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "0a1b2b93-3462-42af-ae3b-220d95b50203",
+      "number" : 8,
+      "content" : "    {\"_id\": 4, \"title\": \"Epic Saga\", \"genre\": \"Fiction\", \"pages\": 450},\r",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e96d7ff8-4d79-4b60-93b1-76bd48ec9c0e",
+      "number" : 9,
+      "content" : "]\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "bb61eab9-cf27-42ce-aa1e-f11488f63ac3",
+      "number" : 10,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "7b8b4e63-d370-4ce9-8a4e-5693c0d0f777",
+      "number" : 11,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "04c67eec-d08a-415f-8e68-7c1e369928d0",
+      "number" : 12,
+      "content" : "long_fiction_books = []\r",
+      "commentList" : [ "This line initializes an empty list named 'long_fiction_books'. You will use this list to store the titles of books that meet the criteria of being fiction and having more than 300 pages.", "The syntax 'long_fiction_books = []' creates a new list. The square brackets '[]' denote an empty list in Python, which is a mutable data structure that can hold multiple items.", "A common misconception is that you need to pre-fill the list with values. However, initializing it as empty is essential because you will be adding items to it dynamically based on the conditions checked in the loop that follows.", "Best practice suggests that you should always initialize your lists (or any data structures) before using them. This prevents potential errors related to referencing an undefined variable and ensures that your code is clear and understandable." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2a63bb1b-4566-4fdd-9701-0e8c9d6cd74d",
+      "number" : 13,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ee33b9e7-9436-44c0-8e93-4628601fac58",
+      "number" : 14,
+      "content" : "for book in book_data:\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "fbbc8337-3ce8-4b4c-80e3-63dd29a31d1d",
+      "number" : 15,
+      "content" : "    if book[\"genre\"] == \"Fiction\" and book[\"pages\"] > 300:\r",
+      "commentList" : [ "This line checks two conditions for each book in the 'book_data' list: whether the book's genre is 'Fiction' and whether the number of pages is greater than 300. If both conditions are true, the code inside the if statement will execute.", "The syntax 'book['genre']' accesses the value associated with the 'genre' key in the current book dictionary. Similarly, 'book['pages']' accesses the number of pages. The '==' operator checks for equality, while '>' checks if the number of pages exceeds 300.", "A common misconception is that the 'and' operator can be confused with 'or'. Remember that 'and' requires both conditions to be true for the if statement to execute, while 'or' would execute if at least one condition is true. This distinction is crucial for correct logic flow.", "Best practice suggests using clear and descriptive variable names. In this case, 'book' is appropriate, but if your data structure becomes more complex, consider using more descriptive names to enhance readability." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "25036b3b-9f11-44a8-b89c-45409868777e",
+      "number" : 16,
+      "content" : "        long_fiction_books.append(book[\"title\"])\r",
+      "commentList" : [ "This line appends the title of the current book to the 'long_fiction_books' list if the conditions in the previous line are met. This is crucial for collecting the titles of all fiction books that have more than 300 pages.", "The syntax 'long_fiction_books.append(book[\"title\"])' uses the 'append' method of the list object to add a new element. The 'book[\"title\"]' accesses the 'title' key of the current book dictionary, retrieving the title as a string.", "A common misconception is that you might think 'append' modifies the original list instead of adding a new element. Remember, 'append' does not return a new list; it modifies the existing list in place.", "Best practice suggests that you should ensure the list is initialized before appending items to it, as done here with 'long_fiction_books = []'. Additionally, consider using meaningful variable names that clearly indicate their purpose." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "fd5725fe-0df1-4ea4-a26c-debf5da0d437",
+      "number" : 17,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9729702b-00bc-4bf2-b6cd-b22c8fcba0fb",
+      "number" : 18,
+      "content" : "# Display result\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "3a0ef586-9b8a-4a8c-b401-42a379a32af6",
+      "number" : 19,
+      "content" : "print(long_fiction_books)\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0b6582f2-7cc5-4dfa-a7b9-b2c5e29ea417",
+      "number" : 20,
+      "content" : "",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "f2e45c22-d500-43c9-9ccf-3491e8f11d05",
+    "name" : "JSON Conditionals 2",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_json_conditionals_2",
+    "fileName" : "py_json_conditionals_2_ch.py",
+    "goalDescription" : "You're provide a JSON list of different books, find non-fiction books with rating greater than 4.5",
+    "correctOutput" : "['Science 101', 'History of Time', 'Cooking Basics']",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "bf37a57c-30fd-4bee-97a6-19ca58dee06c",
+      "number" : 1,
+      "content" : "import json\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "cf7e291a-59bf-4f1b-9556-e57ce710a7fa",
+      "number" : 2,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "94a40447-59bc-4bc2-948c-745df0cc8667",
+      "number" : 3,
+      "content" : "# Sample book data\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "42879bf6-694f-4ccb-90ec-bb18fa9b6993",
+      "number" : 4,
+      "content" : "book_data = [\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2973fcdb-a9f7-435c-96ca-af59f57c096c",
+      "number" : 5,
+      "content" : "    {\"_id\": 1, \"title\": \"The Great Adventure\", \"genre\": \"Fiction\", \"pages\": 350, \"rating\": 4.2},\r",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "0e240c24-5a79-4e6c-8005-9d0d8eea293e",
+      "number" : 6,
+      "content" : "    {\"_id\": 2, \"title\": \"Science 101\", \"genre\": \"Non-Fiction\", \"pages\": 250, \"rating\": 4.7},\r",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b8e7e57a-27d0-4a30-99e4-b8d06be9a48e",
+      "number" : 7,
+      "content" : "    {\"_id\": 3, \"title\": \"Mystery Night\", \"genre\": \"Fiction\", \"pages\": 290, \"rating\": 4.1},\r",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "aaf7341f-ab68-411d-adb9-1dbdf612b6fb",
+      "number" : 8,
+      "content" : "    {\"_id\": 4, \"title\": \"Epic Saga\", \"genre\": \"Fiction\", \"pages\": 450, \"rating\": 4.8},\r",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "fee6eb58-7263-4bef-be01-828e515fdd0b",
+      "number" : 9,
+      "content" : "    {\"_id\": 5, \"title\": \"History of Time\", \"genre\": \"Non-Fiction\", \"pages\": 400, \"rating\": 4.9},\r",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "4c2f3eb1-bec7-4054-b20b-43ecf1b06ab8",
+      "number" : 10,
+      "content" : "    {\"_id\": 6, \"title\": \"Self-Improvement Guide\", \"genre\": \"Non-Fiction\", \"pages\": 320, \"rating\": 4.3},\r",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "f159a569-9ea2-4bf7-8c8a-5ed6f36328f6",
+      "number" : 11,
+      "content" : "    {\"_id\": 7, \"title\": \"Cooking Basics\", \"genre\": \"Non-Fiction\", \"pages\": 200, \"rating\": 4.6},\r",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "2abb7e1f-f651-4ad0-985a-ebe8a29bb2dc",
+      "number" : 12,
+      "content" : "]\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "3759f2ed-1f78-45f0-861e-4953e49e7b14",
+      "number" : 13,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d252a41d-8cba-4523-84f6-32938011b2c9",
+      "number" : 14,
+      "content" : "# Filtering books that are Non-Fiction and have a rating of at least 4.5\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f67fe246-f647-4971-9215-ca41296ffa68",
+      "number" : 15,
+      "content" : "high_rated_nonfiction_books = []\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "90bb5f44-c97f-4253-821b-1a52cd3f0065",
+      "number" : 16,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "158c7472-b2a4-4585-96c8-f44d61d30c19",
+      "number" : 17,
+      "content" : "for book in book_data:\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "69a5eb09-52c7-4c7c-ac41-ffd9e31f8947",
+      "number" : 18,
+      "content" : "    if book[\"genre\"] == \"Non-Fiction\" and book[\"rating\"] >= 4.5:\r",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c99e5ff9-db74-4e63-a7cf-898a220fa133",
+      "number" : 19,
+      "content" : "        high_rated_nonfiction_books.append(book[\"title\"])\r",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5de6506b-c016-44ba-b581-2df1525fe0fe",
+      "number" : 20,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "583ab292-70e2-4a4e-89e4-abb1fba8ed9c",
+      "number" : 21,
+      "content" : "# Display result\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6fef0a98-bec5-4f1b-831d-3dee49f42f67",
+      "number" : 22,
+      "content" : "print(high_rated_nonfiction_books)\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "cb151c05-44f4-4f35-a905-7db8ac94ea98",
+      "number" : 23,
+      "content" : "",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "245ba875-d339-40ee-8a89-e09f0613ab6b",
+      "line" : {
+        "id" : "225f2b55-974a-4c8d-81b9-12ef423137b3",
+        "number" : 0,
+        "content" : "if book['genre'] == 'Non-Fiction' or book['rating'] >= 4.5:",
+        "commentList" : [ "You might think that using 'or' instead of 'and' would work because it seems like it would capture more books. However, this would lead to including books that are either non-fiction or have a rating of at least 4.5, which is not what the problem asks for. For example, a fiction book with a high rating would be included, which is incorrect. The correct line requires both conditions to be true, ensuring that only non-fiction books with a rating of 4.5 or higher are selected. By using 'or', you would end up with a list that does not meet the specified criteria, leading to incorrect results." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "You might think that using 'or' instead of 'and' would work because it seems like it would capture more books. However, this would lead to including books that are either non-fiction or have a rating of at least 4.5, which is not what the problem asks for. For example, a fiction book with a high rating would be included, which is incorrect. The correct line requires both conditions to be true, ensuring that only non-fiction books with a rating of 4.5 or higher are selected. By using 'or', you would end up with a list that does not meet the specified criteria, leading to incorrect results." ]
+    }, {
+      "id" : "3749f9e5-3cae-41b5-b538-737a64183bcf",
+      "line" : {
+        "id" : "950d9581-eca0-45e6-b463-9a5a57366f12",
+        "number" : 0,
+        "content" : "if book['genre'] == 'Non-Fiction' and book['rating'] > 4.5:",
+        "commentList" : [ "You might think that using '>' instead of '>=' would be correct because you want to find books with a high rating. However, this would exclude books that have a rating exactly equal to 4.5, which is part of the criteria. If a book has a rating of 4.5, it should be included in the results, but using '>' would omit it. This misunderstanding of how to include boundary values can lead to incomplete results. The correct line ensures that all books with a rating of 4.5 and above are included." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "You might think that using '>' instead of '>=' would be correct because you want to find books with a high rating. However, this would exclude books that have a rating exactly equal to 4.5, which is part of the criteria. If a book has a rating of 4.5, it should be included in the results, but using '>' would omit it. This misunderstanding of how to include boundary values can lead to incomplete results. The correct line ensures that all books with a rating of 4.5 and above are included." ]
+    }, {
+      "id" : "3b0ab765-37b1-46ac-9f86-ff9ad58a3057",
+      "line" : {
+        "id" : "36e5e4bc-7478-4421-a08c-40f3de6a3a9b",
+        "number" : 0,
+        "content" : "if book['genre'] == 'Non-Fiction' and book['rating'] == 4.5:",
+        "commentList" : [ "You might consider using '==' to check for a rating of exactly 4.5, thinking that this is what the problem is asking for. However, this would exclude any non-fiction books with ratings higher than 4.5, which are also valid results. The problem statement specifies that you need books with a rating greater than 4.5, so using '==' would not fulfill the requirement. This distractor highlights a common mistake of focusing too narrowly on a specific value rather than understanding the range of acceptable values." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "You might consider using '==' to check for a rating of exactly 4.5, thinking that this is what the problem is asking for. However, this would exclude any non-fiction books with ratings higher than 4.5, which are also valid results. The problem statement specifies that you need books with a rating greater than 4.5, so using '==' would not fulfill the requirement. This distractor highlights a common mistake of focusing too narrowly on a specific value rather than understanding the range of acceptable values." ]
+    }, {
+      "id" : "b3deb9ff-5981-4dc2-9c12-c37c025576ec",
+      "line" : {
+        "id" : "d654c3d1-e4c2-4faf-b11d-6e1d1f4b9a18",
+        "number" : 0,
+        "content" : "high_rated_nonfiction_books.append(book)",
+        "commentList" : [ "You might think that appending the entire book object is sufficient because it contains all the information about the book. However, the task specifically asks for the titles of the books, not the entire book data. By using this distractor, your program would still run, but the output would be incorrect as it would include the entire book objects instead of just the titles. This would lead to a misunderstanding of how to access specific attributes within a dictionary. The correct line focuses on extracting just the title, which is what the problem statement requires." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "You might think that appending the entire book object is sufficient because it contains all the information about the book. However, the task specifically asks for the titles of the books, not the entire book data. By using this distractor, your program would still run, but the output would be incorrect as it would include the entire book objects instead of just the titles. This would lead to a misunderstanding of how to access specific attributes within a dictionary. The correct line focuses on extracting just the title, which is what the problem statement requires." ]
+    }, {
+      "id" : "9f30d18a-b17a-463d-9f4d-072fae0083d6",
+      "line" : {
+        "id" : "d7099b54-ce36-429a-97c4-d8d43288383f",
+        "number" : 0,
+        "content" : "high_rated_nonfiction_books.append(book['rating'])",
+        "commentList" : [ "You might think that appending the rating of the book is relevant because it meets the condition of being above 4.5. However, the task is to collect the titles of the non-fiction books, not their ratings. If you use this distractor, your output will consist of ratings instead of titles, which does not fulfill the requirement of the problem statement. This distractor highlights a common mistake of focusing on the wrong attribute when filtering data." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "You might think that appending the rating of the book is relevant because it meets the condition of being above 4.5. However, the task is to collect the titles of the non-fiction books, not their ratings. If you use this distractor, your output will consist of ratings instead of titles, which does not fulfill the requirement of the problem statement. This distractor highlights a common mistake of focusing on the wrong attribute when filtering data." ]
+    }, {
+      "id" : "680f1a05-996c-4552-9b4f-8de2248edd13",
+      "line" : {
+        "id" : "f436ba95-15e5-468d-9fab-8698eb62a907",
+        "number" : 0,
+        "content" : "high_rated_nonfiction_books.append(book['genre'])",
+        "commentList" : [ "You might mistakenly think that appending the genre of the book is useful because it is part of the book's data. However, the problem specifically asks for the titles of non-fiction books. If you use this distractor, your output will contain genres instead of titles, which does not meet the requirement. This distractor illustrates a misunderstanding of the task's focus on specific attributes and the importance of correctly identifying what is needed for the output." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "You might mistakenly think that appending the genre of the book is useful because it is part of the book's data. However, the problem specifically asks for the titles of non-fiction books. If you use this distractor, your output will contain genres instead of titles, which does not meet the requirement. This distractor illustrates a misunderstanding of the task's focus on specific attributes and the importance of correctly identifying what is needed for the output." ]
+    }, {
+      "id" : "0964dba0-58e3-4832-ac9e-97835d2a7323",
+      "line" : {
+        "id" : "a19d85ce-ae99-47a3-b976-8f2c77e8910a",
+        "number" : 0,
+        "content" : "high_rated_nonfiction_books.append(book['pages'])",
+        "commentList" : [ "You might think that including the number of pages is relevant because it is part of the book's information. However, the task is to collect the titles of the non-fiction books, not their page counts. If you use this distractor, your output will consist of page numbers instead of titles, which does not fulfill the requirement of the problem statement. This distractor highlights a common error in understanding which attributes are relevant to the task at hand." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "You might think that including the number of pages is relevant because it is part of the book's information. However, the task is to collect the titles of the non-fiction books, not their page counts. If you use this distractor, your output will consist of page numbers instead of titles, which does not fulfill the requirement of the problem statement. This distractor highlights a common error in understanding which attributes are relevant to the task at hand." ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "7d268ba7-2423-4bbe-a119-b8e66451b419",
+      "line" : {
+        "id" : "69a5eb09-52c7-4c7c-ac41-ffd9e31f8947",
+        "number" : 18,
+        "content" : "    if book[\"genre\"] == \"Non-Fiction\" and book[\"rating\"] >= 4.5:\r",
+        "commentList" : [ ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ ]
+    }, {
+      "id" : "75a540da-85c5-4455-90ac-130448cb4e72",
+      "line" : {
+        "id" : "c99e5ff9-db74-4e63-a7cf-898a220fa133",
+        "number" : 19,
+        "content" : "        high_rated_nonfiction_books.append(book[\"title\"])\r",
+        "commentList" : [ ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ ]
+    } ],
+    "alternatives" : [ {
+      "id" : "32993594-c18c-42d2-9e20-794ded09c2e2",
+      "alternativeTileIds" : "225f2b55-974a-4c8d-81b9-12ef423137b3,69a5eb09-52c7-4c7c-ac41-ffd9e31f8947",
+      "output" : "  File \"<string>\", line 18\n    if book['genre'] == 'Non-Fiction' or book['rating'] >= 4.5:\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "59fa977a-4bbf-42e2-8246-589c857486f6",
+      "alternativeTileIds" : "69a5eb09-52c7-4c7c-ac41-ffd9e31f8947,225f2b55-974a-4c8d-81b9-12ef423137b3",
+      "output" : "  File \"<string>\", line 19\n    if book['genre'] == 'Non-Fiction' or book['rating'] >= 4.5:\nIndentationError: expected an indented block after 'if' statement on line 18",
+      "userInput" : ""
+    }, {
+      "id" : "eaf0fa99-560d-4875-9da9-a40f536f1b6b",
+      "alternativeTileIds" : "225f2b55-974a-4c8d-81b9-12ef423137b3,36e5e4bc-7478-4421-a08c-40f3de6a3a9b",
+      "output" : "  File \"<string>\", line 18\n    if book['genre'] == 'Non-Fiction' or book['rating'] >= 4.5:\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "2a24f70b-2120-4c34-a317-d654976b8946",
+      "alternativeTileIds" : "36e5e4bc-7478-4421-a08c-40f3de6a3a9b,225f2b55-974a-4c8d-81b9-12ef423137b3",
+      "output" : "  File \"<string>\", line 18\n    if book['genre'] == 'Non-Fiction' and book['rating'] == 4.5:\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "18b57328-2908-4c70-ba59-9d59ba64fb50",
+      "alternativeTileIds" : "69a5eb09-52c7-4c7c-ac41-ffd9e31f8947,36e5e4bc-7478-4421-a08c-40f3de6a3a9b",
+      "output" : "  File \"<string>\", line 19\n    if book['genre'] == 'Non-Fiction' and book['rating'] == 4.5:\nIndentationError: expected an indented block after 'if' statement on line 18",
+      "userInput" : ""
+    }, {
+      "id" : "6187ed58-e9d8-458f-a693-17d494117de8",
+      "alternativeTileIds" : "36e5e4bc-7478-4421-a08c-40f3de6a3a9b,69a5eb09-52c7-4c7c-ac41-ffd9e31f8947",
+      "output" : "  File \"<string>\", line 18\n    if book['genre'] == 'Non-Fiction' and book['rating'] == 4.5:\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "3637b8fe-97d0-42d0-93c7-b59aefbe13ec",
+      "alternativeTileIds" : "225f2b55-974a-4c8d-81b9-12ef423137b3,f436ba95-15e5-468d-9fab-8698eb62a907",
+      "output" : "  File \"<string>\", line 18\n    if book['genre'] == 'Non-Fiction' or book['rating'] >= 4.5:\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "414d4b9b-bd47-4b77-b84c-896a6256cd74",
+      "alternativeTileIds" : "f436ba95-15e5-468d-9fab-8698eb62a907,225f2b55-974a-4c8d-81b9-12ef423137b3",
+      "output" : "  File \"<string>\", line 18\n    high_rated_nonfiction_books.append(book['genre'])\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "8105c80d-5fa0-45af-9409-0258f7e934ce",
+      "alternativeTileIds" : "69a5eb09-52c7-4c7c-ac41-ffd9e31f8947,f436ba95-15e5-468d-9fab-8698eb62a907",
+      "output" : "  File \"<string>\", line 19\n    high_rated_nonfiction_books.append(book['genre'])\nIndentationError: expected an indented block after 'if' statement on line 18",
+      "userInput" : ""
+    }, {
+      "id" : "1eaf7c3a-73f6-4403-80bb-f0c4882a7747",
+      "alternativeTileIds" : "f436ba95-15e5-468d-9fab-8698eb62a907,69a5eb09-52c7-4c7c-ac41-ffd9e31f8947",
+      "output" : "  File \"<string>\", line 18\n    high_rated_nonfiction_books.append(book['genre'])\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "2378cdc7-6a89-444d-9d04-6eaea3b63407",
+      "alternativeTileIds" : "36e5e4bc-7478-4421-a08c-40f3de6a3a9b,f436ba95-15e5-468d-9fab-8698eb62a907",
+      "output" : "  File \"<string>\", line 18\n    if book['genre'] == 'Non-Fiction' and book['rating'] == 4.5:\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "71de5a49-13ec-4b28-94f4-9741a7b60714",
+      "alternativeTileIds" : "f436ba95-15e5-468d-9fab-8698eb62a907,36e5e4bc-7478-4421-a08c-40f3de6a3a9b",
+      "output" : "  File \"<string>\", line 18\n    high_rated_nonfiction_books.append(book['genre'])\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "6bd6d057-70fa-4d10-b7fd-bd1bcdeb5d31",
+      "alternativeTileIds" : "225f2b55-974a-4c8d-81b9-12ef423137b3,950d9581-eca0-45e6-b463-9a5a57366f12",
+      "output" : "  File \"<string>\", line 18\n    if book['genre'] == 'Non-Fiction' or book['rating'] >= 4.5:\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "7fcaba55-56aa-4007-8a25-1a49404975c5",
+      "alternativeTileIds" : "950d9581-eca0-45e6-b463-9a5a57366f12,225f2b55-974a-4c8d-81b9-12ef423137b3",
+      "output" : "  File \"<string>\", line 18\n    if book['genre'] == 'Non-Fiction' and book['rating'] > 4.5:\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "22ad54ff-389b-4579-8c50-401ac91ec86b",
+      "alternativeTileIds" : "69a5eb09-52c7-4c7c-ac41-ffd9e31f8947,950d9581-eca0-45e6-b463-9a5a57366f12",
+      "output" : "  File \"<string>\", line 19\n    if book['genre'] == 'Non-Fiction' and book['rating'] > 4.5:\nIndentationError: expected an indented block after 'if' statement on line 18",
+      "userInput" : ""
+    }, {
+      "id" : "b27046a4-c7bb-47ce-8a55-eb433f6e0c10",
+      "alternativeTileIds" : "950d9581-eca0-45e6-b463-9a5a57366f12,69a5eb09-52c7-4c7c-ac41-ffd9e31f8947",
+      "output" : "  File \"<string>\", line 18\n    if book['genre'] == 'Non-Fiction' and book['rating'] > 4.5:\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "99b296ef-b822-46ed-a54b-0a1be1151b06",
+      "alternativeTileIds" : "36e5e4bc-7478-4421-a08c-40f3de6a3a9b,950d9581-eca0-45e6-b463-9a5a57366f12",
+      "output" : "  File \"<string>\", line 18\n    if book['genre'] == 'Non-Fiction' and book['rating'] == 4.5:\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "d13e32be-9a82-4141-9891-e92b051d45f2",
+      "alternativeTileIds" : "950d9581-eca0-45e6-b463-9a5a57366f12,36e5e4bc-7478-4421-a08c-40f3de6a3a9b",
+      "output" : "  File \"<string>\", line 18\n    if book['genre'] == 'Non-Fiction' and book['rating'] > 4.5:\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "b0d58fe8-c259-4f1a-8828-f39e463b0bce",
+      "alternativeTileIds" : "f436ba95-15e5-468d-9fab-8698eb62a907,950d9581-eca0-45e6-b463-9a5a57366f12",
+      "output" : "  File \"<string>\", line 18\n    high_rated_nonfiction_books.append(book['genre'])\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "9b348a09-3468-46df-93da-14d4eed2eb8c",
+      "alternativeTileIds" : "950d9581-eca0-45e6-b463-9a5a57366f12,f436ba95-15e5-468d-9fab-8698eb62a907",
+      "output" : "  File \"<string>\", line 18\n    if book['genre'] == 'Non-Fiction' and book['rating'] > 4.5:\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "bf9e9016-60ff-41c5-9b40-d70011b241a2",
+      "alternativeTileIds" : "225f2b55-974a-4c8d-81b9-12ef423137b3,d654c3d1-e4c2-4faf-b11d-6e1d1f4b9a18",
+      "output" : "  File \"<string>\", line 18\n    if book['genre'] == 'Non-Fiction' or book['rating'] >= 4.5:\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "139bc3eb-0a6b-498e-bc86-09168831c877",
+      "alternativeTileIds" : "d654c3d1-e4c2-4faf-b11d-6e1d1f4b9a18,225f2b55-974a-4c8d-81b9-12ef423137b3",
+      "output" : "  File \"<string>\", line 18\n    high_rated_nonfiction_books.append(book)\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "d6a4b2c3-3a36-4360-a115-9e754cb9c13c",
+      "alternativeTileIds" : "69a5eb09-52c7-4c7c-ac41-ffd9e31f8947,d654c3d1-e4c2-4faf-b11d-6e1d1f4b9a18",
+      "output" : "  File \"<string>\", line 19\n    high_rated_nonfiction_books.append(book)\nIndentationError: expected an indented block after 'if' statement on line 18",
+      "userInput" : ""
+    }, {
+      "id" : "60adfaf0-74cd-4053-9f26-998857fa493c",
+      "alternativeTileIds" : "d654c3d1-e4c2-4faf-b11d-6e1d1f4b9a18,69a5eb09-52c7-4c7c-ac41-ffd9e31f8947",
+      "output" : "  File \"<string>\", line 18\n    high_rated_nonfiction_books.append(book)\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "880f9b12-91c6-4a26-9cd5-d0917f5286f2",
+      "alternativeTileIds" : "36e5e4bc-7478-4421-a08c-40f3de6a3a9b,d654c3d1-e4c2-4faf-b11d-6e1d1f4b9a18",
+      "output" : "  File \"<string>\", line 18\n    if book['genre'] == 'Non-Fiction' and book['rating'] == 4.5:\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "294704f6-6382-4a88-8ba6-243965cc304b",
+      "alternativeTileIds" : "d654c3d1-e4c2-4faf-b11d-6e1d1f4b9a18,36e5e4bc-7478-4421-a08c-40f3de6a3a9b",
+      "output" : "  File \"<string>\", line 18\n    high_rated_nonfiction_books.append(book)\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "c509a5d4-a962-4098-9990-89d6e77e9ef3",
+      "alternativeTileIds" : "f436ba95-15e5-468d-9fab-8698eb62a907,d654c3d1-e4c2-4faf-b11d-6e1d1f4b9a18",
+      "output" : "  File \"<string>\", line 18\n    high_rated_nonfiction_books.append(book['genre'])\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "50a5a5cb-0837-4274-988e-4450c13a43f9",
+      "alternativeTileIds" : "d654c3d1-e4c2-4faf-b11d-6e1d1f4b9a18,f436ba95-15e5-468d-9fab-8698eb62a907",
+      "output" : "  File \"<string>\", line 18\n    high_rated_nonfiction_books.append(book)\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "3e414700-61ec-43c3-bdb4-4efa0415f4ff",
+      "alternativeTileIds" : "950d9581-eca0-45e6-b463-9a5a57366f12,d654c3d1-e4c2-4faf-b11d-6e1d1f4b9a18",
+      "output" : "  File \"<string>\", line 18\n    if book['genre'] == 'Non-Fiction' and book['rating'] > 4.5:\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "2e29863d-9097-4fa0-99f8-325596b3f927",
+      "alternativeTileIds" : "d654c3d1-e4c2-4faf-b11d-6e1d1f4b9a18,950d9581-eca0-45e6-b463-9a5a57366f12",
+      "output" : "  File \"<string>\", line 18\n    high_rated_nonfiction_books.append(book)\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "a2eb8cc5-b513-4c25-9b6f-01b8752a80dc",
+      "alternativeTileIds" : "225f2b55-974a-4c8d-81b9-12ef423137b3,a19d85ce-ae99-47a3-b976-8f2c77e8910a",
+      "output" : "  File \"<string>\", line 18\n    if book['genre'] == 'Non-Fiction' or book['rating'] >= 4.5:\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "b4f5f686-83f3-476b-8eb9-a25ccddc453e",
+      "alternativeTileIds" : "a19d85ce-ae99-47a3-b976-8f2c77e8910a,225f2b55-974a-4c8d-81b9-12ef423137b3",
+      "output" : "  File \"<string>\", line 18\n    high_rated_nonfiction_books.append(book['pages'])\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "1b89e2f3-779b-47a0-9a57-59c97a180126",
+      "alternativeTileIds" : "69a5eb09-52c7-4c7c-ac41-ffd9e31f8947,a19d85ce-ae99-47a3-b976-8f2c77e8910a",
+      "output" : "  File \"<string>\", line 19\n    high_rated_nonfiction_books.append(book['pages'])\nIndentationError: expected an indented block after 'if' statement on line 18",
+      "userInput" : ""
+    }, {
+      "id" : "0a4c827c-beb9-491e-9efa-559c7a7540c4",
+      "alternativeTileIds" : "a19d85ce-ae99-47a3-b976-8f2c77e8910a,69a5eb09-52c7-4c7c-ac41-ffd9e31f8947",
+      "output" : "  File \"<string>\", line 18\n    high_rated_nonfiction_books.append(book['pages'])\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "f7284acf-eed6-48d5-bcf1-dcd6b70a2e76",
+      "alternativeTileIds" : "36e5e4bc-7478-4421-a08c-40f3de6a3a9b,a19d85ce-ae99-47a3-b976-8f2c77e8910a",
+      "output" : "  File \"<string>\", line 18\n    if book['genre'] == 'Non-Fiction' and book['rating'] == 4.5:\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "e7bdd3e9-71b7-4a9c-9733-1d25a84f639f",
+      "alternativeTileIds" : "a19d85ce-ae99-47a3-b976-8f2c77e8910a,36e5e4bc-7478-4421-a08c-40f3de6a3a9b",
+      "output" : "  File \"<string>\", line 18\n    high_rated_nonfiction_books.append(book['pages'])\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "c3aeddbc-8aef-46a2-a43d-48c04ce21e0e",
+      "alternativeTileIds" : "f436ba95-15e5-468d-9fab-8698eb62a907,a19d85ce-ae99-47a3-b976-8f2c77e8910a",
+      "output" : "  File \"<string>\", line 18\n    high_rated_nonfiction_books.append(book['genre'])\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "1603712e-e400-4ea5-b940-022a54d16292",
+      "alternativeTileIds" : "a19d85ce-ae99-47a3-b976-8f2c77e8910a,f436ba95-15e5-468d-9fab-8698eb62a907",
+      "output" : "  File \"<string>\", line 18\n    high_rated_nonfiction_books.append(book['pages'])\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "d22b187c-8afc-406a-a771-84430a1e43de",
+      "alternativeTileIds" : "950d9581-eca0-45e6-b463-9a5a57366f12,a19d85ce-ae99-47a3-b976-8f2c77e8910a",
+      "output" : "  File \"<string>\", line 18\n    if book['genre'] == 'Non-Fiction' and book['rating'] > 4.5:\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "bb890b23-d098-4747-9ecc-21a6369b9383",
+      "alternativeTileIds" : "a19d85ce-ae99-47a3-b976-8f2c77e8910a,950d9581-eca0-45e6-b463-9a5a57366f12",
+      "output" : "  File \"<string>\", line 18\n    high_rated_nonfiction_books.append(book['pages'])\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "db62b47a-668b-4c55-a30a-d9ea5272bfa2",
+      "alternativeTileIds" : "d654c3d1-e4c2-4faf-b11d-6e1d1f4b9a18,a19d85ce-ae99-47a3-b976-8f2c77e8910a",
+      "output" : "  File \"<string>\", line 18\n    high_rated_nonfiction_books.append(book)\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "82557008-fa17-4159-9fb3-2b6cf6a8e93c",
+      "alternativeTileIds" : "a19d85ce-ae99-47a3-b976-8f2c77e8910a,d654c3d1-e4c2-4faf-b11d-6e1d1f4b9a18",
+      "output" : "  File \"<string>\", line 18\n    high_rated_nonfiction_books.append(book['pages'])\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "f7cf5ce4-4032-466f-95c4-3b53015990d2",
+      "alternativeTileIds" : "225f2b55-974a-4c8d-81b9-12ef423137b3,c99e5ff9-db74-4e63-a7cf-898a220fa133",
+      "output" : "  File \"<string>\", line 18\n    if book['genre'] == 'Non-Fiction' or book['rating'] >= 4.5:\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "4ab34408-feb4-475e-a150-d9773431c1f2",
+      "alternativeTileIds" : "c99e5ff9-db74-4e63-a7cf-898a220fa133,225f2b55-974a-4c8d-81b9-12ef423137b3",
+      "output" : "  File \"<string>\", line 22\n    print(high_rated_nonfiction_books)\n    ^^^^^\nIndentationError: expected an indented block after 'if' statement on line 19",
+      "userInput" : ""
+    }, {
+      "id" : "ec47f933-62e6-4138-b676-9326e6f4900b",
+      "alternativeTileIds" : "c99e5ff9-db74-4e63-a7cf-898a220fa133,69a5eb09-52c7-4c7c-ac41-ffd9e31f8947",
+      "output" : "  File \"<string>\", line 19\n    if book['genre'] == 'Non-Fiction' and book['rating'] >= 4.5:\n                                                                ^\nIndentationError: unindent does not match any outer indentation level",
+      "userInput" : ""
+    }, {
+      "id" : "bfb0cfe3-04e5-453d-b5bf-9f25c3e7ffee",
+      "alternativeTileIds" : "36e5e4bc-7478-4421-a08c-40f3de6a3a9b,c99e5ff9-db74-4e63-a7cf-898a220fa133",
+      "output" : "  File \"<string>\", line 18\n    if book['genre'] == 'Non-Fiction' and book['rating'] == 4.5:\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "e7719dd8-61ac-4553-961d-bc3d2dcbe053",
+      "alternativeTileIds" : "c99e5ff9-db74-4e63-a7cf-898a220fa133,36e5e4bc-7478-4421-a08c-40f3de6a3a9b",
+      "output" : "  File \"<string>\", line 22\n    print(high_rated_nonfiction_books)\n    ^^^^^\nIndentationError: expected an indented block after 'if' statement on line 19",
+      "userInput" : ""
+    }, {
+      "id" : "d59a5e1c-eadf-47b8-b791-052f19ad914f",
+      "alternativeTileIds" : "f436ba95-15e5-468d-9fab-8698eb62a907,c99e5ff9-db74-4e63-a7cf-898a220fa133",
+      "output" : "  File \"<string>\", line 18\n    high_rated_nonfiction_books.append(book['genre'])\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "19e64179-186b-4199-9d26-c773983e82de",
+      "alternativeTileIds" : "c99e5ff9-db74-4e63-a7cf-898a220fa133,f436ba95-15e5-468d-9fab-8698eb62a907",
+      "output" : "['The Great Adventure', 'Science 101', 'Mystery Night', 'Epic Saga', 'History of Time', 'Self-Improvement Guide', 'Cooking Basics', 'Non-Fiction']",
+      "userInput" : ""
+    }, {
+      "id" : "6446d2e6-becd-4b35-99d6-3f0cff12139f",
+      "alternativeTileIds" : "950d9581-eca0-45e6-b463-9a5a57366f12,c99e5ff9-db74-4e63-a7cf-898a220fa133",
+      "output" : "  File \"<string>\", line 18\n    if book['genre'] == 'Non-Fiction' and book['rating'] > 4.5:\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "d8ece23d-bfbd-4fc8-b963-801dc4ddc500",
+      "alternativeTileIds" : "c99e5ff9-db74-4e63-a7cf-898a220fa133,950d9581-eca0-45e6-b463-9a5a57366f12",
+      "output" : "  File \"<string>\", line 22\n    print(high_rated_nonfiction_books)\n    ^^^^^\nIndentationError: expected an indented block after 'if' statement on line 19",
+      "userInput" : ""
+    }, {
+      "id" : "b1251330-dcee-439f-b83e-80d8e6efbd9c",
+      "alternativeTileIds" : "d654c3d1-e4c2-4faf-b11d-6e1d1f4b9a18,c99e5ff9-db74-4e63-a7cf-898a220fa133",
+      "output" : "  File \"<string>\", line 18\n    high_rated_nonfiction_books.append(book)\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "57c4c9d0-e3fb-4b79-87a7-2d6d6bbd64e7",
+      "alternativeTileIds" : "c99e5ff9-db74-4e63-a7cf-898a220fa133,d654c3d1-e4c2-4faf-b11d-6e1d1f4b9a18",
+      "output" : "['The Great Adventure', 'Science 101', 'Mystery Night', 'Epic Saga', 'History of Time', 'Self-Improvement Guide', 'Cooking Basics', {'_id': 7, 'title': 'Cooking Basics', 'genre': 'Non-Fiction', 'pages': 200, 'rating': 4.6}]",
+      "userInput" : ""
+    }, {
+      "id" : "ad203791-6298-41e6-a728-6d1d7ddb51a2",
+      "alternativeTileIds" : "a19d85ce-ae99-47a3-b976-8f2c77e8910a,c99e5ff9-db74-4e63-a7cf-898a220fa133",
+      "output" : "  File \"<string>\", line 18\n    high_rated_nonfiction_books.append(book['pages'])\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "60805f64-7e59-476f-9c5b-966d2a54898f",
+      "alternativeTileIds" : "c99e5ff9-db74-4e63-a7cf-898a220fa133,a19d85ce-ae99-47a3-b976-8f2c77e8910a",
+      "output" : "['The Great Adventure', 'Science 101', 'Mystery Night', 'Epic Saga', 'History of Time', 'Self-Improvement Guide', 'Cooking Basics', 200]",
+      "userInput" : ""
+    }, {
+      "id" : "ab713c0c-5e7b-4628-ba0a-c0a379fe7929",
+      "alternativeTileIds" : "225f2b55-974a-4c8d-81b9-12ef423137b3,d7099b54-ce36-429a-97c4-d8d43288383f",
+      "output" : "  File \"<string>\", line 18\n    if book['genre'] == 'Non-Fiction' or book['rating'] >= 4.5:\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "884159e9-2f31-4592-b8ef-f19db63619f7",
+      "alternativeTileIds" : "d7099b54-ce36-429a-97c4-d8d43288383f,225f2b55-974a-4c8d-81b9-12ef423137b3",
+      "output" : "  File \"<string>\", line 18\n    high_rated_nonfiction_books.append(book['rating'])\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "b45eb2a4-5d83-4d7b-b16e-18ca7ac77971",
+      "alternativeTileIds" : "69a5eb09-52c7-4c7c-ac41-ffd9e31f8947,d7099b54-ce36-429a-97c4-d8d43288383f",
+      "output" : "  File \"<string>\", line 19\n    high_rated_nonfiction_books.append(book['rating'])\nIndentationError: expected an indented block after 'if' statement on line 18",
+      "userInput" : ""
+    }, {
+      "id" : "e08803a0-a97f-4455-9b35-cac403d35b9b",
+      "alternativeTileIds" : "d7099b54-ce36-429a-97c4-d8d43288383f,69a5eb09-52c7-4c7c-ac41-ffd9e31f8947",
+      "output" : "  File \"<string>\", line 18\n    high_rated_nonfiction_books.append(book['rating'])\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "98c4fe09-3e4e-48ab-9e25-520c57101582",
+      "alternativeTileIds" : "36e5e4bc-7478-4421-a08c-40f3de6a3a9b,d7099b54-ce36-429a-97c4-d8d43288383f",
+      "output" : "  File \"<string>\", line 18\n    if book['genre'] == 'Non-Fiction' and book['rating'] == 4.5:\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "cfb643d4-35d2-49d4-a0a2-ba72db441cea",
+      "alternativeTileIds" : "d7099b54-ce36-429a-97c4-d8d43288383f,36e5e4bc-7478-4421-a08c-40f3de6a3a9b",
+      "output" : "  File \"<string>\", line 18\n    high_rated_nonfiction_books.append(book['rating'])\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "d1b91597-79ee-4baa-bcd1-eba4af01e5d0",
+      "alternativeTileIds" : "f436ba95-15e5-468d-9fab-8698eb62a907,d7099b54-ce36-429a-97c4-d8d43288383f",
+      "output" : "  File \"<string>\", line 18\n    high_rated_nonfiction_books.append(book['genre'])\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "6faac79c-576d-4b1b-9ea7-de7a2ed23760",
+      "alternativeTileIds" : "d7099b54-ce36-429a-97c4-d8d43288383f,f436ba95-15e5-468d-9fab-8698eb62a907",
+      "output" : "  File \"<string>\", line 18\n    high_rated_nonfiction_books.append(book['rating'])\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "fc0db73c-cf95-49c1-acb4-d51367fbccf7",
+      "alternativeTileIds" : "950d9581-eca0-45e6-b463-9a5a57366f12,d7099b54-ce36-429a-97c4-d8d43288383f",
+      "output" : "  File \"<string>\", line 18\n    if book['genre'] == 'Non-Fiction' and book['rating'] > 4.5:\n    ^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "8c6a1795-abff-441a-a9f5-3e34db3c734f",
+      "alternativeTileIds" : "d7099b54-ce36-429a-97c4-d8d43288383f,950d9581-eca0-45e6-b463-9a5a57366f12",
+      "output" : "  File \"<string>\", line 18\n    high_rated_nonfiction_books.append(book['rating'])\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "6004032b-a189-4a24-88b9-45cac167b03d",
+      "alternativeTileIds" : "d654c3d1-e4c2-4faf-b11d-6e1d1f4b9a18,d7099b54-ce36-429a-97c4-d8d43288383f",
+      "output" : "  File \"<string>\", line 18\n    high_rated_nonfiction_books.append(book)\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "8a41d932-7d20-4350-8fda-ad0347255e9b",
+      "alternativeTileIds" : "d7099b54-ce36-429a-97c4-d8d43288383f,d654c3d1-e4c2-4faf-b11d-6e1d1f4b9a18",
+      "output" : "  File \"<string>\", line 18\n    high_rated_nonfiction_books.append(book['rating'])\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "79113e9f-6ec3-4d04-8870-eafb4061f21a",
+      "alternativeTileIds" : "a19d85ce-ae99-47a3-b976-8f2c77e8910a,d7099b54-ce36-429a-97c4-d8d43288383f",
+      "output" : "  File \"<string>\", line 18\n    high_rated_nonfiction_books.append(book['pages'])\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "1de4f909-5e4f-4317-b5b3-4c4874da6466",
+      "alternativeTileIds" : "d7099b54-ce36-429a-97c4-d8d43288383f,a19d85ce-ae99-47a3-b976-8f2c77e8910a",
+      "output" : "  File \"<string>\", line 18\n    high_rated_nonfiction_books.append(book['rating'])\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    }, {
+      "id" : "a5185822-78df-43d8-9a38-6a1d005210cc",
+      "alternativeTileIds" : "c99e5ff9-db74-4e63-a7cf-898a220fa133,d7099b54-ce36-429a-97c4-d8d43288383f",
+      "output" : "['The Great Adventure', 'Science 101', 'Mystery Night', 'Epic Saga', 'History of Time', 'Self-Improvement Guide', 'Cooking Basics', 4.6]",
+      "userInput" : ""
+    }, {
+      "id" : "9aa65105-bd21-4c64-813f-4a29cc64f843",
+      "alternativeTileIds" : "d7099b54-ce36-429a-97c4-d8d43288383f,c99e5ff9-db74-4e63-a7cf-898a220fa133",
+      "output" : "  File \"<string>\", line 18\n    high_rated_nonfiction_books.append(book['rating'])\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndentationError: expected an indented block after 'for' statement on line 17",
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

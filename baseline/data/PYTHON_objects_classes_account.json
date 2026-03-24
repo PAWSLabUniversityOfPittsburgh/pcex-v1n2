@@ -1,0 +1,925 @@
+{
+  "id" : "101cb8fb-6660-4465-a35f-4520127f9e24",
+  "language" : "PYTHON",
+  "activityName" : "objects_classes_account",
+  "activityGoals" : [ {
+    "id" : "ab624c74-5869-41d3-87e6-41aafd00fd1c",
+    "name" : "The Class for Representing a Bank Account (Case 1)",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "objects_classes_account",
+    "fileName" : "py_account1.py",
+    "goalDescription" : "Construct a class that represents a basic bank account. This class should contain data representing the name of the account’s owner, the account number, and the account’s current balance; all of which could be accessed or changed only through the getter and setter methods. An instance of the class should be created by specifying three parameters that are used to initialize the instance (i.e., object) data. The other methods of this class should perform various services on the account (making deposits, withdrawals, adding interest to the account). These methods should examine the data passed into them to make sure the requested transaction is valid.",
+    "correctOutput" : "Angelica Adams's balance after deposit: 575.25\nAngelica Adams's balance after deposit: 93.75\nAngelica Adams's balance after adding interest: 97.03",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "d913496a-a851-4696-b158-2d3cec65a0b3",
+      "number" : 1,
+      "content" : "#Step 1: Define the class",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "298c58f9-a769-4a01-935b-24672cdebde1",
+      "number" : 2,
+      "content" : "class Account1 :",
+      "commentList" : [ "We define the class Account1 to represent a bank account with basic services." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b1502136-7c1a-4df0-941d-d84f235aab39",
+      "number" : 3,
+      "content" : "    #Step 1.1: Initialize the account with the specified values",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "581e76f4-a14c-41a6-9233-0b4a575cefd6",
+      "number" : 4,
+      "content" : "    def __init__(self, owner, account, initial) :",
+      "commentList" : [ "To specify the initial state of a bank account, we need to have an __init__ method in the class Account1 that accepts initial values for the bank account. The __init__ accepts the name of the bank account, account number, and initial balance and stores them into the new Account1 object’s acct_name, acct_number, and balance, respectively.", "The __init__ method is run automatically by Python each time an instance is created. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, the last three parameters must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "283f3c5b-0dba-41a0-9d15-7ca7da434f6b",
+      "number" : 5,
+      "content" : "        self.__acct_name = owner",
+      "commentList" : [ "This statement sets the instance attribute acct_name to the first parameter value (owner).<br>self is the instance of the class and self.__acct_name is the account name. We start the attribute name by two underscore (self.__acct_name) to prevent accessing the attribute directly from outside of the class." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e324009c-d729-4881-9336-81c6e2f79a84",
+      "number" : 6,
+      "content" : "        self.__acct_number = account",
+      "commentList" : [ "This statement sets instance attribute acct_number to the second parameter value (account).<br>self is the instance of the class and self.__acct_number is the account number. We start the attribute name by two underscore (self.__acct_number) to prevent accessing the attribute directly from outside of the class." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "56f5ac7e-79ca-4f8d-a794-194f5028ec8d",
+      "number" : 7,
+      "content" : "        self.__balance = initial",
+      "commentList" : [ "This statement sets instance attribute balance to the third parameter value (initial).<br>self is the instance of the class and self.__balance is the account's balance. We start the attribute name by two underscore (self.__balance) to prevent accessing the attribute directly from outside of the class." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c2da1db0-7552-4815-9d9c-8ef4351eff6d",
+      "number" : 8,
+      "content" : "    #Step 1.2: Define a method to perform the deposit transaction",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "adcb4a01-1aa3-4cfa-8935-5fa7feaeb41d",
+      "number" : 9,
+      "content" : "    def deposit(self, amount) :",
+      "commentList" : [ "This method deposits the specified amount into this account and returns the new balance. The balance is not modified if the deposit amount is invalid. Note that the first argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, only the last parameter (amount) must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "214cddc2-9f4c-46a5-bfbb-3fcb4de81c9b",
+      "number" : 10,
+      "content" : "        if (amount > 0) :",
+      "commentList" : [ "Before we add the specified amount to the balance, we need to perform a test to check whether the deposit amount is valid.", "The if statement tests whether the deposit amount is greater than 0. If the deposit amount is greater than 0, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "83ee47ce-ed2f-435a-8d63-5b9efcb1598f",
+      "number" : 11,
+      "content" : "            self.__balance = self.__balance + amount",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "1d346a95-9a65-4fc5-baca-b010796ccc64",
+      "number" : 12,
+      "content" : "        return self.__balance",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f67f9319-1332-463b-955b-3dd6e709a400",
+      "number" : 13,
+      "content" : "    #Step 1.3: Define a method to perform a withdraw transaction",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "febe174b-aa89-4bfa-bb47-e77cd848059c",
+      "number" : 14,
+      "content" : "    def withdraw(self, amount, fee) :",
+      "commentList" : [ "This method withdraws the specified amount and fee from this account and returns the new balance. The balance is not modified if either the withdraw amount or fee are invalid or the balance is insufficient. Note that the first argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, only the last two parameters must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c627fc13-f758-4d6d-9a13-48b571bcdb15",
+      "number" : 15,
+      "content" : "        if (amount > 0 and fee >= 0 and amount+fee < self.__balance) :",
+      "commentList" : [ "Before we withdraw the specified amount and fee from the account, we need to perform a test to check whether the withdraw amount and fee are valid and the balance is sufficient. ", "The if statement tests whether the withdraw amount is greater than zero, fee is greater than or equal to zero, and the balance is sufficient. If the withdraw amount and fee are valid and the balance is sufficient, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped.", "Note that the and operator yields the result True if both conditions are True." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "41b7876c-41cc-4570-b9f3-8efd26389b26",
+      "number" : 16,
+      "content" : "            self.__balance = self.__balance - amount - fee",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "e9049c17-1735-43e5-b369-d81463d07820",
+      "number" : 17,
+      "content" : "        return self.__balance",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "695884c8-8bd4-4c89-b3bc-9fa189fcbd5d",
+      "number" : 18,
+      "content" : "    #Step 1.4: Define a method to add interest to the account",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "7374fe46-2617-40a6-8df4-ed08f303f734",
+      "number" : 19,
+      "content" : "    def add_interest(self) :",
+      "commentList" : [ "This method adds interest to this account and returns the new balance. Note that the first argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "66a4cf07-d6e8-49ba-85b9-d8f3dfbf5bf3",
+      "number" : 20,
+      "content" : "        self.__balance += (self.__balance * 0.035)",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a9dd7a5a-8104-48c6-ae50-53a4b1fca385",
+      "number" : 21,
+      "content" : "        return self.__balance",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1f17aace-8565-40b1-b79f-e5e8b9d4c51e",
+      "number" : 22,
+      "content" : "    #Step 1.5: Define the methods to get the  state of the account ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "f4c96363-7625-4406-a04b-b41105f32f88",
+      "number" : 23,
+      "content" : "    def get_name(self) :",
+      "commentList" : [ "This method returns the name of the account.Note that the first argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "0efcc0c6-dcf1-4c48-9c6c-32f498011675",
+      "number" : 24,
+      "content" : "        return self.__acct_name",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2c05271e-e310-4fb1-aa3e-bebf05c55a34",
+      "number" : 25,
+      "content" : "    def get_balance(self) :",
+      "commentList" : [ "This method returns the current balance of the account. Note that the first argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "0bb39f70-6a91-4f3c-b7bc-aba581a9fa33",
+      "number" : 26,
+      "content" : "        return self.__balance",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ad6698be-64fb-4257-b3ff-cb6a96dbbfd4",
+      "number" : 27,
+      "content" : "    def get_acct_number(self) :",
+      "commentList" : [ "This method returns the account number of the account. Note that the first argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e88b6d34-266a-455d-b07d-6604796fbae2",
+      "number" : 28,
+      "content" : "        return self.__acct_number",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b1e8239f-4fb0-49ce-8db3-f84a5e454575",
+      "number" : 29,
+      "content" : "#Step 2: Test the class",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b1161620-9332-4267-a27a-766a0712cc29",
+      "number" : 30,
+      "content" : "acct1 = Account1(\"Tina Murphy\", 72354, 25.59)",
+      "commentList" : [ "We create an instance of the class Account1 to demonstrate the creation and use of Account1 instances", "This statement creates a Account1 instance with the specified account name, account number, and account balance.", "Note that we can create an Account1 object with the specified account name, account number, and account balance only when we have a __init__ method in the Account1 class that accepts these parameters in the order that they are specified." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "5f1ff594-a823-4c74-8c9f-561ada9cb348",
+      "number" : 31,
+      "content" : "acct2 = Account1(\"Angelica Adams\", 69713, 500.00)",
+      "commentList" : [ "This statement creates a Account1 instance with the specified account name, account number, and account balance.", "Note that we can create an Account1 object with the specified account name, account number, and account balance only when we have a __init__ method in the Account1 class that accepts these parameters in the order that they are specified." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0813ba3f-4b57-4b11-bd01-3ffc4123287f",
+      "number" : 32,
+      "content" : "acct3 = Account1(\"Edward Demsey\", 93757, 769.32)",
+      "commentList" : [ "This statement creates a Account1 instance with the specified account name, account number, and account balance.", "Note that we can create an Account1 object with the specified account name, account number, and account balance only when we have a __init__ method in the Account1 class that accepts these parameters in the order that they are specified." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "de20bf2f-98fe-4200-9cd2-f252ad67bfa5",
+      "number" : 33,
+      "content" : "acct1.deposit(44.10)  ",
+      "commentList" : [ "This statement invokes the method deposit of the acct1 to deposit $44.10. Note that acct1 is the implied subject (instance) passed to self. Also note that it's possible to ignore the return value from a method if the returned value is not going to be used. In this case, the deposit method will still execute normally, updating the account balance with the specified amount." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "235a884f-e027-4544-9421-78621f723966",
+      "number" : 34,
+      "content" : "adams_balance = acct2.deposit(75.25)",
+      "commentList" : [ "This statement invokes the method deposit of the acct2 to deposit $75.25. Note that acct2 is the implied subject (instance) passed to self. Here, the value that is returned from the deposit method is assigned to variable adams_balance." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b03f7771-20b9-47eb-b448-72e308efabd2",
+      "number" : 35,
+      "content" : "print(\"{:s}'s balance after deposit: {:.2f}\".format(acct2.get_name(), adams_balance))",
+      "commentList" : [ "This statement prints the balance of acct2 after the deposit transaction using the format function.<br>{:s} is replaced by the account name. We invoke the method get_name of acct2 to get the account's name. Note that acct2 is the implied subject (instance) passed to self.<br>{:.2f} prints the balance with two decimal digits.", "Note that we do not necessarily have to store the returned value from the invoked method in a variable. We could use the returned values directly in the format method.", "The format function returns the result of replacing each {…} placeholder in the template string with its corresponding argument passed to the format function. Anything else, which is not contained in curly braces will be literally printed, i.e. without any changes.", "The format specification inside a pair of curly braces starts with a : and followed by the text that specifies the data type. The data type s requires a string argument and the data type f requires a floating-point argument. An error will occur if the argument is not the expected data type." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "126ff1eb-add7-4343-9335-441d823040a7",
+      "number" : 36,
+      "content" : "print(\"{:s}'s balance after deposit: {:.2f}\".format(acct2.get_name(), acct2.withdraw (480, 1.50)))",
+      "commentList" : [ "This statement prints the balance of acct2 after the withdraw transaction using the format function.<br>{:s} is replaced by the account name. We invoke the method get_name of acct2 to get the account's name. Also, we withdraw the money from acct2 by invoking the method withdraw of acct2. Note that acct2 is the implied subject (instance) passed to self in both methods.<br>{:.2f} prints the balance with two decimal digits.", "The format function returns the result of replacing each {…} placeholder in the template string with its corresponding argument passed to the format function. Anything else, which is not contained in curly braces will be literally printed, i.e. without any changes.", "The format specification inside a pair of curly braces starts with a : and followed by the text that specifies the data type. The data type s requires a string argument and the data type f requires a floating-point argument. An error will occur if the argument is not the expected data type." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "fc03ab79-4212-4c31-a9b0-e2029c5f9c8f",
+      "number" : 37,
+      "content" : "acct3.withdraw(-100.00, 1.50)  ",
+      "commentList" : [ "This statement invokes the method withdraw of acct3 to withdraw $-100 with a fee of $1.50. Here, acct3 is the implied subject (instance) passed to self.<br>Note that it's possible to ignore the return value from a method if the returned value is not going to be used. In this case, the withdraw method will still execute normally. However, since the method withdraw prevents the withdrawal of a negative amount, this transaction is considered to be invalid and acct3's balance will not be updated." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "60aabfb3-8401-4b98-82d8-6d03c6cc122f",
+      "number" : 38,
+      "content" : "acct2.add_interest()",
+      "commentList" : [ "This statement invokes the method add_interest of the acct2. Here, acct2 is the implied subject (instance) passed to self. Also note that it's possible to ignore the return value from a method if the returned value is not going to be used. In this case, the add_interest method will still execute normally, adding the interest earned to the balance." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a78ac204-a82d-440e-93c4-88457f504f09",
+      "number" : 39,
+      "content" : "print(\"{:s}'s balance after adding interest: {:.2f}\".format(acct2.get_name(), acct2.get_balance()))",
+      "commentList" : [ "This statement prints the balance of acct2 after the interest is added to the account.<br>{:s} is replaced by the account name. We invoke the method get_name of acct2 to get the account's name. We invoke the method get_balance to get the account's balance. Note that acct2 is the implied subject (instance) passed to self in both methods.<br>{:.2f} prints balance with two decimal digits.", "Note that we do not necessarily have to store the returned value from the invoked methods in a variable. We could use the returned values directly in the format method.", "The format function returns the result of replacing each {…} placeholder in the template string with its corresponding argument passed to the format function. Anything else, which is not contained in curly braces will be literally printed, i.e. without any changes.", "The format specification inside a pair of curly braces starts with a : and followed by the text that specifies the data type. The data type s requires a string argument and the data type f requires a floating-point argument. An error will occur if the argument is not the expected data type." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "9820dff0-b810-4c90-91f3-5fecbbcce764",
+      "line" : {
+        "id" : "6287f7cf-c123-4405-a1ab-6d16ff376f18",
+        "number" : 0,
+        "content" : "def init(self, owner, account, initial) :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "18df9154-40b5-4a77-9d76-56497ae704c1",
+      "line" : {
+        "id" : "b38a81f7-88be-45a6-affa-970acbaa6c81",
+        "number" : 0,
+        "content" : "def __init__(owner, account, initial) :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "f9465c0a-ef80-46d4-9980-3a6c79f6be54",
+      "line" : {
+        "id" : "dc1e67ea-6891-46d9-b675-9ffa37341381",
+        "number" : 0,
+        "content" : "def __init__(self, owner, account) :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "f127b0c8-3fb8-4511-8704-dc9ee04d2fe0",
+      "line" : {
+        "id" : "808d889b-3f3c-4e79-9c1e-41eb669a6e85",
+        "number" : 0,
+        "content" : "initial = balance",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "cb602b3e-90d8-42e2-8f6c-bd112d57505e",
+      "line" : {
+        "id" : "581e76f4-a14c-41a6-9233-0b4a575cefd6",
+        "number" : 4,
+        "content" : "    def __init__(self, owner, account, initial) :",
+        "commentList" : [ "To specify the initial state of a bank account, we need to have an __init__ method in the class Account1 that accepts initial values for the bank account. The __init__ accepts the name of the bank account, account number, and initial balance and stores them into the new Account1 object’s acct_name, acct_number, and balance, respectively.", "The __init__ method is run automatically by Python each time an instance is created. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, the last three parameters must be passed to the method." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "To specify the initial state of a bank account, we need to have an __init__ method in the class Account1 that accepts initial values for the bank account. The __init__ accepts the name of the bank account, account number, and initial balance and stores them into the new Account1 object’s acct_name, acct_number, and balance, respectively.", "The __init__ method is run automatically by Python each time an instance is created. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, the last three parameters must be passed to the method." ]
+    }, {
+      "id" : "8f07d2ec-d1af-4229-bad9-1971a5ce7dd5",
+      "line" : {
+        "id" : "e324009c-d729-4881-9336-81c6e2f79a84",
+        "number" : 6,
+        "content" : "        self.__acct_number = account",
+        "commentList" : [ "This statement sets instance attribute acct_number to the second parameter value (account).<br>self is the instance of the class and self.__acct_number is the account number. We start the attribute name by two underscore (self.__acct_number) to prevent accessing the attribute directly from outside of the class." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "This statement sets instance attribute acct_number to the second parameter value (account).<br>self is the instance of the class and self.__acct_number is the account number. We start the attribute name by two underscore (self.__acct_number) to prevent accessing the attribute directly from outside of the class." ]
+    }, {
+      "id" : "fd1bf761-8727-4923-969c-cc6f65369854",
+      "line" : {
+        "id" : "56f5ac7e-79ca-4f8d-a794-194f5028ec8d",
+        "number" : 7,
+        "content" : "        self.__balance = initial",
+        "commentList" : [ "This statement sets instance attribute balance to the third parameter value (initial).<br>self is the instance of the class and self.__balance is the account's balance. We start the attribute name by two underscore (self.__balance) to prevent accessing the attribute directly from outside of the class." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "This statement sets instance attribute balance to the third parameter value (initial).<br>self is the instance of the class and self.__balance is the account's balance. We start the attribute name by two underscore (self.__balance) to prevent accessing the attribute directly from outside of the class." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "af07d8e9-8340-42ba-803f-faf042156fbf",
+    "name" : "The Class for Representing a Bank Account (Case 2)",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "objects_classes_account",
+    "fileName" : "py_account2.py",
+    "goalDescription" : "Construct a class that represents a basic bank account. This class should contain data representing the name of the account’s owner, the account number, and the account’s current balance; all of which could be accessed or changed only through the getter and setter methods. An instance of the class should be created by specifying three parameters that are used to initialize the instance (i.e., object) data. The other methods of this class should:\\n - provide a one-line description of the account, and\\n - perform various services on the account (making deposits, withdrawals, adding interest to the account). These methods should examine the data passed into them to make sure the requested transaction is valid.",
+    "correctOutput" : "72354         Tina Murphy     25.59\n69713      Angelica Adams    500.00\n93757       Edward Demsey    769.32",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "801220b7-f0df-4c92-bdca-82d64ef044e0",
+      "number" : 1,
+      "content" : "#Step 1: Define the class",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "1b4009a6-bf54-454b-a349-7cb861a91a5c",
+      "number" : 2,
+      "content" : "class Account2 :",
+      "commentList" : [ "We define the class Account2 to represent a bank account with basic services as well as a service to provide the account description." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "59fd1219-6f16-48ac-a283-33270d3a601e",
+      "number" : 3,
+      "content" : "    #Step 1.1: Initialize the account with the specified values",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "7f9faf4b-7c52-4472-8d89-00c0a48278ee",
+      "number" : 4,
+      "content" : "    def __init__(self, owner, account, initial) :",
+      "commentList" : [ "To specify the initial state of a bank account, we need to have an __init__ method in the class Account2 that accepts initial values for the bank account. The __init__ accepts the name of the bank account, account number, and initial balance and stores them into the new Account2 object’s acct_name, acct_number, and balance, respectively.", "The __init__ method is run automatically by Python each time an instance is created. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, the last three parameters must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "396fdd76-60f8-4cbf-b98d-d742f96435b6",
+      "number" : 5,
+      "content" : "        self.__acct_name = owner",
+      "commentList" : [ "This statement sets the instance attribute acct_name to the first parameter value (owner).<br>self is the instance of the class and self.__acct_name is the account name. We start the attribute name by two underscore (self.__acct_name) to prevent accessing the attribute directly from outside of the class." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4fe01ba1-a79f-40a3-8af8-fde55159765c",
+      "number" : 6,
+      "content" : "        self.__acct_number = account",
+      "commentList" : [ "This statement sets instance attribute acct_number to the second parameter value (account).<br>self is the instance of the class and self.__acct_number is the account number. We start the attribute name by two underscore (self.__acct_number) to prevent accessing the attribute directly from outside of the class." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b6067ada-1c51-46e4-aaae-9abac31bc937",
+      "number" : 7,
+      "content" : "        self.__balance = initial",
+      "commentList" : [ "This statement sets instance attribute balance to the third parameter value (initial).<br>self is the instance of the class and self.__balance is the account's balance. We start the attribute name by two underscore (self.__balance) to prevent accessing the attribute directly from outside of the class." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f8fef63a-d68e-45be-843c-b42e1e0ab25e",
+      "number" : 8,
+      "content" : "    #Step 1.2: Define a method to provide a one-line description of the account",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "7a796def-fea0-4586-a3b9-f52e57d1ab15",
+      "number" : 9,
+      "content" : "    def __str__(self) :",
+      "commentList" : [ "This method returns a one-line description of the account as a string. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that this method is called automatically when we pass an Account2's object to a print method (or when we concatenate an Account2's object to a string)." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "1a83f5c1-4286-4a2a-9b49-167e79f3d963",
+      "number" : 10,
+      "content" : "        return \"{:d}{:>20s}{:>10.2f}\".format(self.__acct_number, self.__acct_name, self.__balance)",
+      "commentList" : [ "This statement returns the account attributes. We call format function to format the string so that all values are right-aligned with sufficient spacing between values.<br>{:d} is replaced by the account number<br>{:>20s} right-justifies the account's name in a field that is 20-characters wide<br>{:>10.2f} right-justifies the balance with two decimal digits in a field that is 10-characters wide. ", "The format function returns the result of replacing each {…} placeholder in the template string with its corresponding argument passed to the format function. Anything else, which is not contained in curly braces will be literally printed, i.e. without any changes.", "Also, the format specification inside a pair of curly braces starts with a : and followed by the text that specifies the data type. The data type d requires a decimal argument, the data type s requires a string argument, and the data type f requires a floating-point argument. An error will occur if the argument is not the expected data type." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0433ffaf-c4b2-4286-9907-a155e6f27377",
+      "number" : 11,
+      "content" : "    #Step 1.3: Define a method to perform the deposit transaction",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "73f37ef4-5a83-40e2-9e4f-4e52db0dc266",
+      "number" : 12,
+      "content" : "    def deposit(self, amount) :",
+      "commentList" : [ "This method deposits the specified amount into this account and returns the new balance. The balance is not modified if the deposit amount is invalid. Note that the first argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, only the last parameter (amount) must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "f5921434-1533-4557-88e1-373af296d219",
+      "number" : 13,
+      "content" : "        if (amount > 0) :",
+      "commentList" : [ "Before we add the specified amount to the balance, we need to perform a test to check whether the deposit amount is valid.", "The if statement tests whether the deposit amount is greater than 0. If the deposit amount is greater than 0, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "bd224a0d-3819-4a29-9a37-07622dc0ebe3",
+      "number" : 14,
+      "content" : "            self.__balance = self.__balance + amount",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "9a30b4a2-56c8-4268-b34b-b23c2d1ff99f",
+      "number" : 15,
+      "content" : "        return self.__balance",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2c00203e-d64d-4f6d-959b-0403d3caa758",
+      "number" : 16,
+      "content" : "    #Step 1.4: Define a method to perform a withdraw transaction",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "2740cca1-0b93-46c6-87b1-f0417d5e9966",
+      "number" : 17,
+      "content" : "    def withdraw(self, amount, fee) :",
+      "commentList" : [ "This method withdraws the specified amount and fee from this account and returns the new balance. The balance is not modified if either the withdraw amount or fee are invalid or the balance is insufficient. Note that the first argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, only the last two parameters must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "79b90d5d-9406-44a0-9197-ba483fec27fd",
+      "number" : 18,
+      "content" : "        if (amount > 0 and fee >= 0 and amount+fee < self.__balance) :",
+      "commentList" : [ "Before we withdraw the specified amount and fee from the account, we need to perform a test to check whether the withdraw amount and fee are valid and the balance is sufficient. ", "The if statement tests whether the withdraw amount is greater than zero, fee is greater than or equal to zero, and the balance is sufficient. If the withdraw amount and fee are valid and the balance is sufficient, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped.", "Note that the and operator yields the result True if both conditions are True." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "20eb28fa-fc71-443d-b596-799234add426",
+      "number" : 19,
+      "content" : "            self.__balance = self.__balance - amount - fee",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "533700c6-57d6-4ee9-b552-de06cb91bea7",
+      "number" : 20,
+      "content" : "        return self.__balance",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b0c24c6d-036b-4ccf-bf8a-3c37886c07b8",
+      "number" : 21,
+      "content" : "    #Step 1.5: Define a method to add interest to the account",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "4e24ff08-ae7a-40c9-aae7-f35fc3257f4d",
+      "number" : 22,
+      "content" : "    def add_interest(self) :",
+      "commentList" : [ "This method adds interest to the account and returns the new balance (0.035 indicates the interest of 3.5%). Note that the first argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a24c7d86-86b5-4c93-a8ad-17be7037d065",
+      "number" : 23,
+      "content" : "        self.__balance += (self.__balance * 0.035)",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f1c46785-3689-4415-a21a-9121289708e4",
+      "number" : 24,
+      "content" : "        return self.__balance",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6c6c3639-81cd-4313-a037-9a778ad7fd4a",
+      "number" : 25,
+      "content" : "    #Step 1.6: Define the methods to get the  state of the account ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b012c805-bc41-4bbd-961c-889e7c1e0382",
+      "number" : 26,
+      "content" : "    def get_name(self) :",
+      "commentList" : [ "This method returns the name of the account.Note that the first argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e57e611d-7054-4ddf-ae3c-264b4a931a91",
+      "number" : 27,
+      "content" : "        return self.__acct_name",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "091a4411-8464-4744-a773-7e655ce78e89",
+      "number" : 28,
+      "content" : "    def get_balance(self) :",
+      "commentList" : [ "This method returns the current balance of the account. Note that the first argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "308a1c3a-9fd2-440b-8301-39390eaa8b8a",
+      "number" : 29,
+      "content" : "        return self.__balance",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f34ff0c6-e0d2-4052-8a0f-63b966a8d320",
+      "number" : 30,
+      "content" : "    def get_acct_number(self) :",
+      "commentList" : [ "This method returns the account number of the account. Note that the first argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "1865c63f-d3f5-4c12-a0d3-6dc58e4157b9",
+      "number" : 31,
+      "content" : "        return self.__acct_number",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "89ef57ec-b8e9-42b1-ac6c-7fa999d2b612",
+      "number" : 32,
+      "content" : "#Step 2: Test the class",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b3f6543b-729c-4cef-8e41-e09358b6fe2a",
+      "number" : 33,
+      "content" : "acct1 = Account2(\"Tina Murphy\", 72354, 25.59)",
+      "commentList" : [ "We create an instance of the class Account2 to demonstrate the creation and use of Account2 instances", "This statement creates a Account2 instance with the specified account name, account number, and account balance.", "Note that we can create an Account2 object with the specified account name, account number, and account balance only when we have a __init__ method in the Account2 class that accepts these parameters in the order that they are specified." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b217401d-4eb6-4602-a3b5-c6577edd6414",
+      "number" : 34,
+      "content" : "acct2 = Account2(\"Angelica Adams\", 69713, 500.00)",
+      "commentList" : [ "This statement creates a Account2 instance with the specified account name, account number, and account balance.", "Note that we can create an Account2 object with the specified account name, account number, and account balance only when we have a __init__ method in the Account2 class that accepts these parameters in the order that they are specified." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a62a5155-9067-411d-970e-c577b9eae643",
+      "number" : 35,
+      "content" : "acct3 = Account2(\"Edward Demsey\", 93757, 769.32)",
+      "commentList" : [ "This statement creates a Account2 instance with the specified account name, account number, and account balance.", "Note that we can create an Account2 object with the specified account name, account number, and account balance only when we have a __init__ method in the Account2 class that accepts these parameters in the order that they are specified." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "570de199-0ed4-415e-8206-76b114edf7d9",
+      "number" : 36,
+      "content" : "print(acct1)",
+      "commentList" : [ "When we pass an Account2's object to a print method (or when we concatenate an Account2's object to a character string), the __str__ method of that object gets called automatically. Therefore, this statement prints the string that is returned from invoking the __str__ method. Here, acct1 is the implied subject (instance) passed to self.", "The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e5af1bfb-6c96-4022-9c94-af0fac84e3e6",
+      "number" : 37,
+      "content" : "print(acct2)",
+      "commentList" : [ "When we pass an Account2's object to a print method (or when we concatenate an Account2's object to a character string), the __str__ method of that object gets called automatically. Therefore, this statement prints the string that is returned from invoking the __str__ method. Here, acct2 is the implied subject (instance) passed to self.", "The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "4e1d1035-ffdf-43d6-ab2f-ee84a4c36a25",
+      "number" : 38,
+      "content" : "print(acct3)",
+      "commentList" : [ "When we pass an Account2's object to a print method (or when we concatenate an Account2's object to a character string), the __str__ method of that object gets called automatically. Therefore, this statement prints the string that is returned from invoking the __str__ method. Here, acct3 is the implied subject (instance) passed to self.", "The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "cb94e23b-90a7-447e-8922-45c705841b44",
+      "line" : {
+        "id" : "94f28288-8e0e-42e4-ba7b-da99944c8b06",
+        "number" : 0,
+        "content" : "def __str__() :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "a9da62ed-9a44-48aa-b3a7-bd3c6c02da30",
+      "line" : {
+        "id" : "f76a99de-9a28-4e0e-8f00-85bdf1e28135",
+        "number" : 0,
+        "content" : "def __str__(self, owner, account, initial ) :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "410f8fb3-ef05-4a48-9329-898f33c46411",
+      "line" : {
+        "id" : "af4d249c-43a8-4991-8bfe-50b46b363737",
+        "number" : 0,
+        "content" : "def str(self) :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "85608ad0-ef90-4222-a332-bec17cc52aa4",
+      "line" : {
+        "id" : "d476a595-b6fe-45a2-9edd-ada572cced9a",
+        "number" : 0,
+        "content" : "description = \"{:d}{:>20s}{:>10.2f}\".format(self.__acct_number, self.__acct_name, self.__balance)",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "7706ccf1-d7b8-4483-bd51-fdd86a81abd7",
+      "line" : {
+        "id" : "456a17e0-847b-4c77-b537-38ca58ad25a2",
+        "number" : 0,
+        "content" : "return \"{:d}{:>20s}{:>10.2f}\".format(self.acct_number, self.acct_name, self.balance)",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "c1d4e028-d3c1-48f4-8438-90c3b37ecb21",
+      "line" : {
+        "id" : "1a637263-d147-4435-a7d3-32ef8d0cd3cb",
+        "number" : 0,
+        "content" : "description = \"{:s}{:>20s}{:>10d}\".format(self.__acct_number, self.__acct_name, self.__balance)",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "9aa9e8b3-02e6-46c5-b28a-37b6df2f8563",
+      "line" : {
+        "id" : "7a796def-fea0-4586-a3b9-f52e57d1ab15",
+        "number" : 9,
+        "content" : "    def __str__(self) :",
+        "commentList" : [ "This method returns a one-line description of the account as a string. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that this method is called automatically when we pass an Account2's object to a print method (or when we concatenate an Account2's object to a string)." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "This method returns a one-line description of the account as a string. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that this method is called automatically when we pass an Account2's object to a print method (or when we concatenate an Account2's object to a string)." ]
+    }, {
+      "id" : "48e2dcf2-aad3-4ee2-b77f-7a8beff121af",
+      "line" : {
+        "id" : "1a83f5c1-4286-4a2a-9b49-167e79f3d963",
+        "number" : 10,
+        "content" : "        return \"{:d}{:>20s}{:>10.2f}\".format(self.__acct_number, self.__acct_name, self.__balance)",
+        "commentList" : [ "This statement returns the account attributes. We call format function to format the string so that all values are right-aligned with sufficient spacing between values.<br>{:d} is replaced by the account number<br>{:>20s} right-justifies the account's name in a field that is 20-characters wide<br>{:>10.2f} right-justifies the balance with two decimal digits in a field that is 10-characters wide. ", "The format function returns the result of replacing each {…} placeholder in the template string with its corresponding argument passed to the format function. Anything else, which is not contained in curly braces will be literally printed, i.e. without any changes.", "Also, the format specification inside a pair of curly braces starts with a : and followed by the text that specifies the data type. The data type d requires a decimal argument, the data type s requires a string argument, and the data type f requires a floating-point argument. An error will occur if the argument is not the expected data type." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "This statement returns the account attributes. We call format function to format the string so that all values are right-aligned with sufficient spacing between values.<br>{:d} is replaced by the account number<br>{:>20s} right-justifies the account's name in a field that is 20-characters wide<br>{:>10.2f} right-justifies the balance with two decimal digits in a field that is 10-characters wide. ", "The format function returns the result of replacing each {…} placeholder in the template string with its corresponding argument passed to the format function. Anything else, which is not contained in curly braces will be literally printed, i.e. without any changes.", "Also, the format specification inside a pair of curly braces starts with a : and followed by the text that specifies the data type. The data type d requires a decimal argument, the data type s requires a string argument, and the data type f requires a floating-point argument. An error will occur if the argument is not the expected data type." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "aaee8f24-4851-4a43-b43b-1d46414d8422",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "14cd7369-da17-4ed7-99af-1f8af1f2f2eb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c9b71318-94b0-4d9b-9d47-0fa7cfbe2a3d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4a1178a0-f1ba-47c3-8926-4c037a5c1741",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d1271581-8b46-4b08-ac83-9eadebc91de6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7e7078a3-2ebd-4746-8ad2-ac5729bee0cd",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "16c0b930-e187-4ca0-9a5f-4300dd684cde",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "47e20c90-2a1b-4da9-b646-90c76b2f1e66",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f0fca427-417a-44bd-a299-ed8c347c07ba",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "da47787d-ce15-4da8-bfc2-b50523dbe780",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7eebfac1-2b44-4c36-8631-eb48c63dcf4b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f81e89d4-ec27-4847-ae2f-cb65fa66be8f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a8b52b04-e01f-4398-942e-99b720024081",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ac746414-65c4-400e-bffc-41094b6c969f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c2b114dc-0d2f-4676-9ae1-c2ba64a214f2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5abffd90-1b05-4319-84cf-65069c36e37f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0af77080-90aa-4a26-8c86-c6546a3dafc1",
+      "alternativeTileIds" : "1a83f5c1-4286-4a2a-9b49-167e79f3d963,7a796def-fea0-4586-a3b9-f52e57d1ab15",
+      "output" : "  File \"<string>\", line 12\n    def deposit(self, amount) :\n      ^\nIndentationError: expected an indented block",
+      "userInput" : ""
+    }, {
+      "id" : "ee5cb2d4-9ab7-4504-9cb7-6871aef40e84",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "51a3f184-9f4e-4e32-9a53-e452cd4e0bbf",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3b31a615-4f1a-4ebb-a770-dd065580c3af",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d2201ab2-7cff-4f8d-8945-1c1d2ef55c9e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3367459d-4682-4149-a4db-ba90bbd49eaf",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "088142f0-be91-4537-9a42-dc0441813ffc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "63993ddb-1c80-4786-9663-542186cb4cf1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f6fd8c6f-d452-4388-8f07-44179b5b59d9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a662ed7f-3737-483a-bf22-3bb21fe18416",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7fbb103c-9f39-45e0-8e36-177d752f25ac",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "47c60bab-ad35-4f34-8920-ee27d3bd5331",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7037cb87-ac4c-46dc-8346-ac49eb2f768f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "273b843d-cf95-4d59-8341-0465525731d8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5403b6aa-ef1a-47a1-b732-f899c0263574",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "be1c919f-d43a-4fff-ab75-59a8473966ae",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e8d53e52-1cb9-4eed-b725-4c6e4c1d919b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d82188bf-fb6f-418b-8f13-1964e6701cc3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fb82c54e-1736-41d2-8fc4-6d933315e78e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "256f9472-112f-45ba-b771-6aeb4cc64d71",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7d3ce534-4a1e-4400-8625-320b4b397d77",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c989ca1c-bd3c-45c0-9041-656777d6859b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a16ea0c5-6e13-428d-a3f8-bebc909b40cc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ecbaa9cd-2691-4da9-9c66-01bbd588c52e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ed370ce0-6c23-47e7-8905-c67524a82639",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ea58aa79-10bf-44ca-89d7-dcfd6dc36af5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "07fde06c-dc2b-44f3-b891-3e742197fdc3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4778f489-af0e-468a-9c08-dadc26f7290c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "85b1c865-fd87-4cee-bfaf-5c2c76f3f38e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "af32bc2e-67be-4fc5-a846-74da2441b7ae",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "acc11c0e-25eb-45e0-ab7d-e76dd30440cb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f2361c65-706e-4f60-866f-2e88c0c48688",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ab7c8a94-2bb4-4b0d-b575-2027084de99a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "91460696-fd76-4ab2-8f1b-6245573bf677",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "934cbe96-41f2-468a-979c-fd119be0f505",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "60540eca-816b-4ebc-bb72-4301b0fac2a2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "24c50111-9a8c-44a9-834d-c0ef0c1f794d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b2635b85-4403-4c20-aeed-045ab46f458a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4ef67c22-e2cd-4b98-94ba-3759e54587f8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

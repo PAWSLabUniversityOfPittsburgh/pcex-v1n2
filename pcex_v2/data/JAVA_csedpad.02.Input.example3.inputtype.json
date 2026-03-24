@@ -1,0 +1,160 @@
+{
+  "id" : "4645a544-c185-4cb8-abda-d3f42a195052",
+  "language" : "JAVA",
+  "activityName" : "csedpad.02.Input.example3.inputtype",
+  "activityGoals" : [ {
+    "id" : "b8671833-b10b-4ad1-82c4-71808db0be3c",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.02.Input.example3.inputtype",
+    "fileName" : "EmployeeDetail.java",
+    "goalDescription" : "This program collects various information about an employee from the standard input device. The collected employee information is then displayed on the screen.",
+    "correctOutput" : "java.util.NoSuchElementException: No line found\njava.base/java.util.Scanner.nextLine(Scanner.java:1651)\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "9e09d477-c184-4f80-a988-7fa0d2461cf7",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "83d86236-1c10-453d-8812-629b7f260811",
+      "number" : 2,
+      "content" : "public class EmployeeDetail {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b09c1d0d-3692-4256-8046-74435ddf3c2b",
+      "number" : 3,
+      "content" : "  public static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "14482f15-42be-445b-b4e0-ef42d20513fe",
+      "number" : 4,
+      "content" : "//Create a new Scanner object to get the input from the user, where the user is an employee.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5a7bc8f2-46ca-4c45-9476-96d09b176ddd",
+      "number" : 5,
+      "content" : "        Scanner empDetails = new Scanner(System.in);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8f60f5b7-e838-4d8a-8826-7d98fe132f45",
+      "number" : 6,
+      "content" : "//Prompt the user to input their name, age, and salary.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "86977e81-0e3c-4d4d-8bc2-785a9dc27375",
+      "number" : 7,
+      "content" : "        System.out.println(\"Enter Name, Position, Age and Salary (per month)\");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "32b49a86-3ff9-4cda-b04d-8f45fca9b755",
+      "number" : 8,
+      "content" : "        String name = empDetails.nextLine();    ",
+      "commentList" : [ "Integer, String and double variable are declared, which stores different types of input with the help of Scanner class object empDetails using the various next methods. question_1: What next methods are used by a Scanner class object empDetails to read variable like integer, string and double? answer_1: To read string nextLine() is used, for integer nextInt() and for double nextDouble() is used." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1ed7137d-84ce-4dce-85c1-148aa8c5ea2e",
+      "number" : 9,
+      "content" : "        String position = empDetails.nextLine();",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7815baa1-f42c-4d8e-adc0-d85ae3786641",
+      "number" : 10,
+      "content" : "        int age = empDetails.nextInt();   ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "58991ecd-97e8-4457-8eff-f3672601a965",
+      "number" : 11,
+      "content" : "        double salary = empDetails.nextDouble();",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "282e820d-1701-4ac5-bc81-74ac4920cbd3",
+      "number" : 12,
+      "content" : "//Prompt the user to input True or False for the given question",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "89ff3e59-bdce-4422-a7b9-31dd052d78d1",
+      "number" : 13,
+      "content" : "        System.out.println(\"Are you permanent employee? (Please enter True or False)\");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8dce0975-4e2a-4ebb-bec0-653a1451d5fa",
+      "number" : 14,
+      "content" : "        boolean bn = empDetails.nextBoolean();",
+      "commentList" : [ "Boolean variable is declared, which stores boolean input with the help of Scanner class object empDetails using the nextBoolean(). question_1: What input is accepted by nextBoolean()? answer_1: The input that is accepted by nextBoolean is either true or false." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5d4507d5-10fb-44a0-8594-f0c2716a1d9f",
+      "number" : 15,
+      "content" : "//Prints out the whole details that the employee has entered.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8c743b74-9b9d-4413-b970-874c01d18893",
+      "number" : 16,
+      "content" : "        System.out.println(\"Following are the details that you have provided!!\");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3fb6025a-2ed8-4cad-a1c0-f76f5ec6d8c1",
+      "number" : 17,
+      "content" : "        System.out.println(\"Name: \" + name);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b3c5d353-e4c1-4a01-93eb-55bb7c8a115a",
+      "number" : 18,
+      "content" : "        System.out.println(\"Position: \" + position);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "56c49da8-d6cd-467b-b5fe-d3ae029b84a0",
+      "number" : 19,
+      "content" : "        System.out.println(\"Age: \" + age);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "38e63ec2-270a-4a33-8f31-fe3e7d3f0523",
+      "number" : 20,
+      "content" : "        System.out.println(\"Salary: \" + salary);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "76a68a6c-7384-4c40-ab30-26febc7b63c7",
+      "number" : 21,
+      "content" : "        System.out.println(\"Permanent Contract \" + bn);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1b63dcc5-012c-4cb8-9698-7f3692a87f2e",
+      "number" : 22,
+      "content" : "      }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "23838021-9575-439b-a97f-be09909408f7",
+      "number" : 23,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

@@ -1,0 +1,301 @@
+{
+  "id" : "48bed261-8338-4e96-9fcf-b4faafbe4dd5",
+  "language" : "PYTHON",
+  "activityName" : "py_recursion",
+  "activityGoals" : [ {
+    "id" : "0af9481a-6fd2-4621-9c3d-b3fe3848fdfe",
+    "name" : "Finding Max",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_recursion",
+    "fileName" : "recursion1.py",
+    "goalDescription" : "Construct a program that finds and returns the biggest integer from a list of integers.",
+    "correctOutput" : "99",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "c3222d52-aff2-4cc9-bbb9-dbba755309b6",
+      "number" : 1,
+      "content" : "# Step 1: Define the starting condition",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "fb1c4f85-8b09-4b6d-8e47-bdc95b0340ac",
+      "number" : 2,
+      "content" : "markList = [50, 37, 71, 99, 63]",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ae1df512-69ec-4899-a602-fa5781bd1848",
+      "number" : 3,
+      "content" : "max = markList[0]",
+      "commentList" : [ "The first element of the list is assumed to be the largest. If the following numbers in the list are larger, the function will replace the \"max\" with the new number." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "83ed66ff-5242-42fe-a8ed-d8796c79011f",
+      "number" : 4,
+      "content" : "# Step 2: Iterate through the list of numbers and find the largest",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9fceb329-a5d3-473a-831a-87e38e4d2ace",
+      "number" : 5,
+      "content" : "for number in markList:",
+      "commentList" : [ "Iterate through the list of numbers, to evaluate which one is the biggest." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "12ae458b-6e0e-406d-93db-3e67db478b20",
+      "number" : 6,
+      "content" : "    if number > max:",
+      "commentList" : [ "Initially, the first number in the list is assumed to be the max. The for loop will iterate through every number of the list, and if a number is bigger than the current \"max\", it will become the new \"max\"." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "56384d62-b886-4fdb-b324-bd14c84c70b8",
+      "number" : 7,
+      "content" : "        max = number",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d653d845-2721-4be8-80df-6ff4a715ce50",
+      "number" : 8,
+      "content" : "print(max)",
+      "commentList" : [ "Once the for loop finishes, \"max\" should be the biggest number in the list." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "4b79109a-16c8-4e8b-bcbf-016440765a61",
+      "line" : {
+        "id" : "f531dec0-c3e9-41e6-ae5e-5211e52d4a00",
+        "number" : 0,
+        "content" : "",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "c77aa40c-a66f-417b-8238-2d84d02a773f",
+      "line" : {
+        "id" : "33645a46-0703-477c-ab86-63df45e42e0d",
+        "number" : 0,
+        "content" : "",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "9c98acf6-2cee-4920-a460-50cbc14731f6",
+      "line" : {
+        "id" : "a6526f41-8c30-4d4f-a0ce-e37f018de261",
+        "number" : 0,
+        "content" : "",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "ece5fc50-1f38-45fe-b979-c585bddb2f1b",
+      "line" : {
+        "id" : "9fceb329-a5d3-473a-831a-87e38e4d2ace",
+        "number" : 5,
+        "content" : "for number in markList:",
+        "commentList" : [ "Iterate through the list of numbers, to evaluate which one is the biggest." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "Iterate through the list of numbers, to evaluate which one is the biggest." ]
+    }, {
+      "id" : "63b3d219-6933-48fd-b744-2a253d71b353",
+      "line" : {
+        "id" : "12ae458b-6e0e-406d-93db-3e67db478b20",
+        "number" : 6,
+        "content" : "    if number > max:",
+        "commentList" : [ "Initially, the first number in the list is assumed to be the max. The for loop will iterate through every number of the list, and if a number is bigger than the current \"max\", it will become the new \"max\"." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "Initially, the first number in the list is assumed to be the max. The for loop will iterate through every number of the list, and if a number is bigger than the current \"max\", it will become the new \"max\"." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "05ffed4c-a6e5-4b53-989d-8568e5818536",
+    "name" : "Finding Min",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_recursion",
+    "fileName" : "recursion1_challenge.py",
+    "goalDescription" : "Using a while loop, construct a program that finds and returns the smallest integer from a list of integers.",
+    "correctOutput" : "9",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "5192af93-cd68-4ca0-99a1-50e5ac7c8e1c",
+      "number" : 1,
+      "content" : "# Step 1: Define the starting condition",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9e562526-39c7-4953-a1f5-f7d4f4014777",
+      "number" : 2,
+      "content" : "markList = [87, 36, 23, 9, 54]",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2d7a4148-dcf0-40ab-8f7e-3ab061b70c1d",
+      "number" : 3,
+      "content" : "min = markList[0]",
+      "commentList" : [ "The first element of the list is assumed to be the smallest. If the following numbers in the list are smaller, the function will replace the \"min\" with the new number." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0688a303-56f6-4118-b4bc-6bb0959b5b38",
+      "number" : 4,
+      "content" : "# Step 2: Using a while loop. iterate through the list of numbers and find the smallest number.",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "af24a630-d45d-4ed1-9b9c-1b03d6d9c8e3",
+      "number" : 5,
+      "content" : "index = 0",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9d462b9f-5368-447a-a2a4-5ef650b2e639",
+      "number" : 6,
+      "content" : "while index < len(markList):",
+      "commentList" : [ "Iterate through the list of numbers, to evaluate which one is the smallest." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "95a90246-16d2-49c4-b836-3cf7addf1381",
+      "number" : 7,
+      "content" : "    if markList[index] < min:",
+      "commentList" : [ "Initially, the first number in the list is assumed to be the min. The for loop will iterate through every number of the list, and if a number is smaller than the current \"min\", it will become the new \"min\"." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "0a021a9b-c6c1-4041-a90a-34276aec2810",
+      "number" : 8,
+      "content" : "        min = markList[index]",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ff84ac9a-3683-4110-be64-f71d03909233",
+      "number" : 9,
+      "content" : "    index +=1",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "75a86f3c-6aab-4ddf-a347-4aa01cb8282a",
+      "number" : 10,
+      "content" : "print(min)",
+      "commentList" : [ "Once the for loop finishes, \"min\" should be the smallest number in the list." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "eb3be254-b503-42ac-a40a-b92a9ce4207c",
+      "line" : {
+        "id" : "2e0addbb-e57a-485b-a0d0-133429d338ae",
+        "number" : 0,
+        "content" : "while index < len(markList):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "ea5b897a-7a3f-4ff1-845c-e40e7ba7e92c",
+      "line" : {
+        "id" : "4f8cf422-61f9-4908-aedb-7107fbfb3d35",
+        "number" : 0,
+        "content" : "if index < min:",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "8d26c929-7fc2-487d-ba75-b176782a88c6",
+      "line" : {
+        "id" : "1593d06b-9b23-4d5a-a25b-bacb05e8e5a7",
+        "number" : 0,
+        "content" : "for index in markList:",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "e6b35065-b4cc-469c-9e57-228b13301424",
+      "line" : {
+        "id" : "9d462b9f-5368-447a-a2a4-5ef650b2e639",
+        "number" : 6,
+        "content" : "while index < len(markList):",
+        "commentList" : [ "Iterate through the list of numbers, to evaluate which one is the smallest." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "Iterate through the list of numbers, to evaluate which one is the smallest." ]
+    }, {
+      "id" : "6f1ea7b0-173d-451c-b714-facc5355f294",
+      "line" : {
+        "id" : "95a90246-16d2-49c4-b836-3cf7addf1381",
+        "number" : 7,
+        "content" : "    if markList[index] < min:",
+        "commentList" : [ "Initially, the first number in the list is assumed to be the min. The for loop will iterate through every number of the list, and if a number is smaller than the current \"min\", it will become the new \"min\"." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "Initially, the first number in the list is assumed to be the min. The for loop will iterate through every number of the list, and if a number is smaller than the current \"min\", it will become the new \"min\"." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "e813da97-98a9-4089-b71d-0884fd516278",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "90c0d162-fde2-417b-a8df-7419009360c7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "989ab2f8-806e-42b5-a34f-112bac5f7a14",
+      "alternativeTileIds" : "95a90246-16d2-49c4-b836-3cf7addf1381,9d462b9f-5368-447a-a2a4-5ef650b2e639",
+      "output" : "  File \"<string>\", line 6\n    if markList[index] < min:\n    ^\nIndentationError: unexpected indent",
+      "userInput" : ""
+    }, {
+      "id" : "88be6d95-69f7-4106-a81b-8c29275a1fcf",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e34078ef-ef31-4584-8e2a-b08644932662",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "70bc416b-541a-4fad-9737-494153dbd343",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fb8a3f97-d0de-4bab-8cc1-45fe84397e69",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8cc74b69-4cdb-4402-b82c-8ae023ac483e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f31b876b-9e2d-48a6-8212-4d41734ef747",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "cd857d59-ef6a-4702-82fa-60346ceee16e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "58aef901-e659-49ec-84a1-c26956c768d5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

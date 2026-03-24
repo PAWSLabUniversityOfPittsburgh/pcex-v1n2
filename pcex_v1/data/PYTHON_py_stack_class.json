@@ -1,0 +1,637 @@
+{
+  "id" : "7398157f-7238-4d08-acbb-ad1ed7fd2927",
+  "language" : "PYTHON",
+  "activityName" : "py_stack_class",
+  "activityGoals" : [ {
+    "id" : "f740fb76-6873-4132-897b-ed34c08e2fa8",
+    "name" : "Stacks",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_stack_class",
+    "fileName" : "stack_class.py",
+    "goalDescription" : "Construct a class Stack so the user can implement stacks. The class should contain the methods __init__(), push(item), pop(), show(), and __str__()",
+    "correctOutput" : "  File \"<string>\", line 17\n    stack.push(\\'Hello\\')\n                        ^\nSyntaxError: unexpected character after line continuation character",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "341ecc2f-e462-4aad-aa45-cb054cd21f60",
+      "number" : 1,
+      "content" : "# Step 1: Define the Stack class",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e99f9092-eab7-414c-815f-69bdf89d0cdb",
+      "number" : 2,
+      "content" : "class Stack:",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "76b2a7c3-02de-456a-99cf-565295d947b3",
+      "number" : 3,
+      "content" : "    def __init__(self):",
+      "commentList" : [ "The Stack class is initalized by creating the list self.items. It is an empty list that will act as the stack, and will be updated accordingly." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "15a67798-e0ff-41bf-8126-39383b9e6522",
+      "number" : 4,
+      "content" : "        self.items = []",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "cddecfb8-e1df-4469-915c-93ecf502dbad",
+      "number" : 5,
+      "content" : "    def push(self,item):",
+      "commentList" : [ "push inserts the new item at the beginning of the list, which is the top of the stack." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b3b3e64b-cc7d-477f-a6fd-0cd1fedf50b0",
+      "number" : 6,
+      "content" : "        self.items.insert(0,item)",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "aafd50ff-5972-492d-9a15-ceaf427d8a75",
+      "number" : 7,
+      "content" : "    def pop(self):",
+      "commentList" : [ "pop removes and returns the first from the list, which is the first item on top of the stack." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c9027702-26d6-4025-af46-2baff0f3f417",
+      "number" : 8,
+      "content" : "        return self.items.pop(0)",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3230ee5d-3348-4c8b-b8c1-8085eaae4cc0",
+      "number" : 9,
+      "content" : "    def peek(self):",
+      "commentList" : [ "peek returns the first item from the list, which is the first item on top of the stack, but does not remove it from the stack." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "f2d95ffa-5ccf-4d09-a941-aaf9708827b6",
+      "number" : 10,
+      "content" : "        return self.items[0]",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7de77da0-46e8-4952-a878-475765455d0d",
+      "number" : 11,
+      "content" : "    def show(self):",
+      "commentList" : [ "show prints the entire stack, but does not return anything." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "168e017f-e9c5-4a03-b344-eb0dafce3c45",
+      "number" : 12,
+      "content" : "        print(self.items)",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "26884963-a90f-40a6-a6f1-c67d552c6d43",
+      "number" : 13,
+      "content" : "    def __str__(self):",
+      "commentList" : [ "The __str__ method is called automatically when the print() function is used, and it returns the full stack.", "The difference between the show and __str__ method is that the show method is not called automatically when the print() function is used. The __str__ function does not have to contain a print statement, but needs to return the statement to be printed when the print() function is called." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "09efb7ef-bb05-4801-8366-6084e05b7e63",
+      "number" : 14,
+      "content" : "        return str(self.items)",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4328c17b-a83f-4f89-94b1-9a0421b98da8",
+      "number" : 15,
+      "content" : "# Step 2: Test the Stack class",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "97a02469-745c-4695-9689-1c1c98a196d4",
+      "number" : 16,
+      "content" : "stack = Stack()",
+      "commentList" : [ "An instance of the class Stack is initalized" ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b6571481-5094-4ca8-9578-a9445f718d13",
+      "number" : 17,
+      "content" : "stack.push('Hello')",
+      "commentList" : [ "String items are pushed onto the stack. Each new item that is pushed is on top of the stack." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "052dddf8-e47b-4f60-b382-c30979865ab3",
+      "number" : 18,
+      "content" : "stack.push('World')",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "4c3d454b-5108-4cec-a5b4-6110ee5db21f",
+      "number" : 19,
+      "content" : "print(stack.peek())",
+      "commentList" : [ "The item at the top of the stack is printed, in this case the last item that was pushed." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "5159977f-aaf9-4a65-ba11-b62aa87beb57",
+      "number" : 20,
+      "content" : "stack.push(175)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "81282ba0-7e78-4ae0-bf2c-97269454eb95",
+      "number" : 21,
+      "content" : "stack.show()",
+      "commentList" : [ "The entire current stack is printed" ],
+      "indentLevel" : 0
+    }, {
+      "id" : "27626924-5eb8-4875-a99b-b4078c3d09cd",
+      "number" : 22,
+      "content" : "stack.pop()",
+      "commentList" : [ "The item at the top of the stack is removed and returned. We did not print the returned item, so nothing is printed in this line." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f9e29acb-7f69-4cc2-9027-0d5f0780ecbd",
+      "number" : 23,
+      "content" : "print(stack)",
+      "commentList" : [ "The __str__ method is implicity called, and the entire stack is returned and printed." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "038c116e-f75c-404b-8dd9-4857696d0212",
+      "line" : {
+        "id" : "5005ec65-f50c-4e59-b383-8e6984ceb07d",
+        "number" : 0,
+        "content" : "",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "4087417e-bd81-4d20-a2d5-0a11c110ebee",
+      "line" : {
+        "id" : "f52496b5-a63a-46d2-b0a2-951bcc3a2c66",
+        "number" : 0,
+        "content" : "",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "af82017c-0337-4a54-918d-e63ceab11d4e",
+      "line" : {
+        "id" : "be9f671f-72ae-453b-9141-6ab2277305e4",
+        "number" : 0,
+        "content" : "",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "f3640b47-43df-4b48-bd11-69d10768b58e",
+    "name" : "Stacks",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_stack_class",
+    "fileName" : "stack_class_challenge.py",
+    "goalDescription" : "Construct a class Stack so the user can implement stacks. The class should contain the methods __init__(), push(item), pop(), remove_last(), show(), and __str__()",
+    "correctOutput" : "  File \"<string>\", line 19\n    stack.push(\\'Tree\\')\n                       ^\nSyntaxError: unexpected character after line continuation character",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "b57f76bc-07ec-48fa-9cbd-6dc2f6099817",
+      "number" : 1,
+      "content" : "# Step 1: Define the Stack class",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "8a3dfded-8aff-410d-a09e-f56b61b87ae2",
+      "number" : 2,
+      "content" : "class Stack:",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "3d3ce005-2dff-4805-87b2-cf207edd8575",
+      "number" : 3,
+      "content" : "    def __init__(self):",
+      "commentList" : [ "The Stack class is initalized by creating the list self.items. It is an empty list that will act as the stack, and will be updated accordingly." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "396a48f3-dd03-419e-80ef-847d0aaf291a",
+      "number" : 4,
+      "content" : "        self.items = []",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "65e8d1b8-2a6f-4cfb-80e9-2348c5ca864b",
+      "number" : 5,
+      "content" : "    def push(self,item):",
+      "commentList" : [ "push inserts the new item at the beginning of the list, which is the top of the stack." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "1157fc18-b2c2-4563-93b2-c49b6327a0bc",
+      "number" : 6,
+      "content" : "        self.items.insert(0,item)",
+      "commentList" : [ "" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c8590667-82fa-4aac-afab-eb65af77df52",
+      "number" : 7,
+      "content" : "    def pop(self):",
+      "commentList" : [ "pop removes and returns the first from the list, which is the first item on top of the stack." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "945223dd-ee9a-4b73-ae97-95f5e4ab2eaf",
+      "number" : 8,
+      "content" : "        return self.items.pop(0)",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "12a221bb-be1e-4e64-8903-5c2f8084e8a4",
+      "number" : 9,
+      "content" : "    def remove_last(self):",
+      "commentList" : [ "remove_last removes and returns the last from the list, which is the item in the bottom of the stack." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e51463bb-b736-4a1c-b46f-da23a0620596",
+      "number" : 10,
+      "content" : "        return self.items.pop()",
+      "commentList" : [ "" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c3350260-067c-4538-b8a2-1ec45cfea3f1",
+      "number" : 11,
+      "content" : "    def peek(self):",
+      "commentList" : [ "peek returns the first item from the list, which is the first item on top of the stack, but does not remove it from the stack." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "61aa0de6-b772-4b62-bd20-e1824c9a736c",
+      "number" : 12,
+      "content" : "        return self.items[0]",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f89f94d2-e376-4383-87ef-561333679325",
+      "number" : 13,
+      "content" : "    def show(self):",
+      "commentList" : [ "show prints the entire stack, but does not return anything." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "840c56e0-f3ee-4fb8-b1a3-f4cf01df2eb3",
+      "number" : 14,
+      "content" : "        print(self.items)",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "731c91c3-3a43-4fe6-94f4-a47de9864bc9",
+      "number" : 15,
+      "content" : "    def __str__(self):",
+      "commentList" : [ "The __str__ method is called automatically when the print() function is used, and it returns the full stack.", "The difference between the show and __str__ method is that the show method is not called automatically when the print() function is used. The __str__ function does not have to contain a print statement, but needs to return the statement to be printed when the print() function is called." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "2cef1856-a9c2-4691-bd4a-b1e664d65b0c",
+      "number" : 16,
+      "content" : "        return str(self.items)",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "960c4f3f-e28f-47df-8d26-bc0e4d796ee1",
+      "number" : 17,
+      "content" : "# Step 2: Test the Stack class",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "03019efb-a429-46d2-923d-079f87d661d6",
+      "number" : 18,
+      "content" : "stack = Stack()",
+      "commentList" : [ "An instance of the class Stack is initalized" ],
+      "indentLevel" : 0
+    }, {
+      "id" : "fae16d7d-e28f-42cd-9fc1-b7c5d20a0a73",
+      "number" : 19,
+      "content" : "stack.push('Tree')",
+      "commentList" : [ "String items are pushed onto the stack. Each new item that is pushed is on top of the stack." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "7648c7d5-5056-4b57-b0cb-f39fd3594f27",
+      "number" : 20,
+      "content" : "stack.push('House')",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "005ef2e5-36a8-4019-9595-3417ac453f68",
+      "number" : 21,
+      "content" : "print(stack.peek())",
+      "commentList" : [ "The item at the top of the stack is printed, in this case the last item that was pushed." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "3f88b12b-f6fb-4f2c-9582-f6ec0407c3de",
+      "number" : 22,
+      "content" : "stack.push(10000)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "7410a892-450b-4a28-b3c5-0a1fbc4c9e4d",
+      "number" : 23,
+      "content" : "stack.show()",
+      "commentList" : [ "The entire current stack is printed" ],
+      "indentLevel" : 0
+    }, {
+      "id" : "3364fdf4-d440-45d4-a637-a6933e74a910",
+      "number" : 24,
+      "content" : "item = stack.remove_last()",
+      "commentList" : [ "The item at the bottom of the stack is removed, returned, and saved in a user-defined variable." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "681c5d3a-aa9e-4e24-a8d5-f5de762e8eb0",
+      "number" : 25,
+      "content" : "print(item)",
+      "commentList" : [ "The removed item is printed" ],
+      "indentLevel" : 0
+    }, {
+      "id" : "97a9463f-d5c8-41bd-ba56-932683b8504b",
+      "number" : 26,
+      "content" : "print(stack)",
+      "commentList" : [ "The __str__ method is implicity called, and the entire stack is returned and printed." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "9d9a9217-8ca8-428b-95f3-006b8351492a",
+      "line" : {
+        "id" : "13b3b479-c57f-4cba-b73e-b7da2178783b",
+        "number" : 0,
+        "content" : "return self.items.pop()",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "297e6bf3-85bd-459c-887b-0e9538fdbccd",
+      "line" : {
+        "id" : "f8472358-f9b3-47ef-92bf-2e09fb0f0c75",
+        "number" : 0,
+        "content" : "return self.items.delete()",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "397a4308-4e9a-41dc-93d2-1c0285d8e6fb",
+      "line" : {
+        "id" : "aa4cafae-0576-4d5f-952d-717611e15183",
+        "number" : 0,
+        "content" : "return self.items.remove()",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "1971ad45-0ac7-49a8-b5e0-2fa83aeca507",
+      "line" : {
+        "id" : "fe906ecb-ffcb-4bfb-b034-2aa90a29dd0a",
+        "number" : 0,
+        "content" : "self.items.insert(item)",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "c6d29a97-2be0-48d3-a310-e63d1f5021a6",
+      "line" : {
+        "id" : "ce2e07a1-16e6-45b9-976c-5b547029e496",
+        "number" : 0,
+        "content" : "self.items.add(0, item)",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "b5bae127-2f3f-40c8-b2f2-eac56cbf8c93",
+      "line" : {
+        "id" : "1157fc18-b2c2-4563-93b2-c49b6327a0bc",
+        "number" : 6,
+        "content" : "        self.items.insert(0,item)",
+        "commentList" : [ "" ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "b2a0d7e9-007e-4419-b2f9-1bc48ae96cc9",
+      "line" : {
+        "id" : "e51463bb-b736-4a1c-b46f-da23a0620596",
+        "number" : 10,
+        "content" : "        return self.items.pop()",
+        "commentList" : [ "" ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "" ]
+    } ],
+    "alternatives" : [ {
+      "id" : "ecd459ad-542c-4100-9fe5-9aca17673434",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "de5a90ba-3924-4f1a-917a-623aea396504",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "042507ed-077a-48b0-a1e0-749d8575d67c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "be08153b-8a73-4f99-857d-f93297e048af",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "553ce558-ec84-45d4-b03d-015710a2565e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a584e62e-519f-40dc-b4a4-a7803ca905a5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "85f11b5b-a004-452f-acf5-8043638a15ef",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "64626987-0ba2-46c0-a874-28f70f310d61",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a8f45581-b277-40d2-b21d-486df52a6d13",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c016b8be-6157-4458-b41e-fca295eb4a41",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f270ba41-d65d-4334-a5d2-aac5304ba5e8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d8ea38ce-10b0-49d3-9ab6-1a84b8ccda80",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c2616a6b-f32a-40f4-b2fb-ea1f15f7efa0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "23849ffc-1a02-4abc-8ed0-23a9d37246e7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2f390816-2322-49bd-a6f4-99306981bca3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3364aae3-3012-412d-a4f2-c35135911252",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0edc9b03-9bd1-4709-b1b6-543b297a6a6c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b25acd65-1c54-4c39-8ac3-1bf1317d8b35",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "04d27042-d65a-4c8d-b77a-044c5b0fe423",
+      "alternativeTileIds" : "e51463bb-b736-4a1c-b46f-da23a0620596,1157fc18-b2c2-4563-93b2-c49b6327a0bc",
+      "output" : "  File \"<string>\", line 19\n    stack.push(\\'Tree\\')\n                       ^\nSyntaxError: unexpected character after line continuation character",
+      "userInput" : ""
+    }, {
+      "id" : "cfd11f03-423e-4f89-af99-3c92ee7d22a1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d384ac04-96b1-4a72-8c63-94f485979f3f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "58b5d742-b67a-4e47-8ddd-08aea6a5b404",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "cf2650f2-68d2-499b-9b10-9407c2eb09d5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "744d1462-2694-4db2-8246-80eca7ba7403",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0c0b2ff2-ab92-4a86-bb91-6bd36329ea56",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fa689eb0-2c67-4ac9-9f78-8410d2db506c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "49fb4bbc-8b53-41f0-bcb5-2cf02a2677ce",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5e36277b-d952-48fc-8721-63bc1abb2da9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6e95ad83-a8a6-46c7-95cc-575ef11c38d8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3f9a557a-ab6a-4fb8-80cf-824b517bd451",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d7bda8d6-8a8c-4886-924d-ffb18f606b76",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "cb6394f6-3e2b-45d2-80c0-1e85695fd2b0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e9fb279b-87a1-441f-9232-40ce51a30ec8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c86f4892-4be9-453b-a6d7-593ccb712645",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2e228a1b-4997-4a2e-b4e1-bd60cc91c437",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8c31af0e-920e-4a97-90e4-fd26a822d34e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "999b3d43-436e-458e-a0b6-628f8f462384",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d3d25cf3-2302-4329-8f55-8dc9f7096e62",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6b3e4bd5-b5ad-4aae-a6ec-82b93a9e911f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4d594e35-a219-4834-8384-8e8112a512bf",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "79e7ecb8-decb-473a-b154-0519e94d4695",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

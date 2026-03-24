@@ -1,0 +1,94 @@
+{
+  "id" : "b6ce3e4b-9e67-4ef0-9f18-abd5ec68ecc3",
+  "language" : "JAVA",
+  "activityName" : "csedpad.05.LogicalOperators.no_topic",
+  "activityGoals" : [ {
+    "id" : "28161b8e-5b02-451e-9188-beea171b6983",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.05.LogicalOperators.no_topic",
+    "fileName" : "AdmissionPrerequisite.java",
+    "goalDescription" : "This program checks the eligibility of a student to enroll in a university by checking the prerequisite",
+    "correctOutput" : " Your eligibility requirement has been evaluated to :true\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "d618fa28-eb49-4078-bec2-de19cbaad0f6",
+      "number" : 1,
+      "content" : "public class AdmissionPrerequisite {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c17f435b-71ab-407b-9715-93bb1e6a9672",
+      "number" : 2,
+      "content" : "    public static void main(String args[]) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b921a1e2-be33-42b7-ae5c-eb4c7cfdfe75",
+      "number" : 3,
+      "content" : "//Specify if an applicant has score for SAT, high school transcript and toefl score. Also,",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a3f96021-0d50-4514-9a83-904c22946e27",
+      "number" : 4,
+      "content" : "        boolean hasSATscore = true;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "370cb658-873d-4ee5-8db9-e33293c8d681",
+      "number" : 5,
+      "content" : "        boolean hasHighSchoolTranscript = true;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "aa674199-8a11-437c-91ad-e0ad2b29eaf4",
+      "number" : 6,
+      "content" : "        boolean isInternational=false;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b47fcb27-0e7a-47d9-9c3b-863e98b8d462",
+      "number" : 7,
+      "content" : "        boolean hasTOFELscore=false;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "58077406-f65b-4213-87b8-b87f83031d22",
+      "number" : 8,
+      "content" : "//Check if the applicant is eligible to apply to the university",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "bc104293-9bcd-4205-bf83-538e2aa05832",
+      "number" : 9,
+      "content" : "        boolean isElig = hasSATscore && hasHighSchoolTranscript && (!isInternational || (isInternational && hasTOFELscore));",
+      "commentList" : [ "isElig contains result of logical operation between the variables. logical and (&&), logical or(||) and not operator is used question_1: Please explain how the value of isElig evaluated. answer_1: isElig contains result of logical operation between the variables question_2: Please state the operators used in the code block below. answer_2: logical and (&&), logical or(||) and not operator is used . " ],
+      "indentLevel" : 2
+    }, {
+      "id" : "887a4b2b-ecf2-435f-940e-35a9af5f9093",
+      "number" : 10,
+      "content" : "        System.out.println(\" Your eligibility requirement has been evaluated to :\" +isElig );",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "940cbf95-62dc-4184-a869-c5fab892502e",
+      "number" : 11,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "0b490517-440a-4c5c-abd6-5f037227c471",
+      "number" : 12,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

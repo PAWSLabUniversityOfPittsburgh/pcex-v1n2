@@ -1,0 +1,327 @@
+{
+  "id" : "e7a7cca5-50b5-4f85-9824-c0abdc8e5a1f",
+  "language" : "PYTHON",
+  "activityName" : "py_list_basic",
+  "activityGoals" : [ {
+    "id" : "843acce8-b151-459c-992a-b0e99e950e0a",
+    "name" : "Updating an Element in the List (Case 1) ",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_list_basic",
+    "fileName" : "py_list_basic1.py",
+    "goalDescription" : "Construct a program that initializes a list with three values, changes the first element in the list, and finally, prints the list.",
+    "correctOutput" : "[2, 100, 39]",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "648b149a-ffe2-48a1-9d1b-965a005de375",
+      "number" : 1,
+      "content" : "#Step 1: Define a list of three integer values",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9bc57947-c4e7-4cc5-9c7c-378d0786a6b7",
+      "number" : 2,
+      "content" : "lst = [123, 100, 39]",
+      "commentList" : [ "We want to assign three values to the list. In this statement, we define the list referred by variable lst to hold three integer values. We initialize the list by separating elements with a comma and enclosing the collection in square brackets [ ]." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0f1f0cbd-6001-40d0-9b44-7cfa399f58b7",
+      "number" : 3,
+      "content" : "#Step 2: Update the list element",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "1eb183db-3b79-4133-bf10-24f4c0f5f31f",
+      "number" : 4,
+      "content" : "lst[0] = 2",
+      "commentList" : [ "This statement updates the first element of the list to the integer value 2.", "To update an element in the list, we need to give the square bracket slice operator ([ ] ) along with an index of the element that we want to update on the left-hand side of the assignment operator. The index could start at 0 and continue up to but not including the length of the list. The value on the right-hand side of the assignment operator is the new value that we want to assign to the list element." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ff4fbc06-b2cf-488d-b5d6-f25409f46616",
+      "number" : 5,
+      "content" : "#Step 3: Print the list",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "045ea4b1-b973-46ae-95d3-8267be69164d",
+      "number" : 6,
+      "content" : "print(lst)",
+      "commentList" : [ "We can see the content of the list by calling the print function and passing the list to that. This statement prints the list." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "22d7039b-8d99-4afd-a9de-25f24e00bded",
+      "line" : {
+        "id" : "11953a07-80b5-4e24-8025-12ac963e8e3a",
+        "number" : 0,
+        "content" : "lst[1] = 2",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "e316e507-3a76-4c28-9b54-d7f0452b0dad",
+      "line" : {
+        "id" : "166abed7-1dee-4fd7-b08f-3e5922b2c319",
+        "number" : 0,
+        "content" : "lst = 2",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "e07bfeab-04a4-4921-89bc-466f398eb6bd",
+      "line" : {
+        "id" : "d9306652-6385-438f-b335-1fd8234bd88e",
+        "number" : 0,
+        "content" : "lst[2] = 2",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "2e4404a0-9b5b-440a-8f4a-949506192415",
+      "line" : {
+        "id" : "1eb183db-3b79-4133-bf10-24f4c0f5f31f",
+        "number" : 4,
+        "content" : "lst[0] = 2",
+        "commentList" : [ "This statement updates the first element of the list to the integer value 2.", "To update an element in the list, we need to give the square bracket slice operator ([ ] ) along with an index of the element that we want to update on the left-hand side of the assignment operator. The index could start at 0 and continue up to but not including the length of the list. The value on the right-hand side of the assignment operator is the new value that we want to assign to the list element." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "This statement updates the first element of the list to the integer value 2.", "To update an element in the list, we need to give the square bracket slice operator ([ ] ) along with an index of the element that we want to update on the left-hand side of the assignment operator. The index could start at 0 and continue up to but not including the length of the list. The value on the right-hand side of the assignment operator is the new value that we want to assign to the list element." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "6c6db78a-7fe9-4788-888f-468604da6fca",
+    "name" : "Updating an Element in the List (Case 2) ",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_list_basic",
+    "fileName" : "py_list_basic2.py",
+    "goalDescription" : "Construct a program that initializes a list with five floating-point numbers, changes the second element in the list, and finally, prints the list.",
+    "correctOutput" : "[1.1, 20.5, 3.3, 4.4, 5.5]",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "aaab6cff-e465-4d29-a7a8-7f11e9ea3a22",
+      "number" : 1,
+      "content" : "#Step 1: Define a list of five floating-point numbers",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6989bacd-832d-488b-bbd1-6992eec62a2b",
+      "number" : 2,
+      "content" : "lst = [1.1, 2.2, 3.3, 4.4, 5.5]",
+      "commentList" : [ "We want to assign five floating-point numbers to the list. In this statement, we define the list referred by variable lst to hold five floating-point numbers. We initialize the list by separating elements with a comma and enclosing the collection in square brackets [ ]." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "8816a056-0d52-410e-826d-9d48f78dec90",
+      "number" : 3,
+      "content" : "#Step 2: Update the list element",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "06646d23-6285-4670-915b-c7ea70b2929f",
+      "number" : 4,
+      "content" : "lst[1] = 20.5",
+      "commentList" : [ "This statement, updates the second element of the list to float value 20.5", "To update an element in the list, we need to give the square bracket slice operator ([ ] ) along with an index of the element that we want to update on the left-hand side of the assignment operator. The index could start at 0 and continue up to but not including the length of the list. The value on the right-hand side of the assignment operator is the new value that we want to assign to the list element." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "3266ce6a-a11b-48e1-82a9-f08a9e70e879",
+      "number" : 5,
+      "content" : "#Step 3: Print the list",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d508003c-6df5-43cc-a951-fe808fc03fc6",
+      "number" : 6,
+      "content" : "print(lst)",
+      "commentList" : [ "We can see the content of the list by calling the print function and passing list to that. This statement prints the list." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "c64d0f83-de88-4399-a626-c10f1e8a0039",
+      "line" : {
+        "id" : "db7ea45d-6511-4823-8bd1-52a90c9e517d",
+        "number" : 0,
+        "content" : "lst[0] = 20.5",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "801adeab-c773-4709-b396-e7dee3730202",
+      "line" : {
+        "id" : "96965d1b-d006-46b1-b4e3-1a2c72a76381",
+        "number" : 0,
+        "content" : "lst = 20.5",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "22902a1d-79a8-422e-8833-4b80fa91d63d",
+      "line" : {
+        "id" : "114af6cb-5ee0-4655-b14e-711a997e4003",
+        "number" : 0,
+        "content" : "lst[3] = 20.5",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "9a8c18ec-1d76-4c69-82b3-165b50cc2fdd",
+      "line" : {
+        "id" : "06646d23-6285-4670-915b-c7ea70b2929f",
+        "number" : 4,
+        "content" : "lst[1] = 20.5",
+        "commentList" : [ "This statement, updates the second element of the list to float value 20.5", "To update an element in the list, we need to give the square bracket slice operator ([ ] ) along with an index of the element that we want to update on the left-hand side of the assignment operator. The index could start at 0 and continue up to but not including the length of the list. The value on the right-hand side of the assignment operator is the new value that we want to assign to the list element." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "This statement, updates the second element of the list to float value 20.5", "To update an element in the list, we need to give the square bracket slice operator ([ ] ) along with an index of the element that we want to update on the left-hand side of the assignment operator. The index could start at 0 and continue up to but not including the length of the list. The value on the right-hand side of the assignment operator is the new value that we want to assign to the list element." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "55a00890-4dcd-4e23-a125-5bac83127497",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "cee37bcf-52d5-4fc5-afd3-56856c6bced4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a9f5a889-2a3d-43e8-9d99-5e8515749eef",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  }, {
+    "id" : "f73009eb-1a0a-474b-9852-a05ccc7e1e39",
+    "name" : "Updating an Element in the List (Case 3) ",
+    "order" : 2,
+    "language" : "PYTHON",
+    "activityName" : "py_list_basic",
+    "fileName" : "py_list_basic3.py",
+    "goalDescription" : "Construct a program that initializes a list with four string values, changes the last element in the list, and finally, prints the list.",
+    "correctOutput" : "['a', 'b', 'c', 'e']",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "1d142217-9a86-47d6-ad39-2620f588ad27",
+      "number" : 1,
+      "content" : "#Step 1: Define a list of four string values",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "856774d9-2008-4c90-b665-e9539fc0206f",
+      "number" : 2,
+      "content" : "lst = [\"a\", \"b\", \"c\", \"d\"]",
+      "commentList" : [ "We want to assign four string values to the list. In this statement, we define the list referred by variable lst to hold four string values. We initialize the list by separating elements with a comma and enclosing the collection in square brackets [ ]." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "151139e3-9239-4d19-b06a-51ec907a4d5d",
+      "number" : 3,
+      "content" : "#Step 2: Update the list elements",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f7ad85c3-80bc-49d9-ae02-8e9b626af83b",
+      "number" : 4,
+      "content" : "lst[3] = \"e\"",
+      "commentList" : [ "This statement, updates the last element of the list to string value \"e\".", "To update an element in the list, we need to give the square bracket slice operator ([ ] ) along with an index of the element that we want to update on the left-hand side of the assignment operator. The index could start at 0 and continue up to but not including the length of the list. The value on the right-hand side of the assignment operator is the new value that we want to assign to the list element." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "1b22346e-ca89-41a2-8823-f7b74737910b",
+      "number" : 5,
+      "content" : "#Step 3: Print the list",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "735aba73-9bae-489e-9e76-a4eb5d51c28e",
+      "number" : 6,
+      "content" : "print(lst)",
+      "commentList" : [ "We can see the content of the list by calling the print function and passing list to that. This statement will print all the elements in the list." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "c6ebc97a-06b1-4a91-8c1c-a85d29ff85c3",
+      "line" : {
+        "id" : "fd1b3174-6e19-4eaf-b6d8-e9f74c56e59a",
+        "number" : 0,
+        "content" : "lst[0] = \"e\"",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "75642f35-e285-4e9c-b001-d4388094b717",
+      "line" : {
+        "id" : "663005d8-c4f2-405b-aeff-61162be22d7a",
+        "number" : 0,
+        "content" : "lst[1] = \"e\"",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "2171674b-c181-49da-aacb-61da674d3626",
+      "line" : {
+        "id" : "72c6089b-5e79-4b30-9384-95cb1b652dbf",
+        "number" : 0,
+        "content" : "lst[2] = \"e\"",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "202e81e8-9c40-4f83-9326-85dae1d3e580",
+      "line" : {
+        "id" : "13a3293a-326c-44dc-b4b7-df9c3461ddff",
+        "number" : 0,
+        "content" : "lst[4] = \"e\"",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "e4044883-b5b9-4f7f-b749-98145be1dd5f",
+      "line" : {
+        "id" : "f7ad85c3-80bc-49d9-ae02-8e9b626af83b",
+        "number" : 4,
+        "content" : "lst[3] = \"e\"",
+        "commentList" : [ "This statement, updates the last element of the list to string value \"e\".", "To update an element in the list, we need to give the square bracket slice operator ([ ] ) along with an index of the element that we want to update on the left-hand side of the assignment operator. The index could start at 0 and continue up to but not including the length of the list. The value on the right-hand side of the assignment operator is the new value that we want to assign to the list element." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "This statement, updates the last element of the list to string value \"e\".", "To update an element in the list, we need to give the square bracket slice operator ([ ] ) along with an index of the element that we want to update on the left-hand side of the assignment operator. The index could start at 0 and continue up to but not including the length of the list. The value on the right-hand side of the assignment operator is the new value that we want to assign to the list element." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "a2c4d8fd-d427-401c-bfef-29d6dc948f21",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4336e0d9-916d-482c-95c6-bdb7d267681b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "045b22ce-c97a-4d80-9a01-ae6fa02c3553",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a42b947b-0306-4921-b7a1-59eb0e46a544",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

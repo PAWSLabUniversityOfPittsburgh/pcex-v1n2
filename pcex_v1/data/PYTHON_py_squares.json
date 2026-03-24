@@ -1,0 +1,331 @@
+{
+  "id" : "71075638-3f85-4ae9-9be3-05cb91ed6a27",
+  "language" : "PYTHON",
+  "activityName" : "py_squares",
+  "activityGoals" : [ {
+    "id" : "215281cd-1f3d-440f-869b-fe737016b51a",
+    "name" : "Printing the Squares of Numbers Within a Specified Range (Case 1) ",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_squares",
+    "fileName" : "py_write_squares_even.py",
+    "goalDescription" : "Construct a program to write out the squares of even positive integers less than or equal to 10.",
+    "correctOutput" : "2 squared = 4\n4 squared = 16\n6 squared = 36\n8 squared = 64\n10 squared = 100",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "d0670fb6-77d8-45a0-b0c7-01511277478d",
+      "number" : 1,
+      "content" : "#Step 1: Iterate through the numbers in the sequence",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f94a41c3-c78c-48fc-a5ee-1c3efec4ab73",
+      "number" : 2,
+      "content" : "for num in range(2, 11, 2):",
+      "commentList" : [ "We need to repeat the same process for each of the even positive integers that are less than or equal to 10. To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop a certain number of times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop.<br><br>We use the range function because it generates a sequence of numbers for the for loop. Here, we want a sequence that starts at 2 (2 is the first positive even number) with every even integer number up to but not including 11. We get this sequence by calling the function range(2,11,2).", "The last number in the range function specifies how much to increase each successive integer in the sequence, if this is omitted then step defaults to 1. Since we want to print only every even integer numbers, we set the step to 2.<br><br>Note that all statements inside the loop need to be indented with respect to the loop header." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b39376b7-475f-4e1f-992f-91621c769b6d",
+      "number" : 3,
+      "content" : "    #Step 1.1: Square and print each number in the sequence",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "93a229a4-5af9-4c64-b9d4-3e3d139f0bd7",
+      "number" : 4,
+      "content" : "    print(num, \"squared =\", num * num)",
+      "commentList" : [ "In each iteration of the loop, this statement prints the square number to the default standard output stream. To square each number in the sequence, we multiply it by itself using the multiplication (*) operator.<br><br>Note that we do not necessarily have to store the squared number in a variable. The multiplication may also be performed directly in the print statement.", "The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    } ],
+    "distractorList" : [ {
+      "id" : "9d0b4091-b2eb-4a68-aa28-8cc9d03cc61e",
+      "line" : {
+        "id" : "653ce4c7-066d-4ae5-93db-8719121c1d52",
+        "number" : 0,
+        "content" : "for num in range(1, 11, 4):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "5cbbbc0c-2468-44af-8913-e175dea8aa38",
+      "line" : {
+        "id" : "2ba7e961-7a49-47ed-aaa8-b070d8e75ea5",
+        "number" : 0,
+        "content" : "for num in range(1, 10, 2):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "84565d1b-43b7-476a-bdc4-6e62107664ea",
+      "line" : {
+        "id" : "322c1fbe-7a95-41c6-95db-3c70dc1b5267",
+        "number" : 0,
+        "content" : "for num in range(2, 10, 1):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "bce4197c-c8c6-47ed-b07b-f3fc20a701c0",
+      "line" : {
+        "id" : "451462e6-7955-4ac8-84d8-e330f412b8bd",
+        "number" : 0,
+        "content" : "for num in range(2, 11, 3):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "0598f0a4-e95a-4f36-8084-8d80bf94ebde",
+      "line" : {
+        "id" : "f94a41c3-c78c-48fc-a5ee-1c3efec4ab73",
+        "number" : 2,
+        "content" : "for num in range(2, 11, 2):",
+        "commentList" : [ "We need to repeat the same process for each of the even positive integers that are less than or equal to 10. To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop a certain number of times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop.<br><br>We use the range function because it generates a sequence of numbers for the for loop. Here, we want a sequence that starts at 2 (2 is the first positive even number) with every even integer number up to but not including 11. We get this sequence by calling the function range(2,11,2).", "The last number in the range function specifies how much to increase each successive integer in the sequence, if this is omitted then step defaults to 1. Since we want to print only every even integer numbers, we set the step to 2.<br><br>Note that all statements inside the loop need to be indented with respect to the loop header." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We need to repeat the same process for each of the even positive integers that are less than or equal to 10. To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop a certain number of times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop.<br><br>We use the range function because it generates a sequence of numbers for the for loop. Here, we want a sequence that starts at 2 (2 is the first positive even number) with every even integer number up to but not including 11. We get this sequence by calling the function range(2,11,2).", "The last number in the range function specifies how much to increase each successive integer in the sequence, if this is omitted then step defaults to 1. Since we want to print only every even integer numbers, we set the step to 2.<br><br>Note that all statements inside the loop need to be indented with respect to the loop header." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "2e2d8e36-d373-4de9-85bc-09ae734e22aa",
+    "name" : "Printing the Squares of Numbers Within a Specified Range (Case 2) ",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_squares",
+    "fileName" : "py_write_squares_odd.py",
+    "goalDescription" : "Construct a program to write out the squares of odd positive integers less than 10.",
+    "correctOutput" : "1 squared = 1\n3 squared = 9\n5 squared = 25\n7 squared = 49\n9 squared = 81",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "acd809ce-6cf0-4b47-87a1-4a7d6e2dd68c",
+      "number" : 1,
+      "content" : "#Step 1: Iterate through the numbers in the sequence",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "24f8bb5a-483a-45ab-b391-2c668eeca3e3",
+      "number" : 2,
+      "content" : "for num in range(1, 10, 2):",
+      "commentList" : [ "We need to repeat the same process for each of the odd positive integers that are less than 10. To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop a certain number of times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop.<br><br>We use the range function because it generates a sequence of numbers for the for loop. Here, we want a sequence that starts at 1 (1 is the first positive odd number) with every odd integer number up to but not including 10. We get this sequence by calling the function range(1,10,2).", "The last number in the range function specifies how much to increase each successive integer in the sequence, if this is omitted then step defaults to 1. Since we want to print only every odd integer numbers, we set the step to 2.<br><br>Note that all statements inside the loop need to be indented with respect to the loop header." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "3609c258-8d96-4510-a5f9-627f179b7748",
+      "number" : 3,
+      "content" : "    #Step 1.1: Square and print each number in the sequence",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "1c7b8106-8b84-46fc-97cf-0a1676165423",
+      "number" : 4,
+      "content" : "    print(num, \"squared =\", num * num)",
+      "commentList" : [ "In each iteration of the loop, this statement prints the square number to the default standard output stream. To square each number in the sequence, we multiply it by itself using the multiplication (*) operator.<br><br>Note that we do not necessarily have to store the squared number in a variable. The multiplication may also be performed directly in the print statement.", "The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    } ],
+    "distractorList" : [ {
+      "id" : "1f8850e5-883a-41bc-bd1e-30b9d628b488",
+      "line" : {
+        "id" : "2db041d3-faa9-48d2-807d-c4d742c9a9f7",
+        "number" : 0,
+        "content" : "for num in range(10, 11, 2):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "a9398948-a6f1-450a-8fda-0f663d2f7852",
+      "line" : {
+        "id" : "f7b73228-6b80-45c7-8fbc-05bed5879088",
+        "number" : 0,
+        "content" : "for num in range(1, 13, 2):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "2ceac289-0641-4d0e-8db1-6c5c1c82d0d9",
+      "line" : {
+        "id" : "cdbe8c5c-44f2-44fd-a092-8ecfac95410d",
+        "number" : 0,
+        "content" : "for num in range(2, 11, 1):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "a8946a57-b849-4ee7-b9d7-036e9ae8b9c2",
+      "line" : {
+        "id" : "89c1b0f4-f343-48b0-a2bf-e99c7e3e88d3",
+        "number" : 0,
+        "content" : "for num in range(10, 2, 1):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "e2ad2f04-667d-487e-ad78-61ee870c2e68",
+      "line" : {
+        "id" : "24f8bb5a-483a-45ab-b391-2c668eeca3e3",
+        "number" : 2,
+        "content" : "for num in range(1, 10, 2):",
+        "commentList" : [ "We need to repeat the same process for each of the odd positive integers that are less than 10. To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop a certain number of times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop.<br><br>We use the range function because it generates a sequence of numbers for the for loop. Here, we want a sequence that starts at 1 (1 is the first positive odd number) with every odd integer number up to but not including 10. We get this sequence by calling the function range(1,10,2).", "The last number in the range function specifies how much to increase each successive integer in the sequence, if this is omitted then step defaults to 1. Since we want to print only every odd integer numbers, we set the step to 2.<br><br>Note that all statements inside the loop need to be indented with respect to the loop header." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We need to repeat the same process for each of the odd positive integers that are less than 10. To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop a certain number of times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop.<br><br>We use the range function because it generates a sequence of numbers for the for loop. Here, we want a sequence that starts at 1 (1 is the first positive odd number) with every odd integer number up to but not including 10. We get this sequence by calling the function range(1,10,2).", "The last number in the range function specifies how much to increase each successive integer in the sequence, if this is omitted then step defaults to 1. Since we want to print only every odd integer numbers, we set the step to 2.<br><br>Note that all statements inside the loop need to be indented with respect to the loop header." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "fd87e23c-db51-4415-a027-d0c5bd46fadd",
+      "alternativeTileIds" : "2db041d3-faa9-48d2-807d-c4d742c9a9f7",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "585a70dc-85ca-4d68-a6b2-3ce1325eeea3",
+      "alternativeTileIds" : "f7b73228-6b80-45c7-8fbc-05bed5879088",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f754dc11-e3fe-48c8-bb1d-2c4e2e0de5b5",
+      "alternativeTileIds" : "cdbe8c5c-44f2-44fd-a092-8ecfac95410d",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "410691d8-dce5-4dbd-a5fe-e1c074046f38",
+      "alternativeTileIds" : "89c1b0f4-f343-48b0-a2bf-e99c7e3e88d3",
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  }, {
+    "id" : "5bba1bc5-ea2d-4441-89a8-9b7d18058e29",
+    "name" : "Printing the Squares of Numbers Within a Specified Range (Case 3) ",
+    "order" : 2,
+    "language" : "PYTHON",
+    "activityName" : "py_squares",
+    "fileName" : "py_write_squares_range.py",
+    "goalDescription" : "Construct a program to write out the squares of every number between 20 and 25, both inclusive.",
+    "correctOutput" : "20 squared = 400\n21 squared = 441\n22 squared = 484\n23 squared = 529\n24 squared = 576\n25 squared = 625",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "0e0c0796-c2c9-46fa-a670-db66e13f7667",
+      "number" : 1,
+      "content" : "#Step 1: Iterate through the numbers in the sequence",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0c5fe657-e032-453f-8243-283b84d2ff15",
+      "number" : 2,
+      "content" : "for num in range(20, 26):",
+      "commentList" : [ "We need to repeat the same process for each of the integers between 20 and 25, both inclusive. To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop a certain number of times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop.<br><br>We use the range function because it generates a sequence of numbers for the for loop. Here, we want a sequence that starts at 20 with every integer number up to but not including 26. We get this sequence by calling the function range(20,26).", "Note that all statements inside the loop need to be indented with respect to the loop header." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "8444155e-0b0f-4bbc-908a-90589f7a8616",
+      "number" : 3,
+      "content" : "    #Step 1.1: Square and print each number in the sequence",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "17c7abc6-8885-4036-bce5-347a13170421",
+      "number" : 4,
+      "content" : "    print(num, \"squared =\", num * num)",
+      "commentList" : [ "In each iteration of the loop, this statement prints the square number to the default standard output stream. To square each number in the sequence, we multiply it by itself using the multiplication (*) operator.<br><br>Note that we do not necessarily have to store the squared number in a variable. The multiplication may also be performed directly in the print statement.", "The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    } ],
+    "distractorList" : [ {
+      "id" : "a0b95bea-b455-4589-a3b9-5c8ae163a968",
+      "line" : {
+        "id" : "a399c1d6-cdbf-4b02-88d3-6ee7f4b14768",
+        "number" : 0,
+        "content" : "for num in range(20, 26, 2):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "6c2bea72-e86b-45d0-82c5-f9a271564b86",
+      "line" : {
+        "id" : "d117b15c-3232-4ed1-a9d2-1046eb07038b",
+        "number" : 0,
+        "content" : "for num in range(20, 25, 2):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "f3c7e7d6-b084-4f4b-8bf0-ab3191ca31d4",
+      "line" : {
+        "id" : "4e1dbeb8-1fc7-46c8-aef9-77ac6dbde2af",
+        "number" : 0,
+        "content" : "for num in range(25, 20):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "33a15766-f9c6-4674-a6f3-33c483c3c56c",
+      "line" : {
+        "id" : "223e32a0-91e8-4ebd-ab11-f49439a47f77",
+        "number" : 0,
+        "content" : "for num in range(26, 20, 2):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "1394e720-d18f-4ae3-a0e6-a819264a2a05",
+      "line" : {
+        "id" : "64b4d6a5-f0c7-4906-891f-23dc93366740",
+        "number" : 0,
+        "content" : "for num in range(20, 25):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "d30c537f-e337-4cd1-8a25-ffc349419986",
+      "line" : {
+        "id" : "0c5fe657-e032-453f-8243-283b84d2ff15",
+        "number" : 2,
+        "content" : "for num in range(20, 26):",
+        "commentList" : [ "We need to repeat the same process for each of the integers between 20 and 25, both inclusive. To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop a certain number of times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop.<br><br>We use the range function because it generates a sequence of numbers for the for loop. Here, we want a sequence that starts at 20 with every integer number up to but not including 26. We get this sequence by calling the function range(20,26).", "Note that all statements inside the loop need to be indented with respect to the loop header." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We need to repeat the same process for each of the integers between 20 and 25, both inclusive. To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop a certain number of times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop.<br><br>We use the range function because it generates a sequence of numbers for the for loop. Here, we want a sequence that starts at 20 with every integer number up to but not including 26. We get this sequence by calling the function range(20,26).", "Note that all statements inside the loop need to be indented with respect to the loop header." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "d644f4cb-e650-4886-a7b9-03d9e323eb75",
+      "alternativeTileIds" : "4e1dbeb8-1fc7-46c8-aef9-77ac6dbde2af",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "baf8d99d-79cd-49c3-8d85-5d1e009a407d",
+      "alternativeTileIds" : "64b4d6a5-f0c7-4906-891f-23dc93366740",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a3b80c45-8485-4c44-aafd-6174921d9bb7",
+      "alternativeTileIds" : "223e32a0-91e8-4ebd-ab11-f49439a47f77",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "50886a96-696d-4415-8981-805ac1188b5d",
+      "alternativeTileIds" : "d117b15c-3232-4ed1-a9d2-1046eb07038b",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d3884d82-c77e-44fe-bf00-fc832799ad39",
+      "alternativeTileIds" : "a399c1d6-cdbf-4b02-88d3-6ee7f4b14768",
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

@@ -1,0 +1,459 @@
+{
+  "id" : "b98ea65a-5825-406c-888f-150a950f113a",
+  "language" : "PYTHON",
+  "activityName" : "py_functions_multiple_parameters",
+  "activityGoals" : [ {
+    "id" : "8304d0be-db6e-42ed-b7b1-9167dd8dc3d0",
+    "name" : "Multiple Parameters",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_functions_multiple_parameters",
+    "fileName" : "multiple_parameters.py",
+    "goalDescription" : "Construct a program that calculates the current savings after getting paid and the total expense.",
+    "correctOutput" : "after payday and expenses, you will have: $ 850",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "63b547a3-486a-4c12-a468-fb961bf7ee95",
+      "number" : 1,
+      "content" : "# Step 1 : Define the budget function that returns the current savings.",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "8b614cb0-ff62-4060-9998-6908bf729180",
+      "number" : 2,
+      "content" : "def budget(rent, utilities, food, paycheck, current_savings):",
+      "commentList" : [ "We need to first declare the function so that we can call it later. The following lines declare the function budget that takes five parameters and calculates the current savings.", "Note that all statements following the header line are indented." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "46421a7a-b9a3-4118-8bca-f0aff66d32c0",
+      "number" : 3,
+      "content" : "    # Step 1.1: add up all expenses for the month",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "7718d120-5ed8-4e2d-b955-6098041d447c",
+      "number" : 4,
+      "content" : "    total_expenses = rent + utilities + food",
+      "commentList" : [ "This statement calculates the total expenses" ],
+      "indentLevel" : 1
+    }, {
+      "id" : "8844f88b-1bf9-4822-a946-b1da8aa4c184",
+      "number" : 5,
+      "content" : "    # Step 1.2: find total amount left after getting paid",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "4b27833a-61ff-461b-ad63-867daf328ff9",
+      "number" : 6,
+      "content" : "    current_savings = current_savings + paycheck",
+      "commentList" : [ "This statement calculates the total savings after getting paid and before deducting the total expenses." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "f592fb2a-8a4d-432b-8897-53f46f51984f",
+      "number" : 7,
+      "content" : "    # Step 1.3: find total amount left after expenses",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "29cdc07b-0311-4526-b269-900823619c19",
+      "number" : 8,
+      "content" : "    current_savings = current_savings - total_expenses",
+      "commentList" : [ "This statement calculates the current saving after deducting the total expenses." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "99525f0c-878f-4e68-8ba9-7bf563ce6c69",
+      "number" : 9,
+      "content" : "    return (current_savings)",
+      "commentList" : [ "This statement returns the current saving." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c1b44b4f-2a96-461f-9051-8bc4d400a0a9",
+      "number" : 10,
+      "content" : "# Step 2: Display the current saving",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "378c98de-1bce-4772-8b7b-4693f53a49dd",
+      "number" : 11,
+      "content" : "print(\"after payday and expenses, you will have: \"\"$\", budget(900, 150, 300, 700, 1500))",
+      "commentList" : [ "This statement prints the current savings and invokes the function budget and passes five parameters to the function budget." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "7963ab96-4748-4823-9755-f8a5de6b5e62",
+    "name" : "Multiple Parameters",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_functions_multiple_parameters",
+    "fileName" : "multiple_parameters_ch.py",
+    "goalDescription" : "Construct a program that calculates the pay and current savings.",
+    "correctOutput" : "after payday and expenses, you will have:  565.0",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "05a17478-21aa-4b32-a444-0b25921a407d",
+      "number" : 1,
+      "content" : "# Step 1 : Define the calculatePay function that returns the final pay.",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "fb1fab1c-bb9c-4225-8a63-14263b88a9c2",
+      "number" : 2,
+      "content" : "def calculate_pay(work_hours):",
+      "commentList" : [ "We need to first declare the function so that we can call it later. The following lines declare the function calculatePay.", "Note that all statements following the header line are indented." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "1fba8617-98e7-4e01-9795-684008fdddce",
+      "number" : 3,
+      "content" : "    # Step 1.1: establish base pay rate",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "cb96a263-7f81-4a7b-973f-cdc5aaa65072",
+      "number" : 4,
+      "content" : "    base_rate = 10.0",
+      "commentList" : [ "This statement sets the base pay rate." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "2c3db045-23d6-48b1-bdd7-57ce9842d8ce",
+      "number" : 5,
+      "content" : "    # Step 1.2 determine total pay based on hours worked (including possible overtime)",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "93b39c4d-4030-4a6d-9783-2664b1cbf435",
+      "number" : 6,
+      "content" : "    if work_hours <= 40:",
+      "commentList" : [ "We are using an if-else condition here to check if working hours are less than 40 hours. If it is less than 40 hours, we are calculating the pay by the base rate, if not, we are checking the overtime hours and calculating the overtime pay.", " We start by checking whether the working hours are less than 40 hours. If it is, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b6309e42-b6de-4de8-ac8a-4bc73b5bf26a",
+      "number" : 7,
+      "content" : "        pay = work_hours * base_rate",
+      "commentList" : [ "This statement calculates the pay when work hours is less than 40 hours." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4ae48680-ff1a-41c0-8f67-b79087e5cc4a",
+      "number" : 8,
+      "content" : "    else:",
+      "commentList" : [ "When working hours are more than 40 hours, the else statement gets executed." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "30888458-535d-493f-ac8b-706c2f58d389",
+      "number" : 9,
+      "content" : "        overtime_hours = work_hours - 40",
+      "commentList" : [ "This statement firstly calculates the overtime hours." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1452dfc2-791a-426f-8285-204b550f2d47",
+      "number" : 10,
+      "content" : "        normal_pay = 40 * base_rate",
+      "commentList" : [ "This statement calculates the pay of 40 hours." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "fa395dde-d437-4cbe-b74d-58612222b73e",
+      "number" : 11,
+      "content" : "        overtime_pay = overtime_hours * (base_rate * 1.5)",
+      "commentList" : [ "This statement calculates the overtime hours pay." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "59f3968f-5955-42a3-a5fd-5874616a0f48",
+      "number" : 12,
+      "content" : "        pay = normal_pay + overtime_pay",
+      "commentList" : [ "This statement calculates the total pay by adding the normal pay and overtime pay." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "406bfccd-1961-4c63-9854-4c3015f80751",
+      "number" : 13,
+      "content" : "    return pay",
+      "commentList" : [ "Return the pay." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "67fb3ce6-00db-41dd-bc25-2454d15bd7c7",
+      "number" : 14,
+      "content" : "# Step 2: Define the budget function that returns the current saving",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "40dd592e-0360-4667-afee-cd254808d1d4",
+      "number" : 15,
+      "content" : "def budget(rent, utilities, food, work_hours, current_savings):",
+      "commentList" : [ "We need to first declare the function so that we can call it later. The following lines declare the function budget.", "Note that all statements following the header line are indented." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9388a1c5-db96-4a58-8df9-958ac14ec9bf",
+      "number" : 16,
+      "content" : "    # Step 2.1:#add up all expenses for the month",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "27e43ea7-f343-4c93-9c54-f2d333cb12bd",
+      "number" : 17,
+      "content" : "    total_expenses = rent + utilities + food",
+      "commentList" : [ "This statement calculates the total expenses." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "bcf1db6b-c9f7-44e0-995e-dadd50adf1c5",
+      "number" : 18,
+      "content" : "    # Step 2.2:calculate total paycheck amount based on hours",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "8b06a1a2-ac33-4c23-89e0-5ad8da7f0702",
+      "number" : 19,
+      "content" : "    paycheck = calculate_pay(work_hours)",
+      "commentList" : [ "To get the pay amount, this statement invokes the calculate pay function." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "655fed3c-eca2-4553-a1ce-0915dce5f0c0",
+      "number" : 20,
+      "content" : "    # Step 2.3: find the current saving after getting paid",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "56f00eae-44d6-49fb-b1fb-11d6199ee2bd",
+      "number" : 21,
+      "content" : "    current_savings = current_savings + paycheck",
+      "commentList" : [ "This statement calculates the total amount of the saving" ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a9133459-823e-4402-b06e-a3ce59207bc9",
+      "number" : 22,
+      "content" : "    # Step 2.4 find the current saving left after expenses",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "65679afb-6ea6-4a20-a82c-8813a556c212",
+      "number" : 23,
+      "content" : "    current_savings = current_savings - total_expenses",
+      "commentList" : [ "This statement calculates the current amount of the saving after deducting the total expense." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "320caac2-a71a-49cc-938a-7bfe1b6cdea5",
+      "number" : 24,
+      "content" : "    return current_savings",
+      "commentList" : [ "Return the current saving." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b86317a7-9b45-4791-bab5-050b19bcfadb",
+      "number" : 25,
+      "content" : "print(\"after payday and expenses, you will have: \", budget(900, 150, 300, 41, 1500))",
+      "commentList" : [ "This statement prints the currenting saving after payday and all the expenses. We invoke the function budget to calculate the remaining savings." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "06d4d5eb-096c-4b6d-be3a-eb91956bba4e",
+      "line" : {
+        "id" : "37da7e9f-4a43-4b4b-b5e0-ebca7d131c9f",
+        "number" : 0,
+        "content" : "paycheck = calculatePay()",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "06718610-a284-4564-a5b3-b3f4ee93a4f9",
+      "line" : {
+        "id" : "8a037fcd-f0c2-4378-82be-a8e4ee46c7b9",
+        "number" : 0,
+        "content" : "paycheck = calculatePay(food)",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "f1f5eaf6-c4ad-4e6b-a547-6e2c7c93da21",
+      "line" : {
+        "id" : "10f83b72-2951-4fad-bcb7-b27c04698bb6",
+        "number" : 0,
+        "content" : "current_savings = paycheck",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "a3aebac7-55e9-436c-9438-fa76a85289a8",
+      "line" : {
+        "id" : "578f3914-632b-4b03-b63e-d19716e15508",
+        "number" : 0,
+        "content" : "current_savings = paycheck + work_hours",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "5f030c87-2691-4378-b47a-e1a6daa1e778",
+      "line" : {
+        "id" : "8b06a1a2-ac33-4c23-89e0-5ad8da7f0702",
+        "number" : 19,
+        "content" : "    paycheck = calculate_pay(work_hours)",
+        "commentList" : [ "To get the pay amount, this statement invokes the calculate pay function." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "To get the pay amount, this statement invokes the calculate pay function." ]
+    }, {
+      "id" : "8c899187-de5e-486b-8745-d35b208011c5",
+      "line" : {
+        "id" : "56f00eae-44d6-49fb-b1fb-11d6199ee2bd",
+        "number" : 21,
+        "content" : "    current_savings = current_savings + paycheck",
+        "commentList" : [ "This statement calculates the total amount of the saving" ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "This statement calculates the total amount of the saving" ]
+    } ],
+    "alternatives" : [ {
+      "id" : "a5423b39-3247-4910-8a6f-0a3b6dbab110",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "47caf8f1-4c6a-4adf-acc5-8420e92b9191",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "32dd6830-9377-4da6-a440-b2dd9b1bd517",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "facfb0d8-dbc0-4b3b-9aa6-fe654c99b1fd",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "cb763ed2-326f-452b-9fe4-5818917934e7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "939e6124-ea33-4220-a7ef-a324bd31f44b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "052da777-922c-4d34-8ec4-b57b12c54166",
+      "alternativeTileIds" : "56f00eae-44d6-49fb-b1fb-11d6199ee2bd,8b06a1a2-ac33-4c23-89e0-5ad8da7f0702",
+      "output" : "Traceback (most recent call last):\n  File \"<string>\", line 25, in <module>\n  File \"<string>\", line 19, in budget\nUnboundLocalError: local variable 'paycheck' referenced before assignment",
+      "userInput" : ""
+    }, {
+      "id" : "bc2b814c-92b5-4063-bf33-3bf6f581f938",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4df81cec-b85b-4ed0-9bc7-91d60d463df9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "435eaa90-201f-4d4d-be71-3de1f8259357",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "01e1fc01-9fcb-46f5-9ade-9c753e4b1fdd",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f7e62d81-5d03-49e0-89b0-f1888dbe5dc6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "864b229b-c3db-443e-a503-f0e7a3007aab",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "893c6964-6419-47d8-b86d-c713f86212be",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8fe1bde4-cc35-413d-954a-852b8f6e3d1d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2f082039-7eba-40da-a84f-e90c6b0c8566",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f2a6da04-b8a3-4824-96d8-0d262d338f5f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e8f99cfd-2e8c-490e-bd07-d86b5855ec65",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "288ee493-32b3-40e6-a719-5c6a3fef4729",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1df56ed4-e523-4e2a-bacc-1d33388291c0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5cff5235-3c12-4ec0-8287-a64fc6c5bf6d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fb59c762-1cac-4c8e-af04-96e0ceed4766",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "21ac73cd-40ef-4494-a5a3-c8362468ae78",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0ccd2841-61a8-41ac-a044-e8573c8fc5e6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "05db700e-7a3e-4d2a-a69a-a47e7f354aae",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ff732341-e6b5-4fd3-9409-22c1397aa9a4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "85897f83-5259-4028-995a-6aebf40fa4b4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "edc09b38-e0b4-4895-bb00-f80b97aba323",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5e57fb63-acbf-485d-b6c2-a474a4dcc8d8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

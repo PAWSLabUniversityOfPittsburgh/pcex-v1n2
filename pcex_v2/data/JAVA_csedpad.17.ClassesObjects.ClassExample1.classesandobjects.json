@@ -1,0 +1,88 @@
+{
+  "id" : "c3828221-ac75-4953-ad2c-12ffee827e9a",
+  "language" : "JAVA",
+  "activityName" : "csedpad.17.ClassesObjects.ClassExample1.classesandobjects",
+  "activityGoals" : [ {
+    "id" : "fa3efdd5-9321-4d87-b997-7417aa056f01",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.17.ClassesObjects.ClassExample1.classesandobjects",
+    "fileName" : "BagDetail.java",
+    "goalDescription" : "This program creates two objects of BagDetail which will get the total number of balls from the bags.",
+    "correctOutput" : "5\n5\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "8f633355-ad2a-4ae7-8e05-a787c6dffc61",
+      "number" : 1,
+      "content" : "public class BagDetail {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "8872575b-98e4-40b7-8c14-38cf1e305967",
+      "number" : 2,
+      "content" : "//Store the total number of balls in the bag.",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "83522864-bfea-4773-a66c-d98568a8fbb9",
+      "number" : 3,
+      "content" : "\tint totalBalls = 5;",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "be5583d5-086e-4125-9664-5de71b646170",
+      "number" : 4,
+      "content" : "  \tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "54895d0b-dd4b-4211-863b-019dd617beda",
+      "number" : 5,
+      "content" : "//Creating objects of the class BagDetail to get the state and behavior of it.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7d963060-e81d-4b9c-9bb7-98ac24f9895c",
+      "number" : 6,
+      "content" : "\t    BagDetail countOne = new BagDetail();",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "fd92d47a-c6d7-4d19-9ed2-3eda7007ff3e",
+      "number" : 7,
+      "content" : "\t    BagDetail countTwo = new BagDetail();",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "09972e01-529d-42a0-84d9-2861354ef668",
+      "number" : 8,
+      "content" : "\t    System.out.println(countOne.totalBalls);",
+      "commentList" : [ "Calls the variable of the class BagDetail and prints the total number of balls in the bag. question_1: What variable countOne calls? answer_1: countOne calls variable totalBalls and prints 5. question_2: What variable countTwo calls? answer_2: countTwo calls variable totalBalls and prints 5." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "76e5ac7b-d01c-4c85-994e-828f757f4c51",
+      "number" : 9,
+      "content" : "\t    System.out.println(countTwo.totalBalls);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0976f97d-9f58-4bff-a77c-88eba1beba33",
+      "number" : 10,
+      "content" : "  \t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "532fedd7-5d89-4f96-8561-5301c760966e",
+      "number" : 11,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

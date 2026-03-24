@@ -1,0 +1,178 @@
+{
+  "id" : "2314ac35-e197-4d1c-a0ad-bccb9f5d03b0",
+  "language" : "JAVA",
+  "activityName" : "csedpad.10.DoWhile.do-whileloops",
+  "activityGoals" : [ {
+    "id" : "d68e4c99-fcdd-4345-81dc-a2c687ee6acc",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.10.DoWhile.do-whileloops",
+    "fileName" : "GuessHowManyFloors.java",
+    "goalDescription" : "Repeatedly prompt the user to guess the number of floors in the world's tallest building, the Burj Khalifa in Dubai. Each time the user enters an incorrect guess, tell them if their guess was too low or too high, and ask them to guess again. If the user enters the correct answer, congratulate them, and the game is over. A user can give up by entering -1.",
+    "correctOutput" : "java.util.NoSuchElementException\njava.base/java.util.Scanner.throwFor(Scanner.java:937)\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "8be3a7e1-4d2f-4f8a-97c5-95bc738762e6",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c10b1480-1f74-4c33-b03e-c2bba99913a5",
+      "number" : 2,
+      "content" : "public class GuessHowManyFloors {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f9921564-5173-4464-bdd8-a4ab37eedc8a",
+      "number" : 3,
+      "content" : "    public static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "5cb15189-1e09-4b82-ac68-45a2e591382d",
+      "number" : 4,
+      "content" : "//Declare and initialize a variable that holds the correct answer (CORRECT_ANSWER) and a variable for storing user's guess (guess), and instantiate a Scanner object for accepting user input (scan).",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3da74695-af57-44d8-b347-ff699cc1a3d1",
+      "number" : 5,
+      "content" : "        final int CORRECT_ANSWER = 163;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "41c34bde-e70e-4d0a-ab19-d599d66cb7f3",
+      "number" : 6,
+      "content" : "        int guess = 0;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "80cc2f6f-a70d-499e-bc80-89bca9c6b1af",
+      "number" : 7,
+      "content" : "        Scanner scan = new Scanner(System.in);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "89020646-40ed-4e5a-82c0-5178afbafd21",
+      "number" : 8,
+      "content" : "//Prompt the user to input a guess as to the number of floors in the Burj Khalifa, and until they get the correct answer or enter -1 to give up, print a message telling them whether their guess was too high or too low and prompt them again.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "508fb0de-e9bb-4186-930c-0ba5bd162974",
+      "number" : 9,
+      "content" : "        do {",
+      "commentList" : [ "Unlike while and for loops, the body of a do-while loop executes first, before a conditional is checked." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a7e6d172-6223-4e90-b502-b2d9ed916295",
+      "number" : 10,
+      "content" : "            System.out.print(\"\\nHow many floors does the world's tallest building, the Burj Khalifa in Dubai, have? (Enter -1 to give up.)\\n> \");",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "ae0db905-e0a2-4b82-ad82-a50ec2364261",
+      "number" : 11,
+      "content" : "            guess = scan.nextInt();",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "1de13510-dd91-4505-b902-2bda97acf898",
+      "number" : 12,
+      "content" : "            if (guess < CORRECT_ANSWER && guess != -1) {",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "f7fd8fb5-f9bd-4298-bc2a-ee3fd3c1b394",
+      "number" : 13,
+      "content" : "                System.out.println(\"\\nToo low!\\nSorry, try again...\");",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "9895400f-6737-4d9b-b5fb-c57a2ee14e4c",
+      "number" : 14,
+      "content" : "            } else if (guess > CORRECT_ANSWER && guess != -1) {",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "a74533e2-3d07-473b-b2c6-249b8bf501d0",
+      "number" : 15,
+      "content" : "                System.out.println(\"\\nToo high!\\nSorry, try again...\");",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "05c968a8-7461-472b-8d8f-8893d84e13cf",
+      "number" : 16,
+      "content" : "            }",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "eb04586f-e053-43f6-80ea-0641561f763d",
+      "number" : 17,
+      "content" : "        } while (guess != CORRECT_ANSWER && guess != -1);",
+      "commentList" : [ "Check the conditional (guess != CORRECT_ANSWER && guess != -1), and if it evaluates to true, repeat the loop body; otherwise, if it evaluates to false, drop out of the loop. Note that a semicolon (;) must be placed on the end of a do-while loop -- it is easy to forget!" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9997900f-20c1-4755-8b7d-47b5b86407bc",
+      "number" : 18,
+      "content" : "        scan.close();",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ccb554ac-c864-4cfa-b8b3-a46aaf91ffb7",
+      "number" : 19,
+      "content" : "//Display the correct answer, and if the user answered correctly, congratulate them.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "263570fa-24d6-49d6-a419-e6e2a7d83cce",
+      "number" : 20,
+      "content" : "        System.out.println(\"\");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8ea079f5-59c5-4603-b9fa-1f00b0f7fbcc",
+      "number" : 21,
+      "content" : "        if (guess == CORRECT_ANSWER) {",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b02199d5-53f0-4d03-b527-e01dbbb7da02",
+      "number" : 22,
+      "content" : "            System.out.println(\"Congratulations! You got it right!\");",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "56d9cba1-175c-40a1-91da-db38f26763ae",
+      "number" : 23,
+      "content" : "        }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0226e554-afb8-41be-9be8-9d91f1c8fc1c",
+      "number" : 24,
+      "content" : "        System.out.println(\"The number of floors in the Burj Khalifa is 163.\");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "15a7867c-c898-4003-a22e-6fb16238cf17",
+      "number" : 25,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b75c0047-6c0b-42ff-a34b-4f971d7eb520",
+      "number" : 26,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

@@ -1,0 +1,76 @@
+{
+  "id" : "990a9e60-7c11-42c1-86bf-ed68a6cb7eab",
+  "language" : "JAVA",
+  "activityName" : "csedpad.04.StringClass.strings",
+  "activityGoals" : [ {
+    "id" : "e63d3a41-5d18-446b-832b-1b7fa802bf1f",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.04.StringClass.strings",
+    "fileName" : "ChangeCase.java",
+    "goalDescription" : "Given a person name, this program converts the name into uppercase and lowercase.",
+    "correctOutput" : "CRISTIANO RONALDO\ncristiano ronaldo\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "840623b1-f29f-4b3a-babe-9bbcc3ed578a",
+      "number" : 1,
+      "content" : "public class ChangeCase {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6b988336-a1f8-489a-919f-57fc1a006023",
+      "number" : 2,
+      "content" : "  public static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a003b1c7-a645-48f1-aa76-581ee39efc08",
+      "number" : 3,
+      "content" : "//Declare a variable called fullName to hold the name of a person.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9ff99e00-0af6-4256-86ed-077b8deabad8",
+      "number" : 4,
+      "content" : "    String fullName = \"Cristiano Ronaldo\";",
+      "commentList" : [ "String variable is declared using the keyword String. question_1: How is string variable declared? answer_1: String variable is declared using the keyword String." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a6ee96e1-5df0-44d1-b527-b666afa9754d",
+      "number" : 5,
+      "content" : "//Convert the name of the person into uppercase and lowercase and print the name in respective cases.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a5fc255d-ce7a-4d50-a6f2-f5a679859d06",
+      "number" : 6,
+      "content" : "    System.out.println(fullName.toUpperCase());",
+      "commentList" : [ "Variable fullName is converted to uppercase and the result is printed. question_1: Please explain what the following code block does? answer_2: Variable fullName is converted to uppercase and the result is printed." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "01f541b9-012a-4cbe-b4d9-ad460a23f6c0",
+      "number" : 7,
+      "content" : "    System.out.println(fullName.toLowerCase());",
+      "commentList" : [ "Variable fullName is converted to lowercase and the result is printed. question_1: Please explain what the following code block does? answer_2: Variable fullName is converted to lowercase and the result is printed." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e8cf6d62-f3bd-4470-923f-e1578ddb3f59",
+      "number" : 8,
+      "content" : "  }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "7944d0cd-a55a-4c7e-a290-b42209440022",
+      "number" : 9,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

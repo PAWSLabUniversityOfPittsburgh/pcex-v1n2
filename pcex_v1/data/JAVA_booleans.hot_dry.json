@@ -1,0 +1,696 @@
+{
+  "id" : "4209a11c-5221-45a6-861f-cd84b6d569da",
+  "language" : "JAVA",
+  "activityName" : "booleans.hot_dry",
+  "activityGoals" : [ {
+    "id" : "86eb4f42-86a0-4387-8d44-d8a8fbcaec17",
+    "name" : "Determining the Weather Condition (Case 1)",
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "booleans.hot_dry",
+    "fileName" : "JBooleanDryHot1.java",
+    "goalDescription" : "Construct a program that determines whether it is both too hot and too dry based on the inputs that it receives from the user.",
+    "correctOutput" : "Enter whether it is too hot (true or false):\nEnter whether it is too dry (true or false):\ntrue\n",
+    "userInputList" : [ "true", "true" ],
+    "userInput" : "true true",
+    "lineList" : [ {
+      "id" : "3f218042-74f3-45bc-95e6-609b4392e41f",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9bc13866-9a8c-498e-b66f-bf992d2e2b56",
+      "number" : 2,
+      "content" : "public class JBooleanDryHot1 {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "432a7b5f-bfcc-4848-917a-3674b550b040",
+      "number" : 3,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "84c21f86-2932-4e7b-98ab-071cf01e5a7d",
+      "number" : 4,
+      "content" : "\t\t//Step 1: Read the user inputs",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0f7fa01c-e4f2-4b55-aa55-f7bc671e16ba",
+      "number" : 5,
+      "content" : "\t\tScanner scan = new Scanner(System.in);",
+      "commentList" : [ "We need to read and process the values that the user enters. To read the input values from the user, we need to define a Scanner object.", "We can create a Scanner object using the operator new, as shown in this statement. The System.in object represents the standard input stream, which by default is the keyboard. It tells the java compiler that the input will be provided through keyboard." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "fcb15c74-4068-4070-b499-9da2c25156cf",
+      "number" : 6,
+      "content" : "\t\tSystem.out.println(\"Enter whether it is too hot (true or false):\");",
+      "commentList" : [ "We prompt the user to enter whether it is too hot." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "dd54eb9e-7cbc-4c66-8a33-ca28e961bb06",
+      "number" : 7,
+      "content" : "\t\tboolean tooHot = scan.nextBoolean();\t",
+      "commentList" : [ "We need to read whether it is too hot and store it in a variable. We read whether it is too hot by calling the nextBoolean() method because this input is a boolean. The variable tooHot is true when it is too hot, and false otherwise.", "Note that if the user provides a non-boolean value, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., boolean." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5e51f7e5-1df1-4bb8-adc9-a42665f1d93e",
+      "number" : 8,
+      "content" : "\t\tSystem.out.println(\"Enter whether it is too dry (true or false):\");",
+      "commentList" : [ "We prompt the user to enter whether it is too dry." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "74d8b73a-60d3-4941-8663-cbf6d04bf8d9",
+      "number" : 9,
+      "content" : "\t\tboolean tooDry = scan.nextBoolean();\t\t",
+      "commentList" : [ "We need to read whether it is too dry and store it in a variable. We read whether it is too dry by calling the nextBoolean() method because this input is a boolean. The variable tooDry is true when it is too dry, and false otherwise.", "Note that if the user provides a non-boolean value, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., boolean." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "36476c96-ba5e-468e-a868-5b6300d7cecc",
+      "number" : 10,
+      "content" : "\t\tscan.close();",
+      "commentList" : [ "We close the scanner as we do not want to process any input from the user in the rest of the program." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "150faf50-62f3-4dfb-a098-b14a9b464f9d",
+      "number" : 11,
+      "content" : "\t\t//Step 2: Write the boolean expression to determine whether it is both too hot and too dry",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "702ed299-3da4-4d17-a395-1b196af783fa",
+      "number" : 12,
+      "content" : "\t\tboolean value = tooHot && tooDry;",
+      "commentList" : [ "We need two conditions to determine whether it is too hot and too dry. We use the && operator (called and) to combine the two conditions. The first condition is to test if it is too hot and the second condition is to test if it is too dry.", "Note that the && operator yields the result true if both conditions are true." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "64de5236-9cae-4a68-b58d-ef9cadf6a33a",
+      "number" : 13,
+      "content" : "\t\tSystem.out.println(value);",
+      "commentList" : [ "This statement prints true/false depending on whether it is too hot and too dry. The printed value is followed by an end-of-line character in the end." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2a3b69f5-9d0b-4769-a794-db344b887f28",
+      "number" : 14,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d17bfd85-00ec-43c5-8f96-40f2afacb965",
+      "number" : 15,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "3870d9ac-7e65-4ffd-9c4a-b614d152d5ec",
+      "line" : {
+        "id" : "6fc669e7-545c-4590-9780-a91f378b7de9",
+        "number" : 0,
+        "content" : "boolean value = !(tooHot && tooDry);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "3fcfb888-6405-4cb3-8639-4f03a7a48b0e",
+      "line" : {
+        "id" : "5b2b52a3-1450-4e18-a30b-dc7d9afb14ad",
+        "number" : 0,
+        "content" : "boolean value = !(tooHot || tooDry);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "9de51fa9-fe4f-4673-b715-dd0c6b715a9d",
+      "line" : {
+        "id" : "83b3e7b3-8db6-4cbb-82cb-f592c54a3e29",
+        "number" : 0,
+        "content" : "boolean value = !tooHot || !tooDry;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "94e6aff3-198e-44fb-8c99-5a030a6630aa",
+      "line" : {
+        "id" : "aabb9bbd-744c-4d14-b2d5-eb24fdb4762e",
+        "number" : 0,
+        "content" : "boolean value = !tooHot && tooDry;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "3828d7c9-06ff-45df-9980-e4d8260abccf",
+      "line" : {
+        "id" : "702ed299-3da4-4d17-a395-1b196af783fa",
+        "number" : 12,
+        "content" : "\t\tboolean value = tooHot && tooDry;",
+        "commentList" : [ "We need two conditions to determine whether it is too hot and too dry. We use the && operator (called and) to combine the two conditions. The first condition is to test if it is too hot and the second condition is to test if it is too dry.", "Note that the && operator yields the result true if both conditions are true." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need two conditions to determine whether it is too hot and too dry. We use the && operator (called and) to combine the two conditions. The first condition is to test if it is too hot and the second condition is to test if it is too dry.", "Note that the && operator yields the result true if both conditions are true." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "9eb6b840-3001-4feb-80d8-2762432551a6",
+    "name" : "Determining the Weather Condition (Case 2)",
+    "order" : 1,
+    "language" : "JAVA",
+    "activityName" : "booleans.hot_dry",
+    "fileName" : "JBooleanDryHot2.java",
+    "goalDescription" : "Construct a program that determines whether it is either too hot or too dry (or both) based on the inputs that it receives from the user.",
+    "correctOutput" : "Enter whether it is too hot (true or false):\nEnter whether it is too dry (true or false):\ntrue\n",
+    "userInputList" : [ "false", "true" ],
+    "userInput" : "false true",
+    "lineList" : [ {
+      "id" : "1660dbd9-13ea-4536-b23e-628b4045c8b0",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "72c9f1a2-1254-4e26-a549-8de1a3c1e263",
+      "number" : 2,
+      "content" : "public class JBooleanDryHot2 {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f9b64365-0bc3-4720-986e-cefa7541f0e9",
+      "number" : 3,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "5c1cddf5-818c-44c8-8005-49caf03d241c",
+      "number" : 4,
+      "content" : "\t\t//Step 1: Read the user inputs",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d2adf387-9df9-4fb6-abe6-c4f7bfaee1b1",
+      "number" : 5,
+      "content" : "\t\tScanner scan = new Scanner(System.in);",
+      "commentList" : [ "We need to read and process the values that the user enters. To read the input values from the user, we need to define a Scanner object.", "We can create a Scanner object using the operator new, as shown in this statement. The System.in object represents the standard input stream, which by default is the keyboard. It tells the java compiler that the input will be provided through keyboard." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b44a3628-9af1-4497-a78f-6379472bb2de",
+      "number" : 6,
+      "content" : "\t\tSystem.out.println(\"Enter whether it is too hot (true or false):\");",
+      "commentList" : [ "We prompt the user to enter whether it is too hot." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "206453a4-bd9e-4f37-bbfb-7e40cbc5b5fb",
+      "number" : 7,
+      "content" : "\t\tboolean tooHot = scan.nextBoolean();\t",
+      "commentList" : [ "We need to read whether it is too hot and store it in a variable. We read whether it is too hot by calling the nextBoolean() method because this input is a boolean. The variable tooHot is true when it is too hot, and false otherwise.", "Note that if the user provides a non-boolean value, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., boolean." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d9701fff-79ca-4257-af78-391369a86c3e",
+      "number" : 8,
+      "content" : "\t\tSystem.out.println(\"Enter whether it is too dry (true or false):\");",
+      "commentList" : [ "We prompt the user to enter whether it is too dry." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "81dd3dd2-cecc-47c5-893c-01dd4438ecbb",
+      "number" : 9,
+      "content" : "\t\tboolean tooDry = scan.nextBoolean();\t\t",
+      "commentList" : [ "We need to read whether it is too dry and store it in a variable. We read whether it is too dry by calling the nextBoolean() method because this input is a boolean. The variable tooDry is true when it is too dry, and false otherwise.", "Note that if the user provides a non-boolean value, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., boolean." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "21eeb32d-e3d6-41ba-acf9-0ec56e2e6c40",
+      "number" : 10,
+      "content" : "\t\tscan.close();",
+      "commentList" : [ "We close the scanner as we do not want to process any input from the user in the rest of the program." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a50cc28d-4b7f-4358-b2b9-1071766b878f",
+      "number" : 11,
+      "content" : "\t\t//Step 2: Write the boolean expression to determine whether it is either too hot or too dry (or both)",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "96b2df76-5dca-433d-953e-c032b46d2909",
+      "number" : 12,
+      "content" : "\t\tboolean value = tooHot || tooDry;",
+      "commentList" : [ "We need two conditions to determine whether it is either too hot or too dry (or both). We use the || operator (called or) to combine the two conditions. The first condition is to test if it is too hot and the second condition is to test if it is too dry.", "Note that the || operator yields the result true if at least one of the conditions is true." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2ff038f8-7c4d-49e8-bb5e-6f221a753185",
+      "number" : 13,
+      "content" : "\t\tSystem.out.println(value);",
+      "commentList" : [ "This statement prints true/false depending on whether it is either too hot or too dry (or both). The printed value is followed by an end-of-line character in the end." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c85dabba-d57e-4769-9244-9ba9bb22ceb8",
+      "number" : 14,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "f2225a10-174b-4378-b28a-63de4c80447e",
+      "number" : 15,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "a97d257f-ad40-4d16-904c-700afdd667b7",
+      "line" : {
+        "id" : "58ca33ab-ef45-42a7-aa71-35fb9a01f75a",
+        "number" : 0,
+        "content" : "boolean value = tooHot && tooDry;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "cd7ebd00-aafb-43bc-a81d-5b8e33543b11",
+      "line" : {
+        "id" : "7aa9b295-ad6b-4377-9938-2ff5d27fcd0e",
+        "number" : 0,
+        "content" : "boolean value = tooHot && !tooDry;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "156e633c-2f48-4789-a71e-a86a34132a5e",
+      "line" : {
+        "id" : "44ad67e8-201e-4338-98f3-f02dc6f8dea3",
+        "number" : 0,
+        "content" : "boolean value = tooHot || !tooDry;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "6b80b330-e964-4d7d-b1fb-9e270810cfcf",
+      "line" : {
+        "id" : "bf0f65dc-7c6f-4e4e-a966-1c1b637f5b86",
+        "number" : 0,
+        "content" : "boolean value = !(tooHot || tooDry);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "b9d98f5e-ad9d-4710-8b31-873b11f27902",
+      "line" : {
+        "id" : "96b2df76-5dca-433d-953e-c032b46d2909",
+        "number" : 12,
+        "content" : "\t\tboolean value = tooHot || tooDry;",
+        "commentList" : [ "We need two conditions to determine whether it is either too hot or too dry (or both). We use the || operator (called or) to combine the two conditions. The first condition is to test if it is too hot and the second condition is to test if it is too dry.", "Note that the || operator yields the result true if at least one of the conditions is true." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need two conditions to determine whether it is either too hot or too dry (or both). We use the || operator (called or) to combine the two conditions. The first condition is to test if it is too hot and the second condition is to test if it is too dry.", "Note that the || operator yields the result true if at least one of the conditions is true." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "f848beb5-b986-4571-a60a-416aa7ce3138",
+      "alternativeTileIds" : "7aa9b295-ad6b-4377-9938-2ff5d27fcd0e",
+      "output" : "Enter whether it is too hot (true or false):\nEnter whether it is too dry (true or false):\nfalse\n",
+      "userInput" : "false true"
+    }, {
+      "id" : "e880689b-a110-4161-89fa-592d43fb0af5",
+      "alternativeTileIds" : "44ad67e8-201e-4338-98f3-f02dc6f8dea3",
+      "output" : "Enter whether it is too hot (true or false):\nEnter whether it is too dry (true or false):\nfalse\n",
+      "userInput" : "false true"
+    }, {
+      "id" : "c2fd54de-0cfa-4329-b95b-3569ad2e4e96",
+      "alternativeTileIds" : "bf0f65dc-7c6f-4e4e-a966-1c1b637f5b86",
+      "output" : "Enter whether it is too hot (true or false):\nEnter whether it is too dry (true or false):\nfalse\n",
+      "userInput" : "false true"
+    }, {
+      "id" : "501f978f-155f-4644-b86a-3a01b7691e4e",
+      "alternativeTileIds" : "58ca33ab-ef45-42a7-aa71-35fb9a01f75a",
+      "output" : "Enter whether it is too hot (true or false):\nEnter whether it is too dry (true or false):\nfalse\n",
+      "userInput" : "false true"
+    } ],
+    "fullyWorkedOut" : false
+  }, {
+    "id" : "4678affb-aaf6-4171-9cb7-a0fd87af71fa",
+    "name" : "Determining the Weather Condition (Case 3)",
+    "order" : 2,
+    "language" : "JAVA",
+    "activityName" : "booleans.hot_dry",
+    "fileName" : "JBooleanDryHot3.java",
+    "goalDescription" : "Construct a program that determines whether it is too hot but not too dry based on the inputs that it receives from the user.",
+    "correctOutput" : "Enter whether it is too hot (true or false):\nEnter whether it is too dry (true or false):\ntrue\n",
+    "userInputList" : [ "true", "false" ],
+    "userInput" : "true false",
+    "lineList" : [ {
+      "id" : "1be173ef-9cec-47d8-8028-9af6e86cad1b",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c4d9b9bc-5b6e-4733-8ff2-ee7c23fb710e",
+      "number" : 2,
+      "content" : "public class JBooleanDryHot3 {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b57707a5-89c2-4cf6-8701-3b5ca8d90f78",
+      "number" : 3,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "097861cf-60d8-44df-a488-1edca835cd0e",
+      "number" : 4,
+      "content" : "\t\t//Step 1: Read the user inputs",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ebc738da-3ce0-43f6-ad2d-31a95d5f7fc4",
+      "number" : 5,
+      "content" : "\t\tScanner scan = new Scanner(System.in);",
+      "commentList" : [ "We need to read and process the values that the user enters. To read the input values from the user, we need to define a Scanner object.", "We can create a Scanner object using the operator new, as shown in this statement. The System.in object represents the standard input stream, which by default is the keyboard. It tells the java compiler that the input will be provided through keyboard." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2bc6d610-4c42-4fa8-8a38-1edc2af3e6c7",
+      "number" : 6,
+      "content" : "\t\tSystem.out.println(\"Enter whether it is too hot (true or false):\");",
+      "commentList" : [ "We prompt the user to enter whether it is too hot." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "661b2cff-2c93-40c6-94cf-4dbb39fec095",
+      "number" : 7,
+      "content" : "\t\tboolean tooHot = scan.nextBoolean();\t",
+      "commentList" : [ "We need to read whether it is too hot and store it in a variable. We read whether it is too hot by calling the nextBoolean() method because this input is a boolean. The variable tooHot is true when it is too hot, and false otherwise.", "Note that if the user provides a non-boolean value, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., boolean." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a4034e40-b130-4e0b-83ca-8f27a6d6ad76",
+      "number" : 8,
+      "content" : "\t\tSystem.out.println(\"Enter whether it is too dry (true or false):\");",
+      "commentList" : [ "We prompt the user to enter whether it is too dry." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "751f1c1b-b8cf-493a-88a4-aa67f0613ac1",
+      "number" : 9,
+      "content" : "\t\tboolean tooDry = scan.nextBoolean();\t\t",
+      "commentList" : [ "We need to read whether it is too dry and store it in a variable. We read whether it is too dry by calling the nextBoolean() method because this input is a boolean. The variable tooDry is true when it is too dry, and false otherwise.", "Note that if the user provides a non-boolean value, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., boolean." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ae260123-b0aa-4a95-a397-644b05cc576a",
+      "number" : 10,
+      "content" : "\t\tscan.close();",
+      "commentList" : [ "We close the scanner as we do not want to process any input from the user in the rest of the program." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8c578a2b-79cd-45c0-8029-8c27affa394e",
+      "number" : 11,
+      "content" : "\t\t//Step 2: Write the boolean expression to determine whether it is too hot but not too dry",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7c6567d4-79cb-4e4d-99e6-131144f04410",
+      "number" : 12,
+      "content" : "\t\tboolean value = tooHot && !tooDry;",
+      "commentList" : [ "We need two conditions to determine whether it is too hot but not too dry. We use the && operator (called and) to combine the two conditions. The first condition is to test if it is too hot and the second condition is to test if it is not too dry.", "We test whether it is not too dry by inverting the condition that tests whether it is too dry. Note that we invert the condition by using ! (not) operator.", "Note that the && operator yields the result true if both conditions are true. Also, note that the ! operator takes a single condition and evaluates to true if that condition is false and to false if the condition is true. " ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4c3f1f1f-bded-4177-9274-d4482f4411bc",
+      "number" : 13,
+      "content" : "\t\tSystem.out.println(value);",
+      "commentList" : [ "This statement prints true/false depending on whether it is too hot but not too dry. The printed value is followed by an end-of-line character in the end." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1a12da6d-07aa-465a-a454-2a34c0eea7d5",
+      "number" : 14,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "355fa990-465c-4015-b7e2-85b9be7c6805",
+      "number" : 15,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "b4e761dc-f5bb-45f5-ae8f-55203f91ca87",
+      "line" : {
+        "id" : "4a44c755-752a-4f8c-9710-3946bb59478c",
+        "number" : 0,
+        "content" : "boolean value = tooHot && tooDry;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "a23ed498-5a0c-46ee-bda8-d756d9adcb40",
+      "line" : {
+        "id" : "3476b87d-7905-47cd-ad24-89805ec0f90a",
+        "number" : 0,
+        "content" : "boolean value = !tooHot || tooDry;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "6b47e903-4acd-432a-8349-459ae9007ce1",
+      "line" : {
+        "id" : "a4b6a526-475d-40aa-93af-0dba99bc9eef",
+        "number" : 0,
+        "content" : "boolean value = !tooHot && tooDry;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "91718701-55e9-4ede-80c2-0766b9284433",
+      "line" : {
+        "id" : "ce1d7665-bff5-4283-a685-e49b54473a9f",
+        "number" : 0,
+        "content" : "boolean value = !(tooHot || tooDry);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "4f8d2ebb-5b85-4942-998b-f404f50960ef",
+      "line" : {
+        "id" : "7c6567d4-79cb-4e4d-99e6-131144f04410",
+        "number" : 12,
+        "content" : "\t\tboolean value = tooHot && !tooDry;",
+        "commentList" : [ "We need two conditions to determine whether it is too hot but not too dry. We use the && operator (called and) to combine the two conditions. The first condition is to test if it is too hot and the second condition is to test if it is not too dry.", "We test whether it is not too dry by inverting the condition that tests whether it is too dry. Note that we invert the condition by using ! (not) operator.", "Note that the && operator yields the result true if both conditions are true. Also, note that the ! operator takes a single condition and evaluates to true if that condition is false and to false if the condition is true. " ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need two conditions to determine whether it is too hot but not too dry. We use the && operator (called and) to combine the two conditions. The first condition is to test if it is too hot and the second condition is to test if it is not too dry.", "We test whether it is not too dry by inverting the condition that tests whether it is too dry. Note that we invert the condition by using ! (not) operator.", "Note that the && operator yields the result true if both conditions are true. Also, note that the ! operator takes a single condition and evaluates to true if that condition is false and to false if the condition is true. " ]
+    } ],
+    "alternatives" : [ {
+      "id" : "a372ed19-b149-4a6b-a9c6-8c7023f8bb97",
+      "alternativeTileIds" : "a4b6a526-475d-40aa-93af-0dba99bc9eef",
+      "output" : "Enter whether it is too hot (true or false):\nEnter whether it is too dry (true or false):\nfalse\n",
+      "userInput" : "true false"
+    }, {
+      "id" : "24f82f8b-2a2d-4cf2-a10f-8de0ff6e8246",
+      "alternativeTileIds" : "ce1d7665-bff5-4283-a685-e49b54473a9f",
+      "output" : "Enter whether it is too hot (true or false):\nEnter whether it is too dry (true or false):\nfalse\n",
+      "userInput" : "true false"
+    }, {
+      "id" : "6bb6a2cc-7930-4b7c-9087-57c9809dfd3d",
+      "alternativeTileIds" : "3476b87d-7905-47cd-ad24-89805ec0f90a",
+      "output" : "Enter whether it is too hot (true or false):\nEnter whether it is too dry (true or false):\nfalse\n",
+      "userInput" : "true false"
+    }, {
+      "id" : "9cd42507-9578-4173-bc83-47eabf043adb",
+      "alternativeTileIds" : "4a44c755-752a-4f8c-9710-3946bb59478c",
+      "output" : "Enter whether it is too hot (true or false):\nEnter whether it is too dry (true or false):\nfalse\n",
+      "userInput" : "true false"
+    } ],
+    "fullyWorkedOut" : false
+  }, {
+    "id" : "a86f7f83-8481-4e34-858f-312a35aab330",
+    "name" : "Determining the Weather Condition (Case 4)",
+    "order" : 3,
+    "language" : "JAVA",
+    "activityName" : "booleans.hot_dry",
+    "fileName" : "JBooleanDryHot4.java",
+    "goalDescription" : "Construct a program that determines whether it is either too hot or too dry but not both based on the inputs that it receives from the user.",
+    "correctOutput" : "Enter whether it is too hot (true or false):\nEnter whether it is too dry (true or false):\ntrue\n",
+    "userInputList" : [ "false", "true" ],
+    "userInput" : "false true",
+    "lineList" : [ {
+      "id" : "8465d14f-75d5-4e64-902e-0e96dbcb920c",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b952ced3-ea13-4f3a-a0eb-9d324e64601f",
+      "number" : 2,
+      "content" : "public class JBooleanDryHot4 {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "1649dd55-3119-48b7-a2a4-5dd9820e879a",
+      "number" : 3,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "22f5a977-a817-46ff-80f5-be310d0751ed",
+      "number" : 4,
+      "content" : "\t\t//Step 1: Read the user inputs",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ada5c265-3532-4950-af67-b8dd6a9b4fda",
+      "number" : 5,
+      "content" : "\t\tScanner scan = new Scanner(System.in);",
+      "commentList" : [ "We need to read and process the values that the user enters. To read the input values from the user, we need to define a Scanner object.", "We can create a Scanner object using the operator new, as shown in this statement. The System.in object represents the standard input stream, which by default is the keyboard. It tells the java compiler that the input will be provided through keyboard." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "115ce422-042b-4ff2-987d-a9e64216590b",
+      "number" : 6,
+      "content" : "\t\tSystem.out.println(\"Enter whether it is too hot (true or false):\");",
+      "commentList" : [ "We prompt the user to enter whether it is too hot." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7b87dc06-3b7b-4369-95f7-f4b9cf044b0e",
+      "number" : 7,
+      "content" : "\t\tboolean tooHot = scan.nextBoolean();\t",
+      "commentList" : [ "We need to read whether it is too hot and store it in a variable. We read whether it is too hot by calling the nextBoolean() method because this input is a boolean. The variable tooHot is true when it is too hot, and false otherwise.", "Note that if the user provides a non-boolean value, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., boolean." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "029a5c8b-21e1-41b5-a135-6578af529d06",
+      "number" : 8,
+      "content" : "\t\tSystem.out.println(\"Enter whether it is too dry (true or false):\");",
+      "commentList" : [ "We prompt the user to enter whether it is too dry." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b1fd18a5-9887-46dc-a483-3aa8e4cf461c",
+      "number" : 9,
+      "content" : "\t\tboolean tooDry = scan.nextBoolean();\t\t",
+      "commentList" : [ "We need to read whether it is too dry and store it in a variable. We read whether it is too dry by calling the nextBoolean() method because this input is a boolean. The variable tooDry is true when it is too dry, and false otherwise.", "Note that if the user provides a non-boolean value, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., boolean." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f4ebd301-1410-4e43-a966-4039a3f12a2c",
+      "number" : 10,
+      "content" : "\t\tscan.close();",
+      "commentList" : [ "We close the scanner as we do not want to process any input from the user in the rest of the program." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "59db23aa-132f-40b6-8db3-a0408b5b4e3b",
+      "number" : 11,
+      "content" : "\t\t//Step 2: Write the boolean expression to determine whether it is either too hot or too dry but not both.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8e65fc05-4b87-4fff-975e-5eb212fde5b8",
+      "number" : 12,
+      "content" : "\t\tboolean value1 = (tooHot || tooDry) && !(tooHot && tooDry);",
+      "commentList" : [ "We need one condition to determine whether it is either too hot or too dry and another condition to test if it is not both too dry and too hot. We use the && operator (called and) to combine these two conditions.", "(tooHot || tooDry): We need to combine the tooHot and tooDry conditions using the || (called or) operator because it yields true when at least one condition is true.<br><br>!(tooHot && tooDry): We check if it's not both tooHot and tooDry by inverting the condition that checks if it's both too hot and too dry. We invert the condition by using ! (not) operator.", "Note that the && operator yields the result true if both conditions are true. The || operator, on the other hand, yields the result true if at least one of the conditions is true. Also, note that the ! operator takes a single condition and evaluates to true if that condition is false and to false if the condition is true. " ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7141deec-240c-419c-a227-51ce1190f0f3",
+      "number" : 13,
+      "content" : "\t\tboolean value2 = tooHot ^ tooDry;",
+      "commentList" : [ "This is a simpler way to check if it is either too hot or too dry but not both. In this expression we combine the conditions using the ^ (called XOR) operator.", "The ^ operator yields the result true if and only if one condition is true but not both." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "84c17d97-9766-461c-bae4-d3b9b89f340f",
+      "number" : 14,
+      "content" : "\t\tSystem.out.println(value1);",
+      "commentList" : [ "This statement prints true/false depending on whether it is either too hot or too dry but not both. The printed text is followed by an end-of-line character in the end. Note that we get the same output if we print the value of variable value2." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "54ae3a6e-cf1c-4933-947a-dc166579a210",
+      "number" : 15,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "75c76c8a-d984-47ea-84b9-d12d9ba41adb",
+      "number" : 16,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "5cdf6933-357c-4ed8-ac41-1f4ddac9a114",
+      "line" : {
+        "id" : "2ad98a6c-c9b0-4403-bdad-806b932d99d8",
+        "number" : 0,
+        "content" : "boolean value1 = !(tooHot || tooDry);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "65e8b00e-3525-4dee-b4d2-3f0800f6898d",
+      "line" : {
+        "id" : "c806505c-9340-470f-9cc1-0837138d0093",
+        "number" : 0,
+        "content" : "boolean value1 = (tooHot || tooDry) && (tooHot && tooDry);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "aacc356b-b9d3-4f45-97bf-61b854aa2527",
+      "line" : {
+        "id" : "a7170300-f0bd-4e64-a78b-22456e441f35",
+        "number" : 0,
+        "content" : "boolean value1 = (tooHot || tooDry) && !(tooHot || tooDry);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "6ce15160-f28a-4536-aff8-ccc188f16de8",
+      "line" : {
+        "id" : "f919139f-bcfa-4821-ab97-d27081a5c115",
+        "number" : 0,
+        "content" : "boolean value1 = (tooHot || !tooDry) && !(tooHot && tooDry);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "c5923fee-ee0d-4da2-a058-ea2175a2707d",
+      "line" : {
+        "id" : "8e65fc05-4b87-4fff-975e-5eb212fde5b8",
+        "number" : 12,
+        "content" : "\t\tboolean value1 = (tooHot || tooDry) && !(tooHot && tooDry);",
+        "commentList" : [ "We need one condition to determine whether it is either too hot or too dry and another condition to test if it is not both too dry and too hot. We use the && operator (called and) to combine these two conditions.", "(tooHot || tooDry): We need to combine the tooHot and tooDry conditions using the || (called or) operator because it yields true when at least one condition is true.<br><br>!(tooHot && tooDry): We check if it's not both tooHot and tooDry by inverting the condition that checks if it's both too hot and too dry. We invert the condition by using ! (not) operator.", "Note that the && operator yields the result true if both conditions are true. The || operator, on the other hand, yields the result true if at least one of the conditions is true. Also, note that the ! operator takes a single condition and evaluates to true if that condition is false and to false if the condition is true. " ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need one condition to determine whether it is either too hot or too dry and another condition to test if it is not both too dry and too hot. We use the && operator (called and) to combine these two conditions.", "(tooHot || tooDry): We need to combine the tooHot and tooDry conditions using the || (called or) operator because it yields true when at least one condition is true.<br><br>!(tooHot && tooDry): We check if it's not both tooHot and tooDry by inverting the condition that checks if it's both too hot and too dry. We invert the condition by using ! (not) operator.", "Note that the && operator yields the result true if both conditions are true. The || operator, on the other hand, yields the result true if at least one of the conditions is true. Also, note that the ! operator takes a single condition and evaluates to true if that condition is false and to false if the condition is true. " ]
+    } ],
+    "alternatives" : [ {
+      "id" : "801307f7-4576-4167-b69c-dce6779a4706",
+      "alternativeTileIds" : "2ad98a6c-c9b0-4403-bdad-806b932d99d8",
+      "output" : "Enter whether it is too hot (true or false):\nEnter whether it is too dry (true or false):\nfalse\n",
+      "userInput" : "false true"
+    }, {
+      "id" : "3598caba-b0ee-4716-8f62-b934c96f1760",
+      "alternativeTileIds" : "f919139f-bcfa-4821-ab97-d27081a5c115",
+      "output" : "Enter whether it is too hot (true or false):\nEnter whether it is too dry (true or false):\nfalse\n",
+      "userInput" : "false true"
+    }, {
+      "id" : "565da889-4f51-411c-b951-c640777d5b63",
+      "alternativeTileIds" : "c806505c-9340-470f-9cc1-0837138d0093",
+      "output" : "Enter whether it is too hot (true or false):\nEnter whether it is too dry (true or false):\nfalse\n",
+      "userInput" : "false true"
+    }, {
+      "id" : "6d491939-2b46-4dc4-beab-90553b846e88",
+      "alternativeTileIds" : "a7170300-f0bd-4e64-a78b-22456e441f35",
+      "output" : "Enter whether it is too hot (true or false):\nEnter whether it is too dry (true or false):\nfalse\n",
+      "userInput" : "false true"
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

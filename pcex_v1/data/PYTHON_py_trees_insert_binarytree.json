@@ -1,0 +1,567 @@
+{
+  "id" : "1eec0373-ad55-4140-bed6-db1e436fef7a",
+  "language" : "PYTHON",
+  "activityName" : "py_trees_insert_binarytree",
+  "activityGoals" : [ {
+    "id" : "3bea90f0-4d4b-4f50-b330-4d851f3c2b06",
+    "name" : "Inserting binary tree",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_trees_insert_binarytree",
+    "fileName" : "insert_binarytree.py",
+    "goalDescription" : "In a BinaryTree, adding new nodes to the tree is an important capability to have.\\nConstruct a simple implementation of a BinaryTree consisting of an __init__ method and an insertLeft method, which adds new nodes to the tree to the left of the root. ",
+    "correctOutput" : "5  6  14  10  ",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "9e978661-aee1-4b90-af1e-efdb626ebbd5",
+      "number" : 1,
+      "content" : "# Define a binary tree class",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c89b7e58-a80f-4076-a9a4-44d08399e33a",
+      "number" : 2,
+      "content" : "class BinaryTree:",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "8e074fe3-1351-4539-a559-e39a834d9c54",
+      "number" : 3,
+      "content" : "    def __init__(self, root):",
+      "commentList" : [ " We want to define the __init__ method for the BinaryTree class to take in a root node, so we specify the two parameters to be self and root. Recall that self is a required parameter." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "1f2d69b3-cf08-42c4-b540-2bca3fd73359",
+      "number" : 4,
+      "content" : "        self.key = root",
+      "commentList" : [ "We set the key value of the BinaryTree equal to root" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c373567d-ee42-4ad0-83b2-d15bbcb4ac90",
+      "number" : 5,
+      "content" : "        self.left = None",
+      "commentList" : [ "We set the node to the left of root equal to None (since it doesn’t exist yet)" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "730a1249-645a-47e3-b865-f52ed710d720",
+      "number" : 6,
+      "content" : "        self.right = None",
+      "commentList" : [ "We set the node to the right of root equal to None (since it doesn’t exist yet)" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "bc914f2e-ed48-438f-a46b-19204c9263bb",
+      "number" : 7,
+      "content" : "    # Define a function to insert node from the left",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "abf78509-0157-4018-8b0e-241c62403612",
+      "number" : 8,
+      "content" : "    def insert_left(self, new_node):",
+      "commentList" : [ " We want to define a function that inserts a new node to the left of an existing node, so we specify the two parameters self and new_node" ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b3e7c3c8-c02b-4dfc-866c-90290c020ca5",
+      "number" : 9,
+      "content" : "        if self.left is None:",
+      "commentList" : [ "We need to check if there are any existing node to the left of the root." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "92974f45-f4f8-4ed7-9581-ba4566fd575f",
+      "number" : 10,
+      "content" : "            self.left = BinaryTree(new_node)",
+      "commentList" : [ " If the node to the left of the root doesn’t exist,then we set it equal to a new instance of BinaryTree with the new node as its root" ],
+      "indentLevel" : 3
+    }, {
+      "id" : "022c45db-ed25-4297-b13a-8f1e237c0932",
+      "number" : 11,
+      "content" : "        else:",
+      "commentList" : [ "If the node to the left of the root already exists, then we replace the already existing left node with the new node." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a3a66cd8-04c5-4a75-9eee-dc19b1662164",
+      "number" : 12,
+      "content" : "            node_tree = BinaryTree(new_node)",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "65a8c28e-c384-44e2-98ae-0c1d4bc011fb",
+      "number" : 13,
+      "content" : "            node_tree.left = self.left",
+      "commentList" : [ "Here, we update the references to make sure the nodes reference each other correctly. Here we insert each left node right next to the root node." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "309735a2-507e-42e1-ba46-e4b16e24f328",
+      "number" : 14,
+      "content" : "            self.left = node_tree",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "7493c41e-f569-4c1f-8fa4-7fd69d53db28",
+      "number" : 15,
+      "content" : "    # Define a function to print the tree",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "95ea4998-addd-4bc9-9963-8c5c916d5ce6",
+      "number" : 16,
+      "content" : "    def print_tree(self):",
+      "commentList" : [ "We need to define a function to print our tree structure." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "02764b38-bdb7-422f-a591-a13b23260b89",
+      "number" : 17,
+      "content" : "        if self.left:",
+      "commentList" : [ "We want to print each node from left to right." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "46e71375-ceb4-4f74-bf4e-6afe13d99613",
+      "number" : 18,
+      "content" : "            self.left.print_tree()",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "eba25e57-8ee8-4479-b986-5896cd38bdfa",
+      "number" : 19,
+      "content" : "        print(self.key, \" \", end=\"\")",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "469a8f45-ce84-4755-b2c7-0d7466a0c534",
+      "number" : 20,
+      "content" : "        if self.right:",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "bfb2f9a2-7ed9-4ec6-89ab-5ab2b485d4ca",
+      "number" : 21,
+      "content" : "            self.right.print_tree()",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "fb4998de-5d9c-4255-885a-feaf27612fd4",
+      "number" : 22,
+      "content" : "# Initializing a tree",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ba25e4eb-58f3-4c70-967b-cad60a62a40f",
+      "number" : 23,
+      "content" : "root = BinaryTree(10)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "adb885fb-b68e-457b-9989-544d4eaa5b86",
+      "number" : 24,
+      "content" : "root.insert_left(5)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "228e2015-0fa7-4732-90db-9d6920ab99d3",
+      "number" : 25,
+      "content" : "root.insert_left(6)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "1b908349-85d1-43a7-9b0b-97fcdce3a238",
+      "number" : 26,
+      "content" : "root.insert_left(14)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "437c4c97-eb3d-4afe-aa74-a9d0b37d6096",
+      "number" : 27,
+      "content" : "root.print_tree()",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "10a7a390-c277-4506-8336-82aebeb25d93",
+    "name" : "Inserting binary tree",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_trees_insert_binarytree",
+    "fileName" : "insert_binarytree_ch.py",
+    "goalDescription" : "In a BinaryTree, adding new nodes to the tree is an important capability to have.\\nConstruct a simple implementation of a BinaryTree consisting of an __init__ method and an insertRight method, which adds new nodes to the tree to the right of the root.",
+    "correctOutput" : "10  14  6  5  ",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "a6344654-bd07-4c4e-9347-b60b5b0ae82e",
+      "number" : 1,
+      "content" : "# Define a binary tree class",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ebb2f789-2203-4a85-97a2-8c276ede92c8",
+      "number" : 2,
+      "content" : "class BinaryTree:",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "7093ea75-4215-4358-95b0-130d1ac0ac34",
+      "number" : 3,
+      "content" : "    def __init__(self, root):",
+      "commentList" : [ " We want to define the __init__ method for the BinaryTree class to take in a root node, so we specify the two parameters to be self and root. Recall that self is a required parameter." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c31192b2-170e-451f-b7be-4f6fad49b30b",
+      "number" : 4,
+      "content" : "        self.key = root",
+      "commentList" : [ "We set the key value of the BinaryTree equal to root" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ea53027a-08bd-43db-a0d8-0c29ca829a36",
+      "number" : 5,
+      "content" : "        self.left = None",
+      "commentList" : [ "We set the node to the left of root equal to None (since it doesn’t exist yet)" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3869422b-77b8-4802-b1f6-0963fc6f8476",
+      "number" : 6,
+      "content" : "        self.right = None",
+      "commentList" : [ "We set the node to the right of root equal to None (since it doesn’t exist yet)" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3d88724f-3fdc-433b-9795-c49c8cd9167a",
+      "number" : 7,
+      "content" : "    # Define a function to insert node from the right",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "92322298-5836-41ea-bc6a-a4ff2fee27e0",
+      "number" : 8,
+      "content" : "    def insert_right(self, new_node):",
+      "commentList" : [ " We want to define a function that inserts a new node to the right of an existing node, so we specify the two parameters self and new_node" ],
+      "indentLevel" : 1
+    }, {
+      "id" : "ae3c1b8a-112e-4e26-9b7a-be9c9400714c",
+      "number" : 9,
+      "content" : "        if self.right is None:",
+      "commentList" : [ "We need to check if there are any existing node to the right of the root." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "be09b8ba-fc68-4497-9676-f10fb55b2376",
+      "number" : 10,
+      "content" : "            self.right = BinaryTree(new_node)",
+      "commentList" : [ " If the node to the right of the root doesn’t exist,then we set it equal to a new instance of BinaryTree with the new node as its root" ],
+      "indentLevel" : 3
+    }, {
+      "id" : "02731138-b95a-4621-99d4-f79707d0aa33",
+      "number" : 11,
+      "content" : "        else:",
+      "commentList" : [ "If the node to the right of the root already exists, then we replace the already existing right node with the new node." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e3fb6de5-f264-49c6-baf6-2ac357e97471",
+      "number" : 12,
+      "content" : "            node_tree = BinaryTree(new_node)",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "6ed1095b-738e-48c1-a887-1aeae69991f9",
+      "number" : 13,
+      "content" : "            node_tree.right = self.right",
+      "commentList" : [ "Here, we update the references to make sure the nodes reference each other correctly." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "b13d773e-d397-472e-b18d-417f8e682866",
+      "number" : 14,
+      "content" : "            self.right = node_tree",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "f4ae837a-5f91-4262-bc86-7c5f8548c559",
+      "number" : 15,
+      "content" : "    # Define a function to print the tree",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b5b27c7a-1463-4f60-be2e-a79d289ea275",
+      "number" : 16,
+      "content" : "    def print_tree(self):",
+      "commentList" : [ "We need to define a function to print our tree structure." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "610b702c-e66f-41d4-9f1d-e436e07a77b3",
+      "number" : 17,
+      "content" : "        if self.left:",
+      "commentList" : [ "We want to print each node from left to right." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "af972a71-8ed9-4009-bed2-a384f4553780",
+      "number" : 18,
+      "content" : "            self.left.print_tree()",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "ea62a9c3-b286-440c-bfbd-166888950987",
+      "number" : 19,
+      "content" : "        print(self.key, \" \", end=\"\")",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "dc779376-a29c-498b-b37e-a98f1128ec2e",
+      "number" : 20,
+      "content" : "        if self.right:",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f33a705e-7aec-457f-8030-5694db217dd8",
+      "number" : 21,
+      "content" : "            self.right.print_tree()",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "fc5f08b2-4e22-40a1-bcb1-9f2aced8a917",
+      "number" : 22,
+      "content" : "# Initializing a tree",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "fcc92dc3-1721-44df-af11-1716f8d40579",
+      "number" : 23,
+      "content" : "root = BinaryTree(10)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a68fbced-8224-4b18-90b3-4feecbb803b3",
+      "number" : 24,
+      "content" : "root.insert_right(5)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "3103b040-5c16-4f66-b062-b58f07174805",
+      "number" : 25,
+      "content" : "root.insert_right(6)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e59859f0-4a59-4d80-9ec5-fd54a871c845",
+      "number" : 26,
+      "content" : "root.insert_right(14)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "fe08f3c9-0001-4b78-a6e8-0b017b962e46",
+      "number" : 27,
+      "content" : "root.print_tree()",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "b460d97a-01c1-4c40-817f-be0780d57496",
+      "line" : {
+        "id" : "d2346661-a0a0-4901-b5e1-8f3e6ce7d4fd",
+        "number" : 0,
+        "content" : "self.right = BinaryTree(self.root)",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "d5557896-3233-4762-a47d-ada30cf3fee9",
+      "line" : {
+        "id" : "9b94dbd9-2e6e-49b6-b967-92017b8f768c",
+        "number" : 0,
+        "content" : "self.right = node_tree.right",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "c579e392-d0ea-4597-9f5e-80b851392b5d",
+      "line" : {
+        "id" : "8c967077-143f-4627-a713-d7a7fe3873d4",
+        "number" : 0,
+        "content" : "node_tree.left = self.right",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "0348c747-8c85-4c7c-be5e-9407d6930f4d",
+      "line" : {
+        "id" : "7c1211a1-7e28-4591-9409-4ad9c8cd97a8",
+        "number" : 0,
+        "content" : "self.left = BinaryTree(new_node)",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "8b2630ed-297d-4072-8397-c9b1a886e996",
+      "line" : {
+        "id" : "be09b8ba-fc68-4497-9676-f10fb55b2376",
+        "number" : 10,
+        "content" : "            self.right = BinaryTree(new_node)",
+        "commentList" : [ " If the node to the right of the root doesn’t exist,then we set it equal to a new instance of BinaryTree with the new node as its root" ],
+        "indentLevel" : 3
+      },
+      "helpList" : [ " If the node to the right of the root doesn’t exist,then we set it equal to a new instance of BinaryTree with the new node as its root" ]
+    }, {
+      "id" : "41da2a27-4e79-477b-945b-1e3e0562f91f",
+      "line" : {
+        "id" : "6ed1095b-738e-48c1-a887-1aeae69991f9",
+        "number" : 13,
+        "content" : "            node_tree.right = self.right",
+        "commentList" : [ "Here, we update the references to make sure the nodes reference each other correctly." ],
+        "indentLevel" : 3
+      },
+      "helpList" : [ "Here, we update the references to make sure the nodes reference each other correctly." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "c554ed47-32db-4621-981e-df12ccaa9519",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "78415e80-17f3-4c7a-a1a6-a5bb9a8d631f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "911047e2-64d4-45d7-91a8-9fc3aa609185",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2fda890b-cc5a-4c94-b5e0-1e241808cbc6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d7af0461-3509-4ca4-8b4e-41d4ea5a101d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c23fffd8-4e1d-4aca-b01a-36ff662a49ce",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "60992ac7-cd4c-40fc-83db-de03b614cf98",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "47793182-a0c9-4e81-b510-a7e377a84888",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "21bc6550-8f61-4e2f-a6f6-37bd1e9b7bf6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4866f948-3b17-401d-877f-28196e17f3b6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "573a24a3-502f-4498-9990-36e11b70f1c7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "da92ba11-f127-46aa-962c-242e7219bab2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "102ddf54-93bc-43be-ab6e-5090439c811f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e4fbf60f-d23f-40b2-a7cb-e8f3e3dda194",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "cb04e354-4fe2-4835-bb03-ae715ad401ba",
+      "alternativeTileIds" : "6ed1095b-738e-48c1-a887-1aeae69991f9,be09b8ba-fc68-4497-9676-f10fb55b2376",
+      "output" : "Traceback (most recent call last):\n  File \"<string>\", line 24, in <module>\n  File \"<string>\", line 10, in insert_right\nUnboundLocalError: local variable 'node_tree' referenced before assignment",
+      "userInput" : ""
+    }, {
+      "id" : "0bce1af9-a997-4ffb-a562-0a030c70a14b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "190fbc32-d662-41ad-8047-41758c434538",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a0d326c6-38b8-479c-80ba-4a13a6a8d6a4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "553997e1-0add-419e-80c5-501b76290fad",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6edc896b-961e-446d-9105-76f9f827724b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "978e6971-cf87-4851-bf8d-af96e62cfbc3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d717b701-3a87-460e-9784-17e464825f69",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3f05bd1d-73ba-4609-a042-c150b6f623ed",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ececf047-442c-47a9-b2fb-be0042afd6f5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a097554d-a72a-4042-86aa-a984738743bf",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0f53587f-c391-4159-86ea-7a470991a066",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9498ac81-b6fb-45b1-8e20-3d14d7517ff0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0ecb354e-7912-4d6e-b813-bb0e91b79a2e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "557c68dc-9549-4320-b4c6-117451e94db7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

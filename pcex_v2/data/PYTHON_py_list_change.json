@@ -1,0 +1,881 @@
+{
+  "id" : "ee5f8afd-e78e-417d-91a9-54bbdfcef214",
+  "language" : "PYTHON",
+  "activityName" : "py_list_change",
+  "activityGoals" : [ {
+    "id" : "8715f9c1-03c8-4480-92e4-bd377e3aa45c",
+    "name" : "Modifying a List (Case 1)",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_list_change",
+    "fileName" : "py_list_increment_elements.py",
+    "goalDescription" : "Construct a program that increments all values of the list by 1.",
+    "correctOutput" : "[2, 3, 4, 5, 6, 7]",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "dca46bec-c473-4d8a-9cb3-2b6468430560",
+      "number" : 1,
+      "content" : "#Step 1: Define and initialize the list",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "56fd7ad4-3454-4446-a5b2-02c0e93dd971",
+      "number" : 2,
+      "content" : "lst = [1, 2, 3, 4, 5, 6]",
+      "commentList" : [ "We define a list referred by variable lst to hold the specified numbers. We initialize the list by separating elements with a comma and enclosing the collection in square brackets [ ]." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "7d720724-12e6-441a-a3c8-863053b83b4e",
+      "number" : 3,
+      "content" : "#Step 2: Iterate through the list elements ",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2ed3e14e-d247-4a90-9a75-3d48857f44c3",
+      "number" : 4,
+      "content" : "for i in range(len(lst)):",
+      "commentList" : [ "We want to iterate over the list and increment each element in the list by 1. To really change the list as we march across it, we need to use indexes so we can assign an updated value to each position as we go.<br><br>We need the list indexes to start at 0 with every integer number up to but not including the list length. We get this sequence by calling the range(len(lst)) function.", "Note that the function len(lst) returns the number of the values in the list. Also note that we cannot try this with a simple for loop statement \"for x in lst\" that assigns the name x to each of the values in the list in turn, from left to right. Because updating variable x does not update the list where variable x originally came from; in this case, variable x is a piece of memory separate from the list.", "Note that all statements inside the loop need to be indented with respect to the loop header." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "aa2d104c-d3df-49ae-9740-0093ca7c367e",
+      "number" : 5,
+      "content" : "    #Step 2.1: Increment the element at index i by 1",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "4830bed6-2094-4ce2-8742-22f85bffe69d",
+      "number" : 6,
+      "content" : "    lst[i] += 1",
+      "commentList" : [ "This statement increments the list element at index i of the list by 1.", "The += operator adds 1 to the element at index i in the list and the result is stored in the index i of the list. Therefore, it is functionally equivalent to the statement lst[i] = lst[i] + 1." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "45dde8a9-64de-4fa6-9899-7b3f4d1b94ba",
+      "number" : 7,
+      "content" : "#Step 3: Print the list",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "29c5235c-0727-49e9-877d-ade973fa5315",
+      "number" : 8,
+      "content" : "print(lst)",
+      "commentList" : [ "We can see the content of the list by calling the print function and passing list to that. This statement prints the list." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "c97bca7b-7e3b-4dba-a860-004070abfb72",
+      "line" : {
+        "id" : "2396ed82-69b5-47fb-baf9-9b5c93e6c1de",
+        "number" : 0,
+        "content" : "for i in range(len(lst)):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "5881d3be-577b-4802-b628-e7f30371e7e5",
+      "line" : {
+        "id" : "bb306b6b-4503-46e3-89ab-6f3ae263bd12",
+        "number" : 0,
+        "content" : "lst += 1",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "ad7add77-2b37-44c1-8ee0-29aa7e4c0f8b",
+      "line" : {
+        "id" : "b613da53-36da-4ff4-88f6-6ab758033d82",
+        "number" : 0,
+        "content" : "lst[i+1] = 1",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "0eaa3856-273a-44d1-9e1a-fdf6812f75e0",
+      "line" : {
+        "id" : "2f0d9bcf-cdd9-46e6-acc9-08198f4fb394",
+        "number" : 0,
+        "content" : "lst[i] = i + 1",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "baef4bc4-a6cd-4234-ab21-1d9d32063a72",
+      "line" : {
+        "id" : "3b9e33ef-219f-4e6a-9458-5f6cae70d771",
+        "number" : 0,
+        "content" : "for i in range(lst):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "fac0f830-ecf7-455c-bb97-ba21f48ab1c5",
+      "line" : {
+        "id" : "1b986929-3c21-4091-9ce8-648576e26ace",
+        "number" : 0,
+        "content" : "for i in range(1,len(lst)):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "8db94638-d812-45e5-a799-292589c1b8d8",
+      "line" : {
+        "id" : "2ed3e14e-d247-4a90-9a75-3d48857f44c3",
+        "number" : 4,
+        "content" : "for i in range(len(lst)):",
+        "commentList" : [ "We want to iterate over the list and increment each element in the list by 1. To really change the list as we march across it, we need to use indexes so we can assign an updated value to each position as we go.<br><br>We need the list indexes to start at 0 with every integer number up to but not including the list length. We get this sequence by calling the range(len(lst)) function.", "Note that the function len(lst) returns the number of the values in the list. Also note that we cannot try this with a simple for loop statement \"for x in lst\" that assigns the name x to each of the values in the list in turn, from left to right. Because updating variable x does not update the list where variable x originally came from; in this case, variable x is a piece of memory separate from the list.", "Note that all statements inside the loop need to be indented with respect to the loop header." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We want to iterate over the list and increment each element in the list by 1. To really change the list as we march across it, we need to use indexes so we can assign an updated value to each position as we go.<br><br>We need the list indexes to start at 0 with every integer number up to but not including the list length. We get this sequence by calling the range(len(lst)) function.", "Note that the function len(lst) returns the number of the values in the list. Also note that we cannot try this with a simple for loop statement \"for x in lst\" that assigns the name x to each of the values in the list in turn, from left to right. Because updating variable x does not update the list where variable x originally came from; in this case, variable x is a piece of memory separate from the list.", "Note that all statements inside the loop need to be indented with respect to the loop header." ]
+    }, {
+      "id" : "df255eba-c751-46ae-ba4b-8b11fdf4b54d",
+      "line" : {
+        "id" : "4830bed6-2094-4ce2-8742-22f85bffe69d",
+        "number" : 6,
+        "content" : "    lst[i] += 1",
+        "commentList" : [ "This statement increments the list element at index i of the list by 1.", "The += operator adds 1 to the element at index i in the list and the result is stored in the index i of the list. Therefore, it is functionally equivalent to the statement lst[i] = lst[i] + 1." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "This statement increments the list element at index i of the list by 1.", "The += operator adds 1 to the element at index i in the list and the result is stored in the index i of the list. Therefore, it is functionally equivalent to the statement lst[i] = lst[i] + 1." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "fc269819-5274-4601-98ea-cb0a7dec4e02",
+    "name" : "Modifying a List (Case 2)",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_list_change",
+    "fileName" : "py_list_swap_adjacent_elements.py",
+    "goalDescription" : "Construct a program that swaps pairs of adjacent elements of the list. For example, if the list is [1, 2, 3, 4, 5, 6], the program will change it to [2, 1, 4, 3, 6, 5].\\nThis program assumes that the list has always an even number of elements.",
+    "correctOutput" : "[2, 1, 4, 3, 6, 5]",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "501a26e2-6ce2-41a9-bc9f-7ded985e562c",
+      "number" : 1,
+      "content" : "#Step 1: Define and initialize the list",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "1e607456-7e3b-41bb-9104-b5f26bcf90f2",
+      "number" : 2,
+      "content" : "lst = [1, 2, 3, 4, 5, 6]",
+      "commentList" : [ "We define a list referred by variable lst to hold the specified numbers. We initialize the list by separating elements with a comma and enclosing the collection in square brackets [ ]." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "5ad20bd6-f711-4d26-a5d9-597436144958",
+      "number" : 3,
+      "content" : "#Step 2: Iterate through the pairs of adjacent elements in the list",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d921c109-3c2c-4e57-b7d2-be18271c49f8",
+      "number" : 4,
+      "content" : "for i in range(0, len(lst), 2):",
+      "commentList" : [ "We want to iterate through pairs of the adjacent elements in the list. To really change the list as we march across it, we need to use indexes so we can assign an updated value to each position as we go.<br><br>We need the list indexes to start at 0 with every second integer number up to but not including the list length. We get this sequence by calling the range(0,len(lst),2) function.", "The function len(lst) returns the number of the values in the list. The last number in the range function specifies how much to increase each successive integer in the sequence, if this is omitted then step defaults to 1. We set the step to 2 because in each iteration of the loop, we process a pair of adjacent element in the list. To move to the next pair, we need to increase the index i by 2.", "Note that all statements inside the loop need to be indented with respect to the loop header." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "04b30c9a-0dbd-4f3e-b984-a00f574ded58",
+      "number" : 5,
+      "content" : "    #Step 2.1: Swap the element at index i with the element at index i+1",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "06941fb5-6c9b-4a1c-a35c-58262a8845ca",
+      "number" : 6,
+      "content" : "    temp = lst[i]",
+      "commentList" : [ "This statement stores the value of the element at index i of the list in the temporary variable temp. Later, we use variable temp to copy the content of the element at index i into the element at the index i+1." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "fe93de82-3d39-4efb-a4f5-28894394d4eb",
+      "number" : 7,
+      "content" : "    lst[i] = lst[i+1]",
+      "commentList" : [ "This statement copies the value of the element at index i+1 of the list into the element at the index i of the list." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "56842034-75cf-442c-bdaf-b595d0a90094",
+      "number" : 8,
+      "content" : "    lst[i+1] = temp",
+      "commentList" : [ "This statement copies the value of the element at index i that we stored in temporary variable temp into the element at index i+1 of the list." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "42c77d02-4e3f-4f43-84b1-44f3a1d34d45",
+      "number" : 9,
+      "content" : "#Step 3: Print the list",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0bb23d2a-1ea7-47d3-a3bd-0599f663e265",
+      "number" : 10,
+      "content" : "print(lst)",
+      "commentList" : [ "We can see the content of the list by calling the print function and passing the list to that. This statement prints the list." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "25a8290e-6684-4565-93c9-f210d247db7e",
+      "line" : {
+        "id" : "8b8e98a2-d277-4cdc-a9de-08f145df6ca7",
+        "number" : 0,
+        "content" : "temp = lst[i+1]",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "a3973687-07af-48eb-b713-a75535c1f42e",
+      "line" : {
+        "id" : "5ed3d81b-53d4-4e7c-881a-fce7d1487250",
+        "number" : 0,
+        "content" : "lst[i+1] = lst[i]",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "071fcd30-6106-4d8e-b675-1bdc81e5e54d",
+      "line" : {
+        "id" : "784bbfbc-ea60-47ab-ac44-e67cdb50e3cf",
+        "number" : 0,
+        "content" : "lst[i] = lst[i+2]",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "04a57c27-eeb9-4c70-95e1-1d77c88b33b5",
+      "line" : {
+        "id" : "06941fb5-6c9b-4a1c-a35c-58262a8845ca",
+        "number" : 6,
+        "content" : "    temp = lst[i]",
+        "commentList" : [ "This statement stores the value of the element at index i of the list in the temporary variable temp. Later, we use variable temp to copy the content of the element at index i into the element at the index i+1." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "This statement stores the value of the element at index i of the list in the temporary variable temp. Later, we use variable temp to copy the content of the element at index i into the element at the index i+1." ]
+    }, {
+      "id" : "01e5c7fa-d9b8-4b73-ada8-17922dff1ecc",
+      "line" : {
+        "id" : "fe93de82-3d39-4efb-a4f5-28894394d4eb",
+        "number" : 7,
+        "content" : "    lst[i] = lst[i+1]",
+        "commentList" : [ "This statement copies the value of the element at index i+1 of the list into the element at the index i of the list." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "This statement copies the value of the element at index i+1 of the list into the element at the index i of the list." ]
+    }, {
+      "id" : "fc134c7b-639b-4710-ac83-21aae3cfbbaf",
+      "line" : {
+        "id" : "56842034-75cf-442c-bdaf-b595d0a90094",
+        "number" : 8,
+        "content" : "    lst[i+1] = temp",
+        "commentList" : [ "This statement copies the value of the element at index i that we stored in temporary variable temp into the element at index i+1 of the list." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "This statement copies the value of the element at index i that we stored in temporary variable temp into the element at index i+1 of the list." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "0d23c62e-b01e-4c7c-8be8-a938b796e247",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "817f0479-256b-4848-9c96-6d094f84bae2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1e4d892b-351a-4727-a17b-7aaa64f94b7c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f9b45c4d-7a3f-4b42-9bf8-db0bd95ce854",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c4188a9b-d19b-48d2-88d9-458724ea1f89",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "88f93bb7-aaeb-4e81-b6e3-debd61e354b0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e4d01cc7-0a15-4ece-84c8-058985e1c272",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "74928e03-4550-4297-8fa1-b299bb593512",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "67e72dc7-9912-405c-a9df-df29c4ab30b6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3795da1f-6c18-4837-af20-1ef9ce8c4904",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9000d219-6292-4adb-b76d-afa3014afe42",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fe93f6e4-84f0-4117-8a26-78e6769caddb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f2dff4d2-bcfc-4ba1-9bdb-3dafdcc236f1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9924c06a-368d-4ef1-8aa6-1e48ad5cba12",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f44736b7-56fa-403f-9807-5519bf834652",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fc5f54cf-9ef4-43bf-b078-ccb6de163f10",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "25177ebc-3dc8-4a6c-8c6f-15124e015332",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "931ab376-04e8-40a4-82b2-0161adeb11ea",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "89c31508-7a17-4d88-9ca6-30f67580b799",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "aa04d5a4-8ec3-46d1-94da-0ba5fe430148",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d8642347-f520-46ba-b722-6a9a8a7524eb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "581152cb-dbf5-42e8-a8f8-26fb6e2a9208",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8b2d5de6-57c4-4708-99c2-bfd6d411cb57",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "bee06e96-1aa6-4d8f-a94b-5d7e791801cb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "280f4b51-5155-4b84-a863-117c91320547",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "01d29acf-ae91-42ed-93e9-ad5f742460ae",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6598b726-ffc3-49f7-898c-f512a982fab9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "97c7f0be-b75a-4f7d-aaa1-fe3957f7526c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f4f11624-7da9-4102-9d11-1cf8959e6f12",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "01fea385-0233-4e70-914e-403610215d40",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c3e13cad-ab3c-477c-b621-c82ff1811a2f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "618ea621-c30b-43f8-9d94-d72db7118456",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7d35cc44-252d-448f-9ace-5c2f5daa8d9b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4c44650b-1a63-4025-a906-40d5fb85ec4d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "559d338d-be96-43da-946a-6bc259a0dcba",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9a1b1710-4126-49ba-b29a-127b8c4a346f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "07d3c212-183c-47ea-b86e-4b5d4b2e379a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "760e05ee-6822-4a81-a75a-39e04e5873a9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "05c64750-a78a-48bf-acb1-c3bd6d2dc227",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b76f0159-db81-42b1-afca-b4173fb0c233",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "45058ee1-02f6-4fbe-b609-41b15068a2c8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "32d8fbaf-91df-4a27-9808-1362ee136e93",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e950f2b8-adec-4944-8ba0-4c6c8cbc0cfd",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6bb58dbe-0635-404e-a1f1-4fe381e9da4a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4007859e-6b22-42e4-89e3-aefce8e5978f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ac4c9c43-5995-45af-ae00-3cafc49a66a0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e2efeb42-b0db-4642-84f0-eb6b652f284f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "81f59eeb-adea-45c5-8d8c-c3316f419fcb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "49f82336-0a2c-4b11-9f66-592f04344e68",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "67d5168f-2b8b-4800-af77-6b2b6e8279f3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "809dd749-3da6-45e5-aa8c-0059e5de13c5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "031b8a1b-9103-49d9-9041-94e8b49141d8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "93c4494f-9a65-4271-b810-acdbf86ce6ca",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "235d5b4d-fbe4-4b30-80fb-512e53f36a54",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "32206475-b785-43b4-9570-b00e047b69f0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "776eeaf3-13f2-48c5-9f50-315f930bef5b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2f1aef3f-0ede-471d-9e7f-d664ee18a81d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d554539e-323d-447a-a400-393bc3d59724",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "00c1e4c2-3736-49b4-8281-c79ff2e845e9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "cc2b2f4a-5ef1-4953-8a24-d658f1b2e557",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3cf5f05d-687c-4c71-b5b2-492583a673b3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e8632083-1d83-4e71-8fee-97e4d0dfc1f9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "05e71859-61b5-4360-9d57-07172e743dc9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ffa46df6-5d32-4295-94dc-8537e983335e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "49ba57ac-061e-4e07-ad96-5f54553b7212",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ad890f78-e282-4ff1-8ed0-f0f70b956f70",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0d0a667b-a6aa-4ee2-945e-64a37e0d783e",
+      "alternativeTileIds" : "56842034-75cf-442c-bdaf-b595d0a90094,06941fb5-6c9b-4a1c-a35c-58262a8845ca,fe93de82-3d39-4efb-a4f5-28894394d4eb",
+      "output" : "Traceback (most recent call last):\n  File \"<string>\", line 6, in <module>\nNameError: name 'temp' is not defined",
+      "userInput" : ""
+    }, {
+      "id" : "0452ebab-10f7-42d3-bce8-8f0e017190c7",
+      "alternativeTileIds" : "56842034-75cf-442c-bdaf-b595d0a90094,fe93de82-3d39-4efb-a4f5-28894394d4eb,06941fb5-6c9b-4a1c-a35c-58262a8845ca",
+      "output" : "Traceback (most recent call last):\n  File \"<string>\", line 6, in <module>\nNameError: name 'temp' is not defined",
+      "userInput" : ""
+    }, {
+      "id" : "5976495f-0dca-4649-8554-60ad638a22b1",
+      "alternativeTileIds" : "fe93de82-3d39-4efb-a4f5-28894394d4eb,56842034-75cf-442c-bdaf-b595d0a90094,06941fb5-6c9b-4a1c-a35c-58262a8845ca",
+      "output" : "Traceback (most recent call last):\n  File \"<string>\", line 7, in <module>\nNameError: name 'temp' is not defined",
+      "userInput" : ""
+    }, {
+      "id" : "dac5d58c-e4d4-44c8-9f3e-5a6e338e6d04",
+      "alternativeTileIds" : "fe93de82-3d39-4efb-a4f5-28894394d4eb,06941fb5-6c9b-4a1c-a35c-58262a8845ca,56842034-75cf-442c-bdaf-b595d0a90094",
+      "output" : "[2, 2, 4, 4, 6, 6]",
+      "userInput" : ""
+    }, {
+      "id" : "b5e1be1f-8567-4894-a9b6-1ef496a3863a",
+      "alternativeTileIds" : "06941fb5-6c9b-4a1c-a35c-58262a8845ca,56842034-75cf-442c-bdaf-b595d0a90094,fe93de82-3d39-4efb-a4f5-28894394d4eb",
+      "output" : "[1, 1, 3, 3, 5, 5]",
+      "userInput" : ""
+    }, {
+      "id" : "6eaf5c56-5be2-4494-9ee0-62c50961e501",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c21c573c-b382-4d0a-aa52-0539a8d0bd13",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e652f66a-9742-46ac-86a4-5ff6d6d78df2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "031e1b4d-ba66-47a7-ba45-16af54229d19",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f4e196f6-8ef5-4e81-8fdd-6772f947ba00",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b1c0d0b1-f839-4747-bde8-15a1a523188e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e439c9b0-5620-433f-8cfd-a0008c771fea",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0cdebbf5-87e7-48d6-bb61-a814178b0c03",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2c2b1657-ea31-42e4-94b9-52d318d7ca27",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d561e836-29e4-4055-803d-58ab6cd1ce99",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4d48721c-ae1a-433c-913e-945374400139",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "07ec654c-befd-4ae3-a256-1162d52edaf4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "349461f0-8bb3-4d56-a700-59535245998d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9879ca1f-aec2-4a75-a1cf-b8ee50c0b8a6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ed4cb775-91ea-4e49-a11e-e134dc6d75ab",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c7594a90-4465-4332-9da4-9bd30bd23fca",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "54521536-0120-4b88-b01d-69a456f1b8df",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f611c23c-492d-4f12-b49b-2e2284f385f9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "cae87d08-d29f-434f-9658-b5ec56038cc7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "37661b0b-cfe9-4f68-995c-0954977ee411",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "50037721-2f6d-4e80-8da5-e6aef2a8af60",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "754f419e-5073-44e2-8e2f-3a6bfa11145b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "de8e5a45-c6ba-4315-b76a-d46a39fee41d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6cd1e035-9692-436d-9b12-026859e95127",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0e0ca918-c255-470c-8349-39b985ccff68",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "67d6d0ff-21ec-46cd-a773-51b95622fa68",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d63bd444-d391-442b-a412-e61d5fdedc5c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6e240648-2b72-4ac5-887a-d598791ec493",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "456947a7-008e-445a-86b5-39d29265e719",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "18f57222-a3d8-4ee4-bed6-f86329e284d2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9e5b4294-74a6-4f34-ad34-b00e5fee4823",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "312538c6-7c24-453f-aa58-420361374322",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8ba07f57-ab1e-4b67-9377-9ef8b6b3a805",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "09dc9cbb-7f71-424d-9455-25cc1f300303",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2988fcfa-aec2-4734-acbd-3e93c103a489",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "03b1de94-4119-4b95-b5cd-aa6793c22420",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0262007b-47e6-4619-9c37-2021533bf346",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "33330938-846a-45d1-9ec9-80df2cf54695",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f6c5fb0d-efd1-4a5f-acd1-7029082cb57c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d8a85371-a90b-4b7e-a861-b38774216a1c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "419859e2-38a9-4ebf-83a1-f6ec3d5e697a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f639b1dc-0027-44bd-ae2e-cf294caa2a8d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "eaa30495-9ef2-405f-847e-65990632ec26",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7a582af4-b43e-4a16-9e53-fe88d6978421",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "beb8df9a-b47c-470e-8969-88df1628a190",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "089bcf1b-c5c9-4250-a180-02d654e903a6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9554c7cc-8d56-4f17-8c9e-b3694c491f7a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "da1c231a-6145-4cc6-bc73-b33ac003db6c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

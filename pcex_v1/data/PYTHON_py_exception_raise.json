@@ -1,0 +1,921 @@
+{
+  "id" : "5ad66916-6a39-419b-9394-73291f6a15d4",
+  "language" : "PYTHON",
+  "activityName" : "py_exception_raise",
+  "activityGoals" : [ {
+    "id" : "6e3d775d-d5e6-4883-8493-5ac316b02218",
+    "name" : "Raising Exceptions",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_exception_raise",
+    "fileName" : "exception_raise.py",
+    "goalDescription" : "Construct a program that takes in an integer greater than 10, printing a success statement if the entry is valid. If the value entered is not an integer or is less than or equal to 10, an exception is raised for each case.",
+    "correctOutput" : "  File \"<string>\", line 2\n    value = input(\\'Enter an integer greater than 10: \\')\n                                                        ^\nSyntaxError: unexpected character after line continuation character",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "d28bb13d-2e8e-4dfc-901d-6318460dea87",
+      "number" : 1,
+      "content" : "# Step 1: Define the entry used by the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "57dd00fe-03de-4f66-a9c4-3cdf84c70001",
+      "number" : 2,
+      "content" : "value = input('Enter an integer greater than 10: ')",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b6f1fd83-4e9e-465f-a693-6aa20254b1ff",
+      "number" : 3,
+      "content" : "# Step 2: Define the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "19c0cc11-dd51-4506-a81c-c6bb6862026d",
+      "number" : 4,
+      "content" : "try:",
+      "commentList" : [ "The try blocks tries to execute the code within it. The statements in the try block may throw several types of exceptions." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a45de90a-45d0-4023-b964-2785d8f6c25f",
+      "number" : 5,
+      "content" : "    if int(value) < 10:",
+      "commentList" : [ "If the value entered is less than 10, an error is thrown." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "608c4661-98fe-4ab3-8300-b8e464bec659",
+      "number" : 6,
+      "content" : "        raise Exception('Entry unsuccessful. Number is smaller than 10.')",
+      "commentList" : [ "The 'raise' command is able to raise a custom exception anytime a condition is fulfilled. In this case, a string is returned if the integer entered is smaller than 10.", "If the error raised is not handled immediately, it is again raised to the next-most outer loop of the program to be handled. In this case, this exception is raised to the out loop." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "20220607-b035-42f0-80b1-47b590b9d5ea",
+      "number" : 7,
+      "content" : "    elif int(value) == 10:",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a2abcf76-bc5b-4dd8-8d27-260469c1c271",
+      "number" : 8,
+      "content" : "        raise Exception('Entry unsuccessful. Number is equal to 10.')",
+      "commentList" : [ "" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6df52e65-5a05-4278-b0e7-7916a344f663",
+      "number" : 9,
+      "content" : "except ValueError:",
+      "commentList" : [ "If the value entered is not an integer, a ValueError will be thrown. This line handles the ValueError, and prints a response." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "92f0a00f-3cb6-462c-abf5-5332e8a4dbad",
+      "number" : 10,
+      "content" : "    print('Entry unsuccessful. The value entered is not an integer')",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "8cc2f389-61ee-441c-85b0-f8c628f809c2",
+      "number" : 11,
+      "content" : "except Exception as e:",
+      "commentList" : [ "If any exceptions other than ValueError occur, they will be intercepted and handled here. The exception is saved in the user-defined variable \"e\". If the exception is one of the custom exceptions raised in the \"try\" block, the custom exception will be saved in the variable \"e\"." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "27a26e6f-8c87-4cdd-9bca-de2b3c0c2984",
+      "number" : 12,
+      "content" : "    print(e)",
+      "commentList" : [ "Any exception other than ValueError will be printed here. If the exception is a custom exception raised in the \"try\" block, the custom line will be printed here." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b17951b9-d9ef-4123-9d14-6dc7bb5963a6",
+      "number" : 13,
+      "content" : "else:",
+      "commentList" : [ "If there are no exceptions or errors (program runs as it is supposed to), the \"else:\" block will execute." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ac2d89bd-7b3c-4904-aaec-368c7a6a9118",
+      "number" : 14,
+      "content" : "    print('Entry is successful.')",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    } ],
+    "distractorList" : [ {
+      "id" : "f2189ba2-3bf1-4d18-b0a1-5e2aeef37017",
+      "line" : {
+        "id" : "b37d09c6-8b96-4322-a710-d8f44e4c9f32",
+        "number" : 0,
+        "content" : "",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "ffdf741b-52e5-4765-b352-939d80007ca5",
+      "line" : {
+        "id" : "3ff1f81c-acfc-4195-a290-13d5ed6cbf00",
+        "number" : 0,
+        "content" : "",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "9553534b-c714-4056-bad4-bf57ade7ed64",
+      "line" : {
+        "id" : "94ab116d-9586-4db5-a4df-d168ccbc1ae8",
+        "number" : 0,
+        "content" : "",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "95387f8d-7b48-4798-8399-63c2ab7eb3a7",
+      "line" : {
+        "id" : "a2abcf76-bc5b-4dd8-8d27-260469c1c271",
+        "number" : 8,
+        "content" : "        raise Exception('Entry unsuccessful. Number is equal to 10.')",
+        "commentList" : [ "" ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "1c06bad4-e5b5-4133-82ed-08f211f7f549",
+      "line" : {
+        "id" : "6df52e65-5a05-4278-b0e7-7916a344f663",
+        "number" : 9,
+        "content" : "except ValueError:",
+        "commentList" : [ "If the value entered is not an integer, a ValueError will be thrown. This line handles the ValueError, and prints a response." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "If the value entered is not an integer, a ValueError will be thrown. This line handles the ValueError, and prints a response." ]
+    }, {
+      "id" : "8ddb74bb-2e3b-4b49-ae9e-ec68d022593f",
+      "line" : {
+        "id" : "8cc2f389-61ee-441c-85b0-f8c628f809c2",
+        "number" : 11,
+        "content" : "except Exception as e:",
+        "commentList" : [ "If any exceptions other than ValueError occur, they will be intercepted and handled here. The exception is saved in the user-defined variable \"e\". If the exception is one of the custom exceptions raised in the \"try\" block, the custom exception will be saved in the variable \"e\"." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "If any exceptions other than ValueError occur, they will be intercepted and handled here. The exception is saved in the user-defined variable \"e\". If the exception is one of the custom exceptions raised in the \"try\" block, the custom exception will be saved in the variable \"e\"." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "412e5697-b3ea-44fc-9390-6265079c0041",
+    "name" : "Raising Exceptions",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_exception_raise",
+    "fileName" : "exception_raise_challenge.py",
+    "goalDescription" : "Construct a program that takes in an integer smaller than 8, printing a success statement if the entry is valid. If the value entered is not an integer or is greater than or equal to 8, an exception is raised for each case.",
+    "correctOutput" : "  File \"<string>\", line 2\n    value = input(\\'Enter an integer less than 8: \\')\n                                                    ^\nSyntaxError: unexpected character after line continuation character",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "cbbb29f4-f8bf-42b9-93f6-562fd1c47fb1",
+      "number" : 1,
+      "content" : "# Step 1: Define the entry used by the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "20b1be7d-025d-4ffe-bae6-03a67a8ab18a",
+      "number" : 2,
+      "content" : "value = input('Enter an integer less than 8: ')",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "60e5021d-1186-430c-be06-a756037312c5",
+      "number" : 3,
+      "content" : "# Step 2: Define the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f2f485e6-d055-492d-9076-e164008eacac",
+      "number" : 4,
+      "content" : "try:",
+      "commentList" : [ "The try blocks tries to execute the code within it. The statements in the try block may throw several types of exceptions." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d7d1ce8a-f582-4887-8032-86540e61d065",
+      "number" : 5,
+      "content" : "    if int(value) > 8:",
+      "commentList" : [ "If the value entered is more than 8, an error is thrown." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "4cfd3766-9d3d-4958-b6c5-6a3958bc645d",
+      "number" : 6,
+      "content" : "        raise Exception('Entry unsuccessful. Number is larger than 8.')",
+      "commentList" : [ "The 'raise' command is able to raise a custom exception anytime a condition is fulfilled. In this case, a string is returned if the integer entered is greater than 8.", "If the error raised is not handled immediately, it is again raised to the next-most outer loop of the program to be handled. In this case, this exception is raised to the out loop." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "30a22cb5-ac1d-4226-bd36-234544c64ffb",
+      "number" : 7,
+      "content" : "    elif int(value) == 8:",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "478828b3-74fb-4ea7-8aaf-520bdd3b287d",
+      "number" : 8,
+      "content" : "        raise Exception('Entry unsuccessful. Number is equal to 8.')",
+      "commentList" : [ "" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "758e0993-a06b-40c5-828c-c1c6ee1913ca",
+      "number" : 9,
+      "content" : "except ValueError:",
+      "commentList" : [ "If the value entered is not an integer, a ValueError will be thrown. This line handles the ValueError, and prints a response." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "377a2658-a53c-4e59-a753-c9850bc0cad6",
+      "number" : 10,
+      "content" : "    print('Entry unsuccessful. The value entered is not an integer')",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "566adc63-2f77-44e4-a73b-7945894ff938",
+      "number" : 11,
+      "content" : "except Exception as e:",
+      "commentList" : [ "If any exceptions other than ValueError occur, they will be intercepted and handled here. The exception is saved in the user-defined variable \"e\". If the exception is one of the custom exceptions raised in the \"try\" block, the custom exception will be saved in the variable \"e\"." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "07e2bd3a-cb3b-4c1a-82bc-11957293cacf",
+      "number" : 12,
+      "content" : "    print(e)",
+      "commentList" : [ "Any exception other than ValueError will be printed here. If the exception is a custom exception raised in the \"try\" block, the custom line will be printed here." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c70bd02b-bd16-45ea-b0bc-cd99db263066",
+      "number" : 13,
+      "content" : "else:",
+      "commentList" : [ "If there are no exceptions or errors (program runs as it is supposed to), the \"else:\" block will execute." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "40b5392f-7bbf-4abc-bb4c-edf625dd3118",
+      "number" : 14,
+      "content" : "    print('Entry is successful.')",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    } ],
+    "distractorList" : [ {
+      "id" : "60047b62-bf34-457a-ba0f-bcd73a2d0f8c",
+      "line" : {
+        "id" : "dc6579b7-47ce-4324-8214-5f0889ef7d9f",
+        "number" : 0,
+        "content" : "raise ValueError('Entry unsuccessful. Number is equal to 8.')",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "68e67b23-ce11-48c9-b009-fea8af4b6eb6",
+      "line" : {
+        "id" : "89baf8cd-6bab-4ead-9afc-aa7159f80191",
+        "number" : 0,
+        "content" : "except Exception:",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "c9beccdf-1f87-4cae-86e8-1e7dfbb0825b",
+      "line" : {
+        "id" : "4835d115-23d4-4bae-8303-aad0cb3a2dc1",
+        "number" : 0,
+        "content" : "catch Error as (e):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "b1018a92-1486-473d-9df6-8f5508effe5e",
+      "line" : {
+        "id" : "478828b3-74fb-4ea7-8aaf-520bdd3b287d",
+        "number" : 8,
+        "content" : "        raise Exception('Entry unsuccessful. Number is equal to 8.')",
+        "commentList" : [ "" ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "d50cb01b-655f-4236-9890-4e0e2403b146",
+      "line" : {
+        "id" : "758e0993-a06b-40c5-828c-c1c6ee1913ca",
+        "number" : 9,
+        "content" : "except ValueError:",
+        "commentList" : [ "If the value entered is not an integer, a ValueError will be thrown. This line handles the ValueError, and prints a response." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "If the value entered is not an integer, a ValueError will be thrown. This line handles the ValueError, and prints a response." ]
+    }, {
+      "id" : "db3cde50-144f-4bc1-a94c-171b8f7c8e16",
+      "line" : {
+        "id" : "566adc63-2f77-44e4-a73b-7945894ff938",
+        "number" : 11,
+        "content" : "except Exception as e:",
+        "commentList" : [ "If any exceptions other than ValueError occur, they will be intercepted and handled here. The exception is saved in the user-defined variable \"e\". If the exception is one of the custom exceptions raised in the \"try\" block, the custom exception will be saved in the variable \"e\"." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "If any exceptions other than ValueError occur, they will be intercepted and handled here. The exception is saved in the user-defined variable \"e\". If the exception is one of the custom exceptions raised in the \"try\" block, the custom exception will be saved in the variable \"e\"." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "3b7d143e-0a3d-4a8a-9c6f-c3b6fe93edaf",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a3b6c49b-7068-4540-af81-ea980d34671f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3532afe8-701c-47c2-9fb5-614d0072ea52",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3b792ce5-eeda-488d-b1b0-ad2517593274",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "240dbc75-22a4-41f9-9987-66b4db0ef6a4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "aa105204-2c05-4cfb-8c29-2e994c0622fe",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c51292bd-976b-4b2b-b748-9e846042535e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "53e9d688-bd2d-48bb-86a2-326c0c097108",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "15bdf057-e3d1-4482-8fac-3eb9a08463a0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0d235caa-460c-4f21-8ec7-0ef82dcbf96d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "24f251ff-a1ba-452e-8868-4f584dcd6647",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4b1f74a2-d80d-4cf7-8a89-4a1e1525f3a9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "23948ac9-0ef6-45a3-8f52-ba1dc63fbb0a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7ec8b076-06c4-40eb-bdfe-f501ed50161b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5d9eab3e-b6b1-4a21-b788-a9ecb9b38a31",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3f107921-4623-469b-9922-09909a326f2f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "dc7142a6-19b3-4bd3-b45b-c7514109bc78",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a206c7d6-4336-41a1-bceb-3ff93aaea9cd",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "90d41a6e-9085-4541-b31e-696eec39f9e0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d4a7b618-2839-458b-9883-8224645218c9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "07a0b1b6-8ecc-48f0-92ba-2707ae57a4d1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "04718736-5804-4789-932f-3e3027a1815c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6c616c7c-6776-4175-ac73-f352f59fcd6a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "20b8eeab-1894-43ff-8e05-3a513208a5ac",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "726e082e-25b6-4baf-b1e3-d2af10c1537a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b9c3f7c2-a0d5-48cb-9005-195fdc110354",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "54fae186-aa5a-490e-b7ff-0a4c42904a75",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "04ab7a81-3bfa-4e89-9711-6b1759f9ee8b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0dc5aa7f-4e8c-4f7b-82ca-83ea8a1a8fde",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "35c0cbdd-cbaf-4db2-ba06-a38ed65bab28",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "915c06aa-9ab3-4f93-bd6d-21521571943b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "faefa16f-d8c1-42fe-acb3-267465c4f8a1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "66086469-d45e-4e15-96d5-e6af9d70affc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "018be717-9e69-4fbc-b7da-172c9cb01f92",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0ab54fe8-6d06-4935-8615-4e1ddbcf3d6e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "74b8fa35-7198-4d97-95ab-ba303f4ef02b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "90841303-3228-4cfc-913b-1ca6d63b79d2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "45b5b610-0ec7-43d4-be32-43023a1037cf",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "62fbb331-6a1f-4893-a3bf-02e168ba1487",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4a529711-1ccd-4736-bf9b-57da16557c41",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2b0ff368-fa22-4385-b1a7-d3915f982e64",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3ad0d8cf-1f49-42b5-8192-27883f10a84f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c01ecd28-8d62-44a1-b479-7030fc610175",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "09b38346-3a70-482d-9fdf-3e290b690e5a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2ebdf42d-cdb8-441c-9c34-60020168a317",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f2896228-2d52-41e0-b719-1f4493584bea",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0ff37efa-2eb8-4182-a314-33675a0ff345",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "93b079a4-4599-46a7-be83-cd9219c0a81a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c7be4782-3786-4b6e-8b71-f200311d3624",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "cfffaf9c-0606-400e-a407-dab883d23c92",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "de027386-f7d2-4b05-9ff3-b49f9fd0591f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "577abf6d-5f00-46d1-ba6c-26dfd3235d92",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4ee9150c-4c74-452d-9fef-57ad72a41aa0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f597b66d-92e3-4457-b0a9-fc8859a8ba5a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f0472c9b-2a5a-4e67-8780-2b1f62225f05",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "dde4545a-97a1-4dd7-b657-2719711f55af",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b09011f7-0f8b-4dc7-8daf-262b76659298",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a47aa5dc-723f-4eb1-8d73-7c9e1b07a548",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7131627f-e01c-46a4-a1aa-5850a885d3ec",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "bc34fbf4-4704-4b20-9780-be624250ae04",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "13924dbf-34be-4305-8d77-6fc70cd69b39",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c159d6e1-c56e-43e9-bfef-b81950453693",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e7f38e5d-6400-47c2-93e7-6b1dece29de9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4cc1e62a-8aba-4bab-9e64-94a6a7fd1b77",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c2077df6-d0a8-46ed-82b7-579136244d03",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9309fcd5-7995-4d8e-9797-a8dce4223455",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fde4530d-cf20-4fd8-a97d-eb7448872ac8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b65dbcad-cc8f-4348-8bff-b6cfc99aadfc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7782710d-bcf6-40c4-9d26-e8462d71d24c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7fca3bc4-b85d-4f7f-b1b6-06d3de557e2c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f741c837-bfa6-4aa9-a575-ad6c884122cd",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "dda74720-6ad0-4962-a1dd-104802978074",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "26b47e4d-2b13-4bcb-b476-66115b2b799e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6b19881d-1c9b-466a-9c32-99a92c7df517",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "578a158b-581b-43e4-97ac-66c528b03168",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "db33e88b-0e22-434f-ba4e-c9b932e7b001",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1d7cc68f-8828-499d-8593-3e7863f29740",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "14370843-ff6e-41c6-a276-8a6f568bc9d3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "62cac4c5-3b12-4856-88a7-d24678a6c26a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "81ebd6a0-521d-4517-bef6-1ef880fcb2ef",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "709fee49-771d-4b9c-bf78-a4a873716a78",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4addf09a-6717-4230-bf81-8027fdfe12c6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "827b715a-ea51-4116-bfe4-8417aa6bf5e6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f20b27c9-d593-408c-aec2-570d7667c803",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8a53059f-1238-4a13-80ed-5b59df173b75",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "203f62e6-a84c-4f98-9d49-9c1f21eac1a2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a328a3fb-9473-4c8c-851a-9d2ea8af2828",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1f27014d-8b4d-4efc-989b-4802bd00b111",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3c738555-ce12-44bc-ae46-3c65b5bef64e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a5c45964-e6ed-4233-9ae7-18742944f1f0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "edbaa032-599b-41f8-a564-105b66691344",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c66d830f-ba00-464e-9d0f-722346bbd929",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f5fe881a-f6d6-41b1-9a4e-a370434cd93c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "93901e99-ec50-4b50-a37d-9b377eb8980b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d4bb0cf7-1c05-4776-88cd-726a3e32a0ee",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d1228b11-a2a7-4740-bfe5-c3b432ac3087",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0a082bdf-8bbf-4553-967a-73eb41852a6f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "87359c06-d1e9-4454-9349-027ad6dc348b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "efc05193-d610-4aa7-b147-556a0d6ba528",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5616cbc6-0fa5-469b-8dbb-b241b92eb529",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7216559f-dcae-477b-8a54-f188d5c83724",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7969cc1f-43f4-4579-a4a5-d411d2faae6b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "aba6aeb8-026a-47e0-af54-4bb1cad2a940",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "43305f18-f048-429d-a311-a56c73d1dde1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1366c9bd-8c9a-41b2-8241-bfdfcba8f9b7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "eaa14129-06d3-4d2a-be96-075990417c0e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7ba0065c-fa4b-44d0-bff1-f00b5acff074",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "00171a48-b41b-415a-ab3e-3344ba577092",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1d344438-0977-45b8-b009-0937fa2e27ff",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fa3b2725-7731-412a-9696-72ff8c8500a8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f7a7bc7d-a36f-4cfd-9053-e8410115fdc0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ccaecd3b-af53-4ca5-98db-1adfd40c2f66",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "91bb2500-c846-43fa-8f83-89c71449a7ad",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f56452af-7e8f-4930-bbc0-2ed10621b55f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "56327f75-1768-4772-b009-1d6b81786677",
+      "alternativeTileIds" : "566adc63-2f77-44e4-a73b-7945894ff938,478828b3-74fb-4ea7-8aaf-520bdd3b287d,758e0993-a06b-40c5-828c-c1c6ee1913ca",
+      "output" : "  File \"<string>\", line 2\n    value = input(\\'Enter an integer less than 8: \\')\n                                                    ^\nSyntaxError: unexpected character after line continuation character",
+      "userInput" : ""
+    }, {
+      "id" : "7d907987-40a0-40cb-9b79-b65321135f79",
+      "alternativeTileIds" : "566adc63-2f77-44e4-a73b-7945894ff938,758e0993-a06b-40c5-828c-c1c6ee1913ca,478828b3-74fb-4ea7-8aaf-520bdd3b287d",
+      "output" : "  File \"<string>\", line 2\n    value = input(\\'Enter an integer less than 8: \\')\n                                                    ^\nSyntaxError: unexpected character after line continuation character",
+      "userInput" : ""
+    }, {
+      "id" : "f07a8bd1-ec27-425d-a7e3-9ac9913707cf",
+      "alternativeTileIds" : "758e0993-a06b-40c5-828c-c1c6ee1913ca,566adc63-2f77-44e4-a73b-7945894ff938,478828b3-74fb-4ea7-8aaf-520bdd3b287d",
+      "output" : "  File \"<string>\", line 2\n    value = input(\\'Enter an integer less than 8: \\')\n                                                    ^\nSyntaxError: unexpected character after line continuation character",
+      "userInput" : ""
+    }, {
+      "id" : "0ecd97ec-bed5-49bc-af45-9941264610a6",
+      "alternativeTileIds" : "758e0993-a06b-40c5-828c-c1c6ee1913ca,478828b3-74fb-4ea7-8aaf-520bdd3b287d,566adc63-2f77-44e4-a73b-7945894ff938",
+      "output" : "  File \"<string>\", line 2\n    value = input(\\'Enter an integer less than 8: \\')\n                                                    ^\nSyntaxError: unexpected character after line continuation character",
+      "userInput" : ""
+    }, {
+      "id" : "faff1118-d75a-4bcd-ab27-2710f2ae4095",
+      "alternativeTileIds" : "478828b3-74fb-4ea7-8aaf-520bdd3b287d,566adc63-2f77-44e4-a73b-7945894ff938,758e0993-a06b-40c5-828c-c1c6ee1913ca",
+      "output" : "  File \"<string>\", line 2\n    value = input(\\'Enter an integer less than 8: \\')\n                                                    ^\nSyntaxError: unexpected character after line continuation character",
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

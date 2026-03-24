@@ -1,0 +1,88 @@
+{
+  "id" : "8b1c07b2-2f70-4d28-823a-0d10713a45a8",
+  "language" : "JAVA",
+  "activityName" : "csedpad.01.preliminary_topics.variables_expressions_constants",
+  "activityGoals" : [ {
+    "id" : "e075703d-5299-4619-98b2-d586663cec2d",
+    "name" : "How tall are you in meters?",
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.01.preliminary_topics.variables_expressions_constants",
+    "fileName" : "HowTallAreYou_variable.java",
+    "goalDescription" : "Construct a program that converts the height in feet (stored in variable heightInFeet) to meters using the constant feet to meter conversion rate 0.30479. Then print the height in meters with 3 digits after the decimal point to the console.",
+    "correctOutput" : "/HowTallAreYou_variable.java:1: error: class HowTallAreYou is public, should be declared in a file named HowTallAreYou.java\npublic class HowTallAreYou {\n       ^\n1 error\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "6ff7644e-d94c-4af7-a650-e5212d073b13",
+      "number" : 1,
+      "content" : "public class HowTallAreYou {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e2d8d620-ba7f-44c8-98ee-6c333104aae2",
+      "number" : 2,
+      "content" : "    public static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "4109684a-572a-43b4-8399-fdc59e4e9bde",
+      "number" : 3,
+      "content" : "//Declare the conversion rate as a constant variable. Declare a variable to hold the height in feet's value.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c0b06359-b9a5-47e8-ae86-3e494d1ee1c5",
+      "number" : 4,
+      "content" : "        final double FEET_TO_METERS = 0.30479;",
+      "commentList" : [ "The variable FEET_TO_METERS is declared as double type and initialized to 0.30479. The final modifier is used to make FEET_TO_METERS a constant variable, which means that it is immutable. Constant variables are assigned to a value exactly once and this value cannot be changed after the initialization. The constant variables have to be initialized to a value when they declared. By Java naming conventions for constants, upper case letters are used and words are separated with '_'." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5e7ed6c9-e2b4-456e-a085-73de58d385bd",
+      "number" : 5,
+      "content" : "        double heightInFeet = 6.16;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a72fa9fc-3c5c-41f0-b2b8-50988bb815cf",
+      "number" : 6,
+      "content" : "//Calculate height in meters by using the constant variable.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "16aa6273-7cab-47de-b9f5-d0d554ac4c83",
+      "number" : 7,
+      "content" : "        double heightInMeters = heightInFeet * FEET_TO_METERS;",
+      "commentList" : [ "The value of FEET_TO_METERS constant is accessed and multiplied by the heightInFeet variable. The use of a constant variable is the same as with other variables." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1542c2e0-50c3-4308-b53e-e7945f737238",
+      "number" : 8,
+      "content" : "//Print the value of heigthInMeters to console using the printf method.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "bd251d4a-2733-41db-a97a-b6c7bcdf9b98",
+      "number" : 9,
+      "content" : "        System.out.printf(\"The height in meters is: %.3f\", heightInMeters );",
+      "commentList" : [ "The System.out.printf method is used to print formatted output to the console. Format specifiers are defined using %. Here, %.3f means that %.3f should be replaced with the heightInMeters value and exactly 3 digits should be printed after the decimal point. The number after the '.' defines the number of digits printed after the decimal. f defines that the heightInMeters is a double or a float number." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "11df1363-0361-4f9f-a9a5-a8889d168508",
+      "number" : 10,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d569133f-1d6e-4aa3-a477-77dc7360f06f",
+      "number" : 11,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

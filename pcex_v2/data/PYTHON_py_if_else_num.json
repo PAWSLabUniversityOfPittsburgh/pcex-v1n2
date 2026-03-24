@@ -1,0 +1,286 @@
+{
+  "id" : "2ae17245-aaf6-4f63-8cf0-dc93999af699",
+  "language" : "PYTHON",
+  "activityName" : "py_if_else_num",
+  "activityGoals" : [ {
+    "id" : "f1af5a39-e3b7-4b0d-b59e-115f8095426f",
+    "name" : "Determining the Sign of an Integer",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_if_else_num",
+    "fileName" : "py_ifelse_num_sign1.py",
+    "goalDescription" : "Construct a program that determines whether an integer is positive, negative, or zero.",
+    "correctOutput" : "Enter an integer: \nThe integer is zero.",
+    "userInputList" : [ "0" ],
+    "userInput" : "0",
+    "lineList" : [ {
+      "id" : "443ef207-f900-40bf-89f8-723b47ca7b77",
+      "number" : 1,
+      "content" : "#Step 1: Read the integer ",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "347993e9-c8f9-4a75-be81-1850713cc45d",
+      "number" : 2,
+      "content" : "text = input(\"Enter an integer: \")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter an integer, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "7039d41f-8bd4-42aa-ba56-f2a6d99afa90",
+      "number" : 3,
+      "content" : "num = int(text)       ",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b5e9c6ff-bc2c-4b31-b123-49d7d125a545",
+      "number" : 4,
+      "content" : "#Step 2: Determine whether the integer is positive, negative, or zero",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ae09ef40-813b-4f84-b5c0-87272fd3976e",
+      "number" : 5,
+      "content" : "if num > 0 : ",
+      "commentList" : [ "To determine the sign of the integer, we need to perform two tests: one for determining whether the integer is positive and one for determining whether the integer is negative. If the integer is neither positive nor negative, then we could conclude that the integer is zero.<br><br>The conditions that tests for the integer's sign are mutually exclusive (i.e., one and only one of the conditions can be true) therefore, their order does not matter. Also, it is better to use if-else if statements instead of sequential if statements because an integer has only one sign and once we find the sign, we don't need to perform more tests.<br>In this program, we first test if the integer is positive and then we will check if the integer is negative. If both of these tests fail, then we could conclude that the integer is zero.", "To check if the integer is positive, we need to check whether the integer is greater than zero.", "If the integer is greater than zero, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "54da7c51-6939-4213-ac3f-7b7bea547dfb",
+      "number" : 6,
+      "content" : "    print(\"The integer is positive.\")",
+      "commentList" : [ "This statement prints that the integer is positive. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a5d8dad3-beb3-4b35-9610-390eace23b4f",
+      "number" : 7,
+      "content" : "elif num < 0 : ",
+      "commentList" : [ "If the first test fails (i.e., when the integer is not positive), we need to test if the integer is negative.", "To check if the integer is negative, we need to check whether the integer is less than zero.", "If the first test fails (i.e., when the integer is not positive), the body of the previous if statement will not be executed, instead the program jumps to this else if statement where we test whether the integer is less than zero.<br><br>If integer is less than zero, then the body of this else if statement gets executed. Otherwise, the body of this else if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6d014e4d-5d79-455a-aa2c-54bc1ac45f5d",
+      "number" : 8,
+      "content" : "    print(\"The integer is negative.\")",
+      "commentList" : [ "This statement prints that the integer is negative. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "724dab4f-2194-4bb8-8341-32c3ad19adcd",
+      "number" : 9,
+      "content" : "else :",
+      "commentList" : [ "We need to end the above if-else if statements with an else statement that its body is executed when none of the above tests are true, that is when the integer is zero.", "Note than when we end series of if-else if statements with an else statement, we make sure to execute the body of exactly one of those statements." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "51990cbf-950f-4b1b-8d49-5fc51a77bb9d",
+      "number" : 10,
+      "content" : "    print(\"The integer is zero.\")",
+      "commentList" : [ "This statement prints that the integer is zero. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    } ],
+    "distractorList" : [ {
+      "id" : "5494a045-7f23-44eb-96a8-8b02df299a1a",
+      "line" : {
+        "id" : "b947b73e-473d-4377-b3bf-dd19978b5b54",
+        "number" : 0,
+        "content" : "if num >= 0 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "673838a7-cea1-4927-8ff5-3b4ee9e22eb8",
+      "line" : {
+        "id" : "7e16e008-0192-4387-b29a-2881a19f2a21",
+        "number" : 0,
+        "content" : "if num <= 0 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "4bf3c854-ab1c-4c06-b3f9-895cf28019e4",
+      "line" : {
+        "id" : "7827dece-1824-4002-ad68-5736f82107e5",
+        "number" : 0,
+        "content" : "if not num > 0 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "f1dd3f64-c38f-4096-be65-bc75169b45e5",
+      "line" : {
+        "id" : "ae09ef40-813b-4f84-b5c0-87272fd3976e",
+        "number" : 5,
+        "content" : "if num > 0 : ",
+        "commentList" : [ "To determine the sign of the integer, we need to perform two tests: one for determining whether the integer is positive and one for determining whether the integer is negative. If the integer is neither positive nor negative, then we could conclude that the integer is zero.<br><br>The conditions that tests for the integer's sign are mutually exclusive (i.e., one and only one of the conditions can be true) therefore, their order does not matter. Also, it is better to use if-else if statements instead of sequential if statements because an integer has only one sign and once we find the sign, we don't need to perform more tests.<br>In this program, we first test if the integer is positive and then we will check if the integer is negative. If both of these tests fail, then we could conclude that the integer is zero.", "To check if the integer is positive, we need to check whether the integer is greater than zero.", "If the integer is greater than zero, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "To determine the sign of the integer, we need to perform two tests: one for determining whether the integer is positive and one for determining whether the integer is negative. If the integer is neither positive nor negative, then we could conclude that the integer is zero.<br><br>The conditions that tests for the integer's sign are mutually exclusive (i.e., one and only one of the conditions can be true) therefore, their order does not matter. Also, it is better to use if-else if statements instead of sequential if statements because an integer has only one sign and once we find the sign, we don't need to perform more tests.<br>In this program, we first test if the integer is positive and then we will check if the integer is negative. If both of these tests fail, then we could conclude that the integer is zero.", "To check if the integer is positive, we need to check whether the integer is greater than zero.", "If the integer is greater than zero, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "790caac4-fea2-453f-9626-a0e0476d062a",
+    "name" : "Determining Whether an Integer is Even or Odd",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_if_else_num",
+    "fileName" : "py_ifelse_odd_even.py",
+    "goalDescription" : "Construct a program that determines whether an integer is even or odd.",
+    "correctOutput" : "Enter an integer: \nThe integer is even.",
+    "userInputList" : [ "8" ],
+    "userInput" : "8",
+    "lineList" : [ {
+      "id" : "622de3c9-cfe4-4218-b538-1392d0a1a30c",
+      "number" : 1,
+      "content" : "#Step 1: Read the integer ",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0c618ebd-1074-42c3-8902-bcc2e9859776",
+      "number" : 2,
+      "content" : "text = input(\"Enter an integer: \")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter an integer, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "12d53608-e16f-478f-bc6b-ad9b0c3c9d86",
+      "number" : 3,
+      "content" : "num = int(text)       ",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0de39174-706f-4c7a-9c2f-bc3b48acd21f",
+      "number" : 4,
+      "content" : "#Step 2: Determine whether the integer is even or odd",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b20fc905-4f04-414f-ad51-193b99a68b79",
+      "number" : 5,
+      "content" : "if num % 2 == 0 : ",
+      "commentList" : [ "We could determine whether the integer is even or odd by performing one test. This test checks whether the integer is even. If the test fails, then we could conclude that the integer is odd.<br><br>We use if statement with the remainder (%) operator to test whether the integer is even. The even integer must be divisible by 2 i.e. when it is divided by 2, there is a zero remainder.", "The body of this if statement is executed only if the integer is even, that is the remainder when the integer is divided by 2 is zero. Note that the % operator returns the remainder of the division." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9e03744c-fe4a-4a95-8303-1fbf9528eb63",
+      "number" : 6,
+      "content" : "    print(\"The integer is even.\") ",
+      "commentList" : [ "This statement prints that the integer is even. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b5fae4af-e0b7-42d1-af4d-cc7546d09ffb",
+      "number" : 7,
+      "content" : "else :",
+      "commentList" : [ "The body of the else statement is executed when the if condition evaluates to false, i.e., when the remainder of the integer divided by 2 is not equal to zero. Otherwise, the body of the else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9c7ab72d-a584-4085-9111-6c85027cf96e",
+      "number" : 8,
+      "content" : "    print(\"The integer is odd.\") ",
+      "commentList" : [ "This statement prints that the integer is odd. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    } ],
+    "distractorList" : [ {
+      "id" : "7f46ad87-59c3-4da1-be8a-f6143cc8be21",
+      "line" : {
+        "id" : "5a907ce9-384c-48a9-b313-422b10a15808",
+        "number" : 0,
+        "content" : "if num / 2 == 0 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "45d7fa69-5d60-48e6-b5d6-76d5c7d373c5",
+      "line" : {
+        "id" : "edb91be8-4ba9-49b6-86d4-19ad21ade8ab",
+        "number" : 0,
+        "content" : "if num % 3 == 0 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "5cdf9096-4f55-4607-9ca3-d186a28f5a78",
+      "line" : {
+        "id" : "70c8cbb5-bcd4-4d7b-966e-ae810291eeb6",
+        "number" : 0,
+        "content" : "if num / 3 == 0 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "7e37d024-5dac-41b0-8528-43a7a95e14a7",
+      "line" : {
+        "id" : "e0c49133-fc92-4b75-a1de-2a9adb369aa1",
+        "number" : 0,
+        "content" : "if num % 2 != 0 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "656aca58-9f06-4edd-8ec6-6e8c690acbe9",
+      "line" : {
+        "id" : "c60d99b0-29b4-4d5a-a305-f33492b9d15b",
+        "number" : 0,
+        "content" : "if num % 2 == 1 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "397e1097-9b7e-459e-8286-cc06b4c3d8c4",
+      "line" : {
+        "id" : "b73251c0-bd42-4d66-8f9e-06e3ef37486f",
+        "number" : 0,
+        "content" : "if num % 3 == 1 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "f60157e2-0d31-4d70-9b1d-cba95e9ce807",
+      "line" : {
+        "id" : "b20fc905-4f04-414f-ad51-193b99a68b79",
+        "number" : 5,
+        "content" : "if num % 2 == 0 : ",
+        "commentList" : [ "We could determine whether the integer is even or odd by performing one test. This test checks whether the integer is even. If the test fails, then we could conclude that the integer is odd.<br><br>We use if statement with the remainder (%) operator to test whether the integer is even. The even integer must be divisible by 2 i.e. when it is divided by 2, there is a zero remainder.", "The body of this if statement is executed only if the integer is even, that is the remainder when the integer is divided by 2 is zero. Note that the % operator returns the remainder of the division." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We could determine whether the integer is even or odd by performing one test. This test checks whether the integer is even. If the test fails, then we could conclude that the integer is odd.<br><br>We use if statement with the remainder (%) operator to test whether the integer is even. The even integer must be divisible by 2 i.e. when it is divided by 2, there is a zero remainder.", "The body of this if statement is executed only if the integer is even, that is the remainder when the integer is divided by 2 is zero. Note that the % operator returns the remainder of the division." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "08888efb-0b51-4f9a-9f65-03fb1d469039",
+      "alternativeTileIds" : "b73251c0-bd42-4d66-8f9e-06e3ef37486f",
+      "output" : null,
+      "userInput" : "8"
+    }, {
+      "id" : "11cd4a0e-d51f-41b5-be3f-06d13c9ae2c5",
+      "alternativeTileIds" : "e0c49133-fc92-4b75-a1de-2a9adb369aa1",
+      "output" : null,
+      "userInput" : "8"
+    }, {
+      "id" : "496dc23d-9ab5-485e-82eb-6298c67eb4d8",
+      "alternativeTileIds" : "5a907ce9-384c-48a9-b313-422b10a15808",
+      "output" : null,
+      "userInput" : "8"
+    }, {
+      "id" : "9f527c53-bf82-4531-8687-36f71f062b4c",
+      "alternativeTileIds" : "70c8cbb5-bcd4-4d7b-966e-ae810291eeb6",
+      "output" : null,
+      "userInput" : "8"
+    }, {
+      "id" : "c4ba8ef0-82f2-495b-a36a-899b74da4393",
+      "alternativeTileIds" : "edb91be8-4ba9-49b6-86d4-19ad21ade8ab",
+      "output" : null,
+      "userInput" : "8"
+    }, {
+      "id" : "bbb73fab-758b-4cc0-8079-ef373ee1db41",
+      "alternativeTileIds" : "c60d99b0-29b4-4d5a-a305-f33492b9d15b",
+      "output" : null,
+      "userInput" : "8"
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

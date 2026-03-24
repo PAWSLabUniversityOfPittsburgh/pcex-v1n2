@@ -1,0 +1,238 @@
+{
+  "id" : "18d97e86-24b9-4c64-9658-b212ad145be7",
+  "language" : "JAVA",
+  "activityName" : "csedpad.22.Searching.searching(binarysearch)_1",
+  "activityGoals" : [ {
+    "id" : "dc5689d8-12f3-4689-ac75-940274189d66",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.22.Searching.searching(binarysearch)_1",
+    "fileName" : "BinarySearch.java",
+    "goalDescription" : "This program uses the binary search algorithm to search the index, where \"index will be the rank of prizes you get if the users lottery number is present in the array\". If the index is \"0\", then the rank is \"0 + 1 = 1\", so being 1st ont the rank you get the highest prize.",
+    "correctOutput" : "java.util.NoSuchElementException\njava.base/java.util.Scanner.throwFor(Scanner.java:937)\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "bf450648-f30b-4e4a-a4a3-bb6da3998575",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6cf8931d-93bd-490d-a1e7-6e544290b14c",
+      "number" : 2,
+      "content" : "public class BinarySearch {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a741149a-8ab6-4df4-a9f6-30590053dc8e",
+      "number" : 3,
+      "content" : "   public static int binarySearch(int arr[], int first, int last, int lotNumber){",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "3deda02f-fbb0-4e50-8dc6-685737a317cd",
+      "number" : 4,
+      "content" : "//Declare a while-loop.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7c9956f4-bf48-4f5d-b7c6-f85c423a8f44",
+      "number" : 5,
+      "content" : "      int mid = (first + last)/2;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d60451bf-ad5d-4d22-87bb-c5231776e05c",
+      "number" : 6,
+      "content" : "      while( first <= last ){",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4454276c-1e0e-4d57-970b-a12fedfe6e65",
+      "number" : 7,
+      "content" : "         if ( arr[mid] < lotNumber ){",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "d39744f3-5139-4fd0-b956-b3c875ccb776",
+      "number" : 8,
+      "content" : "            first = mid + 1;",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "f78addbb-b359-4946-9e56-f1d541f1e541",
+      "number" : 9,
+      "content" : "         }",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "9d0d699f-b2b3-496a-bc68-843eb64c9e70",
+      "number" : 10,
+      "content" : "         else if ( arr[mid] == lotNumber ){  ",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "5b8aeb39-39fb-4413-a490-40c90ec2d902",
+      "number" : 11,
+      "content" : "            return mid;",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "5ade3074-4770-497a-9dcb-82a207cdaf5a",
+      "number" : 12,
+      "content" : "         }",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "d3c58739-1b48-4e0f-bc5f-dc92fa1ab9b2",
+      "number" : 13,
+      "content" : "         else{",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "f1604591-218c-4b0e-92cc-c78ae4b22474",
+      "number" : 14,
+      "content" : "            last = mid - 1;",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "f014e1f3-0691-4e43-83a5-c090683606fd",
+      "number" : 15,
+      "content" : "         }",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "5f246d4f-5524-4fbc-b640-4ce081aa651d",
+      "number" : 16,
+      "content" : "         mid = (first + last)/2;",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "db122a5a-94ec-47b5-8750-7f04531625f3",
+      "number" : 17,
+      "content" : "      }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f0522ab3-5cda-4e9c-898a-800d42705552",
+      "number" : 18,
+      "content" : "      return -1;                    ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f8840617-4900-4e87-8dd0-b069b9491f31",
+      "number" : 19,
+      "content" : "   }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e03eec38-7b1c-4327-ab77-c120b3025ef0",
+      "number" : 20,
+      "content" : "   public static void main(String a[]) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "6357b006-76e4-45f4-a363-399347eec122",
+      "number" : 21,
+      "content" : "//Create an array of lottery numbers.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "34f21f0b-0977-47fa-a0c1-37d19150c4f3",
+      "number" : 22,
+      "content" : "      Scanner luckyNumber = new Scanner(System.in);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "93fd177d-c0d9-4287-9fb1-09b0ed7cd89c",
+      "number" : 23,
+      "content" : "      int[] array = { 10, 20, 30, 40, 50, 60 };",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "49728dc8-9339-4840-9865-30382f88b82b",
+      "number" : 24,
+      "content" : "      System.out.println(\"Enter your two digit lottery number: \");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b4d0aa91-8d60-452c-9bea-d3257519f575",
+      "number" : 25,
+      "content" : "      int lotNumber = luckyNumber.nextInt();",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "14652a05-21fa-438a-9191-31ec70ac0c52",
+      "number" : 26,
+      "content" : "      int last=array.length-1;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "790b3298-1925-40bf-88c9-4118f1eb098f",
+      "number" : 27,
+      "content" : "//Call the method binarySearch.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c3591991-ea11-41f1-98f1-eb95318881dd",
+      "number" : 28,
+      "content" : "      int index = binarySearch(array,0,last,lotNumber);",
+      "commentList" : [ "Integer variable index is declared and that variable is assigned with the index value that is returned from the function binarySearch(). question_1: What and how many types of parameters are accepted by the binarySearch function? answer_2: The binarySearch function accepts 4 parameters, the first one should be array of integers and the remaining 3 are integer variables." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "af46fc8b-5a6a-4218-9a61-1e1ae6287f1d",
+      "number" : 29,
+      "content" : "      if (index != -1) {",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "26c2ef7c-743f-43fd-a8ca-f82e34925ac3",
+      "number" : 30,
+      "content" : "         index = index + 1;",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "f702db5b-4cec-4e4b-817c-84a17f96217c",
+      "number" : 31,
+      "content" : "         System.out.println(lotNumber + \" is present at rank: \" + index + \" and the highest prize pull starts from '1' and then 2, 3 and so on.\");",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "6a03d656-04d6-4664-a268-0500774420cd",
+      "number" : 32,
+      "content" : "      } else {",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "346c6148-cc21-4089-99b8-f2c7df001c27",
+      "number" : 33,
+      "content" : "         System.out.println(\"Sorry, Please Try Again!!!\");",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "d7ab095b-9fc2-425f-838f-7011cc85148f",
+      "number" : 34,
+      "content" : "      }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e2d6969a-db0c-40c0-8233-233e69385c9b",
+      "number" : 35,
+      "content" : "   }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "f2fb21f1-ed9f-4c9d-a3c3-e180220863c9",
+      "number" : 36,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

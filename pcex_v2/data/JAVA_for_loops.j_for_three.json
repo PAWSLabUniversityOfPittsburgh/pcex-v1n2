@@ -1,0 +1,266 @@
+{
+  "id" : "773cd40b-e7d3-41f1-a681-e3c755b4d47a",
+  "language" : "JAVA",
+  "activityName" : "for_loops.j_for_three",
+  "activityGoals" : [ {
+    "id" : "2ad74805-38a9-496a-bdb9-0b26fdbe1e15",
+    "name" : "Printing Sequence of Numbers with a Gap Between Adjacent Values (Case 1) ",
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "for_loops.j_for_three",
+    "fileName" : "JForThree1.java",
+    "goalDescription" : "Construct a program that prints a sequence of numbers from 1 (inclusive) to 16 (exclusive) in increments of 4.",
+    "correctOutput" : "1\n5\n9\n13\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "746e6921-2821-4884-86fe-0196f8797d0d",
+      "number" : 1,
+      "content" : "public class JForThree1 {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "88a1ae6f-e835-46ae-8e0c-05ddeb230c7a",
+      "number" : 2,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "306f9776-71e3-4cbc-8a90-7a1a75b3a997",
+      "number" : 3,
+      "content" : "\t\t//Step 1: Iterate through the numbers in the sequence",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "db1d2c85-1058-4c9f-a5a8-48c60e2c50f4",
+      "number" : 4,
+      "content" : "\t\tfor (int num = 1; num < 16; num += 4) {",
+      "commentList" : [ "We need to repeat printing the numbers that are in a sequence from 1 (inclusive) to 16 (exclusive). To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop a certain number of times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop. Here, we want the for loop to start counting from 1 with every fourth integer number up to but not including 16.<br><br>To do this, we initialize variable num to 1, loop until reaching 16 (exclusive), and increment num by 4 after each iteration of the loop.", "In the first part of the loop header, we define a control variable num and initialize it to 1. In the second part of the loop header, we test whether the control variable has reached the termination threshold. The loop is repeated if the control variable is less than 16 and terminates when the control variable reaches 16. In the third part of the loop header, we increment the control variable by 4 after each iteration of the loop.", "Note that the first part is executed once before the loop starts, the second part is executed before each iteration, and the third part is executed after each iteration of the loop.<br><br>Also note that the += operator adds the value on the the right-hand side of the assignment operator (i.e., 4) to the current value of the variable on the left-hand side (i.e., value of variable num) and that value is stored in the variable num. Thus, this statement is equivalent to the statement num = num + 4." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "95d8ebcf-df91-43b4-8c54-6b4f8641f524",
+      "number" : 5,
+      "content" : "\t\t\t//Step 1.1: Print each number in the sequence",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "7175abe4-bcfd-4a00-b125-3f778e781310",
+      "number" : 6,
+      "content" : "\t\t\tSystem.out.println(num);",
+      "commentList" : [ "This statement prints each number in the sequence to the default standard output stream. Each printed value is followed by the end-of-line character at the end." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "536760e5-a8dc-4bfe-9b42-75b4fff95c12",
+      "number" : 7,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "34fc3800-cc4b-471d-962b-5389527497e2",
+      "number" : 8,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "6c3ddb4d-96a0-4b1f-a19e-183f4e639a33",
+      "number" : 9,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "c47b81ab-cfe9-44b5-904e-cb551475bc0f",
+      "line" : {
+        "id" : "29d5cba2-7847-4887-b3ed-29a2b6aaafaf",
+        "number" : 0,
+        "content" : "for (int num = 1; num < 16; num++) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "a3be450e-c5de-4c4f-af79-ebdc0250cbd1",
+      "line" : {
+        "id" : "7bb43992-303c-43a1-9d1a-023b4c3975f0",
+        "number" : 0,
+        "content" : "for (int num = 1; num <= 15; num += 2) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "ad95ff78-df86-4a00-af13-658ee0cc8156",
+      "line" : {
+        "id" : "9c5c76ba-0464-431d-815e-5b5fe0733f83",
+        "number" : 0,
+        "content" : "for (int num = 1; num < 17; num += 4) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "aae57dc1-815d-4fd4-9c45-5db3a1de9238",
+      "line" : {
+        "id" : "8cd53a8e-aac5-42bd-8bb2-55a34a2d2f77",
+        "number" : 0,
+        "content" : "for (int num = 2; num < 16; num += 2) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "1118a6bb-990d-42cb-9fc8-06433c97213a",
+      "line" : {
+        "id" : "db1d2c85-1058-4c9f-a5a8-48c60e2c50f4",
+        "number" : 4,
+        "content" : "\t\tfor (int num = 1; num < 16; num += 4) {",
+        "commentList" : [ "We need to repeat printing the numbers that are in a sequence from 1 (inclusive) to 16 (exclusive). To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop a certain number of times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop. Here, we want the for loop to start counting from 1 with every fourth integer number up to but not including 16.<br><br>To do this, we initialize variable num to 1, loop until reaching 16 (exclusive), and increment num by 4 after each iteration of the loop.", "In the first part of the loop header, we define a control variable num and initialize it to 1. In the second part of the loop header, we test whether the control variable has reached the termination threshold. The loop is repeated if the control variable is less than 16 and terminates when the control variable reaches 16. In the third part of the loop header, we increment the control variable by 4 after each iteration of the loop.", "Note that the first part is executed once before the loop starts, the second part is executed before each iteration, and the third part is executed after each iteration of the loop.<br><br>Also note that the += operator adds the value on the the right-hand side of the assignment operator (i.e., 4) to the current value of the variable on the left-hand side (i.e., value of variable num) and that value is stored in the variable num. Thus, this statement is equivalent to the statement num = num + 4." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need to repeat printing the numbers that are in a sequence from 1 (inclusive) to 16 (exclusive). To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop a certain number of times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop. Here, we want the for loop to start counting from 1 with every fourth integer number up to but not including 16.<br><br>To do this, we initialize variable num to 1, loop until reaching 16 (exclusive), and increment num by 4 after each iteration of the loop.", "In the first part of the loop header, we define a control variable num and initialize it to 1. In the second part of the loop header, we test whether the control variable has reached the termination threshold. The loop is repeated if the control variable is less than 16 and terminates when the control variable reaches 16. In the third part of the loop header, we increment the control variable by 4 after each iteration of the loop.", "Note that the first part is executed once before the loop starts, the second part is executed before each iteration, and the third part is executed after each iteration of the loop.<br><br>Also note that the += operator adds the value on the the right-hand side of the assignment operator (i.e., 4) to the current value of the variable on the left-hand side (i.e., value of variable num) and that value is stored in the variable num. Thus, this statement is equivalent to the statement num = num + 4." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "968c6906-6dfc-454c-aeb8-79fee76dd8b1",
+    "name" : "Printing Sequence of Numbers with a Gap Between Adjacent Values (Case 2) ",
+    "order" : 1,
+    "language" : "JAVA",
+    "activityName" : "for_loops.j_for_three",
+    "fileName" : "JForThree2.java",
+    "goalDescription" : "Construct a program that prints a sequence of numbers from 7 (inclusive) to 35 (inclusive) in increments of 7.",
+    "correctOutput" : "7\n14\n21\n28\n35\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "b7d6a908-9e97-495a-939a-c341e17a3f19",
+      "number" : 1,
+      "content" : "public class JForThree2 {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6aa86c9c-f04a-4c05-b06b-b4858bfce417",
+      "number" : 2,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "60918037-da0c-49f2-8ee3-f2ff618b2f09",
+      "number" : 3,
+      "content" : "\t\t//Step 1: Iterate through the numbers in the sequence",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "23cd62dc-2be2-4bad-9039-694301e98c44",
+      "number" : 4,
+      "content" : "\t\tfor (int num = 7; num <= 35; num += 7) {",
+      "commentList" : [ "We need to repeat printing the numbers that are in a sequence from 7 (inclusive) to 35 (inclusive). To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop a certain number of times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop. Here, we want the for loop to start counting from 7 with every seventh integer number up to (including) 35.<br><br>To do this, we initialize variable num to 7, loop until reaching 35 (inclusive), and increment num by 7 after each iteration of the loop.", "In the first part of the loop header, we define a control variable num and initialize it to 7. In the second part of the loop header, we test whether the control variable has reached the termination threshold. The loop is repeated if the control variable is less than or equal to 35 and terminates when the control variable reaches 36. In the third part of the loop header, we increment the control variable by 7 after each iteration of the loop.", "Note that the first part is executed once before the loop starts, the second part is executed before each iteration, and the third part is executed after each iteration of the loop.<br><br>Also note that the += operator adds the value on the the right-hand side of the assignment operator (i.e., 7) to the current value of the variable on the left-hand side (i.e., value of variable num) and that value is stored in the variable num. Thus, this statement is equivalent to the statement num = num + 7." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "62751c97-43cc-42f3-824e-0ba06f4479ae",
+      "number" : 5,
+      "content" : "\t\t\t//Step 1.1: Print each number in the sequence",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "3c13d99a-0760-4844-993d-2edd552513a1",
+      "number" : 6,
+      "content" : "\t\t\tSystem.out.println(num);",
+      "commentList" : [ "This statement prints each number in the sequence to the default standard output stream. Each printed value is followed by the end-of-line character at the end." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "a3aca203-e465-4f0c-ab25-b7ce24bef79a",
+      "number" : 7,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "418e80a9-b345-4d7e-be96-1b32dd54aa99",
+      "number" : 8,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "7242bde6-1c28-43e3-b422-c4ac156a802d",
+      "number" : 9,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "65672d81-7837-4b1e-8487-d6b500a34ff9",
+      "line" : {
+        "id" : "072f03de-365e-4934-8797-c99644415a5a",
+        "number" : 0,
+        "content" : "for (int num = 7; num < 35; num += 7) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "6080c5d6-e794-4020-8c29-26ccb4892c25",
+      "line" : {
+        "id" : "2e8cca67-adac-4926-a9f8-9ea42fc56688",
+        "number" : 0,
+        "content" : "for (int num = 7; num <= 36; num += 6) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "db7f793a-dce5-485d-bef9-ff9634b535b2",
+      "line" : {
+        "id" : "5aa89594-63ed-4c8c-b414-7e6096ed9069",
+        "number" : 0,
+        "content" : "for (int num = 7; num >= 35; num += 1) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "dabe1dc3-f1bf-40fa-9a06-4bee62a52255",
+      "line" : {
+        "id" : "2c73104d-6857-4bbb-aa28-780e68b98cea",
+        "number" : 0,
+        "content" : "for (int num = 7; num >= 35; num += 7) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "0f5e40da-3fa4-472a-bc40-b8bf31e90141",
+      "line" : {
+        "id" : "23cd62dc-2be2-4bad-9039-694301e98c44",
+        "number" : 4,
+        "content" : "\t\tfor (int num = 7; num <= 35; num += 7) {",
+        "commentList" : [ "We need to repeat printing the numbers that are in a sequence from 7 (inclusive) to 35 (inclusive). To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop a certain number of times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop. Here, we want the for loop to start counting from 7 with every seventh integer number up to (including) 35.<br><br>To do this, we initialize variable num to 7, loop until reaching 35 (inclusive), and increment num by 7 after each iteration of the loop.", "In the first part of the loop header, we define a control variable num and initialize it to 7. In the second part of the loop header, we test whether the control variable has reached the termination threshold. The loop is repeated if the control variable is less than or equal to 35 and terminates when the control variable reaches 36. In the third part of the loop header, we increment the control variable by 7 after each iteration of the loop.", "Note that the first part is executed once before the loop starts, the second part is executed before each iteration, and the third part is executed after each iteration of the loop.<br><br>Also note that the += operator adds the value on the the right-hand side of the assignment operator (i.e., 7) to the current value of the variable on the left-hand side (i.e., value of variable num) and that value is stored in the variable num. Thus, this statement is equivalent to the statement num = num + 7." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need to repeat printing the numbers that are in a sequence from 7 (inclusive) to 35 (inclusive). To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop a certain number of times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop. Here, we want the for loop to start counting from 7 with every seventh integer number up to (including) 35.<br><br>To do this, we initialize variable num to 7, loop until reaching 35 (inclusive), and increment num by 7 after each iteration of the loop.", "In the first part of the loop header, we define a control variable num and initialize it to 7. In the second part of the loop header, we test whether the control variable has reached the termination threshold. The loop is repeated if the control variable is less than or equal to 35 and terminates when the control variable reaches 36. In the third part of the loop header, we increment the control variable by 7 after each iteration of the loop.", "Note that the first part is executed once before the loop starts, the second part is executed before each iteration, and the third part is executed after each iteration of the loop.<br><br>Also note that the += operator adds the value on the the right-hand side of the assignment operator (i.e., 7) to the current value of the variable on the left-hand side (i.e., value of variable num) and that value is stored in the variable num. Thus, this statement is equivalent to the statement num = num + 7." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "aa45ab99-24e1-4be9-a39f-67e67f62b935",
+      "alternativeTileIds" : "2e8cca67-adac-4926-a9f8-9ea42fc56688",
+      "output" : "7\n13\n19\n25\n31\n",
+      "userInput" : ""
+    }, {
+      "id" : "a16662b2-4c27-4584-8334-01840a0c9d97",
+      "alternativeTileIds" : "5aa89594-63ed-4c8c-b414-7e6096ed9069",
+      "output" : "",
+      "userInput" : ""
+    }, {
+      "id" : "2f3d9e39-81a4-4bef-bd7f-38544c1c114f",
+      "alternativeTileIds" : "2c73104d-6857-4bbb-aa28-780e68b98cea",
+      "output" : "",
+      "userInput" : ""
+    }, {
+      "id" : "b3457788-903e-4e03-b805-e0432a29be6e",
+      "alternativeTileIds" : "072f03de-365e-4934-8797-c99644415a5a",
+      "output" : "7\n14\n21\n28\n",
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

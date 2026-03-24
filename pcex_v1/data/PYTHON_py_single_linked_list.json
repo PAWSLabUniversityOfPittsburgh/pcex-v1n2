@@ -1,0 +1,697 @@
+{
+  "id" : "60706834-cc2e-4bcb-aa0d-d23370675d7a",
+  "language" : "PYTHON",
+  "activityName" : "py_single_linked_list",
+  "activityGoals" : [ {
+    "id" : "ebfeffe7-f8ad-4e40-94f7-1be58d5601d7",
+    "name" : "Singly Linked List",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_single_linked_list",
+    "fileName" : "slinkedlist1.py",
+    "goalDescription" : "Create the necessary classes for a Singly Linked List, containing the method append(item) to add a new item to the end of the linked list. Test the singly linked list after the classes are created.",
+    "correctOutput" : "[Hello,World]",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "6a0ecf5b-77df-4b51-81cd-6e27a389bc96",
+      "number" : 1,
+      "content" : "# Step 1: Define Node class",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f39d0129-9e36-4696-b6a4-160a77d9a16b",
+      "number" : 2,
+      "content" : "class SLinkedListNode:",
+      "commentList" : [ "Linked lists are defined by nodes in a list, instead of object literals in a normal list. This node class defines the contents in a list by setting the data, and the \"next\" node in the list.", "Singly linked lists are only linked in one direction, to the next object in the list. A node is not linked to the previous object in the list." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f50168a8-f335-4f78-a122-42c10603d50f",
+      "number" : 3,
+      "content" : "    def __init__(self, initData, initNext):",
+      "commentList" : [ "Constructs a new node and initializes it to contain the govern object (initData), and link to the given next node (initNext)." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "663100cb-661a-47a6-9a9c-1c6a83cc1d3d",
+      "number" : 4,
+      "content" : "        self.data = initData",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3aea47d7-260e-41ca-bb66-d56ad9b9cd9f",
+      "number" : 5,
+      "content" : "        self.next = initNext",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "108d181a-25a1-4635-a980-aa2d11314150",
+      "number" : 6,
+      "content" : "    def getData(self):",
+      "commentList" : [ "Method to return the data contained inside a node." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "ab68d53d-e6f5-4bec-adae-226f3d1630bb",
+      "number" : 7,
+      "content" : "        return self.data",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "24899a02-4f05-4637-88dc-6fb47f2c04ab",
+      "number" : 8,
+      "content" : "    def getNext(self):",
+      "commentList" : [ "Method to return the data contained in the next node." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "8a4d6dfd-6a4a-451e-bfc1-0bf032f98636",
+      "number" : 9,
+      "content" : "        return self.next",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9df8c6d8-058b-4fe7-be5a-fb69dfd46595",
+      "number" : 10,
+      "content" : "    def setData(self, newData):",
+      "commentList" : [ "Method to set or update the data contained inside a node." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "31193b5d-255c-4c47-99d5-69a5d14bfcee",
+      "number" : 11,
+      "content" : "        self.data = newData",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9665062f-6b45-4168-aedb-a8e20e848d41",
+      "number" : 12,
+      "content" : "    def setNext(self, newNext):",
+      "commentList" : [ "Method to set or update the data contained in the next node." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "3f32bf74-aeb6-4a8f-8939-240e2da608bd",
+      "number" : 13,
+      "content" : "        self.next = newNext",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "768f33aa-483c-4cd5-8418-5faabaaf9fe8",
+      "number" : 14,
+      "content" : "# Step 2: Define the Singly Linked List class",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "147225e0-a81a-482c-94fc-4024e0d027f1",
+      "number" : 15,
+      "content" : "class SLinkedList:",
+      "commentList" : [ "Linked lists can store data like a normal list, but it is more efficient because it can dynamically change size without shifting all other objects in the list. However, random access of a linked list is not allowed. To access a particular element in a linked list, the list has to be sequentially traversed from the first node (the head). " ],
+      "indentLevel" : 0
+    }, {
+      "id" : "1cce274b-2e55-41fb-9d4e-5d2ceec4e3e6",
+      "number" : 16,
+      "content" : "    def __init__(self):",
+      "commentList" : [ "The linked list is initialized with a head (currently none), and size (currently 0)." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "8b3714b3-8f58-4c36-b4aa-d7a53d53485a",
+      "number" : 17,
+      "content" : "        self.head = None",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c9b2ed48-1e5d-470f-bc84-bbf5d8155557",
+      "number" : 18,
+      "content" : "        self.size = 0",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5e7c3a75-f478-4f9d-b9eb-d7c0115d070b",
+      "number" : 19,
+      "content" : "    def __str__(self):",
+      "commentList" : [ "__str__ method is automatically called when the print() function is invoked. This method prints the contents of the linked list in a readable format instead of the SLinkedList object." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "54aa0d6b-b7a1-459d-a48c-70115f535b4c",
+      "number" : 20,
+      "content" : "        s = '['",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4959decd-3ae1-4166-a3dc-3e7a9c7a7901",
+      "number" : 21,
+      "content" : "        i = 0",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c90a7b7e-ad24-4bbd-a647-772363bc6643",
+      "number" : 22,
+      "content" : "        current = self.head",
+      "commentList" : [ "\"current\" represents the current node, and is incremented to access each element in the linked list." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1097a4f5-6aaf-499e-bca8-6840cf6ab90b",
+      "number" : 23,
+      "content" : "        while current != None:",
+      "commentList" : [ "\"current\" is not none unless it has reached the end of the linked list. Until then, the content from \"current\" will be appended to a string, and printed." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "79910488-dc12-4a56-af9e-d2eeb1b1341c",
+      "number" : 24,
+      "content" : "            if i > 0:",
+      "commentList" : [ "\"i\" is only greater than 0 when \"current\" is not the first object in the linked list. If it is not the first item, there is a comma between every element of the linked list until the last item." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "b3c6e7fe-460a-40ea-b452-f43ced08695e",
+      "number" : 25,
+      "content" : "                s = s + ','",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "55109b7b-450b-4089-8733-a7cc4a149f36",
+      "number" : 26,
+      "content" : "            dataObject = current.getData()",
+      "commentList" : [ "dataObject represents the content inside the \"current\" node." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "20db7ef7-5c90-4962-9a8a-bf86f7a80422",
+      "number" : 27,
+      "content" : "            if dataObject != None:",
+      "commentList" : [ "Assuming the current item in the linked list is not empty, the content of the linked list is concatenated to the dataObject from that node. This is repreated until the linked list ends." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "884e345e-c136-4e89-a5d9-6914cda77878",
+      "number" : 28,
+      "content" : "                s = s + '%s' % dataObject",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "badc3019-d0fe-4e00-8b8b-2aecde9152da",
+      "number" : 29,
+      "content" : "                i = i + 1",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "7e551ec3-b100-4e4d-aafb-c6074c09df6f",
+      "number" : 30,
+      "content" : "            current = current.getNext()",
+      "commentList" : [ "\"current\" is incremented to the next item in the list, and the while loop continues." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "be723302-f000-4fa3-815a-54e36cfc3ea4",
+      "number" : 31,
+      "content" : "        s = s + ']'",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ec74fad1-17ef-4935-8fb4-8fc65e5727ca",
+      "number" : 32,
+      "content" : "        return s",
+      "commentList" : [ "Ultimately, a comma-separated string containing all items of the linked list is returned." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ef455088-4d3f-4f9b-9d9e-ea32fbe8c373",
+      "number" : 33,
+      "content" : "    def append(self, item):",
+      "commentList" : [ "The append method adds an item to the end of the linked list. We must traverse the list to the end to add the item." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "7018f133-fc09-4c7a-9eab-7f7c4edec697",
+      "number" : 34,
+      "content" : "        temp = SLinkedListNode(item, None)",
+      "commentList" : [ "A new node called \"temp\" is created for the item to be added." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c8cb243b-508b-4af9-bf06-560f769e0b32",
+      "number" : 35,
+      "content" : "        if (self.head == None):",
+      "commentList" : [ "If self.head is None, it means the linked list is currently empty, and the new node becomes the head." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "58348af6-9aa1-4e81-aba2-cb51641cf487",
+      "number" : 36,
+      "content" : "            self.head = temp",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "e0dd4c0d-ef44-4884-80d3-6888da02e523",
+      "number" : 37,
+      "content" : "        else:",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d673c0dd-d2e8-4a78-989c-429c4878d4a3",
+      "number" : 38,
+      "content" : "            current = self.head",
+      "commentList" : [ "If the linked list already has nodes in it, \"current\" is set to self.head and the linked list is traversed through by a while loop until we reach the end." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "217573e3-3a94-4d5d-ad88-c49b741f26a7",
+      "number" : 39,
+      "content" : "            while (current.getNext() != None):",
+      "commentList" : [ "We know we have reached the end of the linked list when the next node is None." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "e6f200ea-25e8-4f83-8269-ffa4f3534165",
+      "number" : 40,
+      "content" : "                current = current.getNext()",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "fb335a3f-3893-4b41-9533-246876cf2af3",
+      "number" : 41,
+      "content" : "            current.setNext(temp)",
+      "commentList" : [ "When we reach the end of the linked list, the new item is appended to the end by setting the former last item item's \"next\" to the new item." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "3b702f0c-8eb1-4d81-9b08-25c31411d679",
+      "number" : 42,
+      "content" : "        self.size += 1",
+      "commentList" : [ "Size of the new linked list is increased by 1." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ac0dd9ce-affa-4e64-825f-c8679e9f6b61",
+      "number" : 43,
+      "content" : "# Step 3: Test the Linked List",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e3586b2b-3200-479f-a45d-6f0b963a2f6d",
+      "number" : 44,
+      "content" : "linked_list = SLinkedList()",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "335125a1-f79c-4aa6-89d9-951fe86ed439",
+      "number" : 45,
+      "content" : "linked_list.append('Hello')",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "27cab1a2-5d0d-4b26-8023-50cef4542532",
+      "number" : 46,
+      "content" : "linked_list.append('World')",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e3039f6d-5d04-4490-af70-b94dfab40324",
+      "number" : 47,
+      "content" : "print(linked_list)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "1deb77da-b555-4832-a2f6-45fbac1a20b5",
+      "line" : {
+        "id" : "9b65b503-ccf6-4d69-aee3-f8b5c4a5fab1",
+        "number" : 0,
+        "content" : "",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "4ec9a892-d59c-4bcd-910f-a7346f1bf038",
+      "line" : {
+        "id" : "e138a24f-a64c-4187-bd83-3bf165178f96",
+        "number" : 0,
+        "content" : "",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "e5082ed7-38f4-4776-9bd8-9f56d0614830",
+      "line" : {
+        "id" : "ae3f87e6-29a6-4426-8628-a2b12ef66247",
+        "number" : 0,
+        "content" : "",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "e10e8a8b-0730-4e02-b0db-68344711255c",
+    "name" : "Singly Linked List",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_single_linked_list",
+    "fileName" : "slinkedlist1_challenge.py",
+    "goalDescription" : "Create the necessary classes for a Singly Linked List, containing the method add(item) to add a new item to the beginning of the linked list. Test the singly linked list after the classes are created.",
+    "correctOutput" : "[Position 0,Position 1]",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "ebbdbdf9-639b-42b7-a331-3827caeca312",
+      "number" : 1,
+      "content" : "# Step 1: Define Node class",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d0a9e10a-3ab2-4390-918f-e04d42a92aaa",
+      "number" : 2,
+      "content" : "class SLinkedListNode:",
+      "commentList" : [ "Linked lists are defined by nodes in a list, instead of object literals in a normal list. This node class defines the contents in a list by setting the data, and the \"next\" node in the list.", "Singly linked lists are only linked in one direction, to the next object in the list. A node is not linked to the previous object in the list." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c940cd94-35ea-486f-9aa0-d09cb51d82ab",
+      "number" : 3,
+      "content" : "    def __init__(self, initData, initNext):",
+      "commentList" : [ "Constructs a new node and initializes it to contain the govern object (initData), and link to the given next node (initNext)." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "f1f39e92-2ad2-4077-99c2-4a84421921d9",
+      "number" : 4,
+      "content" : "        self.data = initData",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2a615756-2baa-4ddd-9e2b-15fa7808ed5d",
+      "number" : 5,
+      "content" : "        self.next = initNext",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a9a81fd3-ddeb-4b94-96fc-3e3bafc11f11",
+      "number" : 6,
+      "content" : "    def getData(self):",
+      "commentList" : [ "Method to return the data contained inside a node." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "20029945-d8cf-44db-aaa6-433a1f83ec35",
+      "number" : 7,
+      "content" : "        return self.data",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "cd362cb5-a7ff-44cf-b124-a316f46ccde8",
+      "number" : 8,
+      "content" : "    def getNext(self):",
+      "commentList" : [ "Method to return the data contained in the next node." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "bdbdeba1-7d32-47a8-8158-c42d50a02c92",
+      "number" : 9,
+      "content" : "        return self.next",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "69a0f985-ba22-4b55-a2d2-dc9c3467a4e7",
+      "number" : 10,
+      "content" : "    def setData(self, newData):",
+      "commentList" : [ "Method to set or update the data contained inside a node." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "ab1e2526-ce90-4535-8916-0205d96219dc",
+      "number" : 11,
+      "content" : "        self.data = newData",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "98ab5959-5a9b-4fcb-b62e-da1b5accc87f",
+      "number" : 12,
+      "content" : "    def setNext(self, newNext):",
+      "commentList" : [ "Method to set or update the data contained in the next node." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c95bf76a-b663-469f-bc6c-7f0485c34988",
+      "number" : 13,
+      "content" : "        self.next = newNext",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8774197d-d4a2-4686-a646-2a54331daadd",
+      "number" : 14,
+      "content" : "# Step 2: Define the Singly Linked List class",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "7e172934-db4a-440a-9c5a-9a4de41e4f8d",
+      "number" : 15,
+      "content" : "class SLinkedList:",
+      "commentList" : [ "Linked lists can store data like a normal list, but it is more efficient because it can dynamically change size without shifting all other objects in the list. However, random access of a linked list is not allowed. To access a particular element in a linked list, the list has to be sequentially traversed from the first node (the head). " ],
+      "indentLevel" : 0
+    }, {
+      "id" : "bbe9c26c-00f7-4477-a758-c2f7a2102cb9",
+      "number" : 16,
+      "content" : "    def __init__(self):",
+      "commentList" : [ "The linked list is initialized with a head (currently none), and size (currently 0)." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "5d7dc36e-0812-4c97-8faa-5cd8d1145adf",
+      "number" : 17,
+      "content" : "        self.head = None",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f7dd3114-2668-447b-a14e-d443e414fae4",
+      "number" : 18,
+      "content" : "        self.size = 0",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "57e43d8a-227d-434c-8527-069d5cc2f3cc",
+      "number" : 19,
+      "content" : "    def __str__(self):",
+      "commentList" : [ "__str__ method is automatically called when the print() function is invoked. This method prints the contents of the linked list in a readable format instead of the SLinkedList object." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "8b245193-4441-472d-a518-048e88756ff4",
+      "number" : 20,
+      "content" : "        s = '['",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2a29be6b-fad0-4918-bd92-59e3627b0f85",
+      "number" : 21,
+      "content" : "        i = 0",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "faf29c75-ff3b-43f4-b608-925f2b338663",
+      "number" : 22,
+      "content" : "        current = self.head",
+      "commentList" : [ "\"current\" represents the current node, and is incremented to access each element in the linked list." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2b49209b-c7b3-4ae5-9c58-0bcec0bb5b43",
+      "number" : 23,
+      "content" : "        while current != None:",
+      "commentList" : [ "\"current\" is not none unless it has reached the end of the linked list. Until then, the content from \"current\" will be appended to a string, and printed." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "705b79be-ed4d-47b5-962f-1b1117b82fe3",
+      "number" : 24,
+      "content" : "            if i > 0:",
+      "commentList" : [ "\"i\" is only greater than 0 when \"current\" is not the first object in the linked list. If it is not the first item, there is a comma between every element of the linked list until the last item." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "4ca15dd7-74fa-48ea-92fd-c4f08fd49c51",
+      "number" : 25,
+      "content" : "                s = s + ','",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "3c5a869c-22ec-4452-acc7-b8bd1b8b0f32",
+      "number" : 26,
+      "content" : "            dataObject = current.getData()",
+      "commentList" : [ "dataObject represents the content inside the \"current\" node." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "63ee83b6-1cdd-4b9d-864e-7ee8b18ebd7f",
+      "number" : 27,
+      "content" : "            if dataObject != None:",
+      "commentList" : [ "Assuming the current item in the linked list is not empty, the content of the linked list is concatenated to the dataObject from that node. This is repreated until the linked list ends." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "7b13d8d4-29e9-4675-baab-ae224e22635c",
+      "number" : 28,
+      "content" : "                s = s + '%s' % dataObject",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "12945e97-4e5c-4927-9739-0b20a25b01b3",
+      "number" : 29,
+      "content" : "                i = i + 1",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "eba4a647-2a0e-457f-b050-5d2eb4cf74fb",
+      "number" : 30,
+      "content" : "            current = current.getNext()",
+      "commentList" : [ "\"current\" is incremented to the next item in the list, and the while loop continues." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "3db3d79b-cf0e-4aa4-a143-234e51352a96",
+      "number" : 31,
+      "content" : "        s = s + ']'",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "dacaea9e-a16e-43d6-aada-60438cc44619",
+      "number" : 32,
+      "content" : "        return s",
+      "commentList" : [ "Ultimately, a comma-separated string containing all items of the linked list is returned." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2799dcfd-9dfc-4d95-b0ca-a86f05054f36",
+      "number" : 33,
+      "content" : "    def add(self, item):",
+      "commentList" : [ "The append method adds an item to the beginning of the linked list." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "216db401-a90b-4eff-8c98-513982d70693",
+      "number" : 34,
+      "content" : "        temp = SLinkedListNode(item, None)",
+      "commentList" : [ "A new node called \"temp\" is created for the item to be added." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "aec42b0c-6170-432d-854a-59d65606e1b3",
+      "number" : 35,
+      "content" : "        temp.setNext(self.head)",
+      "commentList" : [ "Since the new node is added at the beginning, its \"next node\" is set to the current head." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "aaa37174-2e78-49b8-a5d1-c021e7613b97",
+      "number" : 36,
+      "content" : "        self.head = temp",
+      "commentList" : [ "New node to be inserted becomes the new head, because it is at the beginning of the linked list." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0a5a074f-51df-46b7-b933-7fca0d0e7e1f",
+      "number" : 37,
+      "content" : "        self.size += 1",
+      "commentList" : [ "Size of the new linked list is increased by 1." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c4109ae1-46b5-4151-86e2-e887dff0399f",
+      "number" : 38,
+      "content" : "# Step 3: Test the Linked List",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e0ff4ff8-7bb1-429e-969d-d35b68ab3559",
+      "number" : 39,
+      "content" : "linked_list = SLinkedList()",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "eacb8ecc-8791-48ec-88ca-7be71cde24fa",
+      "number" : 40,
+      "content" : "linked_list.add('Position 1')",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "cd9a0c3b-f269-4bb7-98dc-f38aea0ea05a",
+      "number" : 41,
+      "content" : "linked_list.add('Position 0')",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c74a0a42-06c4-4047-a408-80c89d6d6273",
+      "number" : 42,
+      "content" : "print(linked_list)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "32974c63-6911-4a3b-b5db-d0138fb732da",
+      "line" : {
+        "id" : "b4700b14-3557-4e4d-8252-badca8f91333",
+        "number" : 0,
+        "content" : "temp.setNext(self.head.getNext())",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "58ad2edf-8ec0-40b6-adf7-7e8c106cd31b",
+      "line" : {
+        "id" : "79e6def6-9ce4-4ea7-a4ee-13cb30469174",
+        "number" : 0,
+        "content" : "self.head = self.head.getNext()",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "f01cc536-6865-457d-a580-52ec2dd8fb2f",
+      "line" : {
+        "id" : "aec42b0c-6170-432d-854a-59d65606e1b3",
+        "number" : 35,
+        "content" : "        temp.setNext(self.head)",
+        "commentList" : [ "Since the new node is added at the beginning, its \"next node\" is set to the current head." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "Since the new node is added at the beginning, its \"next node\" is set to the current head." ]
+    }, {
+      "id" : "d6c20a1a-a0c1-40ef-baa4-e7f809c530f1",
+      "line" : {
+        "id" : "aaa37174-2e78-49b8-a5d1-c021e7613b97",
+        "number" : 36,
+        "content" : "        self.head = temp",
+        "commentList" : [ "New node to be inserted becomes the new head, because it is at the beginning of the linked list." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "New node to be inserted becomes the new head, because it is at the beginning of the linked list." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "92685af0-7bad-4cad-a25d-d625c8c1bc40",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6e4482ac-2292-4fc6-a924-47b403a99161",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "73874b77-b22f-4d50-8383-b5f7a4109e81",
+      "alternativeTileIds" : "aaa37174-2e78-49b8-a5d1-c021e7613b97,aec42b0c-6170-432d-854a-59d65606e1b3",
+      "output" : "Your program has an infinite loop",
+      "userInput" : ""
+    }, {
+      "id" : "eba51103-41ce-49d1-9ca7-81fb3b656bac",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c68b9a57-061e-4be2-bda6-d4b0cd802a46",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4394bff3-1a96-4e24-8944-3d197129b0c9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "91a05f61-6015-4641-892f-71b1a4fd1bfe",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ecc68609-9211-4f00-a594-a1a1394c9618",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "57064212-1fa3-423b-9b73-858fd64fbd6d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ed745aba-6743-4b21-88ac-61d868236b49",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "642b3ec8-3702-4d65-a5cc-89f341d2bba9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

@@ -1,0 +1,573 @@
+{
+  "id" : "03d4d8dd-2854-41d8-93fd-bc3a972fb18e",
+  "language" : "PYTHON",
+  "activityName" : "py_f_to_c_conversion",
+  "activityGoals" : [ {
+    "id" : "f175aa3e-b0cb-4474-b218-c914f1036deb",
+    "name" : "Celsius To Fahrenheit Conversion",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_f_to_c_conversion",
+    "fileName" : "py_celsius_to_fahrenheit.py",
+    "goalDescription" : "Construct a program that computes the Fahrenheit equivalent of an input Celsius value using the formula F = (9/5)C + 32. The input Celsius value is an integer.",
+    "correctOutput" : "Enter the Celsius value: \nCelsius Temperature: 34\nFahrenheit Equivalent: 93.2",
+    "userInputList" : [ "34" ],
+    "userInput" : "34",
+    "lineList" : [ {
+      "id" : "03347189-c2ee-4a99-860f-8c78e7f0c3cb",
+      "number" : 1,
+      "content" : "#Step 1: Assign initial values to the variables which we need for this program",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "050b53be-94dd-4acf-acf5-bc40e4b19a84",
+      "number" : 2,
+      "content" : "base = 32",
+      "commentList" : [ "We need variable base to store the constant in the conversion formula. We set it to 32." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "4267753f-4bfd-432f-a061-d7d475886224",
+      "number" : 3,
+      "content" : "conversion_factor = 9 / 5",
+      "commentList" : [ "We need variable conversion_factor to store the conversion factor in the formula. We set it to 9/5." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "163f6528-1607-4878-b29a-a2ff3f07666c",
+      "number" : 4,
+      "content" : "#Step 2: Read the input Celsius value",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ce935f3c-6bc1-43c6-a1aa-38a0b8091b6e",
+      "number" : 5,
+      "content" : "text = input(\"Enter the Celsius value: \")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the Celsius value, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a488ffe8-4a2a-4a11-a235-0b5b8b5dedec",
+      "number" : 6,
+      "content" : "celsius_temp = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6c15e185-c94a-474f-8f6d-69de15b20dd6",
+      "number" : 7,
+      "content" : "#Step 3: Compute the  Fahrenheit equivalent of the Celsius value",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "3204f50b-8ef1-4d51-8346-a5a264547d1f",
+      "number" : 8,
+      "content" : "fahrenheit_temp = celsius_temp * conversion_factor + base",
+      "commentList" : [ "To get a Fahrenheit equivalent of a Celsius value, we multiply the Celsius value by 9/5 and add 32 to that. Note that the precedence rules dictate that the multiplication happens before the addition in the final conversion computation. Therefore, we don't need to enclose the multiplication operator and its operands in parentheses." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "1be692ed-17db-4c63-b772-7f15a44fbbed",
+      "number" : 9,
+      "content" : "print(\"Celsius Temperature:\" , celsius_temp)",
+      "commentList" : [ "This statement prints to the default standard output stream the text \"Celsius Temperature:\" and the value of variable celsius_temp.<br>The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "3a57538f-d46e-41f2-a3fb-b6b8f607741e",
+      "number" : 10,
+      "content" : "print(\"Fahrenheit Equivalent:\" , fahrenheit_temp)",
+      "commentList" : [ "This statement prints to the default standard output stream the text \"Fahrenheit Equivalent:\" and the value of variable fahrenheit_temp.<br>The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "74a3836c-bca5-45e0-ab72-11b633cbbb4f",
+      "line" : {
+        "id" : "359275ec-3c35-4199-b3fe-0840748c5dee",
+        "number" : 0,
+        "content" : "conversion_factor = 9 // 5",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "8bf28faa-4177-4c1f-8aa6-772b42fcaffe",
+      "line" : {
+        "id" : "018aa204-6b85-4b7b-8a29-85375bcb21c7",
+        "number" : 0,
+        "content" : "9 / 5 = conversion_factor",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "ba1fadce-3220-407f-ba14-d3c8d0fc57c8",
+      "line" : {
+        "id" : "555f0375-d640-43a2-bef4-5387b7bc0891",
+        "number" : 0,
+        "content" : "fahrenheit_temp = celsius_temp * conversion_factor - base",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "7d45b654-4294-423e-8ffb-f58255c45934",
+      "line" : {
+        "id" : "1297c763-1678-40f5-a366-5f6f8b96744f",
+        "number" : 0,
+        "content" : "fahrenheit_temp = celsius_temp + conversion_factor * base",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "f2c61e41-1aaa-40b7-9126-0e32d0e72853",
+      "line" : {
+        "id" : "4267753f-4bfd-432f-a061-d7d475886224",
+        "number" : 3,
+        "content" : "conversion_factor = 9 / 5",
+        "commentList" : [ "We need variable conversion_factor to store the conversion factor in the formula. We set it to 9/5." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We need variable conversion_factor to store the conversion factor in the formula. We set it to 9/5." ]
+    }, {
+      "id" : "1541c407-2419-4951-8af1-544142a7eb57",
+      "line" : {
+        "id" : "3204f50b-8ef1-4d51-8346-a5a264547d1f",
+        "number" : 8,
+        "content" : "fahrenheit_temp = celsius_temp * conversion_factor + base",
+        "commentList" : [ "To get a Fahrenheit equivalent of a Celsius value, we multiply the Celsius value by 9/5 and add 32 to that. Note that the precedence rules dictate that the multiplication happens before the addition in the final conversion computation. Therefore, we don't need to enclose the multiplication operator and its operands in parentheses." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "To get a Fahrenheit equivalent of a Celsius value, we multiply the Celsius value by 9/5 and add 32 to that. Note that the precedence rules dictate that the multiplication happens before the addition in the final conversion computation. Therefore, we don't need to enclose the multiplication operator and its operands in parentheses." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "44f6af4f-c751-4694-9ccd-512421b25023",
+    "name" : "Fahrenheit to Celsius Conversion",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_f_to_c_conversion",
+    "fileName" : "py_fahrenheit_to_celsius.py",
+    "goalDescription" : "Construct a program that computes the Celsius equivalent of an input Fahrenheit value using the formula C = (F - 32) (5/9). The input Fahrenheit value is an integer.",
+    "correctOutput" : "Enter the Fahrenheit value: \nFahrenheit Temperature: 59\nCelsius Equivalent: 15.0",
+    "userInputList" : [ "59" ],
+    "userInput" : "59",
+    "lineList" : [ {
+      "id" : "793b2cfb-e192-435a-98e9-898e652ce1c8",
+      "number" : 1,
+      "content" : "#Step 1: Assign initial values to the variables which we need for this program",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "7f80e85b-901f-4489-9502-08d6983fd8a6",
+      "number" : 2,
+      "content" : "base = 32",
+      "commentList" : [ "We need variable base to store the constant in the conversion formula. We set it to 32." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "8fa58561-26af-4367-a9cc-086b2458b3ca",
+      "number" : 3,
+      "content" : "conversion_factor = 5 / 9",
+      "commentList" : [ "We need variable conversion_factor to store the conversion factor in the formula. We set it to 5/9." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "96b118f3-efba-4bc2-b16b-95096781273c",
+      "number" : 4,
+      "content" : "#Step 2: Read the input Fahrenheit value",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d3761626-4b87-46f9-8553-5f099a89c429",
+      "number" : 5,
+      "content" : "text = input(\"Enter the Fahrenheit value: \")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the Fahrenheit value, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "68706083-7eb0-42ab-8c4b-1a4952bd1199",
+      "number" : 6,
+      "content" : "fahrenheit_temp = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "3a4b39b7-e034-4d94-97fd-aa7bb038a677",
+      "number" : 7,
+      "content" : "#Step 3: Compute the Celsius equivalent of the Fahrenheit value",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "aca50ba8-c16f-4bc5-986e-21636ccd58f7",
+      "number" : 8,
+      "content" : "celsius_temp = (fahrenheit_temp - base) * conversion_factor ",
+      "commentList" : [ "To get a Celsius equivalent of a Fahrenheit value, we subtract 32 from the Fahrenheit value and multiply that by 5/9. Note that the precedence rules dictate that the multiplication happens before the subtraction in the final conversion computation. Therefore, to enforce the subtraction to be performed before multiplication, we must enclose the subtraction operator and its operands in parentheses." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "29624a60-f67a-4f33-9049-8863695ed4a1",
+      "number" : 9,
+      "content" : "print(\"Fahrenheit Temperature:\" , fahrenheit_temp)",
+      "commentList" : [ "This statement prints to the default standard output stream the text \"Fahrenheit Temperature:\" and the value of variable fahrenheit_temp.<br>The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6b1491b0-4c7a-4c8c-ac32-7ac0ce331e17",
+      "number" : 10,
+      "content" : "print(\"Celsius Equivalent:\" , celsius_temp)",
+      "commentList" : [ "This statement prints to the default standard output stream the text \"Celsius Equivalent:\" and the value of variable celsius_temp.<br>The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "6c9ba26e-e8a4-4e9c-a7b7-1a4c341a78fd",
+      "line" : {
+        "id" : "6383e4c0-dd82-40ff-b9a5-1accc5f699c3",
+        "number" : 0,
+        "content" : "5 // 9 = conversion_factor",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "951a1ca2-85a7-484e-8444-5b18fa23a7c3",
+      "line" : {
+        "id" : "838e837b-bd3f-440d-bae7-f673d0ec1334",
+        "number" : 0,
+        "content" : "5 / 9 = conversion_factor",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "e2a7e5df-49ba-48a0-8965-af4c0f93a113",
+      "line" : {
+        "id" : "26ba2dc0-1b8c-4e91-9cc1-1b99135a7efe",
+        "number" : 0,
+        "content" : "conversion_factor = 5 // 9",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "65f470d3-13ae-4526-b098-1cbf9005bca9",
+      "line" : {
+        "id" : "1846dfd1-9ce3-47bf-a3e8-318bdd5aefa7",
+        "number" : 0,
+        "content" : "conversion_factor = base * 5 / 9",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "642388bd-70b5-4f2e-afa4-8684aa7e3074",
+      "line" : {
+        "id" : "98c4c215-315f-4d4b-b602-07089d99bc04",
+        "number" : 0,
+        "content" : "celsius_temp = fahrenheit_temp - base * conversion_factor",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "6d346b37-5cac-43b9-b39e-fddf8ffc5fa5",
+      "line" : {
+        "id" : "231fdd15-c79e-438c-92cf-0cdd5fd66e45",
+        "number" : 0,
+        "content" : "celsius_temp = ( base - fahrenheit_temp ) * conversion_factor",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "6966abe1-7e07-4005-8316-6ef93e41d2d7",
+      "line" : {
+        "id" : "8fa58561-26af-4367-a9cc-086b2458b3ca",
+        "number" : 3,
+        "content" : "conversion_factor = 5 / 9",
+        "commentList" : [ "We need variable conversion_factor to store the conversion factor in the formula. We set it to 5/9." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We need variable conversion_factor to store the conversion factor in the formula. We set it to 5/9." ]
+    }, {
+      "id" : "b733877f-3d87-48bd-a998-f97ca375e028",
+      "line" : {
+        "id" : "aca50ba8-c16f-4bc5-986e-21636ccd58f7",
+        "number" : 8,
+        "content" : "celsius_temp = (fahrenheit_temp - base) * conversion_factor ",
+        "commentList" : [ "To get a Celsius equivalent of a Fahrenheit value, we subtract 32 from the Fahrenheit value and multiply that by 5/9. Note that the precedence rules dictate that the multiplication happens before the subtraction in the final conversion computation. Therefore, to enforce the subtraction to be performed before multiplication, we must enclose the subtraction operator and its operands in parentheses." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "To get a Celsius equivalent of a Fahrenheit value, we subtract 32 from the Fahrenheit value and multiply that by 5/9. Note that the precedence rules dictate that the multiplication happens before the subtraction in the final conversion computation. Therefore, to enforce the subtraction to be performed before multiplication, we must enclose the subtraction operator and its operands in parentheses." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "cce549a5-0416-4744-bd83-b804e0d5f6b3",
+      "alternativeTileIds" : "aca50ba8-c16f-4bc5-986e-21636ccd58f7,26ba2dc0-1b8c-4e91-9cc1-1b99135a7efe",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "7d8b3887-e6ed-4789-ab5d-66efb5cad071",
+      "alternativeTileIds" : "26ba2dc0-1b8c-4e91-9cc1-1b99135a7efe,aca50ba8-c16f-4bc5-986e-21636ccd58f7",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "93ca3e0f-e75a-41f5-ad87-e4a878596232",
+      "alternativeTileIds" : "aca50ba8-c16f-4bc5-986e-21636ccd58f7,838e837b-bd3f-440d-bae7-f673d0ec1334",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "ed997daa-e3b6-4a28-aaa8-509889f93f97",
+      "alternativeTileIds" : "838e837b-bd3f-440d-bae7-f673d0ec1334,aca50ba8-c16f-4bc5-986e-21636ccd58f7",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "5cba7795-52d3-43af-8692-db65bd486c12",
+      "alternativeTileIds" : "26ba2dc0-1b8c-4e91-9cc1-1b99135a7efe,838e837b-bd3f-440d-bae7-f673d0ec1334",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "71efee9a-518d-4be6-b090-a1b0b9bec1a1",
+      "alternativeTileIds" : "838e837b-bd3f-440d-bae7-f673d0ec1334,26ba2dc0-1b8c-4e91-9cc1-1b99135a7efe",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "045582c3-5d32-4bfa-bfbc-5d1bd0f64129",
+      "alternativeTileIds" : "aca50ba8-c16f-4bc5-986e-21636ccd58f7,231fdd15-c79e-438c-92cf-0cdd5fd66e45",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "db850744-2efd-468c-9b21-031b0f00378a",
+      "alternativeTileIds" : "231fdd15-c79e-438c-92cf-0cdd5fd66e45,aca50ba8-c16f-4bc5-986e-21636ccd58f7",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "5f64467c-3506-41b7-8580-820f9f7bfdcc",
+      "alternativeTileIds" : "26ba2dc0-1b8c-4e91-9cc1-1b99135a7efe,231fdd15-c79e-438c-92cf-0cdd5fd66e45",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "ec3d7932-0dc6-4ce5-834a-fbcb125542e4",
+      "alternativeTileIds" : "231fdd15-c79e-438c-92cf-0cdd5fd66e45,26ba2dc0-1b8c-4e91-9cc1-1b99135a7efe",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "383743c1-a5c8-4c6f-ac55-a6893efba353",
+      "alternativeTileIds" : "838e837b-bd3f-440d-bae7-f673d0ec1334,231fdd15-c79e-438c-92cf-0cdd5fd66e45",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "7f14ae69-532c-4e70-8687-36aa2e4c62f7",
+      "alternativeTileIds" : "231fdd15-c79e-438c-92cf-0cdd5fd66e45,838e837b-bd3f-440d-bae7-f673d0ec1334",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "c5e3722f-27f5-4002-8f8c-6e36123d4ae5",
+      "alternativeTileIds" : "aca50ba8-c16f-4bc5-986e-21636ccd58f7,1846dfd1-9ce3-47bf-a3e8-318bdd5aefa7",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "7b343824-ab28-41dd-a404-d7afbfd2c620",
+      "alternativeTileIds" : "1846dfd1-9ce3-47bf-a3e8-318bdd5aefa7,aca50ba8-c16f-4bc5-986e-21636ccd58f7",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "d9c403ad-08c2-4a9d-83b9-890806f947ef",
+      "alternativeTileIds" : "26ba2dc0-1b8c-4e91-9cc1-1b99135a7efe,1846dfd1-9ce3-47bf-a3e8-318bdd5aefa7",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "d3ce3e7e-8444-45a4-a411-005790b38a86",
+      "alternativeTileIds" : "1846dfd1-9ce3-47bf-a3e8-318bdd5aefa7,26ba2dc0-1b8c-4e91-9cc1-1b99135a7efe",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "3b6235c5-32ab-423c-b744-989406be5080",
+      "alternativeTileIds" : "838e837b-bd3f-440d-bae7-f673d0ec1334,1846dfd1-9ce3-47bf-a3e8-318bdd5aefa7",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "7814f2e6-7e61-404b-a413-121b616734cb",
+      "alternativeTileIds" : "1846dfd1-9ce3-47bf-a3e8-318bdd5aefa7,838e837b-bd3f-440d-bae7-f673d0ec1334",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "e56bd04b-8629-45cd-aabd-63c1fc1bce7d",
+      "alternativeTileIds" : "231fdd15-c79e-438c-92cf-0cdd5fd66e45,1846dfd1-9ce3-47bf-a3e8-318bdd5aefa7",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "408fec6a-be89-4723-8567-97aad03c9f9c",
+      "alternativeTileIds" : "1846dfd1-9ce3-47bf-a3e8-318bdd5aefa7,231fdd15-c79e-438c-92cf-0cdd5fd66e45",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "93a4ab6e-7164-4867-8896-e02e843e1156",
+      "alternativeTileIds" : "aca50ba8-c16f-4bc5-986e-21636ccd58f7,98c4c215-315f-4d4b-b602-07089d99bc04",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "f5d1d7fc-57b2-4288-9600-412a75f1bf0e",
+      "alternativeTileIds" : "98c4c215-315f-4d4b-b602-07089d99bc04,aca50ba8-c16f-4bc5-986e-21636ccd58f7",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "7ac2b5c8-ac04-46ed-a633-c788b27cfbb7",
+      "alternativeTileIds" : "26ba2dc0-1b8c-4e91-9cc1-1b99135a7efe,98c4c215-315f-4d4b-b602-07089d99bc04",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "ad74d592-644d-4d5e-9a22-efd2af1ff04a",
+      "alternativeTileIds" : "98c4c215-315f-4d4b-b602-07089d99bc04,26ba2dc0-1b8c-4e91-9cc1-1b99135a7efe",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "cbbcf7c5-8276-48b5-b425-fa20b6ce9345",
+      "alternativeTileIds" : "838e837b-bd3f-440d-bae7-f673d0ec1334,98c4c215-315f-4d4b-b602-07089d99bc04",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "8589e004-60cb-4ba0-b686-f3773943a1d7",
+      "alternativeTileIds" : "98c4c215-315f-4d4b-b602-07089d99bc04,838e837b-bd3f-440d-bae7-f673d0ec1334",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "f7c998d1-5583-47d7-8345-810170927e9f",
+      "alternativeTileIds" : "231fdd15-c79e-438c-92cf-0cdd5fd66e45,98c4c215-315f-4d4b-b602-07089d99bc04",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "f6604af9-6376-492e-9cd6-3cca65a8a765",
+      "alternativeTileIds" : "98c4c215-315f-4d4b-b602-07089d99bc04,231fdd15-c79e-438c-92cf-0cdd5fd66e45",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "d37af665-960c-40ba-8d98-22084ff53c8b",
+      "alternativeTileIds" : "1846dfd1-9ce3-47bf-a3e8-318bdd5aefa7,98c4c215-315f-4d4b-b602-07089d99bc04",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "5c8d1e23-8a6b-42b6-9b4a-5bb4bb78a292",
+      "alternativeTileIds" : "98c4c215-315f-4d4b-b602-07089d99bc04,1846dfd1-9ce3-47bf-a3e8-318bdd5aefa7",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "c22eb064-37ff-44e7-b183-dd0748c3c9ab",
+      "alternativeTileIds" : "aca50ba8-c16f-4bc5-986e-21636ccd58f7,6383e4c0-dd82-40ff-b9a5-1accc5f699c3",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "3fe3d42c-7796-43c3-aab2-41d389e01c10",
+      "alternativeTileIds" : "6383e4c0-dd82-40ff-b9a5-1accc5f699c3,aca50ba8-c16f-4bc5-986e-21636ccd58f7",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "8e80caba-da6e-4f7d-b3a6-3f41950686ac",
+      "alternativeTileIds" : "26ba2dc0-1b8c-4e91-9cc1-1b99135a7efe,6383e4c0-dd82-40ff-b9a5-1accc5f699c3",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "a37328fc-df24-4eaf-a8a8-29cd95dbbaae",
+      "alternativeTileIds" : "6383e4c0-dd82-40ff-b9a5-1accc5f699c3,26ba2dc0-1b8c-4e91-9cc1-1b99135a7efe",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "f9532bc5-54a4-4001-8a1a-1f8abc9de29f",
+      "alternativeTileIds" : "838e837b-bd3f-440d-bae7-f673d0ec1334,6383e4c0-dd82-40ff-b9a5-1accc5f699c3",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "233f138f-2ffc-49f0-8d4c-cd02918af006",
+      "alternativeTileIds" : "6383e4c0-dd82-40ff-b9a5-1accc5f699c3,838e837b-bd3f-440d-bae7-f673d0ec1334",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "4cd9a041-ea33-4089-8580-868a432aef1b",
+      "alternativeTileIds" : "231fdd15-c79e-438c-92cf-0cdd5fd66e45,6383e4c0-dd82-40ff-b9a5-1accc5f699c3",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "c8288e00-d1b9-426c-b179-355be1426b7f",
+      "alternativeTileIds" : "6383e4c0-dd82-40ff-b9a5-1accc5f699c3,231fdd15-c79e-438c-92cf-0cdd5fd66e45",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "27bea89a-5f6a-454a-8583-47e2544dab06",
+      "alternativeTileIds" : "1846dfd1-9ce3-47bf-a3e8-318bdd5aefa7,6383e4c0-dd82-40ff-b9a5-1accc5f699c3",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "05f1b052-742f-4f63-a8f0-c80538eff643",
+      "alternativeTileIds" : "6383e4c0-dd82-40ff-b9a5-1accc5f699c3,1846dfd1-9ce3-47bf-a3e8-318bdd5aefa7",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "8642403d-1a3c-4bbd-84d5-f7c94a558159",
+      "alternativeTileIds" : "98c4c215-315f-4d4b-b602-07089d99bc04,6383e4c0-dd82-40ff-b9a5-1accc5f699c3",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "7e50dd6f-f4da-4d64-974e-5ea0c8b35840",
+      "alternativeTileIds" : "6383e4c0-dd82-40ff-b9a5-1accc5f699c3,98c4c215-315f-4d4b-b602-07089d99bc04",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "d213f5ad-37c5-4e2e-bf73-42e3a244cb5c",
+      "alternativeTileIds" : "aca50ba8-c16f-4bc5-986e-21636ccd58f7,8fa58561-26af-4367-a9cc-086b2458b3ca",
+      "output" : "Traceback (most recent call last):\n  File \"<string>\", line 3, in <module>\nNameError: name 'fahrenheit_temp' is not defined",
+      "userInput" : "59"
+    }, {
+      "id" : "7f766df2-178d-4678-b48d-eed9cfbfd7f6",
+      "alternativeTileIds" : "26ba2dc0-1b8c-4e91-9cc1-1b99135a7efe,8fa58561-26af-4367-a9cc-086b2458b3ca",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "aaaaf7c5-5ecc-4442-95d4-bd3dddfc5eae",
+      "alternativeTileIds" : "8fa58561-26af-4367-a9cc-086b2458b3ca,26ba2dc0-1b8c-4e91-9cc1-1b99135a7efe",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "1c59df69-7020-47ff-b239-a4df9b95a1fc",
+      "alternativeTileIds" : "838e837b-bd3f-440d-bae7-f673d0ec1334,8fa58561-26af-4367-a9cc-086b2458b3ca",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "662304d5-bdaa-4fa3-888e-1108cade0d64",
+      "alternativeTileIds" : "8fa58561-26af-4367-a9cc-086b2458b3ca,838e837b-bd3f-440d-bae7-f673d0ec1334",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "6728fecb-c3ef-4923-a9c8-588e22ca731f",
+      "alternativeTileIds" : "231fdd15-c79e-438c-92cf-0cdd5fd66e45,8fa58561-26af-4367-a9cc-086b2458b3ca",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "13b072b3-1dee-41e3-ac1e-5b60b7d669e6",
+      "alternativeTileIds" : "8fa58561-26af-4367-a9cc-086b2458b3ca,231fdd15-c79e-438c-92cf-0cdd5fd66e45",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "19048384-86a4-4df5-9207-b9e95b969e34",
+      "alternativeTileIds" : "1846dfd1-9ce3-47bf-a3e8-318bdd5aefa7,8fa58561-26af-4367-a9cc-086b2458b3ca",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "f2cf9754-d59b-4825-b4f9-804e64ec3f48",
+      "alternativeTileIds" : "8fa58561-26af-4367-a9cc-086b2458b3ca,1846dfd1-9ce3-47bf-a3e8-318bdd5aefa7",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "434ee345-bd6f-471f-acae-c30f259b6024",
+      "alternativeTileIds" : "98c4c215-315f-4d4b-b602-07089d99bc04,8fa58561-26af-4367-a9cc-086b2458b3ca",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "6e738a5d-f1e0-4c89-8fc6-7ad5d5b87c7c",
+      "alternativeTileIds" : "8fa58561-26af-4367-a9cc-086b2458b3ca,98c4c215-315f-4d4b-b602-07089d99bc04",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "03861571-b4cc-439a-a8c7-b3800e734289",
+      "alternativeTileIds" : "6383e4c0-dd82-40ff-b9a5-1accc5f699c3,8fa58561-26af-4367-a9cc-086b2458b3ca",
+      "output" : null,
+      "userInput" : "59"
+    }, {
+      "id" : "b18d9288-5cb4-464e-a162-91b759fe0894",
+      "alternativeTileIds" : "8fa58561-26af-4367-a9cc-086b2458b3ca,6383e4c0-dd82-40ff-b9a5-1accc5f699c3",
+      "output" : null,
+      "userInput" : "59"
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

@@ -1,0 +1,475 @@
+{
+  "id" : "0bd79f5d-d3f1-4a02-8c04-b1bc5d8dfebf",
+  "language" : "PYTHON",
+  "activityName" : "py_fail_course",
+  "activityGoals" : [ {
+    "id" : "fd008dde-1a13-4583-9d2f-1a73cc39ff16",
+    "name" : "Determining When a Student Fails a Course (Case 1)",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_fail_course",
+    "fileName" : "py_fail_course1.py",
+    "goalDescription" : "Construct a program to determine whether a student fails the course based on the inputs that it receives from the instructor. The student fails the course if the exam score is less than 55 or student has more than 2 missing homework.",
+    "correctOutput" : "Enter the exam score:\nEnter number of missing homework:\nYes! The student fails the course.",
+    "userInputList" : [ "55", "4" ],
+    "userInput" : "55 4",
+    "lineList" : [ {
+      "id" : "9d74a449-ea98-458e-a3ec-e2ead011ed16",
+      "number" : 1,
+      "content" : "#Step 1: Read the instructor inputs",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b97c8634-9667-4f64-95f9-47b37b9087bf",
+      "number" : 2,
+      "content" : "text = input(\"Enter the exam score:\")",
+      "commentList" : [ "We need to read and process the input value that the instructor enters. To read the input value from the instructor, we need to use the input() function. This statement prompts the instructor to enter the exam score, then reads the text entered by the instructor and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9a336506-8e15-48eb-87a2-540bec07fe67",
+      "number" : 3,
+      "content" : "exam_score = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2756b69c-be14-4a32-ab76-327ee4bda5fe",
+      "number" : 4,
+      "content" : "text = input(\"Enter number of missing homework:\")",
+      "commentList" : [ "We need to read and process the input value that the instructor enters. To read the input value from the instructor, we need to use the input() function. This statement prompts the instructor to enter the number of missing homework, then reads the text entered by the instructor and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "069923d8-fd02-4413-a49f-95ab0edee05f",
+      "number" : 5,
+      "content" : "number_of_missing_hw = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "dc381fb1-4547-4abc-adda-7d0c34488267",
+      "number" : 6,
+      "content" : "#Step 2: Write the boolean expression to determine whether the student fails the course",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b6d0c5a6-a559-46f2-bdb9-8c88ea808a73",
+      "number" : 7,
+      "content" : "is_failing = exam_score < 55 or number_of_missing_hw > 2",
+      "commentList" : [ "We need two conditions to determine whether a student fails the course. We use the or operator to combine the two conditions. The first condition is to test if the exam score is less than 55 and the second condition is to test if the number of missing homework is more than 2.", "Note that the or operator yields the result True if at least one of the conditions is True." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "84aeb3c5-9079-44a0-926f-9b542728f5a0",
+      "number" : 8,
+      "content" : "#Step 3: Print the result",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "889425bc-a19e-443f-866c-5c523c4bb0a3",
+      "number" : 9,
+      "content" : "if is_failing == True :",
+      "commentList" : [ "To determine whether the student fails the course, we need to check the value of variable is_failing. If variable is_failing is True, we print a message that shows the student fails the course. Otherwise, we print a message that shows the student does not fail the course.", "To check if the variable is_failing is True, we need to use == operator. Note that we could also use the following if statement to perform this check:<br>if is_failing : ", "If the variable is_failing is True, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6b75fb49-ded7-4733-8ce9-dd199fd41aa3",
+      "number" : 10,
+      "content" : "    print(\"Yes! The student fails the course.\")",
+      "commentList" : [ "This statement prints to the default standard output stream the text in the double quotes. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c5857618-1b16-4351-9c28-5c86222893b5",
+      "number" : 11,
+      "content" : "else:",
+      "commentList" : [ "If the above if test fails (i.e., when variable is_failing is False), we should print a message that shows the student does not fail the course.", "The statement inside the body of this else statement is executed when the if condition is False, i.e., when variable is_failing is False. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "bd2362ab-073c-4ff3-a48a-5af69d0723b1",
+      "number" : 12,
+      "content" : "    print(\"No! The student does not fail the course.\")",
+      "commentList" : [ "This statement prints to the default standard output stream the text in the double quotes. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    } ],
+    "distractorList" : [ {
+      "id" : "77b149cc-61a0-4904-84d4-d8adf0f238e8",
+      "line" : {
+        "id" : "19b64fb6-fd41-4d03-851d-691ed69547c6",
+        "number" : 0,
+        "content" : "is_failing = exam_score < 55 or not (number_of_missing_hw > 2)",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "6ac177bf-6158-4f01-bbc1-267b4d76e1b6",
+      "line" : {
+        "id" : "caa6f5ef-5543-49df-8de2-f17a4698582b",
+        "number" : 0,
+        "content" : "is_failing = exam_score < 55 or number_of_missing_hw < 2",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "02db702b-e6d8-4288-9897-3116c3ad8b30",
+      "line" : {
+        "id" : "5e67bf9e-3d05-49ec-a7a7-cd1ec231e452",
+        "number" : 0,
+        "content" : "is_failing = exam_score < 55 and number_of_missing_hw > 2",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "d673272b-86d1-43a6-b94a-f1947d7f4c29",
+      "line" : {
+        "id" : "28b26a7e-e21e-471f-84eb-0d757b2a10a1",
+        "number" : 0,
+        "content" : "is_failing = exam_score < 55 and not ( number_of_missing_hw > 2 )",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "ad8036d2-21c6-4d23-a374-c372b0a0b1bc",
+      "line" : {
+        "id" : "b6d0c5a6-a559-46f2-bdb9-8c88ea808a73",
+        "number" : 7,
+        "content" : "is_failing = exam_score < 55 or number_of_missing_hw > 2",
+        "commentList" : [ "We need two conditions to determine whether a student fails the course. We use the or operator to combine the two conditions. The first condition is to test if the exam score is less than 55 and the second condition is to test if the number of missing homework is more than 2.", "Note that the or operator yields the result True if at least one of the conditions is True." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We need two conditions to determine whether a student fails the course. We use the or operator to combine the two conditions. The first condition is to test if the exam score is less than 55 and the second condition is to test if the number of missing homework is more than 2.", "Note that the or operator yields the result True if at least one of the conditions is True." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "ab0361bd-1be7-4ad1-a1db-d4ac65629d7e",
+    "name" : "Determining When a Student Fails a Course (Case 2)",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_fail_course",
+    "fileName" : "py_fail_course2.py",
+    "goalDescription" : "Construct a program that determines whether a student fails the course based on the inputs that it receives from the instructor. The student fails the course if the exam score is less than 55 or when the student has cheated.",
+    "correctOutput" : "Enter the exam score:\nEnter 1 if the student has cheated, otherwise enter 0:\nYes! The student fails the course.",
+    "userInputList" : [ "55", "1" ],
+    "userInput" : "55 1",
+    "lineList" : [ {
+      "id" : "0023fef2-8adb-4074-a6b3-c3223734060d",
+      "number" : 1,
+      "content" : "#Step 1: Read the instructor inputs",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "333dce04-0b51-4959-985b-a2e5ee2d953e",
+      "number" : 2,
+      "content" : "text = input(\"Enter the exam score:\")",
+      "commentList" : [ "We need to read and process the input value that the instructor enters. To read the input value from the instructor, we need to use the input() function. This statement prompts the instructor to enter the exam score, then reads the text entered by the instructor and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "109ef961-f04f-428b-8e35-afe705877189",
+      "number" : 3,
+      "content" : "exam_score = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d26ef917-103d-412d-b9e6-a784e5c1e29a",
+      "number" : 4,
+      "content" : "text = input(\"Enter 1 if the student has cheated, otherwise enter 0:\")",
+      "commentList" : [ "We need to read and process the input value that the instructor enters. To read the input value from the instructor, we need to use the input() function. This statement prompts the instructor to enter whether the student has cheated then reads the text entered by the instructor and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2c61a298-7a43-4e1d-a91c-2a0ca27a36a7",
+      "number" : 5,
+      "content" : "input_num = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "63b5bf56-553c-4471-abbf-65179ebd9804",
+      "number" : 6,
+      "content" : "#Step 2: Determine whether the student has cheated",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f6af2cef-12f1-45f5-9d26-72b4e07ac883",
+      "number" : 7,
+      "content" : "if input_num == 1 :",
+      "commentList" : [ "To determine whether the student has cheated, we need to compare the integer that the instructor entered with 1. If the integer is 1, then variable has_cheated should be initialized to True. Otherwise, variable has_cheated should be initialized to False.", "To check if the integer that the instructor entered is 1, we need to use == operator. ", "If the integer is equal to 1, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c3cd612d-8c52-4c95-8502-a3016cf3a0a5",
+      "number" : 8,
+      "content" : "    has_cheated = True",
+      "commentList" : [ "This statement initializes variable has_cheated to True." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d138e137-de44-42b4-9ffa-19f3d727f4c6",
+      "number" : 9,
+      "content" : "else:",
+      "commentList" : [ "If the above if test fails (i.e., when the integer that the instructor entered is different from 1), we should initialize variable has_cheated to False.", "The statement inside the body of this else statement is executed when the if condition is False, i.e., when the integer that the instructor entered is different from 1. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "643eae74-b480-4c5e-ac14-0ccea72b650d",
+      "number" : 10,
+      "content" : "    has_cheated = False",
+      "commentList" : [ "This statement initializes variable has_cheated to False." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "8213dd0c-41bf-4ff2-bc40-14ee7279a801",
+      "number" : 11,
+      "content" : "#Step 3: Write the boolean expression to determine whether the student fails the course",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6fdd0ad5-954e-4446-87e6-840b64aba5d1",
+      "number" : 12,
+      "content" : "is_failing = exam_score < 55 or has_cheated",
+      "commentList" : [ "We need two conditions to determine whether a student fails the course. We use the or operator to combine the two conditions. The first condition is to test if the exam score is less than 55 and the second condition is to test if the student has cheated.", "Note that the or operator yields the result True if at least one of the conditions is True." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0984dd9d-ff2d-44b5-8abe-1c2966c63b77",
+      "number" : 13,
+      "content" : "#Step 4: Print the result",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "003ed644-9d09-46bd-9c07-ed53faa5b11e",
+      "number" : 14,
+      "content" : "if is_failing == True :",
+      "commentList" : [ "To determine whether the student fails the course, we need to check the value of variable is_failing. If variable is_failing is True, we print a message that shows the student fails the course. Otherwise, we print a message that shows the student does not fail the course.", "To check if the variable is_failing is True, we need to use == operator. Note that we could also use the following if statement to perform this check:<br>if is_failing : ", "If the variable is_failing is True, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2dbe5853-693e-4011-b95d-f780f8b665a2",
+      "number" : 15,
+      "content" : "    print(\"Yes! The student fails the course.\")",
+      "commentList" : [ "This statement prints to the default standard output stream the text in the double quotes. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "3efeb186-49b7-45c5-a793-665055d5bc86",
+      "number" : 16,
+      "content" : "else:",
+      "commentList" : [ "If the above if test fails (i.e., when variable is_failing is False), we should print a message that shows the student does not fail the course.", "The statement inside the body of this else statement is executed when the if condition is False, i.e., when variable is_failing is False. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "98e2f5b7-5cf6-41b5-85b1-98e9b2382038",
+      "number" : 17,
+      "content" : "    print(\"No! The student does not fail the course.\")",
+      "commentList" : [ "This statement prints to the default standard output stream the text in the double quotes. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    } ],
+    "distractorList" : [ {
+      "id" : "495d850f-1e30-4a72-b034-7e33bcedb810",
+      "line" : {
+        "id" : "3f593393-3a4f-45c1-98b5-0bfce6284d21",
+        "number" : 0,
+        "content" : "is_failing = exam_score < 55 or not has_cheated",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "eba9ed59-e30d-4e8b-980f-8448abe27c9a",
+      "line" : {
+        "id" : "62e74586-03db-4ec0-8af3-c4706ed23f6a",
+        "number" : 0,
+        "content" : "is_failing = exam_score < 55 and not has_cheated",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "a21bd920-6c3a-439c-b1c3-2404f60b4b82",
+      "line" : {
+        "id" : "cd1a8cdb-aae5-4738-8dc6-416c5675eb2f",
+        "number" : 0,
+        "content" : "is_failing = not ( exam_score <= 55 ) or not has_cheated",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "bced6a0c-efd4-4686-b4d9-2d303766b897",
+      "line" : {
+        "id" : "6fdd0ad5-954e-4446-87e6-840b64aba5d1",
+        "number" : 12,
+        "content" : "is_failing = exam_score < 55 or has_cheated",
+        "commentList" : [ "We need two conditions to determine whether a student fails the course. We use the or operator to combine the two conditions. The first condition is to test if the exam score is less than 55 and the second condition is to test if the student has cheated.", "Note that the or operator yields the result True if at least one of the conditions is True." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We need two conditions to determine whether a student fails the course. We use the or operator to combine the two conditions. The first condition is to test if the exam score is less than 55 and the second condition is to test if the student has cheated.", "Note that the or operator yields the result True if at least one of the conditions is True." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "6f6dfea3-f417-458a-b6e0-838ed2083703",
+      "alternativeTileIds" : "3f593393-3a4f-45c1-98b5-0bfce6284d21",
+      "output" : null,
+      "userInput" : "55 1"
+    }, {
+      "id" : "df992d6d-def0-4dbf-884a-0437949dddac",
+      "alternativeTileIds" : "62e74586-03db-4ec0-8af3-c4706ed23f6a",
+      "output" : null,
+      "userInput" : "55 1"
+    }, {
+      "id" : "14e49ca6-c65d-4960-a9b9-07740743ac3e",
+      "alternativeTileIds" : "cd1a8cdb-aae5-4738-8dc6-416c5675eb2f",
+      "output" : null,
+      "userInput" : "55 1"
+    } ],
+    "fullyWorkedOut" : false
+  }, {
+    "id" : "8f8df7cd-5b0e-4f6b-8078-2b15beb04559",
+    "name" : "Determining When a Student Fails a Course (Case 3)",
+    "order" : 2,
+    "language" : "PYTHON",
+    "activityName" : "py_fail_course",
+    "fileName" : "py_fail_course3.py",
+    "goalDescription" : "Construct a program that determines whether a student fails the course based on the inputs that it receives from the instructor. The student fails the course if his/her score is not above the class average.",
+    "correctOutput" : "  File \"<string>\", line 2\n    text = input('Enter the student's score:\\n')\n                                    ^\nSyntaxError: invalid syntax",
+    "userInputList" : [ "60", "70" ],
+    "userInput" : "60 70",
+    "lineList" : [ {
+      "id" : "641d3579-2ab1-45d2-a49d-c4701f97fbc7",
+      "number" : 1,
+      "content" : "#Step 1: Read the instructor inputs",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "042d453c-9d0b-4d0c-827c-6a00dd5d1258",
+      "number" : 2,
+      "content" : "text = input(\"Enter the student's score:\")",
+      "commentList" : [ "We need to read and process the input value that the instructor enters. To read the input value from the instructor, we need to use the input() function. This statement prompts the instructor to enter the student's score, then reads the text entered by the instructor and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "293dccc7-eae6-46ac-b132-30f973f76ec1",
+      "number" : 3,
+      "content" : "student_score = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b2878c95-bf04-4f10-a768-64059071e6cb",
+      "number" : 4,
+      "content" : "text = input(\"Enter the class average:\")",
+      "commentList" : [ "We need to read and process the input value that the instructor enters. To read the input value from the instructor, we need to use the input() function. This statement prompts the instructor to enter the class average, then reads the text entered by the instructor and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "3dca0a96-e1f1-4b05-94a1-18d9a2631100",
+      "number" : 5,
+      "content" : "class_average = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f70c6ac8-ca16-435f-af73-54414d28783e",
+      "number" : 6,
+      "content" : "#Step 2: Write the boolean expression to determine whether the student fails the course",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6b0d47b5-1e0e-4916-acea-de271c399579",
+      "number" : 7,
+      "content" : "is_failing = not ( student_score > class_average )",
+      "commentList" : [ "We could check whether a student fails the course by inverting the condition that tests whether the student passes the course. In other words, we could invert the condition that tests if the student's score is above the class average. Note that we invert the condition by using not operator.", "The not operator takes a single condition and evaluates to True if that condition is False and to False if the condition is True. " ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0b58c9f1-748d-416a-a721-8e074cdfe167",
+      "number" : 8,
+      "content" : "#Step 3: Print the result",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6c3d6b86-7283-4026-b92c-7ffc218f1c51",
+      "number" : 9,
+      "content" : "if is_failing == True :",
+      "commentList" : [ "To determine whether the student fails the course, we need to check the value of variable is_failing. If variable is_failing is True, we print a message that shows the student fails the course. Otherwise, we print a message that shows the student does not fail the course.", "To check if the variable is_failing is True, we need to use == operator. Note that we could also use the following if statement to perform this check:<br>if is_failing : ", "If the variable is_failing is True, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a0f317b7-1bd1-4519-aee2-8b69912ab53b",
+      "number" : 10,
+      "content" : "    print(\"Yes! The student fails the course.\")",
+      "commentList" : [ "This statement prints to the default standard output stream the text in the double quotes. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "1946acb2-cff5-454d-b778-b1b1403fca29",
+      "number" : 11,
+      "content" : "else:",
+      "commentList" : [ "If the above if test fails (i.e., when variable is_failing is False), we should print a message that shows the student does not fail the course.", "The statement inside the body of this else statement is executed when the if condition is False, i.e., when variable is_failing is False. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "054bcafe-c245-45e7-beb7-3c388e6585b9",
+      "number" : 12,
+      "content" : "    print(\"No! The student does not fail the course.\")",
+      "commentList" : [ "This statement prints to the default standard output stream the text in the double quotes. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    } ],
+    "distractorList" : [ {
+      "id" : "4a80b043-0aa9-47e2-8bbb-0ebc6c2a2a29",
+      "line" : {
+        "id" : "9bb52486-d0b5-401d-a864-e8edbb9da264",
+        "number" : 0,
+        "content" : "is_failing =  (student_score > class_average)",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "54f9965e-e9a0-4511-9dd3-842c921b866e",
+      "line" : {
+        "id" : "2e8c8124-891c-47f1-83d0-a3776fba6c2d",
+        "number" : 0,
+        "content" : "is_failing =  (student_score >= class_average)",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "cb40e485-171b-4270-a7c9-bdc8c760f422",
+      "line" : {
+        "id" : "439dd8f8-d04f-44b8-81c9-4c65c25cab27",
+        "number" : 0,
+        "content" : "is_failing =  not not ( student_score > class_average )",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "bf477191-b06f-4b61-a68b-737c9f95bde8",
+      "line" : {
+        "id" : "1b4098c5-5a8e-4bfd-b05f-b8f2d417c058",
+        "number" : 0,
+        "content" : "is_failing =  not ( student_score < class_average )",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "e48e5f00-016e-4af7-8627-a5a662ddde80",
+      "line" : {
+        "id" : "6b0d47b5-1e0e-4916-acea-de271c399579",
+        "number" : 7,
+        "content" : "is_failing = not ( student_score > class_average )",
+        "commentList" : [ "We could check whether a student fails the course by inverting the condition that tests whether the student passes the course. In other words, we could invert the condition that tests if the student's score is above the class average. Note that we invert the condition by using not operator.", "The not operator takes a single condition and evaluates to True if that condition is False and to False if the condition is True. " ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We could check whether a student fails the course by inverting the condition that tests whether the student passes the course. In other words, we could invert the condition that tests if the student's score is above the class average. Note that we invert the condition by using not operator.", "The not operator takes a single condition and evaluates to True if that condition is False and to False if the condition is True. " ]
+    } ],
+    "alternatives" : [ {
+      "id" : "b805558b-8e9e-4b2f-a9c7-a9ba5892c67e",
+      "alternativeTileIds" : "9bb52486-d0b5-401d-a864-e8edbb9da264",
+      "output" : null,
+      "userInput" : "60 70"
+    }, {
+      "id" : "67afa83b-69f9-4ffd-bcec-3473fcd420b4",
+      "alternativeTileIds" : "1b4098c5-5a8e-4bfd-b05f-b8f2d417c058",
+      "output" : null,
+      "userInput" : "60 70"
+    }, {
+      "id" : "5da6aa65-c49b-4a17-8db0-6abe4ecb6c9b",
+      "alternativeTileIds" : "2e8c8124-891c-47f1-83d0-a3776fba6c2d",
+      "output" : null,
+      "userInput" : "60 70"
+    }, {
+      "id" : "347d2dc1-e997-431c-b6d2-0cac6103d26d",
+      "alternativeTileIds" : "439dd8f8-d04f-44b8-81c9-4c65c25cab27",
+      "output" : null,
+      "userInput" : "60 70"
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

@@ -1,0 +1,130 @@
+{
+  "id" : "090748b6-2432-40b3-a3b4-2759b210b4f8",
+  "language" : "JAVA",
+  "activityName" : "csedpad.preliminary_topics.variables_expressions_constants",
+  "activityGoals" : [ {
+    "id" : "d7ca50e5-e282-4dd8-a8dd-39d1636dab51",
+    "name" : "What is the average speed?",
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.preliminary_topics.variables_expressions_constants",
+    "fileName" : "AverageSpeedInMarathon.java",
+    "goalDescription" : "Construct a program that calculates the average speed in miles per hour using the values stored in variables given and print the height in meters with 2 digits after the decimal point to the console.",
+    "correctOutput" : "Average MPH was: 12.22 mph\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "314d928d-5410-4535-8f7c-2acde77e75e6",
+      "number" : 1,
+      "content" : "public class AverageSpeedInMarathon {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "85e9ad78-158a-47b1-9e3f-214fd00af2c0",
+      "number" : 2,
+      "content" : "    public static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "dd5f744e-fc53-47c5-b618-ea6e6ba2e7e0",
+      "number" : 3,
+      "content" : "//Declare multiple constant variables",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "04fa9583-5e81-4a0d-9c59-1388ae57cab2",
+      "number" : 4,
+      "content" : "         // i.e 26 miles 285 yards",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0730c0bf-5190-4dc5-88ec-811cedb53d24",
+      "number" : 5,
+      "content" : "        final double MILES_PER_MARATHON = 26.21875;",
+      "commentList" : [ "The variable MILES_PER_MARATHON is declared as double type and initialized to 26.21875. final modifier is used to make MILES_PER_MARATHON a constant variable, immutable. Constant variables are assigned to a value exactly once and this value cannot be changed after the initialization. The constant variables have to be initialized to a value when they declared. By Java naming conventions for constants, upper case letters are used and words are separated with '_'." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "03329394-6c6f-4de6-8bfa-3c5bfbce5c75",
+      "number" : 6,
+      "content" : "        final int SEC_PER_HR = 3600;",
+      "commentList" : [ "The variable SEC_PER_HR is declared as int type and initialized to 3600. final modifier is used to make SEC_PER_HR a constant variable, immutable. Constant variables are assigned to a value exactly once and this value cannot be changed after the initialization. The constant variables have to be initialized to a value when they declared. By Java naming conventions for constants, upper case letters are used and words are separated with '_'." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4f6d5727-e136-43ca-a0b7-7d30521c98bd",
+      "number" : 7,
+      "content" : "\t\tfinal int SEC_PER_MIN = 60;",
+      "commentList" : [ "The variable SEC_PER_MIN is declared as int type and initialized to 60. final modifier is used to make SEC_PER_MIN a constant variable, immutable. Constant variables are assigned to a value exactly once and this value cannot be changed after the initialization. The constant variables have to be initialized to a value when they declared. By Java naming conventions for constants, upper case letters are used and words are separated with '_'." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "85842a77-984f-4609-a3ef-2d6137faea4d",
+      "number" : 8,
+      "content" : "//Declare multiple variables to hold marathon run time.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "12ce85b2-534b-44e1-8ef3-f270da840768",
+      "number" : 9,
+      "content" : "        double runtimeHrs = 2.0;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f576cb28-668c-47f5-bb92-e0a1c3539860",
+      "number" : 10,
+      "content" : "        double runtimeMins = 8.0;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2caabe49-9e29-45b2-80fb-8ba92dc1bf2e",
+      "number" : 11,
+      "content" : "        double runtimeSecs = 44.0;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "30400dae-5ea3-4d73-b05f-93e5cf336ff5",
+      "number" : 12,
+      "content" : "//Calculate average miles per hour speed using the constant variables.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0bc12b6a-8c7f-4e71-8df7-d8b5d4b30ff5",
+      "number" : 13,
+      "content" : "        double totalSecs = runtimeHrs*SEC_PER_HR + runtimeMins*SEC_PER_MIN + runtimeSecs;",
+      "commentList" : [ "The values of MILES_PER_MARATHON,SEC_PER_MIN,SEC_PER_HR constant are accessed and used in multiplication, division and addition arithmetic operations." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f20cb2b6-dd80-4add-94d7-d1e616ed981e",
+      "number" : 14,
+      "content" : "        double aveMPH = MILES_PER_MARATHON/(totalSecs/SEC_PER_HR);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6f37d486-cc80-479c-b2c0-ff89357b9335",
+      "number" : 15,
+      "content" : "//Print the value of aveMPH to console using format method.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "221d5723-425d-4580-9e02-217c860a1027",
+      "number" : 16,
+      "content" : "        System.out.format(\"Average MPH was: %.2f mph\\n\", aveMPH);",
+      "commentList" : [ "The System.out.format method is used to print formatted output to the console. Format specifiers are defined using %. Here, %.2f means that %.2f should be replaced with the aveMPH value and exactly 2 digits should be printed after the decimal(.). The number comes after the '.' defines the number of digits printed after the decimal and f defines that the heightInMeters is a double or a float number." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a256f764-0786-4775-a3bf-b5915a732bd0",
+      "number" : 17,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "833f359b-86d2-42d6-9de5-cbffd3f438e5",
+      "number" : 18,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

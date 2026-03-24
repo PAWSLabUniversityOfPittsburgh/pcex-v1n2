@@ -1,0 +1,738 @@
+{
+  "id" : "fd316e4c-f021-41b1-9a9a-994e5c0bab45",
+  "language" : "JAVA",
+  "activityName" : "while_loops.inputs",
+  "activityGoals" : [ {
+    "id" : "9caeff01-75a8-448b-8f61-7669d1c49e27",
+    "name" : "Receiving Input Integers Until a Certain Condition is Met (Case 1)",
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "while_loops.inputs",
+    "fileName" : "JInput1.java",
+    "goalDescription" : "Construct a program that receives an integer from the user, outputs that integer, and stops receiving integers when the user enters a negative integer.",
+    "correctOutput" : "Enter an integer:\nThe integer entered is 5\nEnter an integer:\nThe integer entered is 0\nEnter an integer:\nEnd of input.\n",
+    "userInputList" : [ "5", "0", "-4" ],
+    "userInput" : "5 0 -4",
+    "lineList" : [ {
+      "id" : "1842efb9-8802-4b94-9361-c4190ac8c542",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "62968359-203e-45fa-a582-1dedd5965af2",
+      "number" : 2,
+      "content" : "public class JInput1 {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "811c0dc9-c424-42f8-b99d-46de1ee4ffb1",
+      "number" : 3,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "cb3a8baf-0bfa-4574-9a9a-c8d9135f4222",
+      "number" : 4,
+      "content" : "\t\t//Step 1: Read the first integer that the user enters",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "82312cb3-bcf0-4c59-b4e1-5329c9e5880e",
+      "number" : 5,
+      "content" : "\t\tScanner scan = new Scanner(System.in);",
+      "commentList" : [ "We need to read and process the values that the user enters. To read the input values from the user, we need to define a Scanner object.", "We can create a Scanner object using the operator new, as shown in this statement. The System.in object represents the standard input stream, which by default is the keyboard. It tells the java compiler that the input will be provided through keyboard." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f7d90da2-ecd8-4c72-be5f-747d0ea76f79",
+      "number" : 6,
+      "content" : "\t\tSystem.out.println(\"Enter an integer:\");",
+      "commentList" : [ "We prompt the user to enter an integer." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "05ae0f65-a705-405e-a51d-db313430e158",
+      "number" : 7,
+      "content" : "\t\tint num = scan.nextInt();",
+      "commentList" : [ "We need to read the integer that the user enters and store it in a variable. We read the integer by calling the nextInt() method because this input is an integer.", "Note that if the user provides a non-integer number, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., int." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a760c789-56df-4224-af8e-fbd0ac5abfad",
+      "number" : 8,
+      "content" : "\t\t//Step 2: Print the integer that the user has entered, then receive the next integers as long as the user enters an integer that is not negative; otherwise stop",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b06fa185-40ea-4f1f-8336-4e3c0e27d5c2",
+      "number" : 9,
+      "content" : "\t\twhile ( num >= 0 ) {",
+      "commentList" : [ "We need to repeat receiving the integers from the user as long as the user enters an integer that is not negative. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input integer is non-negative.<br><br>We could check whether the input integer is non-negative by checking whether the input integer is greater than or equal to zero.", "The body of the while loop is repeated as long as the user enters an integer that is greater than or equal to zero. The loop terminates when the loop condition evaluates to false, that is when the user enters a negative integer." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "22a75f89-9f28-49f0-8340-37cc721a3726",
+      "number" : 10,
+      "content" : "\t\t\tSystem.out.println(\"The integer entered is \" + num);",
+      "commentList" : [ "This statement prints to the default standard output stream the integer that the user has entered. The printed text is followed by the end-of-line character at the end.", "The expression in the argument of the println method returns a string that is obtained by concatenating the given string and value of the variable." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "fe809569-f721-49b2-896b-ae9be2f9c3e9",
+      "number" : 11,
+      "content" : "\t\t\tSystem.out.println(\"Enter an integer:\");",
+      "commentList" : [ "We prompt the user to enter an integer." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "f38836c7-ef14-4877-a848-e2a0371b4558",
+      "number" : 12,
+      "content" : "\t\t\tnum = scan.nextInt(); ",
+      "commentList" : [ "We need to read the integer that the user enters and store it in a variable. We read the integer by calling the nextInt() method because this input is an integer.", "Note that if the user provides a non-integer number, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., int." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "318a8717-4b25-4eb6-897c-6caf9ca84e80",
+      "number" : 13,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e3be471a-6b92-45b9-adfc-0870fde849bc",
+      "number" : 14,
+      "content" : "\t\tscan.close();",
+      "commentList" : [ "We close the scanner as we do not want to process any input from the user in the rest of the program." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "52413761-accb-4a30-be33-3aa9496da98f",
+      "number" : 15,
+      "content" : "\t\tSystem.out.println(\"End of input.\");",
+      "commentList" : [ "We prompt the user that this is the end of input." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4e0e92e9-32ad-4b7b-8974-6d6270ebad04",
+      "number" : 16,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "69f00c9e-0a70-4e4d-a378-dbd3e8f4481e",
+      "number" : 17,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "e2050f7c-1b22-4b35-bec7-5aa05cc23f18",
+      "line" : {
+        "id" : "f54ba593-0437-4fb8-aa99-c118a241a282",
+        "number" : 0,
+        "content" : "while ( num > 0 ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "359d1817-a3ec-4d5f-bf43-7cf2cb361eed",
+      "line" : {
+        "id" : "5edb4909-15dd-45e8-afb5-0603bac10635",
+        "number" : 0,
+        "content" : "while ( num <= 0 ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "f98f3802-54a1-4dd2-9a15-633ae131334e",
+      "line" : {
+        "id" : "371bb7bf-4335-45b2-9272-c56fe15339be",
+        "number" : 0,
+        "content" : "while ( num != 0 ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "2fcd8fc3-8fe3-4530-919f-4883fc4e2a2a",
+      "line" : {
+        "id" : "b647edda-109f-49cb-b3c3-f5312955ef2c",
+        "number" : 0,
+        "content" : "while ( num == 0 ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "9916d598-a5a6-4d7a-9027-a46c4d9e3cad",
+      "line" : {
+        "id" : "b06fa185-40ea-4f1f-8336-4e3c0e27d5c2",
+        "number" : 9,
+        "content" : "\t\twhile ( num >= 0 ) {",
+        "commentList" : [ "We need to repeat receiving the integers from the user as long as the user enters an integer that is not negative. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input integer is non-negative.<br><br>We could check whether the input integer is non-negative by checking whether the input integer is greater than or equal to zero.", "The body of the while loop is repeated as long as the user enters an integer that is greater than or equal to zero. The loop terminates when the loop condition evaluates to false, that is when the user enters a negative integer." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need to repeat receiving the integers from the user as long as the user enters an integer that is not negative. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input integer is non-negative.<br><br>We could check whether the input integer is non-negative by checking whether the input integer is greater than or equal to zero.", "The body of the while loop is repeated as long as the user enters an integer that is greater than or equal to zero. The loop terminates when the loop condition evaluates to false, that is when the user enters a negative integer." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "a387888a-e33a-4e20-83a3-d78875b8ac71",
+    "name" : "Receiving Input Integers Until a Certain Condition is Met (Case 2)",
+    "order" : 1,
+    "language" : "JAVA",
+    "activityName" : "while_loops.inputs",
+    "fileName" : "JInput2.java",
+    "goalDescription" : "Construct a program that receives an integer from the user, outputs that integer, and stops receiving integers when the user enters an integer that is not in the range of 30 to 90 both inclusive.",
+    "correctOutput" : "Enter an integer:\nThe integer entered is 80\nEnter an integer:\nThe integer entered is 40\nEnter an integer:\nThe integer entered is 30\nEnter an integer:\nThe integer entered is 90\nEnter an integer:\nEnd of input.\n",
+    "userInputList" : [ "80", "40", "30", "90", "10" ],
+    "userInput" : "80 40 30 90 10",
+    "lineList" : [ {
+      "id" : "523e0189-b8f6-46d7-834d-3f6e136ff082",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "53e97e90-aa7b-406d-a46e-33f7eb761014",
+      "number" : 2,
+      "content" : "public class JInput2 {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "58d9fe0e-72d2-4069-89db-85a9c1fa4e7a",
+      "number" : 3,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "40b85904-ff96-4e71-a5b2-d0665257c6dc",
+      "number" : 4,
+      "content" : "\t\t//Step 1: Read the first integer that the user enters",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d0a9d02c-d92b-4da6-85b2-1c4fdc54b848",
+      "number" : 5,
+      "content" : "\t\tScanner scan = new Scanner(System.in);",
+      "commentList" : [ "We need to read and process the values that the user enters. To read the input values from the user, we need to define a Scanner object.", "We can create a Scanner object using the operator new, as shown in this statement. The System.in object represents the standard input stream, which by default is the keyboard. It tells the java compiler that the input will be provided through keyboard." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "bbabd4be-b9e6-4391-95f4-8e1d9a4c2a1d",
+      "number" : 6,
+      "content" : "\t\tSystem.out.println(\"Enter an integer:\");",
+      "commentList" : [ "We prompt the user to enter an integer." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3e8e0e36-c974-4860-9320-67a450e15bb1",
+      "number" : 7,
+      "content" : "\t\tint num = scan.nextInt();",
+      "commentList" : [ "We need to read the integer that the user enters and store it in a variable. We read the integer by calling the nextInt() method because this input is an integer.", "Note that if the user provides a non-integer number, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., int." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "bba58f67-e183-4649-9f62-ec38b65acff1",
+      "number" : 8,
+      "content" : "\t\t//Step 2: Print the integer that the user has entered, then receive the next integers as long as the user enters an integer that is in the range of 30 to 90 both inclusive; otherwise stop",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1b640419-65b5-4665-9913-8edab934554d",
+      "number" : 9,
+      "content" : "\t\twhile ( num >= 30 && num <= 90 ) {",
+      "commentList" : [ "We need to repeat receiving the integers from the user as long as the user enters an integer that is in the range of 30 to 90 both inclusive. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input integer is in the range of 30 to 90 both inclusive.<br><br>We could check whether the input integer is in the range of 30 to 90 (both inclusive) by checking whether the input integer is greater than or equal to 30 and less than or equal to 90.", "The body of the while loop is repeated as long as the user enters an integer that is in the range of 30 to 90 both inclusive. The loop terminates when the loop condition evaluates to false, that is when the user enters an integer that is not in this range.", "Note that the && operator yields the result true if both conditions are true." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "41101431-3950-4909-b234-4acb33659ab5",
+      "number" : 10,
+      "content" : "\t\t\tSystem.out.println(\"The integer entered is \" + num);",
+      "commentList" : [ "This statement prints to the default standard output stream the integer that the user has entered. The printed text is followed by the end-of-line character at the end.", "The expression in the argument of the println method returns a string that is obtained by concatenating the given string and value of the variable." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "a4db25bb-4500-4094-ad8f-400bd44c0f2e",
+      "number" : 11,
+      "content" : "\t\t\tSystem.out.println(\"Enter an integer:\");",
+      "commentList" : [ "We prompt the user to enter an integer." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "510d45fb-a3d8-4838-a96d-5580bcedc42b",
+      "number" : 12,
+      "content" : "\t\t\tnum = scan.nextInt(); ",
+      "commentList" : [ "We need to read the integer that the user enters and store it in a variable. We read the integer by calling the nextInt() method because this input is an integer.", "Note that if the user provides a non-integer number, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., int." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "185b3a8b-5a9e-4d18-a216-01d83853ee76",
+      "number" : 13,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e98cc292-d93c-41a2-b8a0-b5c7f74f0196",
+      "number" : 14,
+      "content" : "\t\tscan.close();",
+      "commentList" : [ "We close the scanner as we do not want to process any input from the user in the rest of the program." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f78bdf66-f572-46fa-961b-7210b9375d3f",
+      "number" : 15,
+      "content" : "\t\tSystem.out.println(\"End of input.\");",
+      "commentList" : [ "We prompt the user that this is the end of input." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6c885d92-351e-47ce-81f8-1896b0a639ba",
+      "number" : 16,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "369af19b-7464-4124-bf04-3867390ad3a3",
+      "number" : 17,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "66a4d011-218d-416b-8b9c-1b504b4dbed1",
+      "line" : {
+        "id" : "cc9a23d0-5464-470e-a3d3-926d9196f70a",
+        "number" : 0,
+        "content" : "while ( num >= 30 || num <= 90 ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "773a45db-eb53-440f-9dc2-17a3029a6595",
+      "line" : {
+        "id" : "e9a68768-690b-4c44-9135-f04119ea8173",
+        "number" : 0,
+        "content" : "while ( num > 30 && num < 90 ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "bf11148a-402d-478d-86d1-d25276e797db",
+      "line" : {
+        "id" : "7582ea8a-eddf-4ce0-ba91-16aa950ae3f0",
+        "number" : 0,
+        "content" : "while ( num <= 30 || num >= 90 ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "692ca25c-1ea2-4318-bd26-0993bf4409ae",
+      "line" : {
+        "id" : "72c96318-8f93-44f5-a5f8-66f8481eeda0",
+        "number" : 0,
+        "content" : "while ( num <= 30 && num >= 90 ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "50b07c5e-6e6c-4578-ad75-1edcd0532fd0",
+      "line" : {
+        "id" : "1b640419-65b5-4665-9913-8edab934554d",
+        "number" : 9,
+        "content" : "\t\twhile ( num >= 30 && num <= 90 ) {",
+        "commentList" : [ "We need to repeat receiving the integers from the user as long as the user enters an integer that is in the range of 30 to 90 both inclusive. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input integer is in the range of 30 to 90 both inclusive.<br><br>We could check whether the input integer is in the range of 30 to 90 (both inclusive) by checking whether the input integer is greater than or equal to 30 and less than or equal to 90.", "The body of the while loop is repeated as long as the user enters an integer that is in the range of 30 to 90 both inclusive. The loop terminates when the loop condition evaluates to false, that is when the user enters an integer that is not in this range.", "Note that the && operator yields the result true if both conditions are true." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need to repeat receiving the integers from the user as long as the user enters an integer that is in the range of 30 to 90 both inclusive. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input integer is in the range of 30 to 90 both inclusive.<br><br>We could check whether the input integer is in the range of 30 to 90 (both inclusive) by checking whether the input integer is greater than or equal to 30 and less than or equal to 90.", "The body of the while loop is repeated as long as the user enters an integer that is in the range of 30 to 90 both inclusive. The loop terminates when the loop condition evaluates to false, that is when the user enters an integer that is not in this range.", "Note that the && operator yields the result true if both conditions are true." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "f20a5648-3744-480c-afb2-45553d7419fc",
+      "alternativeTileIds" : "e9a68768-690b-4c44-9135-f04119ea8173",
+      "output" : "Enter an integer:\nThe integer entered is 80\nEnter an integer:\nThe integer entered is 40\nEnter an integer:\nEnd of input.\n",
+      "userInput" : "80 40 30 90 10"
+    }, {
+      "id" : "41f0a969-fe84-42d3-a021-c84791070ab0",
+      "alternativeTileIds" : "72c96318-8f93-44f5-a5f8-66f8481eeda0",
+      "output" : "Enter an integer:\nEnd of input.\n",
+      "userInput" : "80 40 30 90 10"
+    }, {
+      "id" : "6f48871b-9911-4fd9-970a-133d063b35e4",
+      "alternativeTileIds" : "7582ea8a-eddf-4ce0-ba91-16aa950ae3f0",
+      "output" : "Enter an integer:\nEnd of input.\n",
+      "userInput" : "80 40 30 90 10"
+    }, {
+      "id" : "2a93153b-0ce5-4366-9bd1-f1c60246aa82",
+      "alternativeTileIds" : "cc9a23d0-5464-470e-a3d3-926d9196f70a",
+      "output" : "java.util.NoSuchElementException\njava.util.Scanner.throwFor(Scanner.java:862)\n",
+      "userInput" : "80 40 30 90 10"
+    } ],
+    "fullyWorkedOut" : false
+  }, {
+    "id" : "9ebc0ace-954b-44c6-b3c2-230a787f6994",
+    "name" : "Receiving Input Integers Until a Certain Condition is Met (Case 3)",
+    "order" : 2,
+    "language" : "JAVA",
+    "activityName" : "while_loops.inputs",
+    "fileName" : "JInput3.java",
+    "goalDescription" : "Construct a program that receives an integer from the user, outputs that integer, and stops receiving integers when the user enters a negative integer or an integer greater than 1000.",
+    "correctOutput" : "Enter an integer:\nThe integer entered is 999\nEnter an integer:\nThe integer entered is 1000\nEnter an integer:\nThe integer entered is 0\nEnter an integer:\nEnd of input.\n",
+    "userInputList" : [ "999", "1000", "0", "1001" ],
+    "userInput" : "999 1000 0 1001",
+    "lineList" : [ {
+      "id" : "340e85b7-4566-4921-b652-13c05cfa68b8",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "016a83c5-0836-41a2-983b-1b8454c0ba20",
+      "number" : 2,
+      "content" : "public class JInput3 {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b3041708-79e1-421b-a3a1-f877f02fb764",
+      "number" : 3,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "bc9f4e05-e6fc-4afa-ad80-5170e28e85fe",
+      "number" : 4,
+      "content" : "\t\t//Step 1: Read the first integer that the user enters",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2a0113fe-9524-4507-9bd2-c396dca21ea7",
+      "number" : 5,
+      "content" : "\t\tScanner scan = new Scanner(System.in);",
+      "commentList" : [ "We need to read and process the values that the user enters. To read the input values from the user, we need to define a Scanner object.", "We can create a Scanner object using the operator new, as shown in this statement. The System.in object represents the standard input stream, which by default is the keyboard. It tells the java compiler that the input will be provided through keyboard." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2a790487-eca1-4ae5-bb4c-3d4cb671743a",
+      "number" : 6,
+      "content" : "\t\tSystem.out.println(\"Enter an integer:\");",
+      "commentList" : [ "We prompt the user to enter an integer." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e17bbdd0-033a-4a56-a21a-64f0c9116b42",
+      "number" : 7,
+      "content" : "\t\tint num = scan.nextInt();",
+      "commentList" : [ "We need to read the integer that the user enters and store it in a variable. We read the integer by calling the nextInt() method because this input is an integer.", "Note that if the user provides a non-integer number, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., int." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2b39fc88-0137-4286-988d-59c15867fa29",
+      "number" : 8,
+      "content" : "\t\t//Step 2: Print the integer that the user has entered, then receive the next integers as long as the user enters an integer that is not negative and is not greater than 1000; otherwise stop",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a9f93486-c69f-415e-a920-d72ddc352f18",
+      "number" : 9,
+      "content" : "\t\twhile ( num >= 0 && num <= 1000 ) {",
+      "commentList" : [ "We need to repeat receiving the integers from the user as long as the user enters an integer that not negative and is not greater than 1000. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input integer is non-negative and not greater than 1000.<br><br>We could check whether the input integer is non-negative by checking whether the input integer is greater than or equal to zero. We could check whether the input integer is not greater than 1000 by checking whether the input integer is less than or equal to 1000.", "The body of the while loop is repeated as long as the user enters an integer that is not negative and is not greater than 1000. The loop terminates when the loop condition evaluates to false, that is when the user enters a negative integer or an integer greater than 1000.", "Note that the && operator yields the result true if both conditions are true." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9a51ce1d-6a4c-45a6-ab6f-bbd4ac1f09b2",
+      "number" : 10,
+      "content" : "\t\t\tSystem.out.println(\"The integer entered is \" + num);",
+      "commentList" : [ "This statement prints to the default standard output stream the integer that the user has entered. The printed text is followed by the end-of-line character at the end.", "The expression in the argument of the println method returns a string that is obtained by concatenating the given string and value of the variable." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "7a6276e2-fda9-4726-9ecb-1a4a28ee4ceb",
+      "number" : 11,
+      "content" : "\t\t\tSystem.out.println(\"Enter an integer:\");",
+      "commentList" : [ "We prompt the user to enter an integer." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "6c2e86d1-bb75-428a-97c3-98f237ce8bad",
+      "number" : 12,
+      "content" : "\t\t\tnum = scan.nextInt(); ",
+      "commentList" : [ "We need to read the integer that the user enters and store it in a variable. We read the integer by calling the nextInt() method because this input is an integer.", "Note that if the user provides a non-integer number, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., int." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "e333869a-06d8-47cf-878f-df00f553550a",
+      "number" : 13,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7ea97c64-e314-4fd8-b545-3a8427aba423",
+      "number" : 14,
+      "content" : "\t\tscan.close();",
+      "commentList" : [ "We close the scanner as we do not want to process any input from the user in the rest of the program." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "505cf1dd-7f2e-4a08-b118-2c6d6505de84",
+      "number" : 15,
+      "content" : "\t\tSystem.out.println(\"End of input.\");",
+      "commentList" : [ "We prompt the user that this is the end of input." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d3c21111-75b2-4763-a0b5-bdb073b18008",
+      "number" : 16,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "26a918a4-e3fc-418e-b72b-f877dac2e048",
+      "number" : 17,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "6a0ddd2d-4e84-43be-8500-f4055318df0e",
+      "line" : {
+        "id" : "ef218756-2b13-4b88-b11d-9efd262cce34",
+        "number" : 0,
+        "content" : "while ( num > 0 && num <= 1000 ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "675b5df3-84af-4208-a995-87a2909625c8",
+      "line" : {
+        "id" : "156ab31b-69aa-4e81-b5b6-ee5e707957c6",
+        "number" : 0,
+        "content" : "while ( num >= 0 && num < 1000 ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "10d2d28f-08b0-4989-b9bf-b22f4faf0986",
+      "line" : {
+        "id" : "4d104c3a-fc76-472b-9814-0b7826666e85",
+        "number" : 0,
+        "content" : "while ( num <= 0 || num > 1000 ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "ed090f99-44e4-4f3f-a555-6a1b514dbf70",
+      "line" : {
+        "id" : "a9657248-ac7f-49e5-907d-eab318c0f9ff",
+        "number" : 0,
+        "content" : "while ( num >= 0 || num <= 1000 ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "b1f5abde-a459-4ab6-b8db-b063b2158ca0",
+      "line" : {
+        "id" : "a9f93486-c69f-415e-a920-d72ddc352f18",
+        "number" : 9,
+        "content" : "\t\twhile ( num >= 0 && num <= 1000 ) {",
+        "commentList" : [ "We need to repeat receiving the integers from the user as long as the user enters an integer that not negative and is not greater than 1000. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input integer is non-negative and not greater than 1000.<br><br>We could check whether the input integer is non-negative by checking whether the input integer is greater than or equal to zero. We could check whether the input integer is not greater than 1000 by checking whether the input integer is less than or equal to 1000.", "The body of the while loop is repeated as long as the user enters an integer that is not negative and is not greater than 1000. The loop terminates when the loop condition evaluates to false, that is when the user enters a negative integer or an integer greater than 1000.", "Note that the && operator yields the result true if both conditions are true." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need to repeat receiving the integers from the user as long as the user enters an integer that not negative and is not greater than 1000. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input integer is non-negative and not greater than 1000.<br><br>We could check whether the input integer is non-negative by checking whether the input integer is greater than or equal to zero. We could check whether the input integer is not greater than 1000 by checking whether the input integer is less than or equal to 1000.", "The body of the while loop is repeated as long as the user enters an integer that is not negative and is not greater than 1000. The loop terminates when the loop condition evaluates to false, that is when the user enters a negative integer or an integer greater than 1000.", "Note that the && operator yields the result true if both conditions are true." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "80625b23-fa64-467d-99cd-bf44d9aa8195",
+      "alternativeTileIds" : "4d104c3a-fc76-472b-9814-0b7826666e85",
+      "output" : "Enter an integer:\nEnd of input.\n",
+      "userInput" : "999 1000 0 1001"
+    }, {
+      "id" : "c83f5c3d-45b9-4461-841c-c2fb391cc6d6",
+      "alternativeTileIds" : "ef218756-2b13-4b88-b11d-9efd262cce34",
+      "output" : "Enter an integer:\nThe integer entered is 999\nEnter an integer:\nThe integer entered is 1000\nEnter an integer:\nEnd of input.\n",
+      "userInput" : "999 1000 0 1001"
+    }, {
+      "id" : "b0b0b5f3-790a-4376-80ba-838114fb1f70",
+      "alternativeTileIds" : "a9657248-ac7f-49e5-907d-eab318c0f9ff",
+      "output" : "java.util.NoSuchElementException\njava.util.Scanner.throwFor(Scanner.java:862)\n",
+      "userInput" : "999 1000 0 1001"
+    }, {
+      "id" : "e75fb923-fda0-4912-85a1-c83cd678a6d7",
+      "alternativeTileIds" : "156ab31b-69aa-4e81-b5b6-ee5e707957c6",
+      "output" : "Enter an integer:\nThe integer entered is 999\nEnter an integer:\nEnd of input.\n",
+      "userInput" : "999 1000 0 1001"
+    } ],
+    "fullyWorkedOut" : false
+  }, {
+    "id" : "01517727-9648-4aed-bb52-03b9c781448e",
+    "name" : "Receiving Input Integers Until a Certain Condition is Met (Case 4)",
+    "order" : 3,
+    "language" : "JAVA",
+    "activityName" : "while_loops.inputs",
+    "fileName" : "JInput4.java",
+    "goalDescription" : "Construct a program that receives an integer from the user, outputs that integer, and stops receiving integers when the user enters an even integer less than 10.",
+    "correctOutput" : "Enter an integer:\nThe integer entered is 16\nEnter an integer:\nThe integer entered is 10\nEnter an integer:\nThe integer entered is 3\nEnter an integer:\nThe integer entered is 1\nEnter an integer:\nEnd of input.\n",
+    "userInputList" : [ "16", "10", "3", "1", "4" ],
+    "userInput" : "16 10 3 1 4",
+    "lineList" : [ {
+      "id" : "1feb324c-ea3d-44f4-80dc-a1270588d42d",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "14f28dae-02ed-40f4-8934-8dddba38f460",
+      "number" : 2,
+      "content" : "public class JInput4 {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "cc60a225-33d9-4d32-80dd-6595248f2db5",
+      "number" : 3,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "ea7143a6-a166-411a-91e6-d53a49f2f583",
+      "number" : 4,
+      "content" : "\t\t//Step 1: Read the first integer that the user enters",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "79d75929-1828-43bc-8462-e88b3f968838",
+      "number" : 5,
+      "content" : "\t\tScanner scan = new Scanner(System.in);",
+      "commentList" : [ "We need to read and process the values that the user enters. To read the input values from the user, we need to define a Scanner object.", "We can create a Scanner object using the operator new, as shown in this statement. The System.in object represents the standard input stream, which by default is the keyboard. It tells the java compiler that the input will be provided through keyboard." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "cb6e8a67-ad98-4e02-88c1-cee4ef61724d",
+      "number" : 6,
+      "content" : "\t\tSystem.out.println(\"Enter an integer:\");",
+      "commentList" : [ "We prompt the user to enter an integer." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "72fb38d0-7aff-4bb2-89c5-b35cfa6afeb8",
+      "number" : 7,
+      "content" : "\t\tint num = scan.nextInt();",
+      "commentList" : [ "We need to read the integer that the user enters and store it in a variable. We read the integer by calling the nextInt() method because this input is an integer.", "Note that if the user provides a non-integer number, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., int." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c6875877-ad2b-412e-a46a-40491c04c546",
+      "number" : 8,
+      "content" : "\t\t//Step 2: Print the integer that the user has entered, then receive the next integers as long as the user enters an integer that is not even or is not less than 10; otherwise stop",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5620a7d5-1b7c-4698-9b40-4b4ca4c119d1",
+      "number" : 9,
+      "content" : "\t\twhile ( num % 2 != 0 || num >= 10 ) {",
+      "commentList" : [ "We need to repeat receiving the integers from the user as long as the user enters an integer that is not even or is not less than 10. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input integer is not even or not less than 10.<br><br>We check whether the input integer is not even by checking whether the remainder when the integer is divided by 2 is not zero. We could check whether the input integer is not less than 10 by checking whether the input integer is greater than or equal to 10.", "The body of the while loop is repeated as long as the user enters an integer that is not even or is not less than 10. The loop terminates when the loop condition evaluates to false, that is when the user enters an even integer less than 10.", "Note that the || operator yields the result true if at least one of the conditions is true. Also note that the % operator returns the remainder of the division." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5d97c920-06bc-4a26-8093-7dd40ee65d19",
+      "number" : 10,
+      "content" : "\t\t\tSystem.out.println(\"The integer entered is \" + num);",
+      "commentList" : [ "This statement prints to the default standard output stream the integer that the user has entered. The printed text is followed by the end-of-line character at the end.", "The expression in the argument of the println method returns a string that is obtained by concatenating the given string and value of the variable." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "2d9f4020-5955-4cef-a0de-1e2fa8a0be4f",
+      "number" : 11,
+      "content" : "\t\t\tSystem.out.println(\"Enter an integer:\");",
+      "commentList" : [ "We prompt the user to enter an integer." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "147292b7-5c6a-4d56-b55f-57dbd7a20f0c",
+      "number" : 12,
+      "content" : "\t\t\tnum = scan.nextInt(); ",
+      "commentList" : [ "We need to read the integer that the user enters and store it in a variable. We read the integer by calling the nextInt() method because this input is an integer.", "Note that if the user provides a non-integer number, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., int." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "c4b73254-4508-4ee6-9ef1-712c228fec7b",
+      "number" : 13,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7071c7ea-5ae9-49b0-8b18-fffe3832ccb3",
+      "number" : 14,
+      "content" : "\t\tscan.close();",
+      "commentList" : [ "We close the scanner as we do not want to process any input from the user in the rest of the program." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e6abd17c-a22d-4051-8aee-10423701d947",
+      "number" : 15,
+      "content" : "\t\tSystem.out.println(\"End of input.\");",
+      "commentList" : [ "We prompt the user that this is the end of input." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "72da1a3f-cb2f-4a8a-b90d-fcf515ee24e2",
+      "number" : 16,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "2cd7de3c-1044-4e6e-96ba-61e3083f81e8",
+      "number" : 17,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "0262cb76-e9ce-4b14-9f94-aa33e7a474fe",
+      "line" : {
+        "id" : "7630c76a-ea4a-4aab-be45-9c9adf4ed883",
+        "number" : 0,
+        "content" : "while ( num % 2 == 0 && num < 10 ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "cbad885b-4af0-4b6e-9182-b0012cb79fdb",
+      "line" : {
+        "id" : "133764ff-0306-4c07-929b-f35b81df95e8",
+        "number" : 0,
+        "content" : "while ( num % 2 != 0 && num >= 10 ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "1d2d4997-9275-437c-a9b7-9daf0f3d4229",
+      "line" : {
+        "id" : "5337d61c-9992-424c-a46e-d4f88ab9b777",
+        "number" : 0,
+        "content" : "while ( num % 2 == 0 || num < 10 ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "8c2adb5c-2452-44e7-a527-82f7f60ebd84",
+      "line" : {
+        "id" : "af55d84b-099a-406f-acf6-9c5239bf0e3c",
+        "number" : 0,
+        "content" : "while ( num % 2 != 0 || num > 10 ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "2dc53037-9a71-4824-af26-c36facca5d59",
+      "line" : {
+        "id" : "5620a7d5-1b7c-4698-9b40-4b4ca4c119d1",
+        "number" : 9,
+        "content" : "\t\twhile ( num % 2 != 0 || num >= 10 ) {",
+        "commentList" : [ "We need to repeat receiving the integers from the user as long as the user enters an integer that is not even or is not less than 10. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input integer is not even or not less than 10.<br><br>We check whether the input integer is not even by checking whether the remainder when the integer is divided by 2 is not zero. We could check whether the input integer is not less than 10 by checking whether the input integer is greater than or equal to 10.", "The body of the while loop is repeated as long as the user enters an integer that is not even or is not less than 10. The loop terminates when the loop condition evaluates to false, that is when the user enters an even integer less than 10.", "Note that the || operator yields the result true if at least one of the conditions is true. Also note that the % operator returns the remainder of the division." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need to repeat receiving the integers from the user as long as the user enters an integer that is not even or is not less than 10. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input integer is not even or not less than 10.<br><br>We check whether the input integer is not even by checking whether the remainder when the integer is divided by 2 is not zero. We could check whether the input integer is not less than 10 by checking whether the input integer is greater than or equal to 10.", "The body of the while loop is repeated as long as the user enters an integer that is not even or is not less than 10. The loop terminates when the loop condition evaluates to false, that is when the user enters an even integer less than 10.", "Note that the || operator yields the result true if at least one of the conditions is true. Also note that the % operator returns the remainder of the division." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "e7aa4e2b-f263-4a5b-a77d-3955c986c7cf",
+      "alternativeTileIds" : "133764ff-0306-4c07-929b-f35b81df95e8",
+      "output" : "Enter an integer:\nEnd of input.\n",
+      "userInput" : "16 10 3 1 4"
+    }, {
+      "id" : "a0acb496-f794-4c44-9681-0b39efb5dfae",
+      "alternativeTileIds" : "5337d61c-9992-424c-a46e-d4f88ab9b777",
+      "output" : "java.util.NoSuchElementException\njava.util.Scanner.throwFor(Scanner.java:862)\n",
+      "userInput" : "16 10 3 1 4"
+    }, {
+      "id" : "4e5ca81c-1a62-44bd-ac9a-ab4db6675928",
+      "alternativeTileIds" : "7630c76a-ea4a-4aab-be45-9c9adf4ed883",
+      "output" : "Enter an integer:\nEnd of input.\n",
+      "userInput" : "16 10 3 1 4"
+    }, {
+      "id" : "575d8ebb-4a4b-4a4b-925b-12b330dfb80c",
+      "alternativeTileIds" : "af55d84b-099a-406f-acf6-9c5239bf0e3c",
+      "output" : "Enter an integer:\nThe integer entered is 16\nEnter an integer:\nEnd of input.\n",
+      "userInput" : "16 10 3 1 4"
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

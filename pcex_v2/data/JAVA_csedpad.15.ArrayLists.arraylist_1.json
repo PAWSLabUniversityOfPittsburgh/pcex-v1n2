@@ -1,0 +1,426 @@
+{
+  "id" : "ca34d1cb-9d60-464e-9aa0-405b593838da",
+  "language" : "JAVA",
+  "activityName" : "csedpad.15.ArrayLists.arraylist_1",
+  "activityGoals" : [ {
+    "id" : "96302941-cc7a-4f81-bcba-3dd283e5b3e4",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.15.ArrayLists.arraylist_1",
+    "fileName" : "ArrayListEx2.java",
+    "goalDescription" : "This program creates a wish list and edits it.",
+    "correctOutput" : "iPhone 11\nApple Watch\numbrella\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "7b5ab612-71b3-4418-b59e-af61676c5dc5",
+      "number" : 1,
+      "content" : "import java.util.ArrayList;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c771151e-640a-46a3-a5a1-93c15c3de794",
+      "number" : 2,
+      "content" : "public class ArrayListEx2 {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "13a0b306-1249-414a-bd51-264087735bad",
+      "number" : 3,
+      "content" : "    public static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "5e57dde2-07bc-48fb-999c-97295b6dd16a",
+      "number" : 4,
+      "content" : "//Initialize an arraylist wishList with 3 items.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "156beab1-d2d3-437f-8d97-1fbcfc94d550",
+      "number" : 5,
+      "content" : "        ArrayList< String> wishList = new ArrayList< String>() {",
+      "commentList" : [ "Creates an arraylist wishList and add elements" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d1f1b887-3cd3-4ac6-a8b4-e8bce3a3c962",
+      "number" : 6,
+      "content" : "            {",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "2a1d9e43-5e30-435e-a645-492c61d49578",
+      "number" : 7,
+      "content" : "                add(\"iPhone 10\");",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "e1455861-015d-4af6-bbac-ac7014fe88f4",
+      "number" : 8,
+      "content" : "                add(\"Apple Watch\");",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "54cdfdd9-46d5-4089-8f43-ed02b25d5e45",
+      "number" : 9,
+      "content" : "                add(\"GoPro\");",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "2b93e2c3-3afd-4465-8ee2-afd25d863ccd",
+      "number" : 10,
+      "content" : "            }",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "627c0d41-8905-41e4-9e3f-b22e279fe732",
+      "number" : 11,
+      "content" : "        };",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0da15c13-b2ac-434f-bbe0-02d0d4c1c8a6",
+      "number" : 12,
+      "content" : "//Modify the wish list.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "986f0151-f620-41e0-b1c1-5dbbbbd6dec5",
+      "number" : 13,
+      "content" : "        wishList.set(0, \"iPhone 11\");",
+      "commentList" : [ "Modify value of element of arraylist wishList at index position 0 as iphone 11" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "dc666848-4bfd-4cd4-9417-f49aa0da4543",
+      "number" : 14,
+      "content" : "        wishList.remove(\"GoPro\");",
+      "commentList" : [ "Remove value go pro from arraylist wishList" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "cd88538d-8d26-4f68-a726-7458d236081e",
+      "number" : 15,
+      "content" : "        wishList.add(\"umbrella\");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1e54d90a-d366-4787-a2d6-dee01e31f11c",
+      "number" : 16,
+      "content" : "//Display the contents of the wishlist.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e20bd164-5bac-4a91-84db-1f597e5ccf6a",
+      "number" : 17,
+      "content" : "        for (String item : wishList) {",
+      "commentList" : [ "Loop over each element of arraylist and prints the value" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "10921f9a-9656-4646-82d2-4ef3b24783e5",
+      "number" : 18,
+      "content" : "            System.out.println(item);",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "75123935-2861-4d5d-8688-735f8d83e00b",
+      "number" : 19,
+      "content" : "        }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0332abbd-4351-423b-8117-21d26a062d14",
+      "number" : 20,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "5212dffb-11c2-49b2-9b6f-35e670def7ac",
+      "number" : 21,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "813c554e-d739-4e8f-9e6f-f2041f74b780",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.15.ArrayLists.arraylist_1",
+    "fileName" : "ArrayListEx3.java",
+    "goalDescription" : "For the online sports store, this program determines if seller adds gifts to the shipping box or not. The seller is a cricket player. He has gift bags containing a cricket ball and gloves for any qualified buyer. If the shipping box has Cricket Bat, then all gift box items are added to the shipping box.",
+    "correctOutput" : "Jersy Cricket Bat Cricket Ball Gloves ",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "b1051d4a-b0b5-498e-a2eb-9d176066753b",
+      "number" : 1,
+      "content" : "import java.util.*;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "1e5aaa6b-e750-4019-af92-98b249a6e050",
+      "number" : 2,
+      "content" : "import java.util.ArrayList;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "89d7d06f-9b8f-4228-99b0-7507873d3fd3",
+      "number" : 3,
+      "content" : "public class ArrayListEx3 {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "46965c28-9fc0-4cdf-b27f-b9249977ef12",
+      "number" : 4,
+      "content" : "    public static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "09c22d27-d785-45b9-85ab-ba5c242a15c3",
+      "number" : 5,
+      "content" : "//Initialize two arrayLists for holding items in the shipping box and the gift bag.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a8bfadd5-7b59-4dd9-9a72-ac8b1d8539a1",
+      "number" : 6,
+      "content" : "        ArrayList<String> shippingBox = new ArrayList<String>(Arrays.asList(\"Jersy\", \"Cricket Bat\"));",
+      "commentList" : [ "Initializes values of arraylist shippingBox" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "460a1bde-38bc-419d-9050-e0c3a9b2e794",
+      "number" : 7,
+      "content" : "        ArrayList<String> giftBag = new ArrayList<String>();",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2a6a29a6-72c6-4e50-a7bc-d580f116e99f",
+      "number" : 8,
+      "content" : "        giftBag.add(\"Cricket Ball\");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "40d2ce9b-8f4e-43f3-bcb2-dfa3dd3157ed",
+      "number" : 9,
+      "content" : "        giftBag.add(\"Gloves\");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c0d81477-f156-4373-be83-95817efec2c7",
+      "number" : 10,
+      "content" : "//Check the shipping box and decide whether gift box items are to be added or not.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0461d208-d801-4438-9742-ebb6762ccce2",
+      "number" : 11,
+      "content" : "        if (shippingBox.contains(\"Cricket Bat\")) {",
+      "commentList" : [ "Checks if arraylist shippingBox contains element with value Cricket bat" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "99b17ebe-856c-4f45-ac42-a421d475aad6",
+      "number" : 12,
+      "content" : "            shippingBox.addAll(giftBag);",
+      "commentList" : [ "Add all element of giftBag to arraylist shippingBox" ],
+      "indentLevel" : 3
+    }, {
+      "id" : "b80866fe-75cb-4562-a522-9852f6b6d55b",
+      "number" : 13,
+      "content" : "        }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "debdd2c1-cc8b-4603-a9a7-029e5703348a",
+      "number" : 14,
+      "content" : "//Iterate over all values of arrayList shippingBox and print the value.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ceac1c6d-f964-40a0-9014-5c557d30d3be",
+      "number" : 15,
+      "content" : "        for (int i = 0; i < shippingBox.size(); i++) {",
+      "commentList" : [ "Finds the size of arrayList shippingBox and the loop iterates over each element of shippingBox" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d4778a02-03ce-479e-ae69-c20a5f0fab70",
+      "number" : 16,
+      "content" : "            System.out.print(shippingBox.get(i) + \" \");",
+      "commentList" : [ "Get element of shippingBox at given index position i and prints the value" ],
+      "indentLevel" : 3
+    }, {
+      "id" : "9f7e7011-6113-4be2-8b92-71c94e89cd3f",
+      "number" : 17,
+      "content" : "        }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2c1425dd-aff3-4dd5-ae9e-a0427c078968",
+      "number" : 18,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "53cbbfb4-a5d9-475e-b77b-65ea3e6cf156",
+      "number" : 19,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "3728de5b-e4b8-41f9-ad1d-611564f8719f",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.15.ArrayLists.arraylist_1",
+    "fileName" : "ArrayListEx1.java",
+    "goalDescription" : "This program shows a person's orginal travel list and creates a new travel list from the original. Then it makes some changes on the new travel list.",
+    "correctOutput" : "[Denmark, India, Thailand]",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "3bd66676-3235-43d7-b7dd-1a3c10c613b5",
+      "number" : 1,
+      "content" : "import java.util.ArrayList;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2686541e-6846-4e4f-8170-34bf170d0d59",
+      "number" : 2,
+      "content" : "public class ArrayListEx1 {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2978c6ee-c326-4be4-96a7-59e3c9311ee0",
+      "number" : 3,
+      "content" : "    public static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d5896190-6669-4165-a825-335de8dd0a60",
+      "number" : 4,
+      "content" : "//Create an arrayList travelList for holding the travel list. Add destinations(countries) to the travel list.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "df5a6a21-446e-42da-8f89-a9ef4d80c3ee",
+      "number" : 5,
+      "content" : "        ArrayList < String > travelList = new ArrayList < String > ();",
+      "commentList" : [ "Creates an arrayList named travelList" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "70249d5a-52af-4f45-91c7-b3b843bae305",
+      "number" : 6,
+      "content" : "        travelList.add(\"Switzerland\");",
+      "commentList" : [ "Adds Swizerland to arrayList travelList" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b711721e-9f96-4b4d-9301-bde671fa9e1c",
+      "number" : 7,
+      "content" : "        travelList.add(\"Denmark\");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2f124f23-1c11-4295-885c-a47701d9f6ed",
+      "number" : 8,
+      "content" : "        travelList.add(\"India\");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ee6def68-8b58-4ad7-8725-31bccb52be09",
+      "number" : 9,
+      "content" : "        travelList.add(\"China\");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "852b7d74-55f8-4fd7-aefe-d2b33e44cf1b",
+      "number" : 10,
+      "content" : "        travelList.add(\"Thailand\");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0c204753-ab73-44b5-a868-953345683449",
+      "number" : 11,
+      "content" : "        travelList.add(\"Bhutan\");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d3dfa748-7f3d-4ae1-9d2e-fa9a1e006706",
+      "number" : 12,
+      "content" : "//Create a list newTravelList from the original travel list travelList.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e744298b-9680-4b21-ae6e-eec04c8f399e",
+      "number" : 13,
+      "content" : "        ArrayList < String > newTravelList = new ArrayList <  > ();",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2283b180-002c-4be6-8723-bd83b889a14a",
+      "number" : 14,
+      "content" : "        for (int i = 0; i < 5; i++) {",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f8b9fd4a-b9fa-4618-89cd-35b6ccdb384d",
+      "number" : 15,
+      "content" : "            newTravelList.add(i, travelList.get(i));",
+      "commentList" : [ "Gets element of arrayList travelList at position i and add the element to arrayList newTravelList at index position i" ],
+      "indentLevel" : 3
+    }, {
+      "id" : "a1c3909f-e482-44c4-ae37-ab39a18e0496",
+      "number" : 16,
+      "content" : "        }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "12cd50bb-4e80-4990-a9da-1e92c5fbd7b2",
+      "number" : 17,
+      "content" : "//Remove an element from newTravelList and print the values of newTravelList.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "593444d8-b1e0-409c-a801-d3902340aed2",
+      "number" : 18,
+      "content" : "        newTravelList.remove(\"China\");",
+      "commentList" : [ "Removes China from arrayList newTravelList" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3429b7f5-4438-4cc3-a4a8-84d5ed6f7c37",
+      "number" : 19,
+      "content" : "        newTravelList.remove(0);",
+      "commentList" : [ "Removes element of arrayList newTravelList at index position 0" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1ef3dfc9-2963-4581-a89f-c8a7e83304db",
+      "number" : 20,
+      "content" : "        System.out.print(newTravelList);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "cfeb18d0-32d2-4608-b994-56a844e6780c",
+      "number" : 21,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "cd7ee859-ca99-4a63-89b0-a29330b96ed9",
+      "number" : 22,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

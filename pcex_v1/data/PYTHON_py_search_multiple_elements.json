@@ -1,0 +1,204 @@
+{
+  "id" : "416a3d12-efd7-4e36-a2b2-312ba38c69e3",
+  "language" : "PYTHON",
+  "activityName" : "py_search_multiple_elements",
+  "activityGoals" : [ {
+    "id" : "0d28a7a4-526e-460d-9495-ac84199292f4",
+    "name" : "Multiple elements",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_search_multiple_elements",
+    "fileName" : "search_multiple_elements.py",
+    "goalDescription" : "It is possible to search through an array for multiple elements. In this case, we want to traverse an array and return all elements that are integers. Construct a function that searches through a given array and returns all values that are integers. ",
+    "correctOutput" : "[2, 5, -30]",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "26f17042-9825-4fae-a248-a10d95ff44c1",
+      "number" : 1,
+      "content" : "# Define a function that finds integers in a list",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b57692fd-e24e-4eaf-8194-c0b172b5a67f",
+      "number" : 2,
+      "content" : "def find_ints(data):",
+      "commentList" : [ "We want to define our function to take in a single parameter, the list it will be searching." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d1da2724-17da-4430-969c-ece5aed02f89",
+      "number" : 3,
+      "content" : "    int_list = []",
+      "commentList" : [ "Our function will search through the provided list and find all elements that are integers and append them to a list. We have to initialize the list outside of the for loop, otherwise the list will be re-initialized as an empty list every time the loop runs." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "cffb8280-bd50-4f5e-a9bd-07c737f59e00",
+      "number" : 4,
+      "content" : "    for item in data:",
+      "commentList" : [ "Since we are searching through the list item by item without caring about specific indices, a “for x in y”-style for loop is a natural choice." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "4ccc9bd0-8088-451f-893f-dd2559d93fe1",
+      "number" : 5,
+      "content" : "        if isinstance(item, int):",
+      "commentList" : [ "Because we are looking for all elements of the list that are integers, we have to test each element to see if it is an integer or not. The easiest way to do this is with the built-in isinstance() method, which takes in two parameters (a variable and a data type) and checks to see if the variable you give it is an instance of the data type you specify." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6c204e1b-51f7-418f-88ef-9634dab92518",
+      "number" : 6,
+      "content" : "            int_list.append(item)",
+      "commentList" : [ "If we reach this line of code, the item currently being looked at in the list is an integer. We append it to the list we created on line 2 so we can return all int values in the list at once later." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "6e4902ca-739f-494b-a48f-4da8743caeac",
+      "number" : 7,
+      "content" : "    return int_list",
+      "commentList" : [ "When the for loop finishes, we return the list of all integer elements found inside the original list we passed in. If there are no such elements in the original list, the function will return an empty list." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b3c0df60-15c0-4fb4-9191-e4521595f8fc",
+      "number" : 8,
+      "content" : "multitype_list = [\"hello\", 2, 5, \"world\", 37.0, 100.35, \"hello world\", -30, [1, 2, 3]]",
+      "commentList" : [ "Initializing the list" ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c37293d4-e818-40da-b0e1-e8842083445f",
+      "number" : 9,
+      "content" : "print(find_ints(multitype_list))",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "56f6bc8e-42b7-400b-9af0-f7433858adff",
+    "name" : "Multiple elements",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_search_multiple_elements",
+    "fileName" : "search_multiple_elements_ch.py",
+    "goalDescription" : "It is possible to search through an array for multiple elements. In this case, we want to traverse an array and print all elements that are integers and less than 3, and return all elements that are integers and greater than or equal to 3 in a list. Construct a function that searches through a given array and returns all such values. ",
+    "correctOutput" : "2\n-30",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "e6ded369-b926-4e79-8cfb-345f5175e436",
+      "number" : 1,
+      "content" : "# Define a function that finds all the integers in a list and print the integers that are smaller than 3",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b830c927-c93c-45d5-b003-6ff4fbedf29d",
+      "number" : 2,
+      "content" : "def find_ints(data):",
+      "commentList" : [ "We want to define our function to take in a single parameter, the list it will be searching." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0477c1be-8db3-4ebc-b9d7-c3c9d61bbbde",
+      "number" : 3,
+      "content" : "    int_list = []",
+      "commentList" : [ " Our function will search through the provided list and find all elements that are integers and append them to a list. We have to initialize the list outside of the for loop, otherwise the list will be re-initialized as an empty list every time the loop runs." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "2176f625-8e93-4955-bcaf-93dd05a00881",
+      "number" : 4,
+      "content" : "    for item in data:",
+      "commentList" : [ "Since we are searching through the list item by item without caring about specific indices, a “for x in y”-style for loop is a natural choice." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "acfda232-c9ec-4749-8d36-afb80d599b5e",
+      "number" : 5,
+      "content" : "        if isinstance(item, int):",
+      "commentList" : [ "Because we are looking for all elements of the list that are integers, we have to test each element to see if it is an integer or not. The easiest way to do this is with the built-in isinstance() method, which takes in two parameters (a variable and a data type) and checks to see if the variable you give it is an instance of the data type you specify." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "cb15a245-4670-4810-8a76-b17f53a81d6c",
+      "number" : 6,
+      "content" : "            if item < 3:",
+      "commentList" : [ "We want to check if the integer is smaller than 3, if it is, then we will print it out." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "1928f35c-6ad7-4475-b6a1-c9e776f93e21",
+      "number" : 7,
+      "content" : "                print(item)",
+      "commentList" : [ "We use the built-in function print to print the item" ],
+      "indentLevel" : 4
+    }, {
+      "id" : "a5268b4d-884a-41e6-95bd-dac9232afe2f",
+      "number" : 8,
+      "content" : "            else:",
+      "commentList" : [ "if the item being looked at is an integer that is greater than or equal to 3, the following statement is executed." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "e8c1acc0-339d-4258-a18d-26fee011d354",
+      "number" : 9,
+      "content" : "                int_list.append(item)",
+      "commentList" : [ " If the item is an integer greater than or equal to 3, we want to save it to intList to be returned later. We can do this with append()." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "c9f795ce-4029-40f1-9910-1910f6f2efe7",
+      "number" : 10,
+      "content" : "    return int_list",
+      "commentList" : [ "When the for loop finishes executing, we want to return the list of all integer elements greater than or equal to 3." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e0ec87f9-8bde-4dcb-8166-fdb787c3ff22",
+      "number" : 11,
+      "content" : "multitype_list = [\"hello\", 2, 5, \"world\", 37, 100.35, \"hello world\", -30, [1, 2, 3]]",
+      "commentList" : [ "Initializing the list" ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9bad6134-09e6-4bf1-bc01-f32467c584d1",
+      "number" : 12,
+      "content" : "find_ints(multitype_list)",
+      "commentList" : [ "We call the function we defined before and pass the multitype_list as its parameter." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "3ff15aa0-aa52-410e-987f-29ba5bbb5f91",
+      "line" : {
+        "id" : "e8c35e0d-ef97-4e0c-8d42-ff6319eeea51",
+        "number" : 0,
+        "content" : "if item == int",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "53026c78-0619-4165-a64f-aafa82900fe0",
+      "line" : {
+        "id" : "a8a5b5cc-a6fc-4dcc-a05a-afadf2c3abde",
+        "number" : 0,
+        "content" : "if isinstance(item)",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "18ea2ccc-3bce-405c-9ff4-1c552af680ce",
+      "line" : {
+        "id" : "acfda232-c9ec-4749-8d36-afb80d599b5e",
+        "number" : 5,
+        "content" : "        if isinstance(item, int):",
+        "commentList" : [ "Because we are looking for all elements of the list that are integers, we have to test each element to see if it is an integer or not. The easiest way to do this is with the built-in isinstance() method, which takes in two parameters (a variable and a data type) and checks to see if the variable you give it is an instance of the data type you specify." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "Because we are looking for all elements of the list that are integers, we have to test each element to see if it is an integer or not. The easiest way to do this is with the built-in isinstance() method, which takes in two parameters (a variable and a data type) and checks to see if the variable you give it is an instance of the data type you specify." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "8b671558-8259-4d15-9f4d-6b738464368e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5dbd80c7-b87e-41f2-be24-b1cb75a020c6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

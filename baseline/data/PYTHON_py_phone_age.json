@@ -1,0 +1,446 @@
+{
+  "id" : "a92748ed-891f-4464-ae67-c17d7e31c7a9",
+  "language" : "PYTHON",
+  "activityName" : "py_phone_age",
+  "activityGoals" : [ {
+    "id" : "34f8cc65-fb18-40f6-b6d2-5f7c40ed3e46",
+    "name" : "Determining When to Buy a New Phone (Case 1)",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_phone_age",
+    "fileName" : "py_phone_age1.py",
+    "goalDescription" : "Construct a program that determines whether it is time to buy a new phone based on the inputs that it receives from the user. A new phone should be bought if the phone breaks or the phone is at least 3 years old.",
+    "correctOutput" : "Enter the phone age in years:\nEnter 1 if the phone is broken, otherwise enter 0:\nYes! It is time to buy a new phone.",
+    "userInputList" : [ "3", "0" ],
+    "userInput" : "3 0",
+    "lineList" : [ {
+      "id" : "b1f8732f-1ee5-44c7-999c-4505786b8615",
+      "number" : 1,
+      "content" : "#Step 1: Read the user inputs",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "07a0cc9a-dc7d-4c2b-9759-380922548b98",
+      "number" : 2,
+      "content" : "text = input(\"Enter the phone age in years:\")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the phone age in years, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d01c4597-6bf8-40a1-a3e6-5801bf9eae18",
+      "number" : 3,
+      "content" : "phone_age = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b81c72a9-5516-461a-8712-49db87f34a9a",
+      "number" : 4,
+      "content" : "text = input(\"Enter 1 if the phone is broken, otherwise enter 0:\")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter whether the phone is broken, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "51f01a7b-ab7c-4c84-b3c4-66614d9d34b9",
+      "number" : 5,
+      "content" : "input_num = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "409aa5db-9dc0-4302-8cb6-da0c39a8ac39",
+      "number" : 6,
+      "content" : "#Step 2: Determine whether the phone is broken",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "52dcaa73-5a1e-4c65-b8dc-adcd78b9c0d5",
+      "number" : 7,
+      "content" : "if input_num == 1 :",
+      "commentList" : [ "To determine whether the phone is broken, we need to compare the integer that the user entered with 1. If the integer is 1, then variable is_broken should be initialized to True. Otherwise, variable is_broken should be initialized to False.", "To check if the integer that the user entered is 1, we need to use == operator. ", "If the integer is equal to 1, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d943d255-c070-4106-b4f3-fd080a0e4775",
+      "number" : 8,
+      "content" : "    is_broken = True",
+      "commentList" : [ "This statement initializes variable is_broken to True." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "63348e66-5958-4cb2-815f-225e21202fb2",
+      "number" : 9,
+      "content" : "else:",
+      "commentList" : [ "If the above if test fails (i.e., when the integer that the user entered is different from 1), we should initialize variable is_broken to False.", "The statement inside the body of this else statement is executed when the if condition is False, i.e., when the integer that the user entered is different from 1. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "3475893d-6b0c-4ee3-8744-d8e197fad447",
+      "number" : 10,
+      "content" : "    is_broken = False",
+      "commentList" : [ "This statement initializes variable is_broken to False." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "12baff73-29c7-42e9-bffa-6095a5b7eedc",
+      "number" : 11,
+      "content" : "#Step 3: Write the boolean expression to determine whether it is time to buy a new phone",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "efc56fa0-ffbf-4daf-9f5e-6ae0a753651e",
+      "number" : 12,
+      "content" : "need_phone = is_broken or phone_age >= 3",
+      "commentList" : [ "We need two conditions to determine if it is the time for a new phone. We use the or operator to combine the two conditions. The first condition is to test if the phone is broken and the second condition is to test if the phone age is at least 3 years old.", "Note that the or operator yields the result True if at least one of the conditions is True." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e16ff52e-a99d-4bd8-bf2f-1f7151cb75ef",
+      "number" : 13,
+      "content" : "#Step 4: Print the result",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2d421054-b84d-4dcc-8361-45b257501d08",
+      "number" : 14,
+      "content" : "if need_phone == True :",
+      "commentList" : [ "To determine whether it's time to buy a new phone, we need to check the value of variable need_phone. If variable need_phone is True, we print a message that shows it is time to buy a new phone. Otherwise, we print a message that shows it's not yet the time to buy a new phone.", "To check if the variable need_phone is True, we need to use == operator. Note that we could also use the following if statement to perform this check:<br>if need_phone : ", "If the variable need_phone is True, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e9581c5a-9e67-4fb6-ae54-9d0dc0236742",
+      "number" : 15,
+      "content" : "    print(\"Yes! It is time to buy a new phone.\")",
+      "commentList" : [ "This statement prints to the default standard output stream the text in the double quotes. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "85e8ea45-e0bb-4615-9f59-d87039e0fcbb",
+      "number" : 16,
+      "content" : "else:",
+      "commentList" : [ "If the above if test fails (i.e., when variable need_phone is False), we should print a message that shows it is not yet time to buy a new phone.", "The statement inside the body of this else statement is executed when the if condition is False, i.e., when variable need_phone is False. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "7d15807d-c682-4780-a2bd-6f5d4408387d",
+      "number" : 17,
+      "content" : "    print(\"No! It is not yet the time to buy a new phone.\")",
+      "commentList" : [ "This statement prints to the default standard output stream the text in the double quotes. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    } ],
+    "distractorList" : [ {
+      "id" : "e65049cf-9d86-4193-999c-a4b6cfaa6e7e",
+      "line" : {
+        "id" : "c28d4b31-c19a-4b20-bea1-ea4903439ced",
+        "number" : 0,
+        "content" : "need_phone = is_broken or not (phone_age >= 3)",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "60788b0c-7431-4744-890d-6d1f167d5c23",
+      "line" : {
+        "id" : "8f7d6ffc-817f-4b2c-908d-fb4d7b3f3cd1",
+        "number" : 0,
+        "content" : "need_phone = is_broken and (phone_age <= 3)",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "bb6033d5-7cf5-4023-a505-081846823d23",
+      "line" : {
+        "id" : "43e0ae4c-a07f-4809-ba45-7347186e51cb",
+        "number" : 0,
+        "content" : "need_phone = is_broken or phone_age > 3",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "1ea9d299-6721-4546-8643-5758c9793de1",
+      "line" : {
+        "id" : "7d37e04c-071f-40e7-9a7d-bdfb70aa9f76",
+        "number" : 0,
+        "content" : "need_phone = is_broken or (phone_age < 3)",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "a081a98f-4672-4bf1-b108-73c6184a94ee",
+      "line" : {
+        "id" : "efc56fa0-ffbf-4daf-9f5e-6ae0a753651e",
+        "number" : 12,
+        "content" : "need_phone = is_broken or phone_age >= 3",
+        "commentList" : [ "We need two conditions to determine if it is the time for a new phone. We use the or operator to combine the two conditions. The first condition is to test if the phone is broken and the second condition is to test if the phone age is at least 3 years old.", "Note that the or operator yields the result True if at least one of the conditions is True." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We need two conditions to determine if it is the time for a new phone. We use the or operator to combine the two conditions. The first condition is to test if the phone is broken and the second condition is to test if the phone age is at least 3 years old.", "Note that the or operator yields the result True if at least one of the conditions is True." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "67bb5f0c-49f4-4142-b423-65df56cfa37b",
+    "name" : "Determining When to Buy a New Phone (Case 2)",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_phone_age",
+    "fileName" : "py_phone_age2.py",
+    "goalDescription" : "Construct a program that determines whether it is time to buy a new phone based on the inputs that it receives from the user. A new phone should be bought in either of the following cases:\\nthe phone breaks\\nthe screen has a problem\\nthe phone has the random shutdown problem",
+    "correctOutput" : "Enter 1 if the phone is broken, otherwise enter 0:\nEnter 1 if the phone screen is good, otherwise enter 0:\nEnter 1 if the phone has the random shutdown problem, otherwise enter 0:\nYes! It is time to buy a new phone.",
+    "userInputList" : [ "0", "1", "1" ],
+    "userInput" : "0 1 1",
+    "lineList" : [ {
+      "id" : "a6b3f666-a2d2-417e-aaf1-546623aa7564",
+      "number" : 1,
+      "content" : "#Step 1: Read the user input for determining whether the phone is broken ",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "879de07a-cf12-455f-a596-f6eb3c430eb7",
+      "number" : 2,
+      "content" : "text = input(\"Enter 1 if the phone is broken, otherwise enter 0:\")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter whether the phone is broken, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c1d99bec-cd2a-414d-a693-237e1986672d",
+      "number" : 3,
+      "content" : "input_num = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "5b17c2d5-2dba-4dc6-8ad8-eb05125bdd6c",
+      "number" : 4,
+      "content" : "#Step 2: Determine whether the phone is broken",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ccf882ec-7e13-4afe-bc92-846fd90840b2",
+      "number" : 5,
+      "content" : "if input_num == 1 :",
+      "commentList" : [ "To determine whether the phone is broken, we need to compare the integer that the user entered with 1. If the integer is 1, then variable is_broken should be initialized to True. Otherwise, variable is_broken should be initialized to False.", "To check if the integer that the user entered is 1, we need to use == operator. ", "If the integer is equal to 1, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "8628efef-8bce-4a83-8c5a-8e888b29775d",
+      "number" : 6,
+      "content" : "    is_broken = True",
+      "commentList" : [ "This statement initializes variable is_broken to True." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "9f4beefa-19f2-45a6-b8ee-b3b0b994089a",
+      "number" : 7,
+      "content" : "else:",
+      "commentList" : [ "If the above if test fails (i.e., when the integer that the user entered is different from 1), we should initialize variable is_broken to False.", "The statement inside the body of this else statement is executed when the if condition is False, i.e., when the integer that the user entered is different from 1. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9bb0c54b-ecfa-4232-998d-50b6fafde524",
+      "number" : 8,
+      "content" : "    is_broken = False",
+      "commentList" : [ "This statement initializes variable is_broken to False." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c438f1ab-7727-4ef5-90c9-f0302af57193",
+      "number" : 9,
+      "content" : "#Step 3: Read the user input for determining whether the phone screen is good ",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "713fa157-9750-499a-9ba0-2b0c81ec464d",
+      "number" : 10,
+      "content" : "text = input(\"Enter 1 if the phone screen is good, otherwise enter 0:\")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter whether the phone screen is good, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d93e0951-6d22-4a22-aa46-3fd90b04024e",
+      "number" : 11,
+      "content" : "input_num = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "4b76f3b7-c7db-4bdf-a1ef-fdac1e7c9042",
+      "number" : 12,
+      "content" : "#Step 4: Determine whether the phone screen is good",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "49b1c5ae-a092-4ada-a92e-1f4abdd9263a",
+      "number" : 13,
+      "content" : "if input_num == 1 :",
+      "commentList" : [ "To determine whether the screen is good, we need to compare the integer that the user entered with 1. If the integer is 1, then variable screen_is_good should be initialized to True. Otherwise, variable screen_is_good should be initialized to False.", "To check if the integer that the user entered is 1, we need to use == operator. ", "If the integer is equal to 1, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c5e5f144-eb81-4b33-82fb-86a6cb88938f",
+      "number" : 14,
+      "content" : "    screen_is_good = True",
+      "commentList" : [ "This statement initializes variable screen_is_good to True." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "6143bdf0-a355-4472-a346-29dc5b5a6b54",
+      "number" : 15,
+      "content" : "else:",
+      "commentList" : [ "If the above if test fails (i.e., when the integer that the user entered is different from 1), we should initialize variable screen_is_good to False.", "The statement inside the body of this else statement is executed when the if condition is False, i.e., when the integer that the user entered is different from 1. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "800252bb-00bf-4010-a048-a0a56ad658be",
+      "number" : 16,
+      "content" : "    screen_is_good = False",
+      "commentList" : [ "This statement initializes variable screen_is_good to False." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c5b92a98-d077-49b9-b688-895194cb6be0",
+      "number" : 17,
+      "content" : "#Step 5: Read the user input for determining whether the phone has random shutdown problem ",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "bc88b54f-0e90-441f-b2ae-acd2073020d8",
+      "number" : 18,
+      "content" : "text = input(\"Enter 1 if the phone has the random shutdown problem, otherwise enter 0:\")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter whether the phone has random shutdown problem, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b9681246-b7da-42e6-98ee-aacc76e9506f",
+      "number" : 19,
+      "content" : "input_num = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "bff95877-2a7f-42c7-8ee4-5be1f93d9a2c",
+      "number" : 20,
+      "content" : "#Step 6: Determine whether the phone has random shutdown problem",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "7e356e9e-8680-430c-b6dc-9642c89982eb",
+      "number" : 21,
+      "content" : "if input_num == 1 :",
+      "commentList" : [ "To determine whether the phone has random shutdown problem, we need to compare the integer that the user entered with 1. If the integer is 1, then variable random_shutdown should be initialized to True. Otherwise, variable random_shutdown should be initialized to False.", "To check if the integer that the user entered is 1, we need to use == operator. ", "If the integer is equal to 1, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f062d427-3a26-4178-a75b-47d54651bd4a",
+      "number" : 22,
+      "content" : "    random_shutdown = True",
+      "commentList" : [ "This statement initializes variable random_shutdown to True." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "18bc9f8e-dca8-4d23-88fb-6d06908c0959",
+      "number" : 23,
+      "content" : "else:",
+      "commentList" : [ "If the above if test fails (i.e., when the integer that the user entered is different from 1), we should initialize variable random_shutdown to False.", "The statement inside the body of this else statement is executed when the if condition is False, i.e., when the integer that the user entered is different from 1. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c2d280ab-95a7-4274-92aa-cea91bb772cc",
+      "number" : 24,
+      "content" : "    random_shutdown = False",
+      "commentList" : [ "This statement initializes variable random_shutdown to False." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "3c01901f-cc7f-4e01-8582-183f03a06554",
+      "number" : 25,
+      "content" : "#Step 7: Write the boolean expression to determine whether it is time to buy a new phone",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0056decb-7207-4b14-8974-bdccb774db47",
+      "number" : 26,
+      "content" : "need_phone = is_broken or not screen_is_good or random_shutdown",
+      "commentList" : [ "We need three conditions to determine if it is the time for a new phone. We use the or operator to combine these conditions. The first condition is to test if the phone is broken, the second condition is to test if the screen has a problem, and the last one is to test if the phone shutdown randomly.", "We could check whether the screen has a problem by inverting the condition that tests whether the screen is good. We invert the condition by using not operator.", "Note that the or operator yields the result True if at least one of the conditions is True. Also, the not operator takes a single condition and evaluates to True if that condition is False and to False if the condition is True." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "043379df-01cf-46c9-8cd3-cd2ad3ffd629",
+      "number" : 27,
+      "content" : "#Step 8: Print the result",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "1ee438d1-8b0f-4064-8631-b948bd34e4b7",
+      "number" : 28,
+      "content" : "if need_phone == True :",
+      "commentList" : [ "To determine whether it's time to buy a new phone, we need to check the value of variable need_phone. If variable need_phone is True, we print a message that shows it is time to buy a new phone. Otherwise, we print a message that shows it's not yet the time to buy a new phone.", "To check if the variable need_phone is True, we need to use == operator. Note that we could also use the following if statement to perform this check:<br>if need_phone : ", "If the variable need_phone is True, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0e6f2291-b2ec-41c7-8346-3392b5088515",
+      "number" : 29,
+      "content" : "    print(\"Yes! It is time to buy a new phone.\")",
+      "commentList" : [ "This statement prints to the default standard output stream the text in the double quotes. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "117c31f4-5a15-4cad-b9f2-73d563b4441a",
+      "number" : 30,
+      "content" : "else:",
+      "commentList" : [ "If the above if test fails (i.e., when variable need_phone is False), we should print a message that shows it is not yet time to buy a new phone.", "The statement inside the body of this else statement is executed when the if condition is False, i.e., when variable need_phone is False. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "8434f029-c448-4a9c-90ff-017ecb648d95",
+      "number" : 31,
+      "content" : "    print(\"No! It is not yet the time to buy a new phone.\")",
+      "commentList" : [ "This statement prints to the default standard output stream the text in the double quotes. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    } ],
+    "distractorList" : [ {
+      "id" : "00d19bd5-ea57-4d2b-8003-bdec5113c8cd",
+      "line" : {
+        "id" : "54c8a005-929c-40fa-8ee6-755e217f47b9",
+        "number" : 0,
+        "content" : "need_phone = is_broken or not screen_is_good and random_shutdown",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "c61d46a9-bb3b-4a40-b3ac-cc007327571a",
+      "line" : {
+        "id" : "27d6d5fd-4501-4345-9a07-b77361769003",
+        "number" : 0,
+        "content" : "need_phone = is_broken and screen_is_good and random_shutdown",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "6436902a-4a97-403c-9ab1-ef30ca9306c5",
+      "line" : {
+        "id" : "b43b6963-f237-4398-82ba-abd296681469",
+        "number" : 0,
+        "content" : "need_phone = is_broken and screen_is_good and not random_shutdown",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "d9008e27-5675-44b2-bfb1-82a027292399",
+      "line" : {
+        "id" : "250a3988-d2c4-49b0-ad90-ed0b7ab1eb20",
+        "number" : 0,
+        "content" : "need_phone = is_broken or not screen_is_good or not random_shutdown",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "705edea4-0882-48b1-bf1f-2fc29a6e39a0",
+      "line" : {
+        "id" : "0056decb-7207-4b14-8974-bdccb774db47",
+        "number" : 26,
+        "content" : "need_phone = is_broken or not screen_is_good or random_shutdown",
+        "commentList" : [ "We need three conditions to determine if it is the time for a new phone. We use the or operator to combine these conditions. The first condition is to test if the phone is broken, the second condition is to test if the screen has a problem, and the last one is to test if the phone shutdown randomly.", "We could check whether the screen has a problem by inverting the condition that tests whether the screen is good. We invert the condition by using not operator.", "Note that the or operator yields the result True if at least one of the conditions is True. Also, the not operator takes a single condition and evaluates to True if that condition is False and to False if the condition is True." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We need three conditions to determine if it is the time for a new phone. We use the or operator to combine these conditions. The first condition is to test if the phone is broken, the second condition is to test if the screen has a problem, and the last one is to test if the phone shutdown randomly.", "We could check whether the screen has a problem by inverting the condition that tests whether the screen is good. We invert the condition by using not operator.", "Note that the or operator yields the result True if at least one of the conditions is True. Also, the not operator takes a single condition and evaluates to True if that condition is False and to False if the condition is True." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "a31d286d-09b5-4946-9c00-b1557bba11ac",
+      "alternativeTileIds" : "54c8a005-929c-40fa-8ee6-755e217f47b9",
+      "output" : null,
+      "userInput" : "0 1 1"
+    }, {
+      "id" : "669ce1aa-1785-4a9f-9f35-8a77fad64122",
+      "alternativeTileIds" : "b43b6963-f237-4398-82ba-abd296681469",
+      "output" : null,
+      "userInput" : "0 1 1"
+    }, {
+      "id" : "4f5dd521-db77-4130-98ee-b14b7aedc2fa",
+      "alternativeTileIds" : "250a3988-d2c4-49b0-ad90-ed0b7ab1eb20",
+      "output" : null,
+      "userInput" : "0 1 1"
+    }, {
+      "id" : "39141aac-d0ca-4604-b92a-afd858526601",
+      "alternativeTileIds" : "27d6d5fd-4501-4345-9a07-b77361769003",
+      "output" : null,
+      "userInput" : "0 1 1"
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

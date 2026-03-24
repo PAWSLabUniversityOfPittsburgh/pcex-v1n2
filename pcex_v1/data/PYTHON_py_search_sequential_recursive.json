@@ -1,0 +1,393 @@
+{
+  "id" : "dc5e1aa4-42ab-45a7-a29b-8eae852085ca",
+  "language" : "PYTHON",
+  "activityName" : "py_search_sequential_recursive",
+  "activityGoals" : [ {
+    "id" : "64007d86-d1bb-4a63-94ea-174ce28f70fb",
+    "name" : "Recursive Sequential Search",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_search_sequential_recursive",
+    "fileName" : "search_sequential_rec.py",
+    "goalDescription" : "Construct a function that uses recursive sequential search to find if a specific value is in a list (known as a \"key\"). Recall: Sequential search compares the key to each value in the list, in sequence, until a matching value is found. The function then returns the index of the matching value in the original list. If no matching value is found, -1 is returned.",
+    "correctOutput" : "1",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "116a6d8a-4552-412c-8576-242b764a4462",
+      "number" : 1,
+      "content" : "# Step 1: Define the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a00bcdd2-6551-4ea1-9764-03c0b261e5cd",
+      "number" : 2,
+      "content" : "def sequential_search(data, key, index=0):",
+      "commentList" : [ "\"sequential_search\" function is defined, taking in 3 arguments. \"data\" is the list of data to be searched, \"key\" is the value you want to find the index of, and \"index\" the the index of the \"key\" in \"data\" you are looking for." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "5f2394b3-6d70-4f5e-bc34-e4248ca54572",
+      "number" : 3,
+      "content" : "    # Step 1.1: Set terminating conditions",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "7d6cf146-e09c-4c67-b905-adbb71014f7c",
+      "number" : 4,
+      "content" : "    if len(data) == 0:",
+      "commentList" : [ "If the length of the data list is 0, it means it is empty and that the key is not in the list." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "4a506774-7de9-4449-8834-45e89cbdbe53",
+      "number" : 5,
+      "content" : "        index = -1",
+      "commentList" : [ "If the key is not found in the the list, -1 is returned as a convention." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ab413722-c2f9-45af-8440-3b97104427c3",
+      "number" : 6,
+      "content" : "        return index",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "46483798-21b7-4c98-a853-39d81f04b5ab",
+      "number" : 7,
+      "content" : "    elif key == data[0]:",
+      "commentList" : [ "If the key matches the first element of the data list, the key has been found and its index is returned." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "f83503ee-9861-4ef7-8d8f-35fa76718bb8",
+      "number" : 8,
+      "content" : "        return index",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3d1a9b53-8b82-48b6-a634-d099568bf0f0",
+      "number" : 9,
+      "content" : "    # Step 1.2: Set recursion conditions",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "789e4b2a-db7a-42cd-80bb-6d4d4ec8e49b",
+      "number" : 10,
+      "content" : "    else:",
+      "commentList" : [ "If the key does not match the first element of the data list, we continue searching by calling the sequential_search function again, but passing in the data list without the first element as the list to be searched." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a06f2070-bf44-4469-a7de-a9fc342a9b21",
+      "number" : 11,
+      "content" : "        index += 1",
+      "commentList" : [ "Every time the first element of the data list does not match the key, the index is incremented by 1. This corresponds to the index of the key in the data list, when it is found." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d5d2d2d3-ad02-4f46-98a1-75afb9c9ece7",
+      "number" : 12,
+      "content" : "        return(sequential_search(data[1:], key, index))",
+      "commentList" : [ "sequential_search funtion is recursively called, but the list is shortened to exclude the part we know does not match the key. The index is also passed in, because it represents the number of places in the data list that does not contain the key." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9165a5f4-aa29-46e8-a5ea-3c513e4f85c0",
+      "number" : 13,
+      "content" : "# Step 2: Test the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "202ea181-c7cd-4510-b9f4-7f20bd319c81",
+      "number" : 14,
+      "content" : "numbers = [10, 25, 30, 50, 55, 60, 70, 75, 80, 95]",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "272f12fb-e76c-4c2b-892a-0b80fb73810d",
+      "number" : 15,
+      "content" : "print(sequential_search(numbers,25))",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "624cf5a1-7a4d-4639-9e66-2b21b1ce609c",
+      "line" : {
+        "id" : "9d1686a1-aa12-48b8-b273-6ace8b7dbfae",
+        "number" : 0,
+        "content" : "",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "cc005972-88c1-4ecf-90c0-028c23d937b8",
+      "line" : {
+        "id" : "fc4ebe6b-d018-489f-b71f-a2d23ad9531c",
+        "number" : 0,
+        "content" : "",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "b87605fe-4248-4f91-8355-155840bb0ea2",
+      "line" : {
+        "id" : "8376f7db-ccee-462d-93e2-cb01066e2a2b",
+        "number" : 0,
+        "content" : "",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "7790e5a0-06bf-404f-8f7b-8abf124b36ef",
+    "name" : "Recursive Sequential Search",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_search_sequential_recursive",
+    "fileName" : "search_sequential_rec_challenge.py",
+    "goalDescription" : "Construct a function that uses recursive sequential search to find if a specific value is in a list (known as a \"key\"). Recall: Sequential search compares the key to each value in the list, in sequence, until a matching value is found. The function then returns the index of the matching value in the original list. If no matching value is found, -1 is returned.",
+    "correctOutput" : "8",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "d7dd6397-e849-4df8-8ced-3e452be69b87",
+      "number" : 1,
+      "content" : "# Step 1: Define the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "8d9e065c-2747-4090-94c9-943f98f5a2cc",
+      "number" : 2,
+      "content" : "def sequential_search(data, key, index=0):",
+      "commentList" : [ "\"sequential_search\" function is defined, taking in 3 arguments. \"data\" is the list of data to be searched, \"key\" is the value you want to find the index of, and \"index\" the the index of the \"key\" in \"data\" you are looking for." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ab2edaf5-f0c3-467f-ab78-7f56d8e98936",
+      "number" : 3,
+      "content" : "    # Step 1.1: Set terminating conditions",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "0fd7055f-64f3-4005-aa7a-fa8107f3dd29",
+      "number" : 4,
+      "content" : "    if len(data) == 0:",
+      "commentList" : [ "If the length of the data list is 0, it means it is empty and that the key is not in the list." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e65defdf-8091-45ad-9242-aebb034cd9ff",
+      "number" : 5,
+      "content" : "        index = -1",
+      "commentList" : [ "If the key is not found in the the list, -1 is returned as a convention." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "213d10d3-0909-44b8-9bd6-b1cd6d86e3ce",
+      "number" : 6,
+      "content" : "        return index",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "07542aa0-8879-4640-8153-7518443aacbb",
+      "number" : 7,
+      "content" : "    elif key == data[0]:",
+      "commentList" : [ "If the key matches the first element of the data list, the key has been found and its index is returned." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "336d5afd-20f6-4d7a-82b0-d7f66b41a9e6",
+      "number" : 8,
+      "content" : "        return index",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "41d882b2-0713-4616-9e0c-bd696333769f",
+      "number" : 9,
+      "content" : "    # Step 1.2: Set recursion conditions",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "49b2c71e-a2fa-47e3-8154-0618c08eef89",
+      "number" : 10,
+      "content" : "    else:",
+      "commentList" : [ "If the key does not match the first element of the data list, we continue searching by calling the sequential_search function again, but passing in the data list without the first element as the list to be searched." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "59bf1108-60da-4af1-aa73-8994e0f5d774",
+      "number" : 11,
+      "content" : "        index += 1",
+      "commentList" : [ "Every time the first element of the data list does not match the key, the index is incremented by 1. This corresponds to the index of the key in the data list, when it is found." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4f4c6a57-f2aa-4908-a7b7-113983bbcb40",
+      "number" : 12,
+      "content" : "        return(sequential_search(data[1:], key, index))",
+      "commentList" : [ "sequential_search funtion is recursively called, but the list is shortened to exclude the part we know does not match the key. The index is also passed in, because it represents the number of places in the data list that does not contain the key." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "61c05bd4-db41-4b71-a588-2dcd20ab0a4f",
+      "number" : 13,
+      "content" : "# Step 2: Test the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e7620e9c-dfa2-465a-8d9b-a068b5d1c43b",
+      "number" : 14,
+      "content" : "numbers = [1, 5, 6, 9, 12, 14, 19, 23, 25, 33]",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "32db5d98-b1f4-4531-b5ab-1741c490b8a8",
+      "number" : 15,
+      "content" : "print(sequential_search(numbers,25))",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "6870902d-5539-4e69-9434-f96fc52f8667",
+      "line" : {
+        "id" : "1280e466-1041-4724-bd49-830cfb05b024",
+        "number" : 0,
+        "content" : "return(sequential_search(data, key))",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "e137e88f-a620-484f-9a1a-df309a979a93",
+      "line" : {
+        "id" : "16e65275-0a99-4567-9cd1-fa0318379ee7",
+        "number" : 0,
+        "content" : "sequential_search(data[1:], key, index",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "3cd6c598-c78f-4f81-9fea-c461251e76ca",
+      "line" : {
+        "id" : "470aff9b-8c34-4a4f-933f-f336c03eef5f",
+        "number" : 0,
+        "content" : "elif key == data[0:]",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "6f400da0-dcbe-4805-891b-968c0b7b0d72",
+      "line" : {
+        "id" : "07542aa0-8879-4640-8153-7518443aacbb",
+        "number" : 7,
+        "content" : "    elif key == data[0]:",
+        "commentList" : [ "If the key matches the first element of the data list, the key has been found and its index is returned." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "If the key matches the first element of the data list, the key has been found and its index is returned." ]
+    }, {
+      "id" : "64ed27a0-657a-45c5-a453-ccfe45f26171",
+      "line" : {
+        "id" : "4f4c6a57-f2aa-4908-a7b7-113983bbcb40",
+        "number" : 12,
+        "content" : "        return(sequential_search(data[1:], key, index))",
+        "commentList" : [ "sequential_search funtion is recursively called, but the list is shortened to exclude the part we know does not match the key. The index is also passed in, because it represents the number of places in the data list that does not contain the key." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "sequential_search funtion is recursively called, but the list is shortened to exclude the part we know does not match the key. The index is also passed in, because it represents the number of places in the data list that does not contain the key." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "2502f16b-940b-4d4c-93d7-ecc6a10c9326",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7f8a3619-5eb4-4246-be1e-a1dc23b78293",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2be3fa7b-b518-4dbd-94fd-5b4e59660f65",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e8c18de6-1551-4f8c-a036-c7b31e983271",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8b4c0fda-e72d-4c0c-9fee-36d665b86b2b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2ff3f709-d4e8-43fb-a77d-68b5ababbaf8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b87e6e23-1632-4d4b-b36c-7a25df150cac",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "90d93766-bb59-4a57-8678-fc57cd109e62",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2e6233e9-2349-4142-8c3e-820488615b5d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9afad143-1573-4475-a573-e796e6258dcf",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "eb5d3a72-b5a1-4bb0-a032-964aa4ff09bb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1a0bc054-ed7c-4b00-8c1b-26b8657786af",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8fb6656c-35a9-4253-8588-6e326af1fda0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a20546f2-c57d-4eab-8656-0a359efa2650",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2c5838cf-b97b-4241-ae11-8af4f9de7f2c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4d5e9585-6f58-4f3a-86d0-df9e0ebb3141",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7df7c30c-37f6-49f5-9b14-e7d90ea9c27e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "730875e6-d743-4f3c-b6e5-bcd47c4be560",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ef509417-583f-4fa0-b836-9ccca1aabec9",
+      "alternativeTileIds" : "4f4c6a57-f2aa-4908-a7b7-113983bbcb40,07542aa0-8879-4640-8153-7518443aacbb",
+      "output" : "  File \"<string>\", line 12\n    elif key == data[0]:\n       ^\nSyntaxError: invalid syntax",
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

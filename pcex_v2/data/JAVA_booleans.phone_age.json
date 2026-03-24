@@ -1,0 +1,350 @@
+{
+  "id" : "c717f167-9571-4e7a-aed5-604005ee37b4",
+  "language" : "JAVA",
+  "activityName" : "booleans.phone_age",
+  "activityGoals" : [ {
+    "id" : "b6c054cd-f237-4030-9dd5-6777b63071be",
+    "name" : "Determining When to Buy a New Phone (Case 1)",
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "booleans.phone_age",
+    "fileName" : "JPhoneAge1.java",
+    "goalDescription" : "Construct a program that determines whether it is time to buy a new phone based on the inputs that it receives from the user. A new phone should be bought if the phone breaks or the phone is at least 3 years old.",
+    "correctOutput" : "Enter the phone age in years:\nEnter whether the phone is broken (true or false):\ntrue\n",
+    "userInputList" : [ "3", "false" ],
+    "userInput" : "3 false",
+    "lineList" : [ {
+      "id" : "36e80000-c467-4d31-9816-49c21e8c266d",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "bd2a5c24-9881-4990-b7a3-5399ea69c23b",
+      "number" : 2,
+      "content" : "public class JPhoneAge1 {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "3abb1694-26b0-4964-a74c-71cf9c3a18ee",
+      "number" : 3,
+      "content" : "\tpublic static void main(String[] args){",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "421df5bf-8bbf-4aa3-8d73-2e95652313fb",
+      "number" : 4,
+      "content" : "\t\t//Step 1: Read the user inputs",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "eb6f9e37-c90b-4976-beec-58519fed56e8",
+      "number" : 5,
+      "content" : "\t\tScanner scan = new Scanner(System.in);",
+      "commentList" : [ "We need to read and process the values that the user enters. To read the input values from the user, we need to define a Scanner object.", "We can create a Scanner object using the operator new, as shown in this statement. The System.in object represents the standard input stream, which by default is the keyboard. It tells the java compiler that the input will be provided through keyboard." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7e2c621a-1345-4a6a-9c3e-f1e8a99d7799",
+      "number" : 6,
+      "content" : "\t\tSystem.out.println(\"Enter the phone age in years:\");",
+      "commentList" : [ "We prompt the user to enter the phone age in years." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6dba4130-a16e-45bc-a3aa-dc9bf7122bff",
+      "number" : 7,
+      "content" : "\t\tint phoneAge = scan.nextInt();",
+      "commentList" : [ "We need to read the phone age that the user enters and store it in a variable. We read the phone age by calling the nextInt() method because this input is an integer.", "Note that if the user provides a non-integer number, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., int." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4fef384f-3b09-4d1e-9ff6-b038d2190fc7",
+      "number" : 8,
+      "content" : "\t\tSystem.out.println(\"Enter whether the phone is broken (true or false):\");",
+      "commentList" : [ "We prompt the user to enter whether the phone is broken." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2ca9ba17-1767-4b4e-a105-7dc4cd5ef22a",
+      "number" : 9,
+      "content" : "\t\tboolean isBroken = scan.nextBoolean();\t\t",
+      "commentList" : [ "We need to read whether the phone is broken and store it in a variable. We read whether the phone is broken by calling the nextBoolean() method because this input is a boolean. The variable isBroken is true when the phone is broken, and false otherwise.", "Note that if the user provides a non-boolean value, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., boolean." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "25649051-f087-4fa0-89f0-22794742f155",
+      "number" : 10,
+      "content" : "\t\tscan.close();",
+      "commentList" : [ "We close the scanner as we do not want to process any input from the user in the rest of the program." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4fa4a466-e512-4847-87f8-44f8f481e1d4",
+      "number" : 11,
+      "content" : "\t\t//Step 2: Write the boolean expression to determine whether it is time to buy a new phone",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "46756cfa-4c2e-42b0-83c6-a5704ddbf601",
+      "number" : 12,
+      "content" : "\t\tboolean needPhone = isBroken || phoneAge >= 3;",
+      "commentList" : [ "We need two conditions to determine if it is the time for a new phone. We use the || operator (called or) to combine the two conditions. The first condition is to test if the phone is broken and the second condition is to test if the phone age is at least 3 years old.", "Note that the || operator yields the result true if at least one of the conditions is true." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d873a037-e16e-42d1-9fc8-c2bfa885811a",
+      "number" : 13,
+      "content" : "\t\tSystem.out.println(needPhone);",
+      "commentList" : [ "This statement prints true/false depending on whether it is time to buy a new phone. The printed value is followed by an end-of-line character in the end." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "047b73fb-7b92-472d-9bbf-01d65d4fc042",
+      "number" : 14,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d58dd4b1-662e-4f45-b39c-f7b432f26c78",
+      "number" : 15,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "f599d23d-5529-4c44-891c-3964897a42d4",
+      "line" : {
+        "id" : "0cd0df6a-cb00-4c58-bf1b-a8f285435bba",
+        "number" : 0,
+        "content" : "boolean needPhone = isBroken || !(phoneAge >= 3);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "ab4c5415-a1c9-4e23-bd50-3e9bdba4039f",
+      "line" : {
+        "id" : "af8d9de1-25d1-4db5-9c28-17e2a3b19122",
+        "number" : 0,
+        "content" : "boolean needPhone = isBroken && (phoneAge <= 3);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "1715708a-e238-458a-aaa4-3b700adea56e",
+      "line" : {
+        "id" : "1f48f582-c6e6-4fc8-9eaf-fc7f5eca9088",
+        "number" : 0,
+        "content" : "boolean needPhone = isBroken || phoneAge > 3;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "87f0b7a3-9a6f-4893-b3ac-d752e04c8064",
+      "line" : {
+        "id" : "3bd0a764-c77a-4ae2-a4db-fa00099944f1",
+        "number" : 0,
+        "content" : "boolean needPhone = isBroken || (phoneAge < 3);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "93a00213-d488-44d0-9e7c-f87750b28b85",
+      "line" : {
+        "id" : "46756cfa-4c2e-42b0-83c6-a5704ddbf601",
+        "number" : 12,
+        "content" : "\t\tboolean needPhone = isBroken || phoneAge >= 3;",
+        "commentList" : [ "We need two conditions to determine if it is the time for a new phone. We use the || operator (called or) to combine the two conditions. The first condition is to test if the phone is broken and the second condition is to test if the phone age is at least 3 years old.", "Note that the || operator yields the result true if at least one of the conditions is true." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need two conditions to determine if it is the time for a new phone. We use the || operator (called or) to combine the two conditions. The first condition is to test if the phone is broken and the second condition is to test if the phone age is at least 3 years old.", "Note that the || operator yields the result true if at least one of the conditions is true." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "d6f2d879-7261-4d91-abb2-3f06fe660435",
+    "name" : "Determining When to Buy a New Phone (Case 2)",
+    "order" : 1,
+    "language" : "JAVA",
+    "activityName" : "booleans.phone_age",
+    "fileName" : "JPhoneAge2.java",
+    "goalDescription" : "Construct a program that determines whether it is time to buy a new phone based on the inputs that it receives from the user. A new phone should be bought in either of the following cases:\\nthe phone breaks\\nthe screen has a problem\\nthe phone has the random shutdown problem",
+    "correctOutput" : "Enter whether the phone screen is good (true or false):\nEnter whether the phone is broken (true or false):\nEnter whether the phone has the random shutdown problem (true or false):\ntrue\n",
+    "userInputList" : [ "true", "false", "true" ],
+    "userInput" : "true false true",
+    "lineList" : [ {
+      "id" : "8deb8a51-da57-4d5a-8a63-06715b494f0b",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e24a408b-a4c5-417c-bfcb-90e68782808d",
+      "number" : 2,
+      "content" : "public class JPhoneAge2 {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "8f3555e6-ce3b-4089-b11c-c70502234fe6",
+      "number" : 3,
+      "content" : "\tpublic static void main(String[] args){",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "1caa7a53-51fc-46d1-a61e-93870973546c",
+      "number" : 4,
+      "content" : "\t\t//Step 1: Read the user inputs",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "55145214-b892-4cf7-97f6-7e417cf788b2",
+      "number" : 5,
+      "content" : "\t\tScanner scan = new Scanner(System.in);",
+      "commentList" : [ "We need to read and process the values that the user enters. To read the input values from the user, we need to define a Scanner object.", "We can create a Scanner object using the operator new, as shown in this statement. The System.in object represents the standard input stream, which by default is the keyboard. It tells the java compiler that the input will be provided through keyboard." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a1a0f63b-6f4b-443e-9c1c-a5b50aab7cdd",
+      "number" : 6,
+      "content" : "\t\tSystem.out.println(\"Enter whether the phone screen is good (true or false):\");",
+      "commentList" : [ "We prompt the user to enter whether the phone screen is good." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7b3f7dd9-ff9f-415c-afae-663d77517a7e",
+      "number" : 7,
+      "content" : "\t\tboolean screenIsGood = scan.nextBoolean();\t\t",
+      "commentList" : [ "We need to read whether the phone screen is good and store it in a variable. We read whether the phone screen is good by calling the nextBoolean() method because this input is a boolean. The variable screenIsGood is true when screen functions properly, and false otherwise.", "Note that if the user provides a non-boolean value, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., boolean." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9ddfb81f-20f9-429c-b661-6b333bcfae3a",
+      "number" : 8,
+      "content" : "\t\tSystem.out.println(\"Enter whether the phone is broken (true or false):\");",
+      "commentList" : [ "We prompt the user to enter whether the phone is broken." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f4f4477a-d837-4337-b284-8955beb7f498",
+      "number" : 9,
+      "content" : "\t\tboolean isBroken = scan.nextBoolean();\t\t",
+      "commentList" : [ "We need to read whether the phone is broken and store it in a variable. We read whether the phone is broken by calling the nextBoolean() method because this input is a boolean. The variable isBroken is true when the phone is broken, and false otherwise.", "Note that if the user provides a non-boolean value, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., boolean." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b92ee071-1f12-4f4d-9c03-ecb2e872daa9",
+      "number" : 10,
+      "content" : "\t\tSystem.out.println(\"Enter whether the phone has the random shutdown problem (true or false):\");",
+      "commentList" : [ "We prompt the user to enter whether the phone has random shutdown problem." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f016cd45-13e0-4daf-a0b2-e05374b00844",
+      "number" : 11,
+      "content" : "\t\tboolean randomShutdown = scan.nextBoolean();\t\t",
+      "commentList" : [ "We need to read whether the phone has the random shutdown problem and store it in a variable. We read whether the phone has the random shutdown problem by calling the nextBoolean() method because this input is a boolean. The variable randomShutdown is true when the phone has the random shutdown problem, and false otherwise.", "Note that if the user provides a non-boolean value, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., boolean." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "06e29d1b-5fef-439b-a620-0a1ebc1e761e",
+      "number" : 12,
+      "content" : "\t\tscan.close();",
+      "commentList" : [ "We close the scanner as we do not want to process any input from the user in the rest of the program." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a4118613-54b5-48a4-b9a8-7e35bd7ddeb7",
+      "number" : 13,
+      "content" : "\t\t//Step 2: Write the boolean expression to determine whether it is time to buy a new phone",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "446c4a5c-d2a4-4bf8-a9f1-6de4f4be212c",
+      "number" : 14,
+      "content" : "\t\tboolean needPhone = (isBroken) || !screenIsGood || (randomShutdown);",
+      "commentList" : [ "We need three conditions to determine if it is the time for a new phone. We use the || operator (called or) to combine these conditions. The first condition is to test if the phone is broken, the second condition is to test if the screen has a problem, and the last one is to test if the phone shutdown randomly.", "We could check whether the screen has a problem by inverting the condition that tests whether the screen is good. We invert the condition by using ! (not) operator.", "Note that the || operator yields the result true if at least one of the conditions is true. Also, the ! operator takes a single condition and evaluates to true if that condition is false and to false if the condition is true." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6fda2ba1-734b-46d9-bd91-4ba6236c8599",
+      "number" : 15,
+      "content" : "\t\tSystem.out.println(needPhone);",
+      "commentList" : [ "This statement prints true/false depending on whether it is time to buy a new phone. The printed value is followed by an end-of-line character in the end." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f61c695a-8dcd-4d22-994d-05dfdeef79b2",
+      "number" : 16,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "cba80e0f-cc6c-4d4e-9da4-d78795df8a74",
+      "number" : 17,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "bef06e8f-ff78-49a2-bae0-b6481a6227f5",
+      "line" : {
+        "id" : "799f7740-9a2f-4a1b-8e5b-aed7bad36e94",
+        "number" : 0,
+        "content" : "boolean needPhone = isBroken || !screenIsGood && randomShutdown;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "4d3dcdce-6b82-4720-957c-9d26d40a2935",
+      "line" : {
+        "id" : "8d473bd3-9803-49a4-8ccf-035ddfd1fb8e",
+        "number" : 0,
+        "content" : "boolean needPhone = isBroken && screenIsGood && randomShutdown;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "451b13cf-eeab-4482-a2ed-149551b342f7",
+      "line" : {
+        "id" : "db346741-e52d-4b5d-805e-616146532243",
+        "number" : 0,
+        "content" : "boolean needPhone = isBroken && screenIsGood && !randomShutdown;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "1499e3a4-7eb8-4555-8e32-cc2cef347609",
+      "line" : {
+        "id" : "ab7c2531-41e0-4afe-b591-17fb340ca0e6",
+        "number" : 0,
+        "content" : "boolean needPhone = isBroken || !screenIsGood || !randomShutdown;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "c5596bea-6d14-4866-be49-ffbb429d457d",
+      "line" : {
+        "id" : "446c4a5c-d2a4-4bf8-a9f1-6de4f4be212c",
+        "number" : 14,
+        "content" : "\t\tboolean needPhone = (isBroken) || !screenIsGood || (randomShutdown);",
+        "commentList" : [ "We need three conditions to determine if it is the time for a new phone. We use the || operator (called or) to combine these conditions. The first condition is to test if the phone is broken, the second condition is to test if the screen has a problem, and the last one is to test if the phone shutdown randomly.", "We could check whether the screen has a problem by inverting the condition that tests whether the screen is good. We invert the condition by using ! (not) operator.", "Note that the || operator yields the result true if at least one of the conditions is true. Also, the ! operator takes a single condition and evaluates to true if that condition is false and to false if the condition is true." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need three conditions to determine if it is the time for a new phone. We use the || operator (called or) to combine these conditions. The first condition is to test if the phone is broken, the second condition is to test if the screen has a problem, and the last one is to test if the phone shutdown randomly.", "We could check whether the screen has a problem by inverting the condition that tests whether the screen is good. We invert the condition by using ! (not) operator.", "Note that the || operator yields the result true if at least one of the conditions is true. Also, the ! operator takes a single condition and evaluates to true if that condition is false and to false if the condition is true." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "13517feb-3598-412f-a478-5933e0aece25",
+      "alternativeTileIds" : "db346741-e52d-4b5d-805e-616146532243",
+      "output" : "Enter whether the phone screen is good (true or false):\nEnter whether the phone is broken (true or false):\nEnter whether the phone has the random shutdown problem (true or false):\nfalse\n",
+      "userInput" : "true false true"
+    }, {
+      "id" : "adc66fed-c26d-46db-9a58-a5881f61493d",
+      "alternativeTileIds" : "8d473bd3-9803-49a4-8ccf-035ddfd1fb8e",
+      "output" : "Enter whether the phone screen is good (true or false):\nEnter whether the phone is broken (true or false):\nEnter whether the phone has the random shutdown problem (true or false):\nfalse\n",
+      "userInput" : "true false true"
+    }, {
+      "id" : "061b93bb-2495-44e8-a15e-a8cc21d9ba73",
+      "alternativeTileIds" : "ab7c2531-41e0-4afe-b591-17fb340ca0e6",
+      "output" : "Enter whether the phone screen is good (true or false):\nEnter whether the phone is broken (true or false):\nEnter whether the phone has the random shutdown problem (true or false):\nfalse\n",
+      "userInput" : "true false true"
+    }, {
+      "id" : "5470151b-38d3-4c0d-a88f-1b4f7fe5c2b8",
+      "alternativeTileIds" : "799f7740-9a2f-4a1b-8e5b-aed7bad36e94",
+      "output" : "Enter whether the phone screen is good (true or false):\nEnter whether the phone is broken (true or false):\nEnter whether the phone has the random shutdown problem (true or false):\nfalse\n",
+      "userInput" : "true false true"
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

@@ -1,0 +1,178 @@
+{
+  "id" : "23d2ddf2-c73a-4c44-8881-549d80f4bdc2",
+  "language" : "JAVA",
+  "activityName" : "csedpad.20.Recursion.recursion",
+  "activityGoals" : [ {
+    "id" : "3a824724-a70f-46ec-a00f-a25c072e1e5d",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.20.Recursion.recursion",
+    "fileName" : "RecursiveIsPalindrome.java",
+    "goalDescription" : "This program checks whether a string is palindrome or not (meaning the second half of the string is the reverse of the first half).",
+    "correctOutput" : "/RecursiveIsPalindrome.java:26: error: class, interface, or enum expected\n}\n^\n1 error\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "0edb60b5-9de8-4617-81b0-f1e88cb04550",
+      "number" : 1,
+      "content" : "public class RecursiveIsPalindrome{",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "39f989bb-a1aa-4f3c-972c-3ad209501135",
+      "number" : 2,
+      "content" : "    public static void main(String args[]){ ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "21157757-9dd3-4f1b-b035-fe8eb076cc5e",
+      "number" : 3,
+      "content" : "        String str = \"geeg\"; ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "55d7fe3a-7bd9-46f7-a800-6018366e37b3",
+      "number" : 4,
+      "content" : "        if (isPalindrome(str)) ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b53a6ab4-8c7c-47d5-9035-d34586d2ba02",
+      "number" : 5,
+      "content" : "            System.out.println(\"Yes\"); ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "eae20794-823f-4518-a13f-f3f786d84a24",
+      "number" : 6,
+      "content" : "        else",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a1cf1f3a-b239-4b88-a5ce-299024d8aaa0",
+      "number" : 7,
+      "content" : "            System.out.println(\"No\"); ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "de8edee8-2195-4511-ad17-6d574d81e403",
+      "number" : 8,
+      "content" : "    } ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d7e73adc-b8d6-43b0-905a-2600a97fcc93",
+      "number" : 9,
+      "content" : "     public boolean isPalindrome(String str) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "5e723d6a-14a8-4602-9a55-81afa845dd39",
+      "number" : 10,
+      "content" : "//The base case returns true when there are one or no characters left.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "204f455c-a137-45f3-bc1f-8b81be54fd3b",
+      "number" : 11,
+      "content" : "             if (str.length() <= 1) {",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "951d9042-0fe2-4fda-bca8-9a17e8fa6e85",
+      "number" : 12,
+      "content" : "                 return true;",
+      "commentList" : [ "Base case when this method knows to return true (either it is an empty String or only one character)." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "d9bdfe05-3e11-43e5-ad77-c5231f112d01",
+      "number" : 13,
+      "content" : "             }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9b04ee57-9b8b-48f7-b860-c0176b01f959",
+      "number" : 14,
+      "content" : "             else{",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "63557847-7d65-4fd5-8999-f79f1f33a847",
+      "number" : 15,
+      "content" : "//The recursion base case that returns false when the first and last characters do not match.",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "bb3d4ec7-97e1-4f67-9acc-1876b786902b",
+      "number" : 16,
+      "content" : "                 if (str.charAt(0) != str.charAt(str.length() - 1)){",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "6a64a106-3f09-44f2-9f6e-49304401e87c",
+      "number" : 17,
+      "content" : "                     return false;",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "914d12fe-0560-4181-8c1f-48f66bded0e6",
+      "number" : 18,
+      "content" : "                 }",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "10506186-149c-4f6d-9df5-ed9880d72748",
+      "number" : 19,
+      "content" : "//The recursive call case that calls the isPalindrome function, with a shorter version of the string.",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "b7e17a19-a08a-4845-97c1-08c3a30f37b5",
+      "number" : 20,
+      "content" : "                 else{",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "842644f5-55a1-404d-8bde-a18d015218c6",
+      "number" : 21,
+      "content" : "                     return isPalindrome(str.substring(1, str.length() - 1));",
+      "commentList" : [ "The first and last characters are equal so check if the shorter string--a simpler version of this problem--is a palindrome." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "9bb837f5-1d9f-4770-a425-c41160cbf36c",
+      "number" : 22,
+      "content" : "                }",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "6c4c2df1-0403-4978-8035-44ba5445da83",
+      "number" : 23,
+      "content" : "            }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "feedc6d3-639e-498b-b511-97172582ed8b",
+      "number" : 24,
+      "content" : "        }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "99341e1c-000e-4f5b-8779-649f282918bc",
+      "number" : 25,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c52a7ab1-51bb-4130-bb90-ca9478765fa4",
+      "number" : 26,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : -1
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

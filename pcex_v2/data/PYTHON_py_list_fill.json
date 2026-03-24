@@ -1,0 +1,242 @@
+{
+  "id" : "58c399a1-8e59-4d12-90e9-f0c29cbe24ad",
+  "language" : "PYTHON",
+  "activityName" : "py_list_fill",
+  "activityGoals" : [ {
+    "id" : "dcec9b81-812e-4e9e-bd73-147f2644b118",
+    "name" : "Add Values to an Empty List (Case 1)",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_list_fill",
+    "fileName" : "py_list_fill_odds.py",
+    "goalDescription" : "Construct a program that creates a list of first ten positive odd numbers.",
+    "correctOutput" : "[1, 3, 5, 7, 9, 11, 13, 15, 17, 19]",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "63d2d221-cba7-406d-8506-1d3d676b90da",
+      "number" : 1,
+      "content" : "#Step 1: Create an empty list",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b296fb39-7571-4ce4-aa19-71815a40818e",
+      "number" : 2,
+      "content" : "lst = []",
+      "commentList" : [ "We need to create a list of the odd numbers. Therefore, we initialize the list referred by variable lst to an empty list and will later use the function append to add odd numbers to it." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "7f4f0d21-e849-4084-bf26-d6a56a383561",
+      "number" : 3,
+      "content" : "#Step 2: Add the odd numbers to the list one by one",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "22b2f1ab-9fda-4595-8947-4fe24789703d",
+      "number" : 4,
+      "content" : "for i in range(10):",
+      "commentList" : [ "We use a for loop to iterate over the list indexes and set an odd value to each index. We need the list indexes to have a length of 10 and start at 0 with every integer number up to but not including 10. We get this sequence by calling the range(10) function.", "Note that the length of the list is 10 because we want to store 10 values in this list. Also, note that all statements inside the loop need to be indented with respect to the loop header." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "1a80e01b-b007-45b6-b893-afd538122833",
+      "number" : 5,
+      "content" : "    lst.append( 2 * i + 1 ) ",
+      "commentList" : [ "We want to add an odd value to each index. To do this, in each iteration, we call the function append(2*i+1) to add an odd number to the end of the list. Note that 2*i+1 is always an odd number." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "33d5860d-91b1-45f1-ae5f-879bc0779382",
+      "number" : 6,
+      "content" : "#Step 3: Print the list",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ee9256cb-b74f-4d6f-821e-b2b0bb6dc6a8",
+      "number" : 7,
+      "content" : "print(lst)",
+      "commentList" : [ "We can see the content of the list by calling the print function and passing the list to that. This statement will print the list." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "8af71a73-4a1f-4498-aa39-8b997b666299",
+      "line" : {
+        "id" : "65ecc285-0541-441c-ba11-649eb8d17796",
+        "number" : 0,
+        "content" : "lst.append( 2 * i)",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "82ee73a9-a15b-4769-beca-7b9e361d84f6",
+      "line" : {
+        "id" : "23db88f7-eb24-42b5-8ee3-08a164c89587",
+        "number" : 0,
+        "content" : "lst.append( i )",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "3dff1f82-f8a0-4a2e-acd7-0d27d539587a",
+      "line" : {
+        "id" : "1960ed4e-011e-4860-85e3-b234d5ae9e57",
+        "number" : 0,
+        "content" : "lst.append( i + 1 )",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "02f69741-f4ea-4dc2-a33d-c593ed1ebff4",
+      "line" : {
+        "id" : "eac8bfab-2ed7-4354-959d-3dac59afbf34",
+        "number" : 0,
+        "content" : "lst.append( i + 2 )",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "22d371d6-631a-474f-a458-b08e26865849",
+      "line" : {
+        "id" : "1a80e01b-b007-45b6-b893-afd538122833",
+        "number" : 5,
+        "content" : "    lst.append( 2 * i + 1 ) ",
+        "commentList" : [ "We want to add an odd value to each index. To do this, in each iteration, we call the function append(2*i+1) to add an odd number to the end of the list. Note that 2*i+1 is always an odd number." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "We want to add an odd value to each index. To do this, in each iteration, we call the function append(2*i+1) to add an odd number to the end of the list. Note that 2*i+1 is always an odd number." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "a8746b46-d96f-40eb-b14e-61deb75f0fd4",
+    "name" : "Add Values to an Empty List (Case 2)",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_list_fill",
+    "fileName" : "py_list_fill_user_input.py",
+    "goalDescription" : "Construct a program that creates a list of eight string values received from the user.",
+    "correctOutput" : "Enter a value:\nEnter a value:\nEnter a value:\nEnter a value:\nEnter a value:\nEnter a value:\nEnter a value:\nEnter a value:\n['Sam', 'Tom', 'Liz', 'Mary', 'Elena', 'Mira', 'Tim', 'Mark']",
+    "userInputList" : [ "\"Sam\"", "\"Tom\"", "\"Liz\"", "\"Mary\"", "\"Elena\"", "\"Mira\"", "\"Tim\"", "\"Mark\"" ],
+    "userInput" : "\"Sam\" \"Tom\" \"Liz\" \"Mary\" \"Elena\" \"Mira\" \"Tim\" \"Mark\"",
+    "lineList" : [ {
+      "id" : "dbca8f80-9de0-45d4-b730-cdf764a81433",
+      "number" : 1,
+      "content" : "#Step 1: Create an empty list",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b21b06e0-964f-49fa-80ea-5dd3a1d981da",
+      "number" : 2,
+      "content" : "lst = []",
+      "commentList" : [ "We need to create a list of the user inputs. Therefore, we initialize the list referred by variable lst with an empty list and will later use the function append to add user inputs to it." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9962917c-c72f-45fa-b362-c91c551f6dfa",
+      "number" : 3,
+      "content" : "#Step 2: Add the user inputs to the list one by one",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6d11ae30-c110-4465-b136-b14ad588c214",
+      "number" : 4,
+      "content" : "for i in range(8):",
+      "commentList" : [ "We use a for loop to repeat receiving the user input eight times and add each input to the list. We repeat the for loop eight times by calling the function range(8).", "This function will generate a sequence of numbers that starts at 0 with every integer number up to but not including 8. The for statement iterates over the numbers in this sequence in order, executing the statement inside the loop body for each number.", "Note that all statements inside the loop need to be indented with respect to the loop header." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "32a88de0-ae63-4cd2-88df-c0a42dbc23ea",
+      "number" : 5,
+      "content" : "    lst.append( input(\"Enter a value:\") ) ",
+      "commentList" : [ "We want to add the user input to the list. To do this, in each iteration, we call the function append(input(\"Enter a value:\"). Note that we do not necessarily have to store the returned value from the input function in a variable. We could use the input function call directly as the append function parameter.", "The input() function will print the text \"Enter a value:\" on the screen, reads the text entered by the user and returns it as a string value. The append function uses the value returned by the input() function and adds that to the end of the list. " ],
+      "indentLevel" : 1
+    }, {
+      "id" : "bbb66248-af7f-4f43-adde-70c23dafc0c7",
+      "number" : 6,
+      "content" : "#Step 3: Print the list",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e6bca159-85c5-4a99-83b0-d4a110ebd898",
+      "number" : 7,
+      "content" : "print(lst)",
+      "commentList" : [ "We can see the content of the list by calling the print function and passing list lst to that. This statement will print the list." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "ed7d8583-c0ef-47ae-9524-3017ef3a393e",
+      "line" : {
+        "id" : "87e5e4bb-bd25-4d03-abca-27f9b3b7c0a0",
+        "number" : 0,
+        "content" : "lst.append(i)",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "608ccb6a-852a-4901-b67c-6d2ad620f5cd",
+      "line" : {
+        "id" : "6915b7e1-c254-4be2-9ba7-d68b2e94274e",
+        "number" : 0,
+        "content" : "lst.append(i) = input(\"Enter a value:\")",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "b6dd9e43-a01c-4f09-ac19-8d7c4469c6c1",
+      "line" : {
+        "id" : "c0827a7e-8f04-4e0e-8893-0e8254c8a615",
+        "number" : 0,
+        "content" : "lst = input(\"Enter a value:\")",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "5dc88d9d-6c44-4f8e-a8e7-f5814b5cec4d",
+      "line" : {
+        "id" : "88b1a1ed-3efb-4add-9cb7-7eca102942ee",
+        "number" : 0,
+        "content" : "lst[i] = input(\"Enter a value:\")",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "b87cb233-690b-43bd-88fb-23b22c593eab",
+      "line" : {
+        "id" : "32a88de0-ae63-4cd2-88df-c0a42dbc23ea",
+        "number" : 5,
+        "content" : "    lst.append( input(\"Enter a value:\") ) ",
+        "commentList" : [ "We want to add the user input to the list. To do this, in each iteration, we call the function append(input(\"Enter a value:\"). Note that we do not necessarily have to store the returned value from the input function in a variable. We could use the input function call directly as the append function parameter.", "The input() function will print the text \"Enter a value:\" on the screen, reads the text entered by the user and returns it as a string value. The append function uses the value returned by the input() function and adds that to the end of the list. " ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "We want to add the user input to the list. To do this, in each iteration, we call the function append(input(\"Enter a value:\"). Note that we do not necessarily have to store the returned value from the input function in a variable. We could use the input function call directly as the append function parameter.", "The input() function will print the text \"Enter a value:\" on the screen, reads the text entered by the user and returns it as a string value. The append function uses the value returned by the input() function and adds that to the end of the list. " ]
+    } ],
+    "alternatives" : [ {
+      "id" : "7a709117-7bea-41f8-bb40-a83961922888",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "\"Sam\" \"Tom\" \"Liz\" \"Mary\" \"Elena\" \"Mira\" \"Tim\" \"Mark\""
+    }, {
+      "id" : "5df7baef-2f07-4d60-990b-4833a1fccd5a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "\"Sam\" \"Tom\" \"Liz\" \"Mary\" \"Elena\" \"Mira\" \"Tim\" \"Mark\""
+    }, {
+      "id" : "4ee99b4b-49bd-40d6-91ea-570f73ffab26",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "\"Sam\" \"Tom\" \"Liz\" \"Mary\" \"Elena\" \"Mira\" \"Tim\" \"Mark\""
+    }, {
+      "id" : "b89c760d-f4f3-4767-b3b6-258057ab168a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "\"Sam\" \"Tom\" \"Liz\" \"Mary\" \"Elena\" \"Mira\" \"Tim\" \"Mark\""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

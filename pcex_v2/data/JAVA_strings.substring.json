@@ -1,0 +1,824 @@
+{
+  "id" : "4d955b9c-e4bd-49fa-b35b-4c0298d6c2bd",
+  "language" : "JAVA",
+  "activityName" : "strings.substring",
+  "activityGoals" : [ {
+    "id" : "07498c94-26df-4992-9359-bc11cb233219",
+    "name" : "Printing Name Initials",
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "strings.substring",
+    "fileName" : "Initials.java",
+    "goalDescription" : "Construct a program that prints the initials of the name \"John Smith\".",
+    "correctOutput" : "JS\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "1fbffdfe-8f8c-4b42-b980-53e92fc363af",
+      "number" : 1,
+      "content" : "public class Initials",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "aa3449a3-9542-4e36-a34e-67734d640b50",
+      "number" : 2,
+      "content" : "{",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2533a6d3-38da-4c7a-b724-1623279643ef",
+      "number" : 3,
+      "content" : "\tpublic static void main(String[] args)",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "098dd3b7-6dc3-4195-8285-f9994a7a018b",
+      "number" : 4,
+      "content" : "\t{",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "ba3e4de3-b95b-45bb-bba5-638fbe172118",
+      "number" : 5,
+      "content" : "\t\t//Step 1: Define the name",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "13522535-5cec-4f8a-81b0-b68cc230807d",
+      "number" : 6,
+      "content" : "\t\tString fullName = \"John Smith\";",
+      "commentList" : [ "We define a string variable to hold the name." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "39b59027-08fa-43ce-b385-34b4c142977b",
+      "number" : 7,
+      "content" : "\t\t//Step 2: Extract the initial letter from the first name",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "15a76aff-e38e-4636-8498-fc115d274603",
+      "number" : 8,
+      "content" : "\t\tString firstInitial = fullName.substring(0, 1);",
+      "commentList" : [ "We need to extract the first letter from the first name. We do this by calling the substring(0,1) method.", "The substring(0,1) method returns a string that is made up of the characters in the string fullName, starting at position 0 and continuing up to, but not including, the position 1." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7fdcd01c-a982-4338-bc22-9718f1023a48",
+      "number" : 9,
+      "content" : "\t\t//Step 3: Extract the initial letter from the last name",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "fb0d43e5-c664-496d-afe2-999dcd40aaba",
+      "number" : 10,
+      "content" : "\t\tString lastInitial = fullName.substring(5, 6);",
+      "commentList" : [ "We need to extract the first letter from the last name. We do this by calling the substring(5,6) method.", "The substring(5,6) method returns a string that is made up of the characters in the string fullName, starting at position 5 and continuing up to, but not including, the position 6." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c8742f7c-65c9-4a53-91d9-4eb09360a596",
+      "number" : 11,
+      "content" : "\t\t//Step 4: Create the initials from the initial letter in the first and the last name",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3f198117-b646-443f-ab4a-ebda04f6d451",
+      "number" : 12,
+      "content" : "\t\tString initials = firstInitial + lastInitial;",
+      "commentList" : [ "This statements concatenates the extracted initials and store the result in the string initials." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c0bbf0dd-d359-4845-839c-8ebac6600c74",
+      "number" : 13,
+      "content" : "\t\t//Step 5: Print the initials",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "bef5dba4-b572-4ce4-9303-7800fe5b72ff",
+      "number" : 14,
+      "content" : "\t\tSystem.out.println(initials);",
+      "commentList" : [ "This statement prints the initials to the default standard output stream. The printed value is followed by the end-of-line character at the end." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c81869ff-3433-4522-8783-8dd8c2fa9db6",
+      "number" : 15,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "87416364-ad0b-4f83-a710-88fd739adcf0",
+      "number" : 16,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "6950bca1-225e-49a8-aecd-ad97b6976b2f",
+      "line" : {
+        "id" : "f797de87-7b6c-475f-a7c8-9c17e9053d5f",
+        "number" : 0,
+        "content" : "String firstInitial = fullName.substring(0, 0);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "6bff5cd9-0be9-40ef-9dbf-2510a3f2afaa",
+      "line" : {
+        "id" : "5def792a-8f43-493b-af51-c00b2369ad9a",
+        "number" : 0,
+        "content" : "String firstInitial = fullName.substring(1, 2);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "b68a4534-b6fc-407c-a124-809dc0e9b175",
+      "line" : {
+        "id" : "061b3ecd-afb5-4c62-babe-4b29a3c14291",
+        "number" : 0,
+        "content" : "String lastInitial = fullName.substring(5, 5);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "df29c61d-919a-487c-a8ea-d07069478a98",
+      "line" : {
+        "id" : "8e7319be-ec3e-4923-a168-f8bf41ea2b1d",
+        "number" : 0,
+        "content" : "String lastInitial = fullName.substring(6, 7);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "9003dbb6-890b-403d-886f-1429ff70debd",
+      "line" : {
+        "id" : "15a76aff-e38e-4636-8498-fc115d274603",
+        "number" : 8,
+        "content" : "\t\tString firstInitial = fullName.substring(0, 1);",
+        "commentList" : [ "We need to extract the first letter from the first name. We do this by calling the substring(0,1) method.", "The substring(0,1) method returns a string that is made up of the characters in the string fullName, starting at position 0 and continuing up to, but not including, the position 1." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need to extract the first letter from the first name. We do this by calling the substring(0,1) method.", "The substring(0,1) method returns a string that is made up of the characters in the string fullName, starting at position 0 and continuing up to, but not including, the position 1." ]
+    }, {
+      "id" : "c92b4d5c-4f23-4ee9-a77b-fcbde7df941e",
+      "line" : {
+        "id" : "fb0d43e5-c664-496d-afe2-999dcd40aaba",
+        "number" : 10,
+        "content" : "\t\tString lastInitial = fullName.substring(5, 6);",
+        "commentList" : [ "We need to extract the first letter from the last name. We do this by calling the substring(5,6) method.", "The substring(5,6) method returns a string that is made up of the characters in the string fullName, starting at position 5 and continuing up to, but not including, the position 6." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need to extract the first letter from the last name. We do this by calling the substring(5,6) method.", "The substring(5,6) method returns a string that is made up of the characters in the string fullName, starting at position 5 and continuing up to, but not including, the position 6." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "046a9dff-0e0e-45d5-bbf7-adc8b4bd15bc",
+    "name" : "Printing Full Name with Middle Initial",
+    "order" : 1,
+    "language" : "JAVA",
+    "activityName" : "strings.substring",
+    "fileName" : "Initials2.java",
+    "goalDescription" : "Construct a program that prints the full name with middle initial for the name \"John Phillip Smith\".",
+    "correctOutput" : "John P. Smith\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "518b191b-6f03-45f8-b2c8-b1008dcbfd09",
+      "number" : 1,
+      "content" : "public class Initials2",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "495da5a2-73fe-4145-8064-3ffb268eee70",
+      "number" : 2,
+      "content" : "{",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9373e3c1-32a7-435c-aa4e-3cbffd4097f9",
+      "number" : 3,
+      "content" : "\tpublic static void main(String[] args)",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a806c64b-428f-423e-9786-9446d33d0272",
+      "number" : 4,
+      "content" : "\t{",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e6cf1f06-e3a8-4b82-bf5b-0b3459b64164",
+      "number" : 5,
+      "content" : "\t\t//Step 1: Define the name",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1d585794-6e49-4479-9297-4f38188bdb9f",
+      "number" : 6,
+      "content" : "\t\tString fullName = \"John Phillip Smith\";",
+      "commentList" : [ "We define a string variable to hold the name." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2ea34223-8bb3-4d5d-ae00-ea68e1fc2434",
+      "number" : 7,
+      "content" : "\t\t//Step 2: Extract the first name",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ddf34977-88fb-42db-97fc-af61df9d277c",
+      "number" : 8,
+      "content" : "\t\tString first = fullName.substring(0, 4);",
+      "commentList" : [ "We need to extract the first name from the full name. We do this by calling the substring(0,4) method.", "The substring(0,4) method returns a string that is made up of the characters in the string fullName, starting at position 0 and continuing up to, but not including, the position 4." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a8fe5cf7-e260-479c-b62e-f32999f5b25d",
+      "number" : 9,
+      "content" : "\t\t//Step 3: Extract the middle initial",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "fef42f3b-d1c5-4527-bf0d-45ae1c095172",
+      "number" : 10,
+      "content" : "\t\tString middleInitial = fullName.substring(5, 6);",
+      "commentList" : [ "We need to extract the first letter of the middle name from the full name. We do this by calling the substring(5,6) method.", "The substring(5,6) method returns a string that is made up of the characters in the string fullName, starting at position 5 and continuing up to, but not including, the position 6." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e3ec678e-dd26-415f-a9c0-73d7b257854a",
+      "number" : 11,
+      "content" : "\t\t//Step 4: Extract the last name",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5e52afb6-0a31-4d05-92e4-a96525e5b236",
+      "number" : 12,
+      "content" : "\t\tString last = fullName.substring(13, fullName.length());",
+      "commentList" : [ "We need to extract the last name from the full name. We do this by calling the substring(13,fullName.length()) method.", "The substring(13,fullName.length()) method returns a string that is made up of the characters in the string fullName, starting at position 13 and continuing up to, but not including, the value returned by the length() method. Note that the length() method returns the number of characters in a string and the last position in the string is at position length()-1." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "491114ce-90ac-4d0b-8c26-a02b8bb41046",
+      "number" : 13,
+      "content" : "\t\t//Step 5: Create the name from the first name, middle initial, and last name",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9232dc8a-7958-49c6-9539-b0ce65d94a53",
+      "number" : 14,
+      "content" : "\t\tString name = first + \" \" + middleInitial + \". \" + last;",
+      "commentList" : [ "This statements concatenates the first name, middle initial and the last name and store the result in the string name." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "28fceb8d-e19d-40c5-9250-d2a61ca31dd5",
+      "number" : 15,
+      "content" : "\t\tSystem.out.println(name);",
+      "commentList" : [ "This statement prints the name to the default standard output stream. The printed value is followed by the end-of-line character at the end." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6e86fe7a-7124-4830-b432-6ac9c62683be",
+      "number" : 16,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "17f86efd-2c30-4fb0-b90e-ce00621d24f4",
+      "number" : 17,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "f8173fde-6813-446b-8547-ab36a111ed0c",
+      "line" : {
+        "id" : "d74305ba-728e-4ccb-bd20-f0f10bf04e92",
+        "number" : 0,
+        "content" : "String first = fullName.substring(1, 4);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "72127687-cab3-4c88-b0dc-72e6526b0121",
+      "line" : {
+        "id" : "14d36281-6919-47ad-b431-e40fdce55b3e",
+        "number" : 0,
+        "content" : "String first = fullName.substring(0, 3);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "e75e7648-c537-47a2-8de4-466358ea27df",
+      "line" : {
+        "id" : "4b0ec623-5878-4aeb-8408-b2d41bbfe289",
+        "number" : 0,
+        "content" : "String last = fullName.substring(14, fullName.length());",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "14ac969e-43d2-4bb9-91a7-1c14b54757a6",
+      "line" : {
+        "id" : "d50a2c48-06f5-4a59-a511-ec4f4ef23c0f",
+        "number" : 0,
+        "content" : "String last = fullName.substring(13, 17);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "ed9dfd8d-5441-4faf-b72f-7a1557994631",
+      "line" : {
+        "id" : "ddf34977-88fb-42db-97fc-af61df9d277c",
+        "number" : 8,
+        "content" : "\t\tString first = fullName.substring(0, 4);",
+        "commentList" : [ "We need to extract the first name from the full name. We do this by calling the substring(0,4) method.", "The substring(0,4) method returns a string that is made up of the characters in the string fullName, starting at position 0 and continuing up to, but not including, the position 4." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need to extract the first name from the full name. We do this by calling the substring(0,4) method.", "The substring(0,4) method returns a string that is made up of the characters in the string fullName, starting at position 0 and continuing up to, but not including, the position 4." ]
+    }, {
+      "id" : "cebfaf70-d85a-4580-bdd0-7ff1e051856d",
+      "line" : {
+        "id" : "5e52afb6-0a31-4d05-92e4-a96525e5b236",
+        "number" : 12,
+        "content" : "\t\tString last = fullName.substring(13, fullName.length());",
+        "commentList" : [ "We need to extract the last name from the full name. We do this by calling the substring(13,fullName.length()) method.", "The substring(13,fullName.length()) method returns a string that is made up of the characters in the string fullName, starting at position 13 and continuing up to, but not including, the value returned by the length() method. Note that the length() method returns the number of characters in a string and the last position in the string is at position length()-1." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need to extract the last name from the full name. We do this by calling the substring(13,fullName.length()) method.", "The substring(13,fullName.length()) method returns a string that is made up of the characters in the string fullName, starting at position 13 and continuing up to, but not including, the value returned by the length() method. Note that the length() method returns the number of characters in a string and the last position in the string is at position length()-1." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "c516f0f3-0724-4989-8ede-113f7949e14e",
+      "alternativeTileIds" : "d74305ba-728e-4ccb-bd20-f0f10bf04e92,d50a2c48-06f5-4a59-a511-ec4f4ef23c0f",
+      "output" : "ohn P. Smit\n",
+      "userInput" : ""
+    }, {
+      "id" : "abc0f44d-1c55-4faa-99d4-a4f1c21a0a68",
+      "alternativeTileIds" : "d50a2c48-06f5-4a59-a511-ec4f4ef23c0f,d74305ba-728e-4ccb-bd20-f0f10bf04e92",
+      "output" : "ohn P. Smit\n",
+      "userInput" : ""
+    }, {
+      "id" : "09001b38-cedd-4b71-bebc-859248e0b30a",
+      "alternativeTileIds" : "d74305ba-728e-4ccb-bd20-f0f10bf04e92,4b0ec623-5878-4aeb-8408-b2d41bbfe289",
+      "output" : "ohn P. mith\n",
+      "userInput" : ""
+    }, {
+      "id" : "8b90b3f5-54e0-4c70-ae8d-278bd6b3a8aa",
+      "alternativeTileIds" : "4b0ec623-5878-4aeb-8408-b2d41bbfe289,d74305ba-728e-4ccb-bd20-f0f10bf04e92",
+      "output" : "ohn P. mith\n",
+      "userInput" : ""
+    }, {
+      "id" : "dfcc6ada-a965-4ab4-bcb8-c36ef3de99e1",
+      "alternativeTileIds" : "d50a2c48-06f5-4a59-a511-ec4f4ef23c0f,4b0ec623-5878-4aeb-8408-b2d41bbfe289",
+      "output" : "/Initials2.java:12: error: variable last is already defined in method main(String[])\nString last = fullName.substring(14, fullName.length());\n       ^\n/Initials2.java:14: error: cannot find symbol\n\t\tString name = first + \" \" + middleInitial + \". \" + last;\n\t\t              ^\n  symbol:   variable first\n  location: class Initials2\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "41d44a9a-ea27-4e1a-95e3-744893321779",
+      "alternativeTileIds" : "4b0ec623-5878-4aeb-8408-b2d41bbfe289,d50a2c48-06f5-4a59-a511-ec4f4ef23c0f",
+      "output" : "/Initials2.java:12: error: variable last is already defined in method main(String[])\nString last = fullName.substring(13, 17);\n       ^\n/Initials2.java:14: error: cannot find symbol\n\t\tString name = first + \" \" + middleInitial + \". \" + last;\n\t\t              ^\n  symbol:   variable first\n  location: class Initials2\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "93492287-ef88-4698-a649-69d270366dbb",
+      "alternativeTileIds" : "d74305ba-728e-4ccb-bd20-f0f10bf04e92,5e52afb6-0a31-4d05-92e4-a96525e5b236",
+      "output" : "ohn P. Smith\n",
+      "userInput" : ""
+    }, {
+      "id" : "426015b3-a9d2-4c1f-a9f2-b33debb9aacd",
+      "alternativeTileIds" : "5e52afb6-0a31-4d05-92e4-a96525e5b236,d74305ba-728e-4ccb-bd20-f0f10bf04e92",
+      "output" : "ohn P. Smith\n",
+      "userInput" : ""
+    }, {
+      "id" : "b3f474cd-cbd7-46dd-9202-eadc00ebd14d",
+      "alternativeTileIds" : "d50a2c48-06f5-4a59-a511-ec4f4ef23c0f,5e52afb6-0a31-4d05-92e4-a96525e5b236",
+      "output" : "/Initials2.java:12: error: variable last is already defined in method main(String[])\n\t\tString last = fullName.substring(13, fullName.length());\n\t\t       ^\n/Initials2.java:14: error: cannot find symbol\n\t\tString name = first + \" \" + middleInitial + \". \" + last;\n\t\t              ^\n  symbol:   variable first\n  location: class Initials2\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "b65c39cc-8896-44eb-92b9-b940d3dfb5a4",
+      "alternativeTileIds" : "5e52afb6-0a31-4d05-92e4-a96525e5b236,d50a2c48-06f5-4a59-a511-ec4f4ef23c0f",
+      "output" : "/Initials2.java:12: error: variable last is already defined in method main(String[])\nString last = fullName.substring(13, 17);\n       ^\n/Initials2.java:14: error: cannot find symbol\n\t\tString name = first + \" \" + middleInitial + \". \" + last;\n\t\t              ^\n  symbol:   variable first\n  location: class Initials2\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "cd2171ce-018d-4936-9e30-bf552c7c4b03",
+      "alternativeTileIds" : "4b0ec623-5878-4aeb-8408-b2d41bbfe289,5e52afb6-0a31-4d05-92e4-a96525e5b236",
+      "output" : "/Initials2.java:12: error: variable last is already defined in method main(String[])\n\t\tString last = fullName.substring(13, fullName.length());\n\t\t       ^\n/Initials2.java:14: error: cannot find symbol\n\t\tString name = first + \" \" + middleInitial + \". \" + last;\n\t\t              ^\n  symbol:   variable first\n  location: class Initials2\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "56873172-ab53-4071-a6c1-f499b7ed65b3",
+      "alternativeTileIds" : "5e52afb6-0a31-4d05-92e4-a96525e5b236,4b0ec623-5878-4aeb-8408-b2d41bbfe289",
+      "output" : "/Initials2.java:12: error: variable last is already defined in method main(String[])\nString last = fullName.substring(14, fullName.length());\n       ^\n/Initials2.java:14: error: cannot find symbol\n\t\tString name = first + \" \" + middleInitial + \". \" + last;\n\t\t              ^\n  symbol:   variable first\n  location: class Initials2\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "0930ba2d-fce5-405b-8539-f9acef0c48ed",
+      "alternativeTileIds" : "d74305ba-728e-4ccb-bd20-f0f10bf04e92,14d36281-6919-47ad-b431-e40fdce55b3e",
+      "output" : "/Initials2.java:12: error: variable first is already defined in method main(String[])\nString first = fullName.substring(0, 3);\n       ^\n/Initials2.java:14: error: cannot find symbol\n\t\tString name = first + \" \" + middleInitial + \". \" + last;\n\t\t                                                   ^\n  symbol:   variable last\n  location: class Initials2\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "1ad2c7e6-3283-4a6d-8cd8-f81688522dd6",
+      "alternativeTileIds" : "14d36281-6919-47ad-b431-e40fdce55b3e,d74305ba-728e-4ccb-bd20-f0f10bf04e92",
+      "output" : "/Initials2.java:12: error: variable first is already defined in method main(String[])\nString first = fullName.substring(1, 4);\n       ^\n/Initials2.java:14: error: cannot find symbol\n\t\tString name = first + \" \" + middleInitial + \". \" + last;\n\t\t                                                   ^\n  symbol:   variable last\n  location: class Initials2\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "29cb3782-6736-4f1c-aeab-7fed12fc97a4",
+      "alternativeTileIds" : "d50a2c48-06f5-4a59-a511-ec4f4ef23c0f,14d36281-6919-47ad-b431-e40fdce55b3e",
+      "output" : "Joh P. Smit\n",
+      "userInput" : ""
+    }, {
+      "id" : "c016b88c-32ea-42ad-8a4c-c87073a7b035",
+      "alternativeTileIds" : "14d36281-6919-47ad-b431-e40fdce55b3e,d50a2c48-06f5-4a59-a511-ec4f4ef23c0f",
+      "output" : "Joh P. Smit\n",
+      "userInput" : ""
+    }, {
+      "id" : "8c394376-4e65-4ea2-b5df-7d1cdd3841ac",
+      "alternativeTileIds" : "4b0ec623-5878-4aeb-8408-b2d41bbfe289,14d36281-6919-47ad-b431-e40fdce55b3e",
+      "output" : "Joh P. mith\n",
+      "userInput" : ""
+    }, {
+      "id" : "5f58f7ec-0179-4f76-8b10-1e5b0ef23fb9",
+      "alternativeTileIds" : "14d36281-6919-47ad-b431-e40fdce55b3e,4b0ec623-5878-4aeb-8408-b2d41bbfe289",
+      "output" : "Joh P. mith\n",
+      "userInput" : ""
+    }, {
+      "id" : "42eaab7b-a9ea-4e98-9b11-9291298cff2a",
+      "alternativeTileIds" : "5e52afb6-0a31-4d05-92e4-a96525e5b236,14d36281-6919-47ad-b431-e40fdce55b3e",
+      "output" : "Joh P. Smith\n",
+      "userInput" : ""
+    }, {
+      "id" : "8613e761-299a-472e-9b9e-84ef98338e04",
+      "alternativeTileIds" : "14d36281-6919-47ad-b431-e40fdce55b3e,5e52afb6-0a31-4d05-92e4-a96525e5b236",
+      "output" : "Joh P. Smith\n",
+      "userInput" : ""
+    }, {
+      "id" : "ce34e3d5-e558-40b2-b526-4b9769f609c0",
+      "alternativeTileIds" : "d74305ba-728e-4ccb-bd20-f0f10bf04e92,ddf34977-88fb-42db-97fc-af61df9d277c",
+      "output" : "/Initials2.java:12: error: variable first is already defined in method main(String[])\n\t\tString first = fullName.substring(0, 4);\n\t\t       ^\n/Initials2.java:14: error: cannot find symbol\n\t\tString name = first + \" \" + middleInitial + \". \" + last;\n\t\t                                                   ^\n  symbol:   variable last\n  location: class Initials2\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "5d67176b-f16e-42d8-a3e9-ad2d628c9f57",
+      "alternativeTileIds" : "ddf34977-88fb-42db-97fc-af61df9d277c,d74305ba-728e-4ccb-bd20-f0f10bf04e92",
+      "output" : "/Initials2.java:12: error: variable first is already defined in method main(String[])\nString first = fullName.substring(1, 4);\n       ^\n/Initials2.java:14: error: cannot find symbol\n\t\tString name = first + \" \" + middleInitial + \". \" + last;\n\t\t                                                   ^\n  symbol:   variable last\n  location: class Initials2\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "6fd0e112-7372-41e2-a8fc-45a22303c7af",
+      "alternativeTileIds" : "d50a2c48-06f5-4a59-a511-ec4f4ef23c0f,ddf34977-88fb-42db-97fc-af61df9d277c",
+      "output" : "John P. Smit\n",
+      "userInput" : ""
+    }, {
+      "id" : "67fbe597-c99c-4d07-ba70-7fd2edf1b83d",
+      "alternativeTileIds" : "ddf34977-88fb-42db-97fc-af61df9d277c,d50a2c48-06f5-4a59-a511-ec4f4ef23c0f",
+      "output" : "John P. Smit\n",
+      "userInput" : ""
+    }, {
+      "id" : "6b43792b-a495-4e90-b715-a857bd5d56e2",
+      "alternativeTileIds" : "4b0ec623-5878-4aeb-8408-b2d41bbfe289,ddf34977-88fb-42db-97fc-af61df9d277c",
+      "output" : "John P. mith\n",
+      "userInput" : ""
+    }, {
+      "id" : "d0aa0c2b-53ba-4d80-8233-b8f218cd978a",
+      "alternativeTileIds" : "ddf34977-88fb-42db-97fc-af61df9d277c,4b0ec623-5878-4aeb-8408-b2d41bbfe289",
+      "output" : "John P. mith\n",
+      "userInput" : ""
+    }, {
+      "id" : "372a1535-75f4-475a-bdf4-39ad01c112e8",
+      "alternativeTileIds" : "5e52afb6-0a31-4d05-92e4-a96525e5b236,ddf34977-88fb-42db-97fc-af61df9d277c",
+      "output" : "John P. Smith\n",
+      "userInput" : ""
+    }, {
+      "id" : "111dd5f0-38f6-4c9f-998d-91b621a011a7",
+      "alternativeTileIds" : "14d36281-6919-47ad-b431-e40fdce55b3e,ddf34977-88fb-42db-97fc-af61df9d277c",
+      "output" : "/Initials2.java:12: error: variable first is already defined in method main(String[])\n\t\tString first = fullName.substring(0, 4);\n\t\t       ^\n/Initials2.java:14: error: cannot find symbol\n\t\tString name = first + \" \" + middleInitial + \". \" + last;\n\t\t                                                   ^\n  symbol:   variable last\n  location: class Initials2\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "1dbfdc38-3a50-46b0-af45-0013163b214d",
+      "alternativeTileIds" : "ddf34977-88fb-42db-97fc-af61df9d277c,14d36281-6919-47ad-b431-e40fdce55b3e",
+      "output" : "/Initials2.java:12: error: variable first is already defined in method main(String[])\nString first = fullName.substring(0, 3);\n       ^\n/Initials2.java:14: error: cannot find symbol\n\t\tString name = first + \" \" + middleInitial + \". \" + last;\n\t\t                                                   ^\n  symbol:   variable last\n  location: class Initials2\n2 errors\n",
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  }, {
+    "id" : "6613a79a-fe78-4533-b666-a959e55bfcfe",
+    "name" : "Printing Name in APA Style",
+    "order" : 2,
+    "language" : "JAVA",
+    "activityName" : "strings.substring",
+    "fileName" : "Initials3.java",
+    "goalDescription" : "Construct a program that prints the name \"Alice Ann Darcy\" following the APA style, i.e., last name first, followed by initials.",
+    "correctOutput" : "Darcy, A. A.\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "cdf5dbb2-8b26-4d2b-95a3-8c9e86208f06",
+      "number" : 1,
+      "content" : "public class Initials3",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b08e9bce-6291-43f6-9468-ec13f5af448f",
+      "number" : 2,
+      "content" : "{",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "7b06dc3d-0220-4f41-9e82-dbd130c63080",
+      "number" : 3,
+      "content" : "\tpublic static void main(String[] args)",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "137bf10b-2cf9-4f9d-a758-689c03784fc8",
+      "number" : 4,
+      "content" : "\t{",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "2dfb7a6d-0b75-4c82-82e2-c31a1c463b55",
+      "number" : 5,
+      "content" : "\t\t//Step 1: Define the name",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "08c58cb6-b5bb-4bc6-82c5-1a67896ad4ea",
+      "number" : 6,
+      "content" : "\t\tString fullName = \"Alice Ann Darcy\";",
+      "commentList" : [ "We define a string variable to hold the name." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b9084d16-08d5-4a6b-8f6f-38862de5ac89",
+      "number" : 7,
+      "content" : "\t\t//Step 2: Extract the initial letter from the first name",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "09a0486e-c5e6-4258-9b3c-b078596fcfcf",
+      "number" : 8,
+      "content" : "\t\tString firstInitial = fullName.substring(0, 1);",
+      "commentList" : [ "We need to extract the first letter from the first name. We do this by calling the substring(0,1) method.", "The substring(0,1) method returns a string that is made up of the characters in the string fullName, starting at position 0 and continuing up to, but not including, the position 1." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "334b9328-807e-4dbe-8f73-8656369dd162",
+      "number" : 9,
+      "content" : "\t\t//Step 3: Extract the middle initial",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9e0e6463-03dc-4610-984d-7d07a436203d",
+      "number" : 10,
+      "content" : "\t\tString middleInitial = fullName.substring(6, 7);",
+      "commentList" : [ "We need to extract the first letter of the middle name from the full name. We do this by calling the substring(6,7) method.", "The substring(6,7) method returns a string that is made up of the characters in the string fullName, starting at position 6 and continuing up to, but not including, the position 7." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "358a97d0-bff2-4718-aae3-d8abb9e60f72",
+      "number" : 11,
+      "content" : "\t\t//Step 4: Extract the last name",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f860b086-273c-4f15-9855-b333040b5b28",
+      "number" : 12,
+      "content" : "\t\tString last = fullName.substring(10, fullName.length());",
+      "commentList" : [ "We need to extract the last name from the full name. We do this by using calling the substring(10,fullName.length()) method.", "The substring(10,fullName.length()) method returns a string that is made up of the characters in the string fullName, starting at position 10 and continuing up to, but not including, the value returned by the length() method. Note that the length() method returns the number of characters in a string and the last position in the string is at position length()-1." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0150c4e6-dce4-4888-bc62-5445d1ff68ad",
+      "number" : 13,
+      "content" : "\t\t//Step 5: Create the APA style name, last name first, followed by initials.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2ad2039e-b9e2-407d-8f80-e011220e5aee",
+      "number" : 14,
+      "content" : "\t\tString name = last + \", \" + firstInitial + \". \" + middleInitial + \".\";",
+      "commentList" : [ "This statements concatenates the last name, first, and middle initials and store the result in the string name." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "62e1e229-f7a3-4c20-bdd4-b755badc2a89",
+      "number" : 15,
+      "content" : "\t\tSystem.out.println(name);",
+      "commentList" : [ "This statement prints the name to the default standard output stream. The printed value is followed by the end-of-line character at the end." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4a2acb2d-c43a-472b-a414-3d024bc22efe",
+      "number" : 16,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c6125e2e-c966-492b-a872-d99eac628a14",
+      "number" : 17,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "90db74df-cfd2-4284-a5d1-d1fc46d12b12",
+      "line" : {
+        "id" : "be07966b-24f7-4f88-821f-c1714a9a3b7c",
+        "number" : 0,
+        "content" : "String middleInitial = fullName.substring(7, 8);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "effd9192-3371-4885-9498-a247660145c6",
+      "line" : {
+        "id" : "3b8fa136-eab9-42f9-99dc-88573167dde6",
+        "number" : 0,
+        "content" : "String middleInitial = fullName.substring(7, 7);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "c7d19c2a-7061-47d1-9e78-d2f53591d39d",
+      "line" : {
+        "id" : "8721fc4d-d230-4703-a973-1696050b8eea",
+        "number" : 0,
+        "content" : "String last = fullName.substring(11, fullName.length());",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "1ca4275e-16e7-4827-9604-8c0dcd8d4634",
+      "line" : {
+        "id" : "fec6e0f4-035c-4ee7-9147-7029817ce3a8",
+        "number" : 0,
+        "content" : "String last = fullName.substring(11, 15);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "1c5c5d40-b937-4603-afa6-19b57c3274c6",
+      "line" : {
+        "id" : "9e0e6463-03dc-4610-984d-7d07a436203d",
+        "number" : 10,
+        "content" : "\t\tString middleInitial = fullName.substring(6, 7);",
+        "commentList" : [ "We need to extract the first letter of the middle name from the full name. We do this by calling the substring(6,7) method.", "The substring(6,7) method returns a string that is made up of the characters in the string fullName, starting at position 6 and continuing up to, but not including, the position 7." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need to extract the first letter of the middle name from the full name. We do this by calling the substring(6,7) method.", "The substring(6,7) method returns a string that is made up of the characters in the string fullName, starting at position 6 and continuing up to, but not including, the position 7." ]
+    }, {
+      "id" : "23734717-0605-4a7c-93da-ea5e9ac9a7a9",
+      "line" : {
+        "id" : "f860b086-273c-4f15-9855-b333040b5b28",
+        "number" : 12,
+        "content" : "\t\tString last = fullName.substring(10, fullName.length());",
+        "commentList" : [ "We need to extract the last name from the full name. We do this by using calling the substring(10,fullName.length()) method.", "The substring(10,fullName.length()) method returns a string that is made up of the characters in the string fullName, starting at position 10 and continuing up to, but not including, the value returned by the length() method. Note that the length() method returns the number of characters in a string and the last position in the string is at position length()-1." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need to extract the last name from the full name. We do this by using calling the substring(10,fullName.length()) method.", "The substring(10,fullName.length()) method returns a string that is made up of the characters in the string fullName, starting at position 10 and continuing up to, but not including, the value returned by the length() method. Note that the length() method returns the number of characters in a string and the last position in the string is at position length()-1." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "d7379d78-c229-412c-abee-ff9a1ca29828",
+      "alternativeTileIds" : "f860b086-273c-4f15-9855-b333040b5b28,9e0e6463-03dc-4610-984d-7d07a436203d",
+      "output" : "Darcy, A. A.\n",
+      "userInput" : ""
+    }, {
+      "id" : "27a91210-73de-47bf-9218-aa94e51d5544",
+      "alternativeTileIds" : "9e0e6463-03dc-4610-984d-7d07a436203d,8721fc4d-d230-4703-a973-1696050b8eea",
+      "output" : "arcy, A. A.\n",
+      "userInput" : ""
+    }, {
+      "id" : "4bdbd71b-0fa6-4051-8cd5-b3f1bdb1975f",
+      "alternativeTileIds" : "8721fc4d-d230-4703-a973-1696050b8eea,9e0e6463-03dc-4610-984d-7d07a436203d",
+      "output" : "arcy, A. A.\n",
+      "userInput" : ""
+    }, {
+      "id" : "14cb075c-f476-4b02-90ae-4c106dee24f5",
+      "alternativeTileIds" : "f860b086-273c-4f15-9855-b333040b5b28,8721fc4d-d230-4703-a973-1696050b8eea",
+      "output" : "/Initials3.java:12: error: variable last is already defined in method main(String[])\nString last = fullName.substring(11, fullName.length());\n       ^\n/Initials3.java:14: error: cannot find symbol\n\t\tString name = last + \", \" + firstInitial + \". \" + middleInitial + \".\";\n\t\t                                                  ^\n  symbol:   variable middleInitial\n  location: class Initials3\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "209df53c-6d45-4e70-894e-ff7e9811a991",
+      "alternativeTileIds" : "8721fc4d-d230-4703-a973-1696050b8eea,f860b086-273c-4f15-9855-b333040b5b28",
+      "output" : "/Initials3.java:12: error: variable last is already defined in method main(String[])\n\t\tString last = fullName.substring(10, fullName.length());\n\t\t       ^\n/Initials3.java:14: error: cannot find symbol\n\t\tString name = last + \", \" + firstInitial + \". \" + middleInitial + \".\";\n\t\t                                                  ^\n  symbol:   variable middleInitial\n  location: class Initials3\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "940a2581-eef3-424a-add1-2660b7889232",
+      "alternativeTileIds" : "9e0e6463-03dc-4610-984d-7d07a436203d,3b8fa136-eab9-42f9-99dc-88573167dde6",
+      "output" : "/Initials3.java:12: error: variable middleInitial is already defined in method main(String[])\nString middleInitial = fullName.substring(7, 7);\n       ^\n/Initials3.java:14: error: cannot find symbol\n\t\tString name = last + \", \" + firstInitial + \". \" + middleInitial + \".\";\n\t\t              ^\n  symbol:   variable last\n  location: class Initials3\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "3073a93d-ebdb-4e85-b339-eef81b140373",
+      "alternativeTileIds" : "3b8fa136-eab9-42f9-99dc-88573167dde6,9e0e6463-03dc-4610-984d-7d07a436203d",
+      "output" : "/Initials3.java:12: error: variable middleInitial is already defined in method main(String[])\n\t\tString middleInitial = fullName.substring(6, 7);\n\t\t       ^\n/Initials3.java:14: error: cannot find symbol\n\t\tString name = last + \", \" + firstInitial + \". \" + middleInitial + \".\";\n\t\t              ^\n  symbol:   variable last\n  location: class Initials3\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "f980d67c-addf-43a4-9cc0-16bb321c0331",
+      "alternativeTileIds" : "f860b086-273c-4f15-9855-b333040b5b28,3b8fa136-eab9-42f9-99dc-88573167dde6",
+      "output" : "Darcy, A. .\n",
+      "userInput" : ""
+    }, {
+      "id" : "0d48e8aa-6ad5-41bf-8525-e010b78d1aed",
+      "alternativeTileIds" : "3b8fa136-eab9-42f9-99dc-88573167dde6,f860b086-273c-4f15-9855-b333040b5b28",
+      "output" : "Darcy, A. .\n",
+      "userInput" : ""
+    }, {
+      "id" : "47455fc7-8846-4d1f-bb44-9ad12ed8cdb7",
+      "alternativeTileIds" : "8721fc4d-d230-4703-a973-1696050b8eea,3b8fa136-eab9-42f9-99dc-88573167dde6",
+      "output" : "arcy, A. .\n",
+      "userInput" : ""
+    }, {
+      "id" : "eb04f112-8459-43fc-87ac-060779dd2a64",
+      "alternativeTileIds" : "3b8fa136-eab9-42f9-99dc-88573167dde6,8721fc4d-d230-4703-a973-1696050b8eea",
+      "output" : "arcy, A. .\n",
+      "userInput" : ""
+    }, {
+      "id" : "867ae542-618f-4c89-9eef-7edb656bd881",
+      "alternativeTileIds" : "9e0e6463-03dc-4610-984d-7d07a436203d,fec6e0f4-035c-4ee7-9147-7029817ce3a8",
+      "output" : "arcy, A. A.\n",
+      "userInput" : ""
+    }, {
+      "id" : "15fae442-c85b-4f3c-bba2-8a355db5bf83",
+      "alternativeTileIds" : "fec6e0f4-035c-4ee7-9147-7029817ce3a8,9e0e6463-03dc-4610-984d-7d07a436203d",
+      "output" : "arcy, A. A.\n",
+      "userInput" : ""
+    }, {
+      "id" : "86cf22b1-ecd4-4b72-b522-7445cd6c12b8",
+      "alternativeTileIds" : "f860b086-273c-4f15-9855-b333040b5b28,fec6e0f4-035c-4ee7-9147-7029817ce3a8",
+      "output" : "/Initials3.java:12: error: variable last is already defined in method main(String[])\nString last = fullName.substring(11, 15);\n       ^\n/Initials3.java:14: error: cannot find symbol\n\t\tString name = last + \", \" + firstInitial + \". \" + middleInitial + \".\";\n\t\t                                                  ^\n  symbol:   variable middleInitial\n  location: class Initials3\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "c0f8042e-166d-4cf6-8b68-ed49e5ee2b21",
+      "alternativeTileIds" : "fec6e0f4-035c-4ee7-9147-7029817ce3a8,f860b086-273c-4f15-9855-b333040b5b28",
+      "output" : "/Initials3.java:12: error: variable last is already defined in method main(String[])\n\t\tString last = fullName.substring(10, fullName.length());\n\t\t       ^\n/Initials3.java:14: error: cannot find symbol\n\t\tString name = last + \", \" + firstInitial + \". \" + middleInitial + \".\";\n\t\t                                                  ^\n  symbol:   variable middleInitial\n  location: class Initials3\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "13e6da7e-4607-4154-94bf-3ce80870d319",
+      "alternativeTileIds" : "8721fc4d-d230-4703-a973-1696050b8eea,fec6e0f4-035c-4ee7-9147-7029817ce3a8",
+      "output" : "/Initials3.java:12: error: variable last is already defined in method main(String[])\nString last = fullName.substring(11, 15);\n       ^\n/Initials3.java:14: error: cannot find symbol\n\t\tString name = last + \", \" + firstInitial + \". \" + middleInitial + \".\";\n\t\t                                                  ^\n  symbol:   variable middleInitial\n  location: class Initials3\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "575ff0af-33b1-4e85-bbab-5305d767d352",
+      "alternativeTileIds" : "fec6e0f4-035c-4ee7-9147-7029817ce3a8,8721fc4d-d230-4703-a973-1696050b8eea",
+      "output" : "/Initials3.java:12: error: variable last is already defined in method main(String[])\nString last = fullName.substring(11, fullName.length());\n       ^\n/Initials3.java:14: error: cannot find symbol\n\t\tString name = last + \", \" + firstInitial + \". \" + middleInitial + \".\";\n\t\t                                                  ^\n  symbol:   variable middleInitial\n  location: class Initials3\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "bc16dbe2-cca6-43cb-b6de-b8c2654193b0",
+      "alternativeTileIds" : "3b8fa136-eab9-42f9-99dc-88573167dde6,fec6e0f4-035c-4ee7-9147-7029817ce3a8",
+      "output" : "arcy, A. .\n",
+      "userInput" : ""
+    }, {
+      "id" : "b9d02f31-cfa5-433f-b7de-dce7fda5a161",
+      "alternativeTileIds" : "fec6e0f4-035c-4ee7-9147-7029817ce3a8,3b8fa136-eab9-42f9-99dc-88573167dde6",
+      "output" : "arcy, A. .\n",
+      "userInput" : ""
+    }, {
+      "id" : "feab754d-e1b6-4ef1-89fc-0884a4a509fa",
+      "alternativeTileIds" : "9e0e6463-03dc-4610-984d-7d07a436203d,be07966b-24f7-4f88-821f-c1714a9a3b7c",
+      "output" : "/Initials3.java:12: error: variable middleInitial is already defined in method main(String[])\nString middleInitial = fullName.substring(7, 8);\n       ^\n/Initials3.java:14: error: cannot find symbol\n\t\tString name = last + \", \" + firstInitial + \". \" + middleInitial + \".\";\n\t\t              ^\n  symbol:   variable last\n  location: class Initials3\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "7d472208-d02b-4a61-962b-1df7cc2c6c6c",
+      "alternativeTileIds" : "be07966b-24f7-4f88-821f-c1714a9a3b7c,9e0e6463-03dc-4610-984d-7d07a436203d",
+      "output" : "/Initials3.java:12: error: variable middleInitial is already defined in method main(String[])\n\t\tString middleInitial = fullName.substring(6, 7);\n\t\t       ^\n/Initials3.java:14: error: cannot find symbol\n\t\tString name = last + \", \" + firstInitial + \". \" + middleInitial + \".\";\n\t\t              ^\n  symbol:   variable last\n  location: class Initials3\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "a1822869-7a90-43b8-8c04-3074f6927b5a",
+      "alternativeTileIds" : "f860b086-273c-4f15-9855-b333040b5b28,be07966b-24f7-4f88-821f-c1714a9a3b7c",
+      "output" : "Darcy, A. n.\n",
+      "userInput" : ""
+    }, {
+      "id" : "96a2552b-f614-4b1b-899f-8854988ef306",
+      "alternativeTileIds" : "be07966b-24f7-4f88-821f-c1714a9a3b7c,f860b086-273c-4f15-9855-b333040b5b28",
+      "output" : "Darcy, A. n.\n",
+      "userInput" : ""
+    }, {
+      "id" : "f047272b-b35d-4dca-a2d6-95a6b11263ef",
+      "alternativeTileIds" : "8721fc4d-d230-4703-a973-1696050b8eea,be07966b-24f7-4f88-821f-c1714a9a3b7c",
+      "output" : "arcy, A. n.\n",
+      "userInput" : ""
+    }, {
+      "id" : "c922ac02-1e8d-4a57-a541-689446e186da",
+      "alternativeTileIds" : "be07966b-24f7-4f88-821f-c1714a9a3b7c,8721fc4d-d230-4703-a973-1696050b8eea",
+      "output" : "arcy, A. n.\n",
+      "userInput" : ""
+    }, {
+      "id" : "78716c1f-9b9a-4316-be4a-d491e6c7aeb1",
+      "alternativeTileIds" : "3b8fa136-eab9-42f9-99dc-88573167dde6,be07966b-24f7-4f88-821f-c1714a9a3b7c",
+      "output" : "/Initials3.java:12: error: variable middleInitial is already defined in method main(String[])\nString middleInitial = fullName.substring(7, 8);\n       ^\n/Initials3.java:14: error: cannot find symbol\n\t\tString name = last + \", \" + firstInitial + \". \" + middleInitial + \".\";\n\t\t              ^\n  symbol:   variable last\n  location: class Initials3\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "e187cbde-717e-47b1-9b90-005bb2b3c2c9",
+      "alternativeTileIds" : "be07966b-24f7-4f88-821f-c1714a9a3b7c,3b8fa136-eab9-42f9-99dc-88573167dde6",
+      "output" : "/Initials3.java:12: error: variable middleInitial is already defined in method main(String[])\nString middleInitial = fullName.substring(7, 7);\n       ^\n/Initials3.java:14: error: cannot find symbol\n\t\tString name = last + \", \" + firstInitial + \". \" + middleInitial + \".\";\n\t\t              ^\n  symbol:   variable last\n  location: class Initials3\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "d33c5273-7eda-440a-bb95-0b7f1d5c3b6c",
+      "alternativeTileIds" : "fec6e0f4-035c-4ee7-9147-7029817ce3a8,be07966b-24f7-4f88-821f-c1714a9a3b7c",
+      "output" : "arcy, A. n.\n",
+      "userInput" : ""
+    }, {
+      "id" : "1a44da42-a6ae-4489-9d66-29230f119f64",
+      "alternativeTileIds" : "be07966b-24f7-4f88-821f-c1714a9a3b7c,fec6e0f4-035c-4ee7-9147-7029817ce3a8",
+      "output" : "arcy, A. n.\n",
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

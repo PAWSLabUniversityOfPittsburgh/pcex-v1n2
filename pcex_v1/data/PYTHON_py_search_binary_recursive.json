@@ -1,0 +1,465 @@
+{
+  "id" : "05d96d72-63e7-4eb9-a346-81e4c8983427",
+  "language" : "PYTHON",
+  "activityName" : "py_search_binary_recursive",
+  "activityGoals" : [ {
+    "id" : "ca6f3673-2cb8-4b84-9621-0bb7dbde7d83",
+    "name" : "Recursive Binary Search",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_search_binary_recursive",
+    "fileName" : "search_binary_rec.py",
+    "goalDescription" : "Construct a function that uses recursive binary search to find if a specific value is in a list (known as a \"key\"). Recall: Binary search uses the \"Divide and Conquer\" strategy. Given a list of ordered integers, the key is searched by dividing the data list in half and only searching in the half that contains the key, and repeating the process until the key is found and the index of the key is returned. If the key is not found, -1 is returned.",
+    "correctOutput" : "7",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "aef5a7e0-b0fc-4507-9c99-29abce3b2efa",
+      "number" : 1,
+      "content" : "# Step 1: Define the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "dd20fcc2-d1f3-4530-85d2-9bb220bddffc",
+      "number" : 2,
+      "content" : "def binary_search(data, key, low, high):",
+      "commentList" : [ "The binary_search function takes in several arguments. \"data\" represents the list to be searched through, \"key\" is the value you are looking for, and \"low\" and \"high\" are boundaries within the list where you know the key is." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9d2b9c61-cf23-4431-81c6-41a507c6a8b9",
+      "number" : 3,
+      "content" : "    # Step 1.1: Set default values",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "f61ca510-e09e-4de2-99c5-c64d4199f338",
+      "number" : 4,
+      "content" : "    guess = (high + low) // 2",
+      "commentList" : [ "\"guess\" represents the index within the data list where you make your first guess at where the key may be located. We know the key has to be either within the first half of \"data\", or the second half. If the guess is higher than the key, we will only continue the search in the first half of the list. If the guess is lower than the key, we will only continue the search in the latter half" ],
+      "indentLevel" : 1
+    }, {
+      "id" : "ca7d29ec-303d-461f-b818-1cb7c7a7f2e9",
+      "number" : 5,
+      "content" : "    # Step 1.2: Set terminating condition(s)",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "4bd70c17-303b-418a-8557-da8329f659b0",
+      "number" : 6,
+      "content" : "    if low >= high:",
+      "commentList" : [ "Terminating condition 1: If the lower boundary is greater than or equal to the high boundary, it means the entire list has been searched and that the key is not in the list." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d42bfabf-2bfb-407f-b4b1-5cce11552f40",
+      "number" : 7,
+      "content" : "        return -1",
+      "commentList" : [ "-1 is returned as a convention, when the key is not found." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "525d8dde-d89d-4e73-99ac-0928517ba153",
+      "number" : 8,
+      "content" : "    elif key == data[guess]:",
+      "commentList" : [ "Terminating condition 2: If the key value matches the value in \"guess\"' position in \"data\", we have found the key." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "db74df57-2e99-4ab6-a9f6-80093f3015ea",
+      "number" : 9,
+      "content" : "        return data.index(key)",
+      "commentList" : [ "The index of the key in \"data\" is returned." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0ccc8a08-ad0a-4433-ae2e-da923f4619ef",
+      "number" : 10,
+      "content" : "    # Step 1.3: Set recursion condition",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "852d9162-fa39-4209-be03-3a21959db798",
+      "number" : 11,
+      "content" : "    else:",
+      "commentList" : [ "Executes if the key has not yet been found, and \"data\" has not been completely searched through." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a347635c-bd1c-4e1a-a774-5eb116daa7d5",
+      "number" : 12,
+      "content" : "        if (key < data[guess]):",
+      "commentList" : [ "If the key is less than the value guessed, \"high\" is set to \"guess\" because the key can only be in the first half of the list." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "99f6aefc-2b0c-43b7-9fea-23452d96bd83",
+      "number" : 13,
+      "content" : "            high = guess",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "f473ed51-c3f0-4bd2-bbfd-64d1e3d4341e",
+      "number" : 14,
+      "content" : "        else:",
+      "commentList" : [ "If the key is greater than the value guessed, \"low\" is set to \"guess + 1\" because the key can only be in the latter half of the list. +1 is added to \"low\" so that the \"low\" and \"high\" will equal if the list has been completely searched." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "29712f72-12b3-4b99-af99-1c0c65bbc9b8",
+      "number" : 15,
+      "content" : "            low = guess + 1",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "fb5dc071-fe90-425c-9725-c15073fff84c",
+      "number" : 16,
+      "content" : "        return binary_search(data, key, low, high)",
+      "commentList" : [ "The binary_search function is recursively called, but passing in a more restricted range for \"low\" and \"high\"." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "cf29de3e-7703-448d-bf49-3684b5b99fcd",
+      "number" : 17,
+      "content" : "#Step 2: Test the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "99bab53b-e5e5-4083-bab9-25b2001e65f1",
+      "number" : 18,
+      "content" : "List = [1,2,3,4,5,6,7,8,9,10]",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6347325a-2c69-452c-b872-44d04e8adf10",
+      "number" : 19,
+      "content" : "key = 8",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "5459fab3-4914-496f-8136-2a2bab169447",
+      "number" : 20,
+      "content" : "idx = binary_search(List, key, 0, len(List))",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b6d2d6fd-942b-45fa-90b5-aa41f9010b99",
+      "number" : 21,
+      "content" : "print(idx)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "1b21b470-c0d5-4f9a-981f-0cc0c74851ea",
+      "line" : {
+        "id" : "64d1964e-a479-452f-8e55-e13c7e963d57",
+        "number" : 0,
+        "content" : "",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "be24f66f-e4ab-438f-9631-1c7ec6238e45",
+      "line" : {
+        "id" : "688c7307-3e63-452f-bfe2-c3665ef5e36d",
+        "number" : 0,
+        "content" : "",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "07b92792-c1a0-4721-85e0-325dab850154",
+      "line" : {
+        "id" : "be24bd43-003a-4402-bc69-240170302f32",
+        "number" : 0,
+        "content" : "",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "2393d315-c17e-4b6e-8de4-1d91f6db9d2e",
+    "name" : "Recursive Binary Search",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_search_binary_recursive",
+    "fileName" : "search_binary_rec_challenge.py",
+    "goalDescription" : "Construct a function that uses recursive binary search to find if a specific value is in a list (known as a \"key\"). Recall: Binary search uses the \"Divide and Conquer\" strategy. Given a list of ordered integers, the key is searched by dividing the data list in half and only searching in the half that contains the key, and repeating the process until the key is found and the index of the key is returned. If the key is not found, -1 is returned.",
+    "correctOutput" : "-1",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "917c9fc9-7080-4964-9ba1-fb8ba628e474",
+      "number" : 1,
+      "content" : "# Step 1: Define the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "56ebb9f5-ca82-49ff-ae89-a4c1bd3c6a45",
+      "number" : 2,
+      "content" : "def binary_search(data, key, low, high):",
+      "commentList" : [ "The binary_search function takes in several arguments. \"data\" represents the list to be searched through, \"key\" is the value you are looking for, and \"low\" and \"high\" are boundaries within the list where you know the key is." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6fdbce35-4e21-42d1-8726-1f2b56c1c4be",
+      "number" : 3,
+      "content" : "    # Step 1.1: Set default values",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "fb885bce-29b0-4724-8037-77bf82efc142",
+      "number" : 4,
+      "content" : "    guess = (high + low) // 2",
+      "commentList" : [ "\"guess\" represents the index within the data list where you make your first guess at where the key may be located. We know the key has to be either within the first half of \"data\", or the second half. If the guess is higher than the key, we will only continue the search in the first half of the list. If the guess is lower than the key, we will only continue the search in the latter half" ],
+      "indentLevel" : 1
+    }, {
+      "id" : "2ebb4e0a-2e19-4b66-a2e6-58572b7af3f0",
+      "number" : 5,
+      "content" : "    # Step 1.2: Set terminating condition(s)",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "13ec87fd-7f82-46cc-aaa6-04c2339ee842",
+      "number" : 6,
+      "content" : "    if low >= high:",
+      "commentList" : [ "Terminating condition 1: If the lower boundary is greater than or equal to the high boundary, it means the entire list has been searched and that the key is not in the list." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "eaf2f756-df28-4d0a-a9f3-88cd9dbe4ccc",
+      "number" : 7,
+      "content" : "        return -1",
+      "commentList" : [ "-1 is returned as a convention, when the key is not found." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c3c8e820-38ac-49c3-8546-457b050b6353",
+      "number" : 8,
+      "content" : "    elif key == data[guess]:",
+      "commentList" : [ "Terminating condition 2: If the key value matches the value in \"guess\"' position in \"data\", we have found the key." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "0afc3c7c-0a3e-4caa-874f-cd42475f8f4e",
+      "number" : 9,
+      "content" : "        return data.index(key)",
+      "commentList" : [ "The index of the key in \"data\" is returned." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "274dd53a-ec41-496f-bf6b-8e2163e4f2f8",
+      "number" : 10,
+      "content" : "    # Step 1.3: Set recursion condition",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "7deda7e3-2ecb-4989-8de9-e415b58d1513",
+      "number" : 11,
+      "content" : "    else:",
+      "commentList" : [ "Executes if the key has not yet been found, and \"data\" has not been completely searched through." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e027bafc-1a49-4cbc-ad02-e6192543aaa4",
+      "number" : 12,
+      "content" : "        if (key < data[guess]):",
+      "commentList" : [ "If the key is less than the value guessed, \"high\" is set to \"guess\" because the key can only be in the first half of the list." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "47693547-4aef-41fd-8466-f71a0b7f0afb",
+      "number" : 13,
+      "content" : "            high = guess",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "5c3b5ded-ad5e-495a-a23c-cc2d29e0f610",
+      "number" : 14,
+      "content" : "        else:",
+      "commentList" : [ "\"else\" block executes if \"key\" is not smaller than the guessed value in the data list." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4b531f99-73f5-466e-8f6e-ed99cf3daaff",
+      "number" : 15,
+      "content" : "            low = guess + 1",
+      "commentList" : [ "If the key is greater than the value guessed, \"low\" is set to \"guess + 1\" because the key can only be in the latter half of the list. +1 is added to \"low\" so that the \"low\" and \"high\" will equal if the list has been completely searched." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "6ff16fdb-1b8f-4070-9e62-191ca5ed2d4e",
+      "number" : 16,
+      "content" : "        return binary_search(data, key, low, high)",
+      "commentList" : [ "The binary_search function is recursively called, but passing in a more restricted range for \"low\" and \"high\"." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d18ed752-2bfb-4911-8769-f81b6895bf5a",
+      "number" : 17,
+      "content" : "# Step 2: Test the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "fec2dc02-d2c7-48ae-b720-dae224064778",
+      "number" : 18,
+      "content" : "List = [2,4,8,15,19,20,22,29,31,35,38]",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a0f6c2b6-739d-4da9-ba9a-abec0dce0143",
+      "number" : 19,
+      "content" : "key = 5",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "bd0ba821-651e-4a88-b209-e03512f96ec0",
+      "number" : 20,
+      "content" : "idx = binary_search(List, key, 0, len(List))",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c5405bea-0e94-43ef-9644-148903a2d736",
+      "number" : 21,
+      "content" : "print(idx)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "fb24dc43-de64-4aa2-bce7-1e5465564173",
+      "line" : {
+        "id" : "aeba69a7-c0b3-4cdd-a1f6-c76837d1294d",
+        "number" : 0,
+        "content" : "low = guess",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "62b10ca0-53aa-4967-9d75-3ffe32b21515",
+      "line" : {
+        "id" : "1d28bd82-2611-4894-a6ce-824a248982e2",
+        "number" : 0,
+        "content" : "low = guess - 1",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "6e2a536e-22df-4bce-aa30-415026a9397f",
+      "line" : {
+        "id" : "f7092e2c-2f90-4ebb-ac56-7ed93de61606",
+        "number" : 0,
+        "content" : "if (key < (low+high)//2",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "2686e7f2-05e8-4819-9258-38582f19b822",
+      "line" : {
+        "id" : "e027bafc-1a49-4cbc-ad02-e6192543aaa4",
+        "number" : 12,
+        "content" : "        if (key < data[guess]):",
+        "commentList" : [ "If the key is less than the value guessed, \"high\" is set to \"guess\" because the key can only be in the first half of the list." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "If the key is less than the value guessed, \"high\" is set to \"guess\" because the key can only be in the first half of the list." ]
+    }, {
+      "id" : "668a5346-b39a-4261-8e2f-e67ca8d428c3",
+      "line" : {
+        "id" : "4b531f99-73f5-466e-8f6e-ed99cf3daaff",
+        "number" : 15,
+        "content" : "            low = guess + 1",
+        "commentList" : [ "If the key is greater than the value guessed, \"low\" is set to \"guess + 1\" because the key can only be in the latter half of the list. +1 is added to \"low\" so that the \"low\" and \"high\" will equal if the list has been completely searched." ],
+        "indentLevel" : 3
+      },
+      "helpList" : [ "If the key is greater than the value guessed, \"low\" is set to \"guess + 1\" because the key can only be in the latter half of the list. +1 is added to \"low\" so that the \"low\" and \"high\" will equal if the list has been completely searched." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "81747fff-8cc4-4093-9afa-3877da0aa744",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8e454c03-69d1-4d54-80ea-53d3ae338172",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9a1ed126-f508-41ee-8f49-6c15a892e6e8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3128a684-4c4a-41c9-b833-130626fa5dff",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "aec08563-7ef2-4fda-b162-d7cb7f8faad5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a6bb8765-201d-4761-99b5-7264582f5ebc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2ec3ae7b-b3d6-47a3-88b8-1acc198a582b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "76ceda77-8a0c-4482-ae6d-6cb6ccf31a8d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fd161eac-e53c-4a8b-a961-f2e79ddfdfce",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a9ef469f-4fcf-485e-8f4b-36594370f0f3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "792807a0-7194-4a51-ad74-d6f06eeb93f1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "34f399ba-b999-4cd3-ad38-973479e6f628",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2db0a468-b7e4-4306-a97a-c2e538f66c6f",
+      "alternativeTileIds" : "4b531f99-73f5-466e-8f6e-ed99cf3daaff,e027bafc-1a49-4cbc-ad02-e6192543aaa4",
+      "output" : "  File \"<string>\", line 14\n    else:\n        ^\nIndentationError: unindent does not match any outer indentation level",
+      "userInput" : ""
+    }, {
+      "id" : "bdfdb436-f7ad-4bd9-ab8d-31018cbea930",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "37527ec2-4702-42bf-848d-004283691f41",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6e4291d7-1052-4d59-98d5-96f382eb5278",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d42afd48-c730-4f73-8d3f-b4635b02bd4a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "23e7b91b-7fc3-4386-a904-28341b86d6e7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9c8c6329-0d5b-422c-b904-d8c97c7d6ea0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

@@ -1,0 +1,1011 @@
+{
+  "id" : "2501f529-0815-467c-89ad-22fa5f5f94c9",
+  "language" : "PYTHON",
+  "activityName" : "py_check_age",
+  "activityGoals" : [ {
+    "id" : "6dad8d5b-097b-404e-90aa-0d1ea9b63873",
+    "name" : "Determining Whether One is a Teenager (Case 1) ",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_check_age",
+    "fileName" : "py_check_age1.py",
+    "goalDescription" : "Construct a program that receives a string that has the user name and age separated by a colon, and prints whether the user is a teenager. Make sure that the program handles all possible exceptions.",
+    "correctOutput" : "Enter the name and age, separated by a colon:\nError! Separate the name and age by a colon.",
+    "userInputList" : [ "Johnny15" ],
+    "userInput" : "Johnny15",
+    "lineList" : [ {
+      "id" : "e5efa140-85c7-4248-b486-9b5a9be21604",
+      "number" : 1,
+      "content" : "#Step 1: Define the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "eac80be9-7d9f-451c-9852-524a4df6caed",
+      "number" : 2,
+      "content" : "def check_age(s):",
+      "commentList" : [ "We need to first declare the function that receives a string that has the user name and age separated by a colon, and prints whether the user is a teenager. The given string is referred by variable s.<br><br>Note that all statements following the header line are indented." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "23ca974f-ec95-4a9e-99d2-1edcaa8ee5a4",
+      "number" : 3,
+      "content" : "    #Step 1.1: Split the given string into the name and age ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "53735607-7c00-4aab-bfb3-5bb6258b6da4",
+      "number" : 4,
+      "content" : "    lst = s.split(\":\")",
+      "commentList" : [ "We need to split the given string into the name and age and store them in a list.", "We use split() function with : as its argument because we want the split function to separate strings using the colon character." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "7f0f8cb2-2ae3-4029-ab73-49709bf7caaa",
+      "number" : 5,
+      "content" : "    #Step 1.2: Enclose the code that might throw an exception within the try block",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "37129645-6e1a-4aca-9b80-bb09ecc6b41b",
+      "number" : 6,
+      "content" : "    try:",
+      "commentList" : [ "The try blocks tries to execute the code within it. The statements in the try block may throw several types of exception.", "If an error is encountered, the try block code execution is stopped and transferred down to the except block(s)." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c9ffe460-e915-4809-a0c2-4aa0c8d08218",
+      "number" : 7,
+      "content" : "        name = lst[0]",
+      "commentList" : [ "lst[0] gives us the element at index 0 of the list that represents the user name in the given string." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3ca482a7-beb2-4056-97b7-c44ea0bea5d4",
+      "number" : 8,
+      "content" : "        age = int(lst[1])",
+      "commentList" : [ "lst[1] gives us the element at index 1 of the list that represents the user age in the given string. We convert this value to integer by using the int() function.", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "63f1635c-d136-4953-9369-ae04bbb3e2f4",
+      "number" : 9,
+      "content" : "        if age >= 13 and age <= 19 :            ",
+      "commentList" : [ "To determine whether the user is a teenager, we need to check whether the user's age falls within the range from 13 to 19 (both inclusive). If it is, then we could conclude that the user is a teenager.", "If the integer is in the range from 13 to 19 (both inclusive), then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6cf11325-b30f-4eb9-a943-567dba0ccabe",
+      "number" : 10,
+      "content" : "            print(name + \" is a teenager.\")",
+      "commentList" : [ "This statement concatenates the name and the given text and prints the result of concatenation. The printed text is followed by the end-of-line character at the end.", "Note that we concatenate the content of two strings using the + operator. Also, note that the concatenating and printing are done in the same line. That is, we don't have to store the concatenated string to a new variable at first and then print it in the next line." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "54e86908-ace4-44b8-bf1c-3dc65ef6a0f4",
+      "number" : 11,
+      "content" : "        else:            ",
+      "commentList" : [ "If the above if test fails, we conclude that the user is not a teenager." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "43c3e9e9-e2ea-4433-aef5-55d15a89426c",
+      "number" : 12,
+      "content" : "            print(name + \" is not a teenager.\")     ",
+      "commentList" : [ "This statement concatenates the name and the given text and prints the result of concatenation. The printed text is followed by the end-of-line character at the end.", "Note that we concatenate the content of two strings using the + operator. Also, note that the concatenating and printing are done in the same line. That is, we don't have to store the concatenated string to a new variable at first and then print it in the next line." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "e5e8c634-6355-4129-b40b-ccfb7fdaf8c1",
+      "number" : 13,
+      "content" : "    #Step 1.3: Handle all possible exceptions that may be thrown in the try block ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "3a4523f5-a1f4-4ff4-83c9-268615daa5b8",
+      "number" : 14,
+      "content" : "    except IndexError :",
+      "commentList" : [ "We need to handle the IndexError. This error occurs when the try block accesses the element at the index that does not exist in the list. This happens when the name and age are not separated by the colon. In that case, the list will have one value and an exception occurs when we try to access the element at index 1 of the list.", "The body of this except block gets executed only if the index 1 could not be found in the list. Otherwise, the body of this except statement is skipped." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e5287080-86e6-4bcb-a659-eaab06784b8f",
+      "number" : 15,
+      "content" : "        print(\"Error! Separate the name and age by a colon.\")",
+      "commentList" : [ "This statement prints to the default standard output stream the error that caused the IndexError. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d493b920-a749-4a57-8f12-8131c0cc08d3",
+      "number" : 16,
+      "content" : "    except ValueError :",
+      "commentList" : [ "We need to handle the ValueError. This error occurs when the second value in the list is not a number and we call the function int() to convert that value to an integer.", "The body of this except block gets executed only if the age in the given string is not a number. Otherwise, the body of this except statement is skipped." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d4c9b549-fa5d-41d7-b08f-e4f16786a04f",
+      "number" : 17,
+      "content" : "        print(\"Error! Age must be an integer.\")",
+      "commentList" : [ "This statement prints to the default standard output stream the error that caused the ValueError. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7ce611ea-787f-4a38-81af-959c642cbfb9",
+      "number" : 18,
+      "content" : "#Step 2: Call the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "bc25462c-9526-4fdc-b909-525fee6e585c",
+      "number" : 19,
+      "content" : "check_age(input(\"Enter the name and age, separated by a colon:\"))",
+      "commentList" : [ "This statement calls the check_age function and passes the string returned from the input function as its argument.", "The input function prompts the user to enter the name and age, separated by a colon, then reads and returns the text entered by the user. The value that will be returned from the input function is passed to the check_age function.", "Note that we do not necessarily have to store the returned value from the function call in a variable. We could use the value returned from the function call directly in the print function. Also, note that the function call must be done after the function is declared." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "b2ebc083-7d04-4706-affa-00e17b86563b",
+      "line" : {
+        "id" : "d78f90a5-64e4-4dc1-82b9-7fd63f3aa5ab",
+        "number" : 0,
+        "content" : "except OSError :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "00bffe66-52ed-4482-8578-a7c3a3ea6d3f",
+      "line" : {
+        "id" : "3d827b6b-829b-4402-97b9-a669833c91d7",
+        "number" : 0,
+        "content" : "except keyError :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "27f7c518-2c66-4f8c-9235-520b55ed178b",
+      "line" : {
+        "id" : "3a4523f5-a1f4-4ff4-83c9-268615daa5b8",
+        "number" : 14,
+        "content" : "    except IndexError :",
+        "commentList" : [ "We need to handle the IndexError. This error occurs when the try block accesses the element at the index that does not exist in the list. This happens when the name and age are not separated by the colon. In that case, the list will have one value and an exception occurs when we try to access the element at index 1 of the list.", "The body of this except block gets executed only if the index 1 could not be found in the list. Otherwise, the body of this except statement is skipped." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "We need to handle the IndexError. This error occurs when the try block accesses the element at the index that does not exist in the list. This happens when the name and age are not separated by the colon. In that case, the list will have one value and an exception occurs when we try to access the element at index 1 of the list.", "The body of this except block gets executed only if the index 1 could not be found in the list. Otherwise, the body of this except statement is skipped." ]
+    }, {
+      "id" : "d35b81a7-3689-4b80-8f5a-52264f5ed761",
+      "line" : {
+        "id" : "e5287080-86e6-4bcb-a659-eaab06784b8f",
+        "number" : 15,
+        "content" : "        print(\"Error! Separate the name and age by a colon.\")",
+        "commentList" : [ "This statement prints to the default standard output stream the error that caused the IndexError. The printed text is followed by the end-of-line character at the end." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "This statement prints to the default standard output stream the error that caused the IndexError. The printed text is followed by the end-of-line character at the end." ]
+    }, {
+      "id" : "6e4cb388-ea21-4c10-b118-3cb66b5fb519",
+      "line" : {
+        "id" : "d493b920-a749-4a57-8f12-8131c0cc08d3",
+        "number" : 16,
+        "content" : "    except ValueError :",
+        "commentList" : [ "We need to handle the ValueError. This error occurs when the second value in the list is not a number and we call the function int() to convert that value to an integer.", "The body of this except block gets executed only if the age in the given string is not a number. Otherwise, the body of this except statement is skipped." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "We need to handle the ValueError. This error occurs when the second value in the list is not a number and we call the function int() to convert that value to an integer.", "The body of this except block gets executed only if the age in the given string is not a number. Otherwise, the body of this except statement is skipped." ]
+    }, {
+      "id" : "b27895be-222c-404f-97fe-c692e1452812",
+      "line" : {
+        "id" : "d4c9b549-fa5d-41d7-b08f-e4f16786a04f",
+        "number" : 17,
+        "content" : "        print(\"Error! Age must be an integer.\")",
+        "commentList" : [ "This statement prints to the default standard output stream the error that caused the ValueError. The printed text is followed by the end-of-line character at the end." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "This statement prints to the default standard output stream the error that caused the ValueError. The printed text is followed by the end-of-line character at the end." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "86d6dc28-886d-4778-aa68-6ad3f6f17a0d",
+    "name" : "Determining Whether One is a Teenager (Case 2) ",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_check_age",
+    "fileName" : "py_check_age2.py",
+    "goalDescription" : "Construct a program that asks the user to enter a string that has the user name and age separated by a colon, and prints whether the user is a teenager. Make sure that the program handles all possible exceptions. The program must ask the user for an input until the user enters a string that could be processed without any exception.",
+    "correctOutput" : "Enter the name and age, separated by a colon:\nError! Separate the name and age by a colon.\nEnter the name and age, separated by a colon:\nError! Age must be an integer.\nEnter the name and age, separated by a colon:\nJohnny is a teenager.",
+    "userInputList" : [ "Johnny15", "Johnny:fiftheen", "Johnny:15" ],
+    "userInput" : "Johnny15 Johnny:fiftheen Johnny:15",
+    "lineList" : [ {
+      "id" : "cc364713-901b-4f95-8e06-d4baa23a6916",
+      "number" : 1,
+      "content" : "#Step 1: Define the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6f1f4915-60f3-409f-98b6-84fdc199ff38",
+      "number" : 2,
+      "content" : "def check_age():",
+      "commentList" : [ "We need to first declare the function that asks the user to enter a string that has the user name and age separated by a colon, and prints whether the user is a teenager. This function asks the user for an input until the user enters a string that could be processed without any exception.", "Note that all statements following the header line are indented." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "4d2a07ed-69c4-46b6-99f0-4f16d58d433c",
+      "number" : 3,
+      "content" : "    #Step 1.1: Ask for a valid input as long as the input could not be processed; otherwise stop",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c93e9618-3575-46e3-8597-304345104909",
+      "number" : 4,
+      "content" : "    processed = False",
+      "commentList" : [ "We need this variable to control when we should stop asking for the user input. This variable is True when the input is processed, and False otherwise. We initialize it to False because we have not processed the input yet." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e8d637eb-699d-48b5-a44d-528fdecd8ac9",
+      "number" : 5,
+      "content" : "    while not processed :",
+      "commentList" : [ "We need to repeat asking the user for an input as long as the user enters a string that could not be processed. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input string has not been processed.", "We check whether the input has not been processed by inverting the condition that checks whether the input has been processed. We invert the condition by using the not operator. Note that the following statement is also correct:<br>while processed == False ", "Note that the not operator takes a single condition and evaluates to True if that condition is False and to False if the condition is True. ", "The body of the while loop is repeated as long as the user enters a string that could not be processed. The loop terminates when the loop condition evaluates to False, that is when the user enters a string that gets processed without any exception." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "6ba195c9-9e6d-4a97-bfd3-14f620199002",
+      "number" : 6,
+      "content" : "        s = input(\"Enter the name and age, separated by a colon:\")",
+      "commentList" : [ "The input function prompts the user to enter the name and age, separated by a colon, then reads the text entered by the user and places it in the variable s. The value that will be stored in variable s is a string." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "cd5c081a-236d-4f0a-889d-ae26bc9dfd43",
+      "number" : 7,
+      "content" : "        #Step 1.1.1: Split the given string into the name and age ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3e84705c-e298-4c8a-a684-99d8a83d2253",
+      "number" : 8,
+      "content" : "        lst = s.split(\":\")",
+      "commentList" : [ "We need to split the given string into the name and age and store them in a list.", "We use split() function with : as its argument because we want the split function to separate strings using the colon character." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "daef0fac-82de-4a6b-bf5a-e465d6baf972",
+      "number" : 9,
+      "content" : "        #Step 1.1.2: Enclose the code that might throw an exception within the try block",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "de4569b3-b83d-46f1-9090-e7b666e67590",
+      "number" : 10,
+      "content" : "        try:",
+      "commentList" : [ "The try blocks tries to execute the code within it. The statements in the try block may throw several types of exception.", "If an error is encountered, the try block code execution is stopped and transferred down to the except block(s)." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f320a7cc-1591-417d-aa82-c27d911474d8",
+      "number" : 11,
+      "content" : "            name = lst[0]",
+      "commentList" : [ "lst[0] gives us the element at index 0 of the list that represents the user name in the given string." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "c625b25f-2e0e-4fe0-9028-f5dc96074b57",
+      "number" : 12,
+      "content" : "            age = int(lst[1])",
+      "commentList" : [ "lst[1] gives us the element at index 1 of the list that represents the user age in the given string. We convert this value to integer by using the int() function.", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "ebc4941f-79c3-4dc9-9ef0-9a9043ecff77",
+      "number" : 13,
+      "content" : "            if age >= 13 and age <= 19 :",
+      "commentList" : [ "To determine whether the user is a teenager, we need to check whether the user's age falls within the range from 13 to 19 (both inclusive). If it is, then we could conclude that the user is a teenager.", "If the integer is in the range from 13 to 19 (both inclusive), then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "e60ac1a6-e950-4e53-b010-72bd0116cf69",
+      "number" : 14,
+      "content" : "                print(name + \" is a teenager.\")",
+      "commentList" : [ "This statement concatenates the name and the given text and prints the result of concatenation. The printed text is followed by the end-of-line character at the end.", "Note that we concatenate the content of two strings using the + operator. Also, note that the concatenating and printing are done in the same line. That is, we don't have to store the concatenated string to a new variable at first and then print it in the next line." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "57466f5b-5f39-4026-a4bd-bbe72987ef0e",
+      "number" : 15,
+      "content" : "            else:",
+      "commentList" : [ "If the above if test fails, we conclude that the user is not a teenager." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "c0e60d13-391a-4542-aa33-10e9139c9cd9",
+      "number" : 16,
+      "content" : "                print(name + \" is not a teenager.\")     ",
+      "commentList" : [ "This statement concatenates the name and the given text and prints the result of concatenation. The printed text is followed by the end-of-line character at the end.", "Note that we concatenate the content of two strings using the + operator. Also, note that the concatenating and printing are done in the same line. That is, we don't have to store the concatenated string to a new variable at first and then print it in the next line." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "94cc5284-5c64-409d-8a6b-4cb22f48f3c2",
+      "number" : 17,
+      "content" : "            processed = True",
+      "commentList" : [ "The statement is executed when none of the previous statements in the try block throw an exception. In this case, the input string is processed and we need to set variable processed to True." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "8d8d8d1e-9011-4c50-a96d-8b9e17a23295",
+      "number" : 18,
+      "content" : "        #Step 1.1.3: Handle all possible exceptions that may be thrown in the try block ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2d6cbaf0-126c-4938-bb50-49936f5e0bdc",
+      "number" : 19,
+      "content" : "        except IndexError :",
+      "commentList" : [ "We need to handle the IndexError. This error occurs when the try block accesses the element at the index that does not exist in the list. This happens when the name and age are not separated by the colon. In that case, the list will have one value and an exception occurs when we try to access the element at index 1 of the list.", "The body of this except block gets executed only if the index 1 could not be found in the list. Otherwise, the body of this except statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5958579e-0001-4c9d-8fa1-6be21c9b587e",
+      "number" : 20,
+      "content" : "            print(\"Error! Separate the name and age by a colon.\")",
+      "commentList" : [ "This statement prints to the default standard output stream the error that caused the IndexError. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "091148f7-91be-4e50-ac8e-22a7cdaff43b",
+      "number" : 21,
+      "content" : "        except ValueError :",
+      "commentList" : [ "We need to handle the ValueError. This error occurs when the second value in the list is not a number and we call the function int() to convert that value to an integer.", "The body of this except block gets executed only if the age in the given string is not a number. Otherwise, the body of this except statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ec517c80-e236-4e27-89e9-5e24b91bb82d",
+      "number" : 22,
+      "content" : "            print(\"Error! Age must be an integer.\")",
+      "commentList" : [ "This statement prints to the default standard output stream the error that caused the ValueError. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "551ff7e2-9bdc-4bad-a2dd-7ca778bf6184",
+      "number" : 23,
+      "content" : "#Step 2: Call the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "682c0bc3-9a84-4102-a313-722c404ae71c",
+      "number" : 24,
+      "content" : "check_age()",
+      "commentList" : [ "This statement calls the check_age function. Note that the function call must be done after the function is declared." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "cfc868a0-a813-489d-af16-7bf5255bb80c",
+      "line" : {
+        "id" : "cf8f1841-98a9-4a02-b931-02e35cfb9acf",
+        "number" : 0,
+        "content" : "while len(lst) > 1:",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "4325a3e1-f593-44bf-9a28-4693a47028c9",
+      "line" : {
+        "id" : "4092cd60-ec34-4309-b6d9-8e5a8a59904b",
+        "number" : 0,
+        "content" : "if not processed :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "262a7dd1-33d9-464c-a63e-930c037c7e1b",
+      "line" : {
+        "id" : "8571a3f0-1c77-4180-906f-a58477b7fbed",
+        "number" : 0,
+        "content" : "if len(lst) > 1 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "a8ab8ee4-4b95-459f-8db7-d45c95d72ee7",
+      "line" : {
+        "id" : "c93e9618-3575-46e3-8597-304345104909",
+        "number" : 4,
+        "content" : "    processed = False",
+        "commentList" : [ "We need this variable to control when we should stop asking for the user input. This variable is True when the input is processed, and False otherwise. We initialize it to False because we have not processed the input yet." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "We need this variable to control when we should stop asking for the user input. This variable is True when the input is processed, and False otherwise. We initialize it to False because we have not processed the input yet." ]
+    }, {
+      "id" : "ac377fac-bbc0-4887-b2ac-9a5398f52d6d",
+      "line" : {
+        "id" : "e8d637eb-699d-48b5-a44d-528fdecd8ac9",
+        "number" : 5,
+        "content" : "    while not processed :",
+        "commentList" : [ "We need to repeat asking the user for an input as long as the user enters a string that could not be processed. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input string has not been processed.", "We check whether the input has not been processed by inverting the condition that checks whether the input has been processed. We invert the condition by using the not operator. Note that the following statement is also correct:<br>while processed == False ", "Note that the not operator takes a single condition and evaluates to True if that condition is False and to False if the condition is True. ", "The body of the while loop is repeated as long as the user enters a string that could not be processed. The loop terminates when the loop condition evaluates to False, that is when the user enters a string that gets processed without any exception." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "We need to repeat asking the user for an input as long as the user enters a string that could not be processed. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input string has not been processed.", "We check whether the input has not been processed by inverting the condition that checks whether the input has been processed. We invert the condition by using the not operator. Note that the following statement is also correct:<br>while processed == False ", "Note that the not operator takes a single condition and evaluates to True if that condition is False and to False if the condition is True. ", "The body of the while loop is repeated as long as the user enters a string that could not be processed. The loop terminates when the loop condition evaluates to False, that is when the user enters a string that gets processed without any exception." ]
+    }, {
+      "id" : "ab5e186d-bdf7-48e4-a951-9fb378f9f016",
+      "line" : {
+        "id" : "94cc5284-5c64-409d-8a6b-4cb22f48f3c2",
+        "number" : 17,
+        "content" : "            processed = True",
+        "commentList" : [ "The statement is executed when none of the previous statements in the try block throw an exception. In this case, the input string is processed and we need to set variable processed to True." ],
+        "indentLevel" : 3
+      },
+      "helpList" : [ "The statement is executed when none of the previous statements in the try block throw an exception. In this case, the input string is processed and we need to set variable processed to True." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "1dce2d7a-2ef6-4d42-b5d7-83429158e594",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "70e45768-515e-474b-83af-d9ad1e15caec",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "dbf7b7cd-058f-41e5-9463-939df7a385fe",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "7cd685bf-f0c1-4ccc-a62f-6c2500dafb01",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "61b5a334-e9a9-40d9-99c1-bb8e65ec24f3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "66b67933-2011-46c3-a037-730d35d2891b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "a93388b6-ee15-45e1-9817-82d81a1599cc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "24a53c16-2290-4e77-86b3-74064d3ef3a2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "5a07d89a-e664-4c49-8021-26ea4415f027",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "299b5b5a-9c42-4e25-8e14-52eea373b42d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "5a00d72c-a69f-4a42-8524-070efe2465ed",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "681a14f6-839e-4d80-b286-265af2e46a32",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "0a7ff7c6-72a9-4834-a09e-f909c7441ae7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "51f104a9-b117-4790-89d7-1e14a123e320",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "67c89148-ab1c-4c31-aa90-bdb7e0957962",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "cddf2cdc-7a1a-4512-ba60-444ffa0e8688",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "eadecc09-39ec-4d7f-8561-a0997f607687",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "547ed4af-2dd5-4cab-b250-ec936d4b2c01",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "39d8cd4c-29e0-4eff-8a8d-0fbdb311f212",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "a3dd1643-5ad5-4b85-b6a6-5317a8ca60b5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "74ca5c42-2015-4d37-b14a-d6bdd3ac79bd",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "4489433a-e8be-4a59-8bd1-2b6e263724bd",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "c9ab882c-f12b-4e34-bcd2-2d3bf099a779",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "103470d5-a080-4499-af6f-12a55444b3d4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "2543bdd9-12b0-4996-8793-cb678a88dca8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "71d3ef9d-1668-4a38-ae47-a76cab678bc3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "ed14824b-158b-42d4-8051-102842e96c8e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "ba6ea64d-8580-4d85-8807-c808d8969579",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "42e111e0-81d8-42ec-a7d6-9bdc8ae10661",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "0a2b41a0-d894-4ab9-9717-86fe6837fb20",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "e9820ea6-31a6-4bd1-a57c-7a7fba4e1b9f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "1c897546-1dba-45f3-b49f-b30a275df051",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "80ff2c4b-466a-438d-902f-b09dff079fb6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "e8522918-a279-42d0-a609-e8f2d4964bb4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "5d744654-8549-4fbc-bba0-b05dda126f18",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "e7c3a4d4-efd8-40cb-87a2-5c5f58d9921a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "f33b4955-79e3-46d5-95c8-bae801dd72c5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "85303f0b-0c2e-4546-8006-75dde75675ce",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "064ac5c8-7e08-4837-bcb0-5d2574eede2b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "f6ce51d3-97c0-49a4-b844-cc86cf9a9d8d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "13749cf4-8ad0-4c77-8290-17d4b3e4fe65",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "56dff384-decc-4eb3-94d1-3067c749e026",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "1a972977-2e79-4ab3-ae48-f00c0e90c2d1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "13a02622-03ac-4cfb-b99a-03d318d46b68",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "e1da71da-ae4f-4b44-b8d4-a6168497fe0d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "156c2b2f-4337-4462-8668-f663e8fb4450",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "c2b9db4f-d569-4351-af9d-60066be9f509",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "601fd8d3-c4c2-48b9-ac72-0ddbc574caee",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "5a300f5f-32bd-4524-b828-1c580c927c1d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "80a5d850-5492-4ea0-a2e6-59bfc9f27522",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "6922c917-b555-47f0-add9-9c63e9ef165a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "6a12eb78-a5ee-46b9-ae32-4e3a5adf37b3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "488ccb17-7d13-4462-aa39-334e8be0185d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "2351d62d-c686-4921-8169-058d7ea800c8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "c3c33fcd-3728-4a52-816f-a83b9623d2df",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "c83fd705-0c7a-4f59-8a17-e28393ef0af7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "a58ec801-506a-4b45-a3b2-ae58b1f1ae52",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "a1f6d31d-8bc3-44d6-961b-d3566c1c2bd2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "a3e27d00-78e0-4e93-a1db-855c59bf2e03",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "93d207aa-70f1-4aae-a812-f74a2dffdb8e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "684ae7d5-47cc-4262-bc03-97df38ed3a40",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "b04634b3-951e-43a3-9de1-e49ca76620fc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "182222d9-8b4d-4d4c-8a6a-77dd305bd525",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "39e519d6-9f57-4b43-a20c-5552efe184a0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "28f629fc-8715-4562-a269-26743d1d94c7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "0d3241b9-314d-454c-9704-343cc0b5df59",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "ff11d9e0-fd23-44e0-8501-b9c69a6d374e",
+      "alternativeTileIds" : "e8d637eb-699d-48b5-a44d-528fdecd8ac9,c93e9618-3575-46e3-8597-304345104909,94cc5284-5c64-409d-8a6b-4cb22f48f3c2",
+      "output" : "  File \"<string>\", line 5\n    processed = False\n            ^\nIndentationError: expected an indented block",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "50d69df4-aa57-4dc3-88a0-9cc2c530179b",
+      "alternativeTileIds" : "e8d637eb-699d-48b5-a44d-528fdecd8ac9,94cc5284-5c64-409d-8a6b-4cb22f48f3c2,c93e9618-3575-46e3-8597-304345104909",
+      "output" : "  File \"<string>\", line 6\n    s = input('Enter the name and age, separated by a colon:\\n')\n                                                               ^\nIndentationError: unindent does not match any outer indentation level",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "8a831080-f7f9-44f0-9ef3-020f24c543d6",
+      "alternativeTileIds" : "94cc5284-5c64-409d-8a6b-4cb22f48f3c2,e8d637eb-699d-48b5-a44d-528fdecd8ac9,c93e9618-3575-46e3-8597-304345104909",
+      "output" : "  File \"<string>\", line 5\n    while not processed :\n                        ^\nIndentationError: unindent does not match any outer indentation level",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "fb06ee0d-134b-4937-9acb-c1dbace58efc",
+      "alternativeTileIds" : "94cc5284-5c64-409d-8a6b-4cb22f48f3c2,c93e9618-3575-46e3-8597-304345104909,e8d637eb-699d-48b5-a44d-528fdecd8ac9",
+      "output" : "  File \"<string>\", line 5\n    processed = False\n                    ^\nIndentationError: unindent does not match any outer indentation level",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "60f68d40-ce39-4161-ade5-6da738f8cbcd",
+      "alternativeTileIds" : "c93e9618-3575-46e3-8597-304345104909,94cc5284-5c64-409d-8a6b-4cb22f48f3c2,e8d637eb-699d-48b5-a44d-528fdecd8ac9",
+      "output" : "  File \"<string>\", line 5\n    processed = True\n    ^\nIndentationError: unexpected indent",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "ac21cc66-4545-4ba9-beb4-c5e5718311c9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "7e44c18c-6f83-4256-b33c-2f1960455736",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "cb1df94e-ec53-434e-9957-37ffaa66ccd2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "46e81b0f-4bd9-4660-839a-26f00d46f11e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "b6aa610c-ec9e-45f8-84e9-1aee0f59acdc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "49dbe953-0372-4371-9099-c5782b2cc8b4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "184a1542-9434-4dc5-b143-e5b520e828e8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "895cf550-5d8e-4893-8c50-fb5b2fcc7df5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "4da57d9d-1b95-4d6a-b28f-b02ee5fcb4ec",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "57ad78bf-f5c9-4810-b0f2-104f19a9949c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "9f6ed958-8cdb-4db5-adc5-68ef3f680f88",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "89ebf42d-628f-41a4-8957-ecbe7e8fc799",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "06ba12d6-9094-4c29-8756-d0fe31ab09fe",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "6ce8ba0f-da74-4d43-9fd8-039460016fde",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "681247f2-f8bf-48c8-ac15-22dc4b147bea",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "119e0d9b-6834-40d1-b5f4-15d53fca4b07",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "e1bbbde0-326a-4f1e-bda2-0680d2aaa74f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "fbca0914-19f2-4fb4-9346-c757076032cc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "db24ee3d-b10a-4a48-bd33-a107427cfb84",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "12521af7-44e7-466d-bfbb-0fa451880acb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "e9780e60-221d-4ca9-8128-d285efd99842",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "3cccac44-a50e-4a39-a485-7511da95cf88",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "6913fe2e-e83e-45cf-afb3-ab744f7dd4a7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "2886a109-9103-4d3b-bd63-38ad0e59fcdc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "c62143d9-53c6-4fd8-bcbd-161c0e057b7c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "8017481b-67b1-495f-9909-fc8efd80cde4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "691d78d3-7975-4dd6-a300-826a212d639d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "d213a808-352c-4ad9-aaa8-d4a2b95158aa",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "1c182b17-52d9-4d83-bf48-2ea25ccac72a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "416c80b9-ed47-440b-be09-09f31fb2f98d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "d014ccc0-6491-4a47-8de8-d1674c7e596a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "5f4ee62e-dc2b-4631-9202-a3b3e54d4357",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "5a5263e9-23ce-4cd8-9b40-ed5dc55b7699",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "ac7f66b7-56d9-40aa-951a-b337a7ff14fc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "da1c9bd1-63f3-4edf-a769-f85a8e1506f6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "b1795fc9-448b-4be6-a761-9b5641e3ba5e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "0708db3f-c4cc-4132-a922-93afc51a5911",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "39203387-88d9-4b84-981f-870cf193f462",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "243d19be-9ca1-44b3-8625-4730ad9a4001",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "1edba025-7531-47c1-990e-5cdece449320",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "34915e42-8c45-400f-b4b7-c83eaa8cc938",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "b84e7c94-9c5a-402b-a503-e7a5d804ad09",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "6b3c1008-5673-4ffb-9ff8-3ce9246a1d82",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "88fc260a-38a5-483d-8c30-ced26e21c635",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "efcff570-7d9a-427c-b062-bddb39f1f348",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "f85b10e7-fe85-4537-84c4-2fd2742025fb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "46627b0c-d46e-484a-8557-a29823e9e48b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "c4476476-d525-49d5-8a94-b095063ce749",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

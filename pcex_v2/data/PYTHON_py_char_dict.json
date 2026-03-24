@@ -1,0 +1,535 @@
+{
+  "id" : "b57f3e0b-e19a-4d0f-9286-dd3d81093e8c",
+  "language" : "PYTHON",
+  "activityName" : "py_char_dict",
+  "activityGoals" : [ {
+    "id" : "d56a9dab-3406-4fc1-8456-41d2dc6ef8f9",
+    "name" : "Creating a Dictionary of Character-Count Pairs",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_char_dict",
+    "fileName" : "py_char_count_dict.py",
+    "goalDescription" : "Construct a program that has a function which receives a string from the user and creates a dictionary that maps each character in the given string to its frequency, that is, how many times that character appears in the given string.\\nFor example, if the given string is \"book\", the program creates the following dictionary:\\nb : 1\\no : 2\\nk : 1",
+    "correctOutput" : "Enter a string: Mississippi\nThe character counts for Mississippi\nM : 1\ni : 4\ns : 4\np : 2",
+    "userInputList" : [ "Mississippi" ],
+    "userInput" : "Mississippi",
+    "lineList" : [ {
+      "id" : "23904a38-41d6-43e0-a8b2-9e6558070249",
+      "number" : 1,
+      "content" : "#Step 1: Define the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "83b62740-ebfc-4bd7-a0b2-7fa164291eb9",
+      "number" : 2,
+      "content" : "def create_dictionary(s):",
+      "commentList" : [ "We need to first declare the function that receives a string and create a dictionary that maps each character in the given string to its frequency, that is, how many times that character appears in the given string. The given string is referred by variable s.<br><br>Note that all statements following the header line are indented." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "91db126e-e0f0-43a2-9d45-7966bbeadf57",
+      "number" : 3,
+      "content" : "    #Step 1.1: Create an empty dictionary ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "75feed3d-6840-4b8e-b17c-3ad6a58ffb67",
+      "number" : 4,
+      "content" : "    counts = {}",
+      "commentList" : [ "We first need to define a dictionary referred by variable counts for storing the frequency of the characters in the given string. We initialize it with an empty dictionary by setting it to a pair of braces {}.<br><br>We need this dictionary to store key-value pairs where each key represents a character in the given string and the value that is mapped to that represents the frequency of that character in the given string." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "6f1321f0-fc73-4aa6-9ee4-e158d8b10ae9",
+      "number" : 5,
+      "content" : "    #Step 1.2: Update the dictionary entries as we iterate through the string characters",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "78b2de79-a479-4a4a-9c5f-460c3ea7b248",
+      "number" : 6,
+      "content" : "    for char in s:",
+      "commentList" : [ "We want to iterate over the characters in the given string and update the frequency of them each time that they appear in the string. We can use a for loop to iterate through the characters in the string.", "This for loop assigns the name char to each of the characters in the given string in turn, from left to right, and then the statement in the loop body will be executed for each character.", "Note that all statements inside the loop need to be indented with respect to the loop header." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "f5eda834-c93f-4b12-9507-fdb6ae9b363c",
+      "number" : 7,
+      "content" : "        if char in counts:",
+      "commentList" : [ "To determine if the visited character already exists as the key in the dictionary, we employ the in operator to test membership. Because the in operator implicitly scans the keys in the dictionary looking for a match. ", "If the visited character already exists as the key in the dictionary, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d481aef2-53dc-4698-8ae0-fae307c7ba42",
+      "number" : 8,
+      "content" : "            counts[char] += 1 ",
+      "commentList" : [ "When the visited character already exists as the key in the dictionary, we need to increment its value by 1. This way, the frequency of the visited character in the given string will be increased by 1.", "The += operator adds 1 to the value of the dictionary entry that has the visited character as its key. Therefore, it is functionally equivalent to the statement counts[char] = counts[char] + 1." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "faaa04a5-631d-4e23-8964-5149bc8820ba",
+      "number" : 9,
+      "content" : "        else:",
+      "commentList" : [ "If the above if test fails (i.e., when the visited character does not exist as the key in the dictionary), we need to add a new entry to the dictionary with the visited character as the key and 1 as its value.", "The statement inside the body of this else statement is executed when the visited character does not exist as the key in the dictionary. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "cb6f78f0-f473-4c65-831a-3f48ac6de6f7",
+      "number" : 10,
+      "content" : "            counts[char] = 1",
+      "commentList" : [ "When the visited character does not exist as the key in the dictionary, we need to add it to the dictionary as a new key and set its value to 1. We set its value to 1 because this is the first occurrence of the character in the given string." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "38a16452-fe68-480d-a814-3d3150050d4b",
+      "number" : 11,
+      "content" : "    #Step 1.3: Print the dictionary",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b8f748b4-1318-44ee-951a-c9aa9ef3438c",
+      "number" : 12,
+      "content" : "    print(\"The character counts for\", s)",
+      "commentList" : [ "This statement prints to the default standard output stream the text \"The character counts for\" and the value of variable s.<br>The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "342da7ab-60bd-4394-808c-068f8bb9aaab",
+      "number" : 13,
+      "content" : "    for char in counts:",
+      "commentList" : [ "To see the frequency of each character, we need to iterate over the keys in the dictionary and print the value that is mapped to each key. We can use a for loop to iterate through the keys in the dictionary.", "This for loop assigns the name char to each of the keys in the dictionary in turn, from left to right, and then the statement in the loop body will be executed for each character.<br><br>Note that each key in the dictionary represents a character in the given string.", "Note that all statements inside the loop need to be indented with respect to the loop header." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "5c975928-6a1c-4039-9754-25f0b4564a4c",
+      "number" : 14,
+      "content" : "        print(char, \":\", counts[char])",
+      "commentList" : [ "This statement prints to the default standard output stream the visited key in the dictionary, the string \":\" and the value that is mapped to that key.<br>Each key represents a character in the given string and the value that is mapped to that represents the frequency of that character in the given string.", "The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "93ac27d2-634e-468b-8145-081072f99271",
+      "number" : 15,
+      "content" : "#Step 2: Call the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "4422df5d-b4ae-47c9-806a-46d262f07d82",
+      "number" : 16,
+      "content" : "s = input(\"Enter a string: \")",
+      "commentList" : [ "We need to read the string that the user enters. To read the user input from the command line, we use the input() function. This statement prints a text on the screen \"Enter a string: \", then reads the text entered by the user.<br><br>The value that will be read is a string; we assign it to variable s." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d56330d1-e5b1-4966-9314-d1202882337a",
+      "number" : 17,
+      "content" : "create_dictionary(s)",
+      "commentList" : [ "This statement calls the create_dictionary function and passes the string that the user enters as its argument. Note that the function call must be done after the function is declared." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "4cd5e473-5364-47e0-8c9f-87c4ba193d93",
+      "line" : {
+        "id" : "692a3554-b58c-4700-a5d4-4836180edb8d",
+        "number" : 0,
+        "content" : "if s in counts:",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "03fe2b2d-3e5d-4908-8c23-9d392966610a",
+      "line" : {
+        "id" : "33269e9c-91b7-4449-aa47-fddd7dbacb5e",
+        "number" : 0,
+        "content" : "s[char] += 1",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "182827bc-831d-4e2d-a6f0-81f43cc4707c",
+      "line" : {
+        "id" : "f4f78576-8a9d-465c-abce-5013d977d147",
+        "number" : 0,
+        "content" : "counts[char] = s[char]",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "bb7a243f-c720-485a-a68a-9005d1150178",
+      "line" : {
+        "id" : "6b253196-bc4f-4099-b857-8845a5f6760a",
+        "number" : 0,
+        "content" : "if counts[char] > 0 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "58bad888-98ef-42d4-8394-197492d882bc",
+      "line" : {
+        "id" : "f5eda834-c93f-4b12-9507-fdb6ae9b363c",
+        "number" : 7,
+        "content" : "        if char in counts:",
+        "commentList" : [ "To determine if the visited character already exists as the key in the dictionary, we employ the in operator to test membership. Because the in operator implicitly scans the keys in the dictionary looking for a match. ", "If the visited character already exists as the key in the dictionary, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "To determine if the visited character already exists as the key in the dictionary, we employ the in operator to test membership. Because the in operator implicitly scans the keys in the dictionary looking for a match. ", "If the visited character already exists as the key in the dictionary, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ]
+    }, {
+      "id" : "e3223892-ba26-4316-a9ac-1a737179e444",
+      "line" : {
+        "id" : "d481aef2-53dc-4698-8ae0-fae307c7ba42",
+        "number" : 8,
+        "content" : "            counts[char] += 1 ",
+        "commentList" : [ "When the visited character already exists as the key in the dictionary, we need to increment its value by 1. This way, the frequency of the visited character in the given string will be increased by 1.", "The += operator adds 1 to the value of the dictionary entry that has the visited character as its key. Therefore, it is functionally equivalent to the statement counts[char] = counts[char] + 1." ],
+        "indentLevel" : 3
+      },
+      "helpList" : [ "When the visited character already exists as the key in the dictionary, we need to increment its value by 1. This way, the frequency of the visited character in the given string will be increased by 1.", "The += operator adds 1 to the value of the dictionary entry that has the visited character as its key. Therefore, it is functionally equivalent to the statement counts[char] = counts[char] + 1." ]
+    }, {
+      "id" : "0b9acfa2-9579-41a6-b9ac-8b55bdbe808b",
+      "line" : {
+        "id" : "cb6f78f0-f473-4c65-831a-3f48ac6de6f7",
+        "number" : 10,
+        "content" : "            counts[char] = 1",
+        "commentList" : [ "When the visited character does not exist as the key in the dictionary, we need to add it to the dictionary as a new key and set its value to 1. We set its value to 1 because this is the first occurrence of the character in the given string." ],
+        "indentLevel" : 3
+      },
+      "helpList" : [ "When the visited character does not exist as the key in the dictionary, we need to add it to the dictionary as a new key and set its value to 1. We set its value to 1 because this is the first occurrence of the character in the given string." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "e1a1ce4b-4ff9-4cee-bf43-ddfd7a5e60f8",
+    "name" : "Creating a Dictionary of Character-Words Pairs",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_char_dict",
+    "fileName" : "py_first_char_words_dict.py",
+    "goalDescription" : "Construct a program that has a function which receives a string and creates a dictionary that maps each character to the list of distinct words in the given string that start with that character. The dictionary should be case insensitive.\\nFor example, if the given string is \"This is my test score\", the program creates the following dictionary:\\nt : ['this', 'test']\\ni : ['is']\\nm : ['my']\\ns : ['score']",
+    "correctOutput" : "Enter a string: \np : ['python', 'programming']\ni : ['is', 'in']\nm : ['my', 'most']\nf : ['favourite']\nl : ['language']\nt : ['the']\ne : ['entire']\nw : ['world']",
+    "userInputList" : [ "Python is my most favourite programming language in the entire world" ],
+    "userInput" : "Python is my most favourite programming language in the entire world",
+    "lineList" : [ {
+      "id" : "86464e5a-d2ce-4e68-b7ca-8a1707c21220",
+      "number" : 1,
+      "content" : "#Step 1: Define the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "5c8012c8-a3d0-46d9-931e-6ca01c2f930e",
+      "number" : 2,
+      "content" : "def create_dictionary(s):",
+      "commentList" : [ "We need to first declare the function that receives a string from the user and creates a dictionary that maps each character to the list of distinct words in the given string that start with that character. The given string is referred by variable s.<br><br>Note that all statements following the header line are indented." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "44e91af2-84fe-4308-9b77-d4e2a7e83422",
+      "number" : 3,
+      "content" : "    #Step 1.1: Create an empty dictionary",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "570bc5d5-72bd-4f68-b89e-4eac95deb235",
+      "number" : 4,
+      "content" : "    res_dict = {}",
+      "commentList" : [ "We first need to define a dictionary referred by variable res_dict for storing the characters and distinct words in the given string that start with those characters. We initialize it with an empty dictionary by setting it to a pair of braces {}.<br><br>We need dictionary to store key-value pairs where each key represents a character and the value that is mapped to that key represents the list of words starting with that character." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "affcdf19-ad03-463c-9f5e-9c31675f604b",
+      "number" : 5,
+      "content" : "    #Step 1.2: Split the given string into words",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "866274c6-6ac4-4451-bc80-854968714d1c",
+      "number" : 6,
+      "content" : "    s = s.lower()",
+      "commentList" : [ "We need to convert all characters in the given string to lowercase because we want a case-insensitive dictionary.", "The function lower() returns a copy of the string in which all case-based characters have been lowercased. Note that to change the content of variable s, we need to set variable s to the value returned from the function lower()." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b386b0f1-c8e3-4cee-b366-76555d0c0168",
+      "number" : 7,
+      "content" : "    words = s.split()",
+      "commentList" : [ "We need to split the given string into words and store the words in a list.", "We use split() function with no arguments because we want the split function to separate strings using space character. Note that, by default, this function considers any number of whitespace characters as a word boundary." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "19034879-31d7-4d39-9097-b26d473a2b36",
+      "number" : 8,
+      "content" : "    #Step 1.3: Update the dictionary entries as we iterate through the words",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "1571e074-0653-4690-acda-bbf69c135330",
+      "number" : 9,
+      "content" : "    for word in words:",
+      "commentList" : [ "We want to iterate over the words in the given string and create a list of the words starting with the same character. We can use a for loop to iterate through the words in the given string.", "This for loop assigns the name word to each of the values in the list of words in turn, from left to right, and then the statement in the loop body will be executed for each character.", "Note that all statements inside the loop need to be indented with respect to the loop header." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e21470b2-304e-452b-badb-4d3db885afed",
+      "number" : 10,
+      "content" : "        if word[0] in res_dict:",
+      "commentList" : [ "To determine if the first character of the visited word already exists as the key in the dictionary, we employ the in operator to test membership. Because the in operator implicitly scans the keys in the dictionary looking for a match. ", "word[0] gives us the character at index 0 of the visited word.", "If the first character of the visited word already exists as the key in the dictionary, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9e5b5779-f916-485f-b1fc-3e729216ad5f",
+      "number" : 11,
+      "content" : "            if word not in res_dict[ word[0] ] :",
+      "commentList" : [ "When the first character of the visited word already exists as the key in the dictionary, we need to run another test for checking whether the visited word has not been added to the dictionary before. We need this additional test because we want the list of words that start with the same characters to contain distinct words.", "To determine if the word does not exist in the list mapped to its first character, we could employ the not in operator.", "If the word does not exist in the list mapped to its first character, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "80ff7ebc-2757-4f64-a025-6fcbc869e84d",
+      "number" : 12,
+      "content" : "                res_dict[ word[0] ].append(word)",
+      "commentList" : [ "When the word does not exist in the list mapped to its first character, we call the function append(word) to add the word to the end of that list." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "945e399f-db6b-4cef-9ea9-8d85fa3f0b5a",
+      "number" : 13,
+      "content" : "        else:",
+      "commentList" : [ "When the first character of the visited word does not exist as the key in the dictionary, we need to add a new entry to the dictionary with the first character of the visited word as the key and the list with that word as its value.", "The statement inside the body of this else statement is executed when the first character of the visited word does not exist as the key in the dictionary. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1d51faf2-fbbe-4f9f-8d34-3209628c6d66",
+      "number" : 14,
+      "content" : "            res_dict[ word[0] ] = [ word ]",
+      "commentList" : [ "We need to add the first character of the visited word as a new key to the dictionary. We need to initialize the value mapped to this key with a list." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "68b8abda-40c0-4558-959c-3d1b19df3dee",
+      "number" : 15,
+      "content" : "    #Step 1.4: Print the dictionary",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "ab8711a0-1838-43ac-8fa3-fc470e5543d0",
+      "number" : 16,
+      "content" : "    for char in res_dict:",
+      "commentList" : [ "To see the characters and list of words starting with those characters, we need to iterate over the keys in the dictionary and print the value that is mapped to each key. We can use a for loop to iterate through the keys in the dictionary.", "This for loop assigns the name char to each of the keys in the dictionary in turn, from left to right, and then the statement in the loop body will be executed for each character.<br><br>Note that each key in the dictionary represents a character.", "Note that all statements inside the loop need to be indented with respect to the loop header." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d674a605-91b4-49dd-8906-00bd2eccc202",
+      "number" : 17,
+      "content" : "        print(char, \":\", res_dict[char])",
+      "commentList" : [ "This statement prints to the default standard output stream the visited key in the dictionary, the string \":\" and the value that is mapped to that key.<br>Each key represents a character and the value that is mapped to that represents the list of words that start with that character in the given string.", "The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b931fb47-0bff-4c09-ad38-3f81ab38f5a2",
+      "number" : 18,
+      "content" : "#Step 2: Call the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "34e55185-20cf-49b4-87c6-8d3c7569332b",
+      "number" : 19,
+      "content" : "s = input(\"Enter a string: \")",
+      "commentList" : [ "We need to read the string that the user enters. To read the user input from command line, we use the input() function. This statement prints a text on the screen \"Enter a string: \", then reads the text entered by the user.<br><br>The value that will be read is a string; we assign it to variable s." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "5e3528e8-d366-4d84-9d9e-c0bdec1dfc86",
+      "number" : 20,
+      "content" : "create_dictionary(s)",
+      "commentList" : [ "This statement calls the create_dictionary function and passes the string that the user enters as its argument. Note that the function call must be done after the function is declared." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "32f9633f-88e5-428b-a764-38b21f74e671",
+      "line" : {
+        "id" : "9e6d00ee-6724-4e73-82ba-0dfcc53f6dfb",
+        "number" : 0,
+        "content" : "res_dict[ word[0] ] = word",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "3af0b265-309d-48f2-9ce3-4daf64bd7707",
+      "line" : {
+        "id" : "1339916c-399a-4a9f-8ef4-3c30fec98be6",
+        "number" : 0,
+        "content" : "res_dict[ word ] = []",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "96b38184-0a19-4cc6-b8fa-daedd4f22f21",
+      "line" : {
+        "id" : "c179400f-8275-48b7-8232-afdefae8f377",
+        "number" : 0,
+        "content" : "res_dict[ word ].append(word)",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "31f0b039-6f3b-4245-90e4-35d1f6b7ad4d",
+      "line" : {
+        "id" : "abec8a65-aad2-42bc-ab1e-a7c32e44fcee",
+        "number" : 0,
+        "content" : "res_dict[ word ].append(word[0])",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "cfcc207b-a98a-4d20-ab6f-930c7a7381ac",
+      "line" : {
+        "id" : "80ff7ebc-2757-4f64-a025-6fcbc869e84d",
+        "number" : 12,
+        "content" : "                res_dict[ word[0] ].append(word)",
+        "commentList" : [ "When the word does not exist in the list mapped to its first character, we call the function append(word) to add the word to the end of that list." ],
+        "indentLevel" : 4
+      },
+      "helpList" : [ "When the word does not exist in the list mapped to its first character, we call the function append(word) to add the word to the end of that list." ]
+    }, {
+      "id" : "66c23cb6-ac7e-492e-8ee7-d1e30cf74aba",
+      "line" : {
+        "id" : "1d51faf2-fbbe-4f9f-8d34-3209628c6d66",
+        "number" : 14,
+        "content" : "            res_dict[ word[0] ] = [ word ]",
+        "commentList" : [ "We need to add the first character of the visited word as a new key to the dictionary. We need to initialize the value mapped to this key with a list." ],
+        "indentLevel" : 3
+      },
+      "helpList" : [ "We need to add the first character of the visited word as a new key to the dictionary. We need to initialize the value mapped to this key with a list." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "d9d0b5fb-dd7e-48e3-8c94-0d7132585264",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Python is my most favourite programming language in the entire world"
+    }, {
+      "id" : "11ac6354-60bc-4ba0-8f15-688fbcf9801f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Python is my most favourite programming language in the entire world"
+    }, {
+      "id" : "b715c7de-4e97-4fd1-b51f-fe344cc08629",
+      "alternativeTileIds" : "1d51faf2-fbbe-4f9f-8d34-3209628c6d66,80ff7ebc-2757-4f64-a025-6fcbc869e84d",
+      "output" : "  File \"<string>\", line 12\n    res_dict[ word[0] ] = [ word ]\n           ^\nIndentationError: expected an indented block",
+      "userInput" : "Python is my most favourite programming language in the entire world"
+    }, {
+      "id" : "bb934e74-17fe-4ed3-a48c-7c604209ea46",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Python is my most favourite programming language in the entire world"
+    }, {
+      "id" : "e3907665-5b32-4b72-8956-a92f4971706d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Python is my most favourite programming language in the entire world"
+    }, {
+      "id" : "cc5bf57e-2011-49d1-9670-af7fb7c82392",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Python is my most favourite programming language in the entire world"
+    }, {
+      "id" : "5d94c455-1173-49b0-992c-1cc766731fd8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Python is my most favourite programming language in the entire world"
+    }, {
+      "id" : "597fd2b2-05fa-4b3e-9db5-3eabaa00ddb7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Python is my most favourite programming language in the entire world"
+    }, {
+      "id" : "81daa8c6-91af-4618-9b4e-6d5c4eac186e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Python is my most favourite programming language in the entire world"
+    }, {
+      "id" : "7a151c3c-46bb-4255-be7b-d639b91dadab",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Python is my most favourite programming language in the entire world"
+    }, {
+      "id" : "b9800db1-fac4-44d8-9288-e8c5bba63274",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Python is my most favourite programming language in the entire world"
+    }, {
+      "id" : "c030159f-a5c3-4a94-8c44-5b269c78e3e8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Python is my most favourite programming language in the entire world"
+    }, {
+      "id" : "4a5bbbe6-7d11-4681-9a1e-d1d60f4698f0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Python is my most favourite programming language in the entire world"
+    }, {
+      "id" : "6c7fc588-547a-4ae6-ad3a-355fce2104e1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Python is my most favourite programming language in the entire world"
+    }, {
+      "id" : "d832ce60-3ce3-4323-8b46-8fd9be13867b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Python is my most favourite programming language in the entire world"
+    }, {
+      "id" : "62d4f63b-40ca-4c9e-86b0-a71799483f9f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Python is my most favourite programming language in the entire world"
+    }, {
+      "id" : "9721933e-b2ef-4f6e-a0b6-ea41668d16cd",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Python is my most favourite programming language in the entire world"
+    }, {
+      "id" : "bf43aa6a-2909-43bf-85f9-7de0eaac5049",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Python is my most favourite programming language in the entire world"
+    }, {
+      "id" : "cf485e42-c576-4653-891a-d00a285fa3c4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Python is my most favourite programming language in the entire world"
+    }, {
+      "id" : "d89fe1aa-eb37-4256-9c50-f495351c1d68",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Python is my most favourite programming language in the entire world"
+    }, {
+      "id" : "93d287dd-d11a-4c85-aa9e-e88db119e959",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Python is my most favourite programming language in the entire world"
+    }, {
+      "id" : "35255f1d-d83d-475c-9c09-ca2aa09fe67b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Python is my most favourite programming language in the entire world"
+    }, {
+      "id" : "fd91ca70-865f-4220-be17-c7037fd4cd6b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Python is my most favourite programming language in the entire world"
+    }, {
+      "id" : "29a7be93-538b-4f06-8e60-4a4fbb83d4f9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Python is my most favourite programming language in the entire world"
+    }, {
+      "id" : "50a357e7-5840-4050-9a50-145192a80a36",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Python is my most favourite programming language in the entire world"
+    }, {
+      "id" : "3514d9d9-ff68-4e8b-a4ea-8137267ee8a7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Python is my most favourite programming language in the entire world"
+    }, {
+      "id" : "421f1ea4-f34e-4ec0-8e2c-fd7ee6e248a9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Python is my most favourite programming language in the entire world"
+    }, {
+      "id" : "35f7cabc-100d-47ea-87bb-a3071f3c0f16",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Python is my most favourite programming language in the entire world"
+    }, {
+      "id" : "8a4e6184-d233-450c-b0c2-6004da81cf71",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "Python is my most favourite programming language in the entire world"
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

@@ -1,0 +1,82 @@
+{
+  "id" : "83549244-69b6-4b09-8368-b06d16194ceb",
+  "language" : "JAVA",
+  "activityName" : "csedpad.06.If.ifstatement",
+  "activityGoals" : [ {
+    "id" : "1e97de94-d22a-4861-b00f-22b7630c3af8",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.06.If.ifstatement",
+    "fileName" : "EvenChecker.java",
+    "goalDescription" : "Given a number, this program checks whether the number is even or not.",
+    "correctOutput" : "Num1 is even\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "6331280e-fc51-4b66-aaac-93dde4809ddc",
+      "number" : 1,
+      "content" : "public class EvenChecker{",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "3ed7d087-83ae-4bf4-a3e4-a64707e729d8",
+      "number" : 2,
+      "content" : "\tpublic static void main(String[] args){",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "1624bd43-c1ca-4784-b28e-abeb35f9cd13",
+      "number" : 3,
+      "content" : "//Declare a variable called num1 to check whether it is even or not.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "28d7cbbe-c67c-441f-9b04-b32fd86bd048",
+      "number" : 4,
+      "content" : "\t\tint num1 = 36;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "fe91aebe-079e-4a10-ac04-7eac9d55f6ef",
+      "number" : 5,
+      "content" : "//Check if the remainder is zero or not when divided by 2, and if so, print a message stating the number is even.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6dce5098-87c2-4e56-bc2c-7ed742dd5db9",
+      "number" : 6,
+      "content" : "\t\tif ( num1 % 2 == 0 ){",
+      "commentList" : [ "The condition of the if-statement checks whether the remainder of the num1 is zero or not. question_1: Please explain what the following if statement does? answer_1: The condition of the if-statement checks whether the remainder of the num1 is zero or not." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e92981dd-a423-4931-b631-4f36aba7db30",
+      "number" : 7,
+      "content" : "\t\t\tSystem.out.println(\"Num1 is even\");",
+      "commentList" : [ "The remainder of the num1 is zero, the message \"The given number is positive.\" is printed. question_1: Please explain when and how the following statement runs? answer_1: The remainder of the num1 is zero, the message \"The given number is positive.\" is printed." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "8b7e18ce-2114-4e8f-a846-34e5983ef4f0",
+      "number" : 8,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e8381f40-f2c7-4412-af55-d9c5bda00e7d",
+      "number" : 9,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "8d8d92fc-b894-44c0-9f7b-f47d1e82c171",
+      "number" : 10,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

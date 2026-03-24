@@ -1,0 +1,88 @@
+{
+  "id" : "c402238c-a49e-4a75-b7bf-582a680c3f32",
+  "language" : "JAVA",
+  "activityName" : "csedpad.preliminary_topics.variables_expressions_constants_1",
+  "activityGoals" : [ {
+    "id" : "360c754f-5cc7-4d21-bb7e-03e29e75d4c7",
+    "name" : "How tall are you in meters?",
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.preliminary_topics.variables_expressions_constants_1",
+    "fileName" : "HowTallAreYou.java",
+    "goalDescription" : "Construct a program that converts the height in feet stored in variable heightInFeet to meters using the constant feet to meter conversion rate 0.30479 and print the height in meters with 3 digits after the decimal point to the console.",
+    "correctOutput" : "The height in meters is: 1.878",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "2e76ead3-bb82-495c-b820-27f19c302127",
+      "number" : 1,
+      "content" : "public class HowTallAreYou {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6c81fdb7-b1c5-4c1f-b3a3-a6b9119abd2d",
+      "number" : 2,
+      "content" : "    public static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c3302e70-a9f7-4b41-a50b-62fb352674e9",
+      "number" : 3,
+      "content" : "//Declare the conversion rate as a constant variable and declares a variable to hold hieght in feet value.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5497cf55-bcc0-472c-89ad-d692fc896298",
+      "number" : 4,
+      "content" : "        final double FEET_TO_METERS = 0.30479;",
+      "commentList" : [ "The variable FEET_TO_METERS is declared as double type and initialized to 0.30479. final modifier is used to make FEET_TO_METERS a constant variable, immutable. Constant variables are assigned to a value exactly once and this value cannot be changed after the initialization. The constant variables have to be initialized to a value when they declared. By Java naming conventions for constants, upper case letters are used and words are separated with '_'." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c8433c7a-d41b-40c8-8237-5ead26d807d2",
+      "number" : 5,
+      "content" : "        double heightInFeet = 6.16;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ace3b5ee-9039-4818-8084-087216d2b3d0",
+      "number" : 6,
+      "content" : "//Calculate height in meters by using a constant variable.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8264129d-3b64-46bd-8a99-aee2b613a98f",
+      "number" : 7,
+      "content" : "        double heightInMeters = heightInFeet * FEET_TO_METERS;",
+      "commentList" : [ "The value of FEET_TO_METERS constant is accessed and multiplied by the heightInFeet variable. The usage of a constant variable is the same with other variables." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "cd344664-c04f-4680-a229-17aeacba57e3",
+      "number" : 8,
+      "content" : "//Print the value of heigthInMeters to console using printf method.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "dbf30bf0-cfe8-4d98-bb9c-5b6c0539d3b4",
+      "number" : 9,
+      "content" : "        System.out.printf(\"The height in meters is: %.3f\", heightInMeters );",
+      "commentList" : [ "The System.out.printf method is used to print formatted output to the console. Format specifiers are defined using %. Here, %.3f means that %.3f should be replaced with the heightInMeters value and exactly 3 digits should be printed after the decimal(.). The number comes after the '.' defines the number of digits printed after the decimal and f defines that the heightInMeters is a double or a float number." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "960a4cd7-16bc-44e8-a5b0-1e87a831edae",
+      "number" : 10,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c6ab5346-3ea1-4a2f-9004-e4d8e7d8f013",
+      "number" : 11,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

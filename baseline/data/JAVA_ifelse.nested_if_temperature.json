@@ -1,0 +1,494 @@
+{
+  "id" : "9676f36c-8f63-4efb-a631-106de6a97e72",
+  "language" : "JAVA",
+  "activityName" : "ifelse.nested_if_temperature",
+  "activityGoals" : [ {
+    "id" : "aeeee143-e60c-4afe-a990-7d4e7bcddca0",
+    "name" : "Warning the User about the Changes in the Temperature",
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "ifelse.nested_if_temperature",
+    "fileName" : "JNestedIfTemperature1.java",
+    "goalDescription" : "Construct a program that receives the temperature for today and yesterday and warns the user when it is getting colder or warmer or neither. The temperature values could have a decimal point.",
+    "correctOutput" : "Enter the yesterday's temperature: \nEnter the today's temperature: \nIt is getting colder!\n",
+    "userInputList" : [ "83.2", "79.0" ],
+    "userInput" : "83.2 79.0",
+    "lineList" : [ {
+      "id" : "3188240a-6311-49c9-a214-6cb4b658ee54",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ee577017-1429-4e50-b2cd-20676db4e3b5",
+      "number" : 2,
+      "content" : "public class JNestedIfTemperature1 {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e17f52af-1cc3-4ea3-aa65-fefe2c0190a6",
+      "number" : 3,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "ce4e2940-07a5-45c1-a5ea-f14df43a6e71",
+      "number" : 4,
+      "content" : "\t\t//Step 1: Read the temperature for today and yesterday",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c861389a-9933-4a21-8bef-3b9829f267ff",
+      "number" : 5,
+      "content" : "\t\tScanner scan = new Scanner (System.in);",
+      "commentList" : [ "We need to read and process the values that the user enters. To read the input values from the user, we need to define a Scanner object.", "We can create a Scanner object using the operator new, as shown in this statement. The System.in object represents the standard input stream, which by default is the keyboard. It tells the java compiler that the input will be provided through keyboard." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "554715c9-cf94-435b-8c1b-1c666d512687",
+      "number" : 6,
+      "content" : "\t\tSystem.out.println(\"Enter the yesterday's temperature: \");",
+      "commentList" : [ "We prompt the user to enter the yesterday's temperature." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "95f6f542-5675-443e-bd59-7b241fee39b5",
+      "number" : 7,
+      "content" : "\t\tdouble yesterday = scan.nextDouble();",
+      "commentList" : [ "We need to read the temperature value that the user enters and store it in a variable. We read this value by calling the nextDouble() method because the temperature could have a decimal point.", "Note that this can only be done if the string could be translated into a valid double value." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "269c2c55-1ed6-4818-af9d-1b04adfefaa9",
+      "number" : 8,
+      "content" : "\t\tSystem.out.println(\"Enter the today's temperature: \");",
+      "commentList" : [ "We prompt the user to enter the today's temperature." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2bb3b145-87a3-44fe-acd6-89e90e419427",
+      "number" : 9,
+      "content" : "\t\tdouble today = scan.nextDouble();\t\t",
+      "commentList" : [ "We need to read the temperature value that the user enters and store it in a variable. We read this value by calling the nextDouble() method because the temperature could have a decimal point.", "Note that this can only be done if the string could be translated into a valid double value." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9a6a132f-a762-41c6-84d1-cf7f81c35ed0",
+      "number" : 10,
+      "content" : "\t\tscan.close();",
+      "commentList" : [ "We close the scanner as we do not want to process any input from the user in the rest of the program." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "52ef4f9a-07c1-4bfa-9bd9-4014a588f317",
+      "number" : 11,
+      "content" : "\t\t//Step 2: Warn the user about the changes in the temperature",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3e1bdf65-1164-4637-a0f2-d5fcc8af8335",
+      "number" : 12,
+      "content" : "\t\tif ( today < yesterday ) {",
+      "commentList" : [ "There are three possible ways the temperature could change: it could get colder, warmer, or it could stay the same. We could determine how the temperature is changing by comparing the today's temperature with yesterday's temperature.<br>One way that we could compare these two temperatures is to first check if today's temperature is less than yesterday's temperature. If it is, then it's getting colder. If it is not, we could perform another test to check if today's temperature is greater than yesterday's temperature. If it, then it's getting warmer. If it is not, then we could conclude that today's temperature is the same as yesterday's temperature.<br><br>The conditions that we want to use to compare the temperatures are mutually exclusive (i.e., one and only one of the conditions can be true); therefore, their order does not matter. Also, it is better to use if-else statements instead of sequential if statements because the temperature could change in only one way and once one of the tests evaluates to true, we don't need to perform more tests.", "We start by checking whether the today's temperature is less than yesterday's temperature. If it is, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0d96703c-b760-4aef-8484-55bcfdb28fd0",
+      "number" : 13,
+      "content" : "\t\t\tSystem.out.println(\"It is getting colder!\");",
+      "commentList" : [ "This statement prints that it's getting colder. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "01d1aa2a-c261-4bee-aabd-1b29c50375f7",
+      "number" : 14,
+      "content" : "\t\t} else {",
+      "commentList" : [ "The statement inside the body of the else statement gets executed when the if condition evaluates to false, i.e., when today's temperature is not less than yesterday's temperature. Otherwise, the body of the else statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "43052ee6-f1c7-4b06-87d6-ac97af29966d",
+      "number" : 15,
+      "content" : "\t\t\tif ( today > yesterday ) {",
+      "commentList" : [ "If the first test fails (i.e., when today's temperature is not less than yesterday's temperature), we need to test if today's temperature is greater than yesterday's temperature.", "If the first test fails (i.e., when today's temperature is not less than yesterday's temperature), the body of the previous if statement will not be executed, instead the program reaches this if statement, where we test whether the today's temperature is greater than yesterday's temperature.<br><br>If today's temperature is greater than yesterday's temperature, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "c05d48a5-3016-48ae-8454-d554ebfc7bb2",
+      "number" : 16,
+      "content" : "\t\t\t\tSystem.out.println(\"It is getting warmer!\");",
+      "commentList" : [ "This statement prints that it's getting warmer. The printed text is followed by the end-of-line character at the end. " ],
+      "indentLevel" : 4
+    }, {
+      "id" : "06f04ee9-547e-431b-894e-9f106dda219d",
+      "number" : 17,
+      "content" : "\t\t\t} else {",
+      "commentList" : [ "The statement inside the body of the else statement gets executed when all of the previous if conditions evaluates to false, i.e., when today's temperature is the same as yesterday's temperature. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "5b70ea5b-a258-4765-8883-d37da8d56a9b",
+      "number" : 18,
+      "content" : "\t\t\t\tSystem.out.println(\"Temperature is the same as yesterday!\");",
+      "commentList" : [ "This statement prints that today's temperature is the same as yesterday's temperature. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "aadc687a-1819-44f3-ae71-72aa2ec3c1dc",
+      "number" : 19,
+      "content" : "\t\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "71c3d6dc-9d7e-44d4-950d-ff0022d19814",
+      "number" : 20,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c04dba11-a3ba-4ae1-9077-464470f30bca",
+      "number" : 21,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "2547a4b0-5a49-4d3f-8808-1161882c2d72",
+      "number" : 22,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "338b00b0-be98-46d0-9bd1-34d02a4c2758",
+      "line" : {
+        "id" : "276f02ff-d351-4cc6-b695-b4e009020788",
+        "number" : 0,
+        "content" : "if (yesterday < today) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "5c046a75-209f-4b5f-8607-b192cd15aca5",
+      "line" : {
+        "id" : "f8f740d3-d58d-4f77-a555-3a6cc29a3b60",
+        "number" : 0,
+        "content" : "} if  (today < yesterday) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "3b84cd64-d5b3-4914-9fad-c35a02762bc8",
+      "line" : {
+        "id" : "e221d843-23b8-4238-8100-bfcde661d47f",
+        "number" : 0,
+        "content" : "if (yesterday == today) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "e6abcf03-e07e-46f8-ade6-fa69aaa26154",
+      "line" : {
+        "id" : "22003f71-e8c9-4357-bd01-b6a9a92118b3",
+        "number" : 0,
+        "content" : "} if  (today - yesterday < 0) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "e9d6bbaa-079a-43e1-80f5-4aaef488f5ae",
+      "line" : {
+        "id" : "3e1bdf65-1164-4637-a0f2-d5fcc8af8335",
+        "number" : 12,
+        "content" : "\t\tif ( today < yesterday ) {",
+        "commentList" : [ "There are three possible ways the temperature could change: it could get colder, warmer, or it could stay the same. We could determine how the temperature is changing by comparing the today's temperature with yesterday's temperature.<br>One way that we could compare these two temperatures is to first check if today's temperature is less than yesterday's temperature. If it is, then it's getting colder. If it is not, we could perform another test to check if today's temperature is greater than yesterday's temperature. If it, then it's getting warmer. If it is not, then we could conclude that today's temperature is the same as yesterday's temperature.<br><br>The conditions that we want to use to compare the temperatures are mutually exclusive (i.e., one and only one of the conditions can be true); therefore, their order does not matter. Also, it is better to use if-else statements instead of sequential if statements because the temperature could change in only one way and once one of the tests evaluates to true, we don't need to perform more tests.", "We start by checking whether the today's temperature is less than yesterday's temperature. If it is, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "There are three possible ways the temperature could change: it could get colder, warmer, or it could stay the same. We could determine how the temperature is changing by comparing the today's temperature with yesterday's temperature.<br>One way that we could compare these two temperatures is to first check if today's temperature is less than yesterday's temperature. If it is, then it's getting colder. If it is not, we could perform another test to check if today's temperature is greater than yesterday's temperature. If it, then it's getting warmer. If it is not, then we could conclude that today's temperature is the same as yesterday's temperature.<br><br>The conditions that we want to use to compare the temperatures are mutually exclusive (i.e., one and only one of the conditions can be true); therefore, their order does not matter. Also, it is better to use if-else statements instead of sequential if statements because the temperature could change in only one way and once one of the tests evaluates to true, we don't need to perform more tests.", "We start by checking whether the today's temperature is less than yesterday's temperature. If it is, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "3cf16ddd-95e4-45cb-9f72-791b6e130d11",
+    "name" : "Warning the User about the Changes in the Temperature and Humidity",
+    "order" : 1,
+    "language" : "JAVA",
+    "activityName" : "ifelse.nested_if_temperature",
+    "fileName" : "JNestedIfTemperature2.java",
+    "goalDescription" : "Construct a program that receives the temperature and humidity for today and yesterday and warns the user when it is getting colder or warmer or neither. When it is getting warmer, the program should also warn the user about the changes in humidity. In particular, it should warn the user when today's humidity is more, less, or has not changed compared to yesterday's humidity. Note that the temperature and humidity values could have a decimal point.",
+    "correctOutput" : "Enter the yesterday's temperature: \nEnter the today's temperature: \nEnter yesterday's humidity: \nEnter today's humidity: \nIt is getting warmer but less humid!\n",
+    "userInputList" : [ "60.2", "65.0", "74", "70" ],
+    "userInput" : "60.2 65.0 74 70",
+    "lineList" : [ {
+      "id" : "42c99b1f-e66d-4350-b1d0-03558691b402",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "4cd8459f-7bfc-4b02-add9-9fc8f4f972ec",
+      "number" : 2,
+      "content" : "public class JNestedIfTemperature2 {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "edb753dd-9f61-4a0b-979f-290ac78ab0ba",
+      "number" : 3,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "91a9968a-e70a-40d0-965c-66fbf9715812",
+      "number" : 4,
+      "content" : "\t\t//Step 1: Read the temperature for today and yesterday",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ccb9a993-acae-4e93-80ff-473d52a176be",
+      "number" : 5,
+      "content" : "\t\tScanner scan = new Scanner (System.in);",
+      "commentList" : [ "We need to read and process the values that the user enters. To read the input values from the user, we need to define a Scanner object.", "We can create a Scanner object using the operator new, as shown in this statement. The System.in object represents the standard input stream, which by default is the keyboard. It tells the java compiler that the input will be provided through keyboard." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c8a69b42-ab28-4c31-bfd5-8e9d1c8c5b2a",
+      "number" : 6,
+      "content" : "\t\tSystem.out.println(\"Enter the yesterday's temperature: \");",
+      "commentList" : [ "We prompt the user to enter the yesterday's temperature." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5d969dfc-c8d0-4927-81fb-c3c258b4533b",
+      "number" : 7,
+      "content" : "\t\tdouble yesterday = scan.nextDouble();",
+      "commentList" : [ "We need to read the temperature value that the user enters and store it in a variable. We read this value by calling the nextDouble() method because the temperature could have a decimal point.", "Note that this can only be done if the string could be translated into a valid double value." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "bfd31bbb-de09-4409-96a1-de35cb3f1e89",
+      "number" : 8,
+      "content" : "\t\tSystem.out.println(\"Enter the today's temperature: \");",
+      "commentList" : [ "We prompt the user to enter the today's temperature." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "171a8f56-f2f8-4713-bd0a-35e304e9709a",
+      "number" : 9,
+      "content" : "\t\tdouble today = scan.nextDouble();\t\t",
+      "commentList" : [ "We need to read the temperature value that the user enters and store it in a variable. We read this value by calling the nextDouble() method because the temperature could have a decimal point.", "Note that this can only be done if the string could be translated into a valid double value." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "110949b9-bb17-4184-9b10-346a086aff62",
+      "number" : 10,
+      "content" : "\t\t//Step 2: Read the humidity for today and yesterday",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "911a8b43-851c-4e20-a77b-ccbe886909da",
+      "number" : 11,
+      "content" : "\t\tSystem.out.println(\"Enter yesterday's humidity: \");",
+      "commentList" : [ "We prompt the user to enter the yesterday's humidity." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "46421747-bed8-45c7-b7fb-35cd3a032c0f",
+      "number" : 12,
+      "content" : "\t\tdouble humidityYesterday = scan.nextDouble();",
+      "commentList" : [ "We need to read the humidity value that the user enters and store it in a variable. We read this value by calling the nextDouble() method because the humidity could have a decimal point.", "Note that this can only be done if the string could be translated into a valid double value." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0a458ecf-dadb-4c3e-979f-70faf297dc29",
+      "number" : 13,
+      "content" : "\t\tSystem.out.println(\"Enter today's humidity: \");",
+      "commentList" : [ "We prompt the user to enter the today's humidity." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "862fdcec-f86e-4e29-99f7-cb61b5fded03",
+      "number" : 14,
+      "content" : "\t\tdouble humidityToday = scan.nextDouble();",
+      "commentList" : [ "We need to read the humidity value that the user enters and store it in a variable. We read this value by calling the nextDouble() method because the humidity could have a decimal point.", "Note that this can only be done if the string could be translated into a valid double value." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a944d958-8c24-49e5-b6d1-23ff71e2b9c8",
+      "number" : 15,
+      "content" : "\t\tscan.close();",
+      "commentList" : [ "We close the scanner as we do not want to process any input from the user in the rest of the program." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7c953e77-43e7-43db-988a-40d5fc8e02f5",
+      "number" : 16,
+      "content" : "\t\t//Step 3: Warn the user about the changes in the temperature",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "fa1d6b51-6ad6-4054-8f8e-f6920e8b37ff",
+      "number" : 17,
+      "content" : "\t\tif ( today < yesterday ) {",
+      "commentList" : [ "There are three possible ways the temperature could change: it could get colder, warmer, or it could stay the same. We could determine how the temperature is changing by comparing the today's temperature with yesterday's temperature.<br>One way that we could compare these two temperatures is to first check if today's temperature is less than yesterday's temperature. If it is, then it's getting colder. If it is not, we could perform another test to check if today's temperature is greater than yesterday's temperature. If it, then it's getting warmer. If it is not, then we could conclude that today's temperature is the same as yesterday's temperature.<br><br>The conditions that we want to use to compare the temperatures are mutually exclusive (i.e., one and only one of the conditions can be true); therefore, their order does not matter. Also, it is better to use if-else statements instead of sequential if statements because the temperature could change in only one way and once one of the tests evaluates to true, we don't need to perform more tests.", "We start by checking whether the today's temperature is less than yesterday's temperature. If it is, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a869e551-32a5-435d-8ded-09af28ae0a8e",
+      "number" : 18,
+      "content" : "\t\t\tSystem.out.println(\"It is getting colder!\");",
+      "commentList" : [ "This statement prints that it's getting colder. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "ee68860a-3493-4c6d-b43b-1fbc3d7d9a2a",
+      "number" : 19,
+      "content" : "\t\t} else {",
+      "commentList" : [ "The statement inside the body of the else statement gets executed when the if condition evaluates to false, i.e., when today's temperature is not less than yesterday's temperature. Otherwise, the body of the else statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5c88e6ed-192a-4a48-a1ac-b09c7546004a",
+      "number" : 20,
+      "content" : "\t\t\tif ( today > yesterday) {",
+      "commentList" : [ "If the first test fails (i.e., when today's temperature is not less than yesterday's temperature), we need to test if today's temperature is greater than yesterday's temperature.", "If the first test fails (i.e., when today's temperature is not less than yesterday's temperature), the body of the previous if statement will not be executed, instead the program reaches this if statement, where we test whether the today's temperature is greater than yesterday's temperature.", "If today's temperature is greater than yesterday's temperature, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "ca18c608-f71a-4df6-91f6-c200a9e064a8",
+      "number" : 21,
+      "content" : "\t\t\t\t//Step 3.1: Determine and warn the user about the changes in humidity when it is getting warmer",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "b4afe0ca-af31-43ef-acb8-0b61a2a2e47d",
+      "number" : 22,
+      "content" : "\t\t\t\tif ( humidityToday < humidityYesterday ) {",
+      "commentList" : [ "When it is getting warmer, we need to determine how humidity is changing. There are three possible ways that today's humidity could change compared to yesterday's humidity, it could get more humid, less humid, or the humidity could stay the same.<br>One way that we could compare the humidity values is to first check if today's humidity is less than yesterday's humidity. If it is, then it's getting less humid. If it is not, we could perform another test to check if today's humidity is greater than yesterday's humidity. If it is, then it's getting more humid. If it is not, then we could conclude that today's humidity is the same as yesterday's humidity.<br><br>The conditions that we want to use to compare the humidity values are mutually exclusive (i.e., one and only one of the conditions can be true); therefore, their order does not matter. Also, it is better to use if-else statements instead of sequential if statements because the humidity could change in only one way and once one of the tests evaluates to true, we don't need to perform more tests.", "We start by checking whether the today's humidity is less than yesterday's humidity. If it is, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "b37b164f-9f79-414c-8366-c80cefbd5ce1",
+      "number" : 23,
+      "content" : "\t\t\t\t\tSystem.out.println(\"It is getting warmer but less humid!\");",
+      "commentList" : [ "This statement prints that it's getting warmer but less humid. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 5
+    }, {
+      "id" : "a3aeaec5-eb0c-4d0d-b4b1-83dcf2944e1e",
+      "number" : 24,
+      "content" : "\t\t\t\t} else if ( humidityToday > humidityYesterday ) {",
+      "commentList" : [ "If the first if test fails (i.e., when today's humidity is not less than yesterday's humidity), we need to test if today's humidity is greater than yesterday's humidity.", "If the first test fails (i.e., when today's humidity is not less than yesterday's humidity), the body of the previous if statement will not be executed, instead the program reaches this else if statement, where we test whether the today's humidity is greater than from yesterday's humidity.<br><br>If today's humidity is greater than yesterday's humidity, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "707d12c9-a7fa-47da-96fe-57086fbcc7cb",
+      "number" : 25,
+      "content" : "\t\t\t\t\tSystem.out.println(\"It is getting warmer and more humid!\");",
+      "commentList" : [ "This statement prints that it's getting warmer and more humid. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 5
+    }, {
+      "id" : "d1113cb2-daba-4b9a-a1e2-9354889b6968",
+      "number" : 26,
+      "content" : "\t\t\t\t} else {",
+      "commentList" : [ "The statement inside the body of the else statement gets executed only if none of the above two tests for humidity evaluates to true, i.e., when today's humidity is the same as yesterday's humidity. Otherwise, the body of this else statement is skipped.", "Note than when we end series of if-else if statements with an else statement, we make sure to execute the body of exactly one of those statements." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "70871576-4681-476b-8d6e-76a35639357b",
+      "number" : 27,
+      "content" : "\t\t\t\t\tSystem.out.println(\"It is getting warmer but humidity has not changed!\");",
+      "commentList" : [ "This statement prints that it's getting warmer but the humidity has not changed. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 5
+    }, {
+      "id" : "12519bd6-91b2-47a1-85cb-f1f871db85dd",
+      "number" : 28,
+      "content" : "\t\t\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "2e3346e9-07c7-4e6d-bf44-b11d92484a0d",
+      "number" : 29,
+      "content" : "\t\t\t} else {",
+      "commentList" : [ "The statement inside the body of the else statement gets executed when all of the previous if conditions evaluates to false, i.e., when today's temperature is the same as yesterday's temperature. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "51c0fd8f-eac7-4ab5-ac89-3a3f8a83013d",
+      "number" : 30,
+      "content" : "\t\t\t\tSystem.out.println(\"Temperature is the same as yesterday!\");",
+      "commentList" : [ "This statement prints that the today's temperature is the same as yesterday's temperature. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "399c80d4-f1a5-4b2f-8a12-024bd208791b",
+      "number" : 31,
+      "content" : "\t\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "bf84009f-2373-4a9a-b249-7857d0985924",
+      "number" : 32,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d791b246-deb0-4d19-a663-34e4e692544b",
+      "number" : 33,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "1820f437-e159-4f10-9fe4-a2f78834627b",
+      "number" : 34,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "f54d4a52-b420-4f3e-8632-54dfdfb364f5",
+      "line" : {
+        "id" : "131e940b-408c-4431-9ca6-ed1e58a8e1ca",
+        "number" : 0,
+        "content" : "if ( humidityToday > humidityYesterday ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "d0bac8b7-0c21-4cbd-be4f-6646deed89c2",
+      "line" : {
+        "id" : "fc8b995f-8b5d-49b8-84d7-66f70b2aeee3",
+        "number" : 0,
+        "content" : "if ( humidityToday >= humidityYesterday ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "e41171af-03a0-4cb1-a63b-2800ac18ae6b",
+      "line" : {
+        "id" : "7189d550-84c0-4f50-b97f-9bb4780a0d3c",
+        "number" : 0,
+        "content" : "if ( humidityToday < yesterday ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "9f2f1639-9569-4c78-97bf-76e38875bc11",
+      "line" : {
+        "id" : "cb79d16f-ff97-4f0b-a155-c3d6609bb570",
+        "number" : 0,
+        "content" : "if ( humidityToday <= yesterday ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "a6c8423f-3815-43da-8b16-d3d76820b4c8",
+      "line" : {
+        "id" : "b4afe0ca-af31-43ef-acb8-0b61a2a2e47d",
+        "number" : 22,
+        "content" : "\t\t\t\tif ( humidityToday < humidityYesterday ) {",
+        "commentList" : [ "When it is getting warmer, we need to determine how humidity is changing. There are three possible ways that today's humidity could change compared to yesterday's humidity, it could get more humid, less humid, or the humidity could stay the same.<br>One way that we could compare the humidity values is to first check if today's humidity is less than yesterday's humidity. If it is, then it's getting less humid. If it is not, we could perform another test to check if today's humidity is greater than yesterday's humidity. If it is, then it's getting more humid. If it is not, then we could conclude that today's humidity is the same as yesterday's humidity.<br><br>The conditions that we want to use to compare the humidity values are mutually exclusive (i.e., one and only one of the conditions can be true); therefore, their order does not matter. Also, it is better to use if-else statements instead of sequential if statements because the humidity could change in only one way and once one of the tests evaluates to true, we don't need to perform more tests.", "We start by checking whether the today's humidity is less than yesterday's humidity. If it is, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+        "indentLevel" : 4
+      },
+      "helpList" : [ "When it is getting warmer, we need to determine how humidity is changing. There are three possible ways that today's humidity could change compared to yesterday's humidity, it could get more humid, less humid, or the humidity could stay the same.<br>One way that we could compare the humidity values is to first check if today's humidity is less than yesterday's humidity. If it is, then it's getting less humid. If it is not, we could perform another test to check if today's humidity is greater than yesterday's humidity. If it is, then it's getting more humid. If it is not, then we could conclude that today's humidity is the same as yesterday's humidity.<br><br>The conditions that we want to use to compare the humidity values are mutually exclusive (i.e., one and only one of the conditions can be true); therefore, their order does not matter. Also, it is better to use if-else statements instead of sequential if statements because the humidity could change in only one way and once one of the tests evaluates to true, we don't need to perform more tests.", "We start by checking whether the today's humidity is less than yesterday's humidity. If it is, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "c8f62dae-5a5d-4a3e-be53-7f35b0eab1e4",
+      "alternativeTileIds" : "7189d550-84c0-4f50-b97f-9bb4780a0d3c",
+      "output" : "Enter the yesterday's temperature: \nEnter the today's temperature: \nEnter yesterday's humidity: \nEnter today's humidity: \nIt is getting warmer but humidity has not changed!\n",
+      "userInput" : "60.2 65.0 74 70"
+    }, {
+      "id" : "2680e006-a42c-4242-9e03-986bcd145848",
+      "alternativeTileIds" : "cb79d16f-ff97-4f0b-a155-c3d6609bb570",
+      "output" : "Enter the yesterday's temperature: \nEnter the today's temperature: \nEnter yesterday's humidity: \nEnter today's humidity: \nIt is getting warmer but humidity has not changed!\n",
+      "userInput" : "60.2 65.0 74 70"
+    }, {
+      "id" : "e1c87306-0ab8-4a6f-9236-01f6f5370f8e",
+      "alternativeTileIds" : "fc8b995f-8b5d-49b8-84d7-66f70b2aeee3",
+      "output" : "Enter the yesterday's temperature: \nEnter the today's temperature: \nEnter yesterday's humidity: \nEnter today's humidity: \nIt is getting warmer but humidity has not changed!\n",
+      "userInput" : "60.2 65.0 74 70"
+    }, {
+      "id" : "164fbe7d-3719-4880-b8ec-4412ec34e042",
+      "alternativeTileIds" : "131e940b-408c-4431-9ca6-ed1e58a8e1ca",
+      "output" : "Enter the yesterday's temperature: \nEnter the today's temperature: \nEnter yesterday's humidity: \nEnter today's humidity: \nIt is getting warmer but humidity has not changed!\n",
+      "userInput" : "60.2 65.0 74 70"
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

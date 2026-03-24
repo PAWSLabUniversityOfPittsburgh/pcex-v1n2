@@ -1,0 +1,242 @@
+{
+  "id" : "e302ab2f-51c4-41d3-8b89-382f5a95010d",
+  "language" : "PYTHON",
+  "activityName" : "py_repeated_sequence",
+  "activityGoals" : [ {
+    "id" : "e977f5de-bcdd-4d12-9448-dfc703d5af66",
+    "name" : "Printing A Sequence of Repeated Numbers (Case 1) ",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_repeated_sequence",
+    "fileName" : "py_repeated_sequence1.py",
+    "goalDescription" : "Construct a program that receives an integer N from the user and prints a sequence of space-separated numbers from 1 to N such that each number in the sequence is repeated 5 times.",
+    "correctOutput" : "Enter the integer N: \n1\n1\n1\n1\n1\n2\n2\n2\n2\n2\n3\n3\n3\n3\n3\n4\n4\n4\n4\n4\n5\n5\n5\n5\n5",
+    "userInputList" : [ "5" ],
+    "userInput" : "5",
+    "lineList" : [ {
+      "id" : "ca403b6a-7f20-4bde-84ca-3f2e8bf44429",
+      "number" : 1,
+      "content" : "#Step 1: Read the integer N that the user enters",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e4cea8f1-6467-4321-9b64-7eb6d7309d89",
+      "number" : 2,
+      "content" : "N = int(input(\"Enter the integer N: \"))",
+      "commentList" : [ "We need to read and process the integer N that user enters. To read the user input from command line, we use the input() function. This statement prints a text on the screen \"Enter the integer N: \", then reads the text entered by the user.<br><br>The value that will be read is a string and we need to convert it to an integer. We convert the input string to its integer representation by using the int() function.", "The conversion of the value from string to int can only be done if the string actually presents an integer. Also note that we do not necessarily have to store the returned value from the input function in a variable. We could use the input function call directly as the int function parameter." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ce4f6f64-f640-4afb-9158-769c1e3aa4ff",
+      "number" : 3,
+      "content" : "#Step 2: Print N space-separated numbers",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0d504dfd-a480-47a3-a3a5-7a4540e43b84",
+      "number" : 4,
+      "content" : "for i in range(1, N+1):  ",
+      "commentList" : [ "The 1st number is printed five times, the 2nd number is printed five times. In general, the i-th number is printed five times. We can print this sequence by using two for loops. The outer for loop will iterate through the numbers from 1 to N whereas the inner for loop will print the i-th number five times.<br><br>This statement is the outer for loop. We use the range function because it generates a sequence of numbers for the for loop. Here, we want the loop to iterate through 1 to N; therefore, we need a sequence that starts at 1 with every integer number up to but not including N+1. We get this sequence by calling the function range(1,N+1).", "Note that all statements inside the loop need to be indented with respect to the loop header." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "503bf0ab-53a8-40b5-ba64-08aeebdd636d",
+      "number" : 5,
+      "content" : "    #Step 2.1: Print the i-th number five times",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "07f60bbf-f1c8-46b9-a319-09c42b82b791",
+      "number" : 6,
+      "content" : "    for j in range(1, 6): ",
+      "commentList" : [ "This statement is the inner for loop. Each iteration of inner loop will print the i-th number once. For the i-th number, the inner loop will iterate five times; thus, printing the i-th number five times.<br><br>For the inner loop, we use the range function because it generates a sequence of numbers for the for loop. Here, we want to repeat the loop five times; therefore, we need a sequence that starts at 1 with every integer number up to but not including 6. We get this sequence by calling the function range(1,6).", "Note that the name that we choose for the loop variable in the inner loop should be different from the outer for loop. Here, i is the loop variable in the outer loop and j is the loop variable in the inner loop. Also, note that the inner for loop need to be indented with respect to the outer for loop." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "7d151801-d7b9-4578-b30f-e09ba7b96aab",
+      "number" : 7,
+      "content" : "        print(i)            ",
+      "commentList" : [ "This statement prints the i-th number. The printed number is followed by the end-of-line character at the end", "Note that all statements inside the loop need to be indented with respect to the loop header." ],
+      "indentLevel" : 2
+    } ],
+    "distractorList" : [ {
+      "id" : "be7eae77-b392-4bb3-8985-3bb39ef7bfa8",
+      "line" : {
+        "id" : "f5342675-353f-4651-a836-6d598b42b222",
+        "number" : 0,
+        "content" : "for j in range(6):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "93976728-de55-4517-b156-57717b4ad3cf",
+      "line" : {
+        "id" : "dcee5dc7-d056-4b38-9aa7-e645cfe29fc0",
+        "number" : 0,
+        "content" : "for j in range(1, 7):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "7abfc51c-2ece-46e9-b314-623a75a548e4",
+      "line" : {
+        "id" : "4b8f6e2b-3046-4fc8-80b8-4f2c3cce055b",
+        "number" : 0,
+        "content" : "for j in range(5, N+1):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "d6d64e3c-609c-40b8-9a3d-78aa8f8922a6",
+      "line" : {
+        "id" : "3154bf34-5fcc-4464-a854-f350208aeccc",
+        "number" : 0,
+        "content" : "for i in range(5, N-i):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "be27051d-855f-4c2c-9abc-5fb78867ee4a",
+      "line" : {
+        "id" : "07f60bbf-f1c8-46b9-a319-09c42b82b791",
+        "number" : 6,
+        "content" : "    for j in range(1, 6): ",
+        "commentList" : [ "This statement is the inner for loop. Each iteration of inner loop will print the i-th number once. For the i-th number, the inner loop will iterate five times; thus, printing the i-th number five times.<br><br>For the inner loop, we use the range function because it generates a sequence of numbers for the for loop. Here, we want to repeat the loop five times; therefore, we need a sequence that starts at 1 with every integer number up to but not including 6. We get this sequence by calling the function range(1,6).", "Note that the name that we choose for the loop variable in the inner loop should be different from the outer for loop. Here, i is the loop variable in the outer loop and j is the loop variable in the inner loop. Also, note that the inner for loop need to be indented with respect to the outer for loop." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "This statement is the inner for loop. Each iteration of inner loop will print the i-th number once. For the i-th number, the inner loop will iterate five times; thus, printing the i-th number five times.<br><br>For the inner loop, we use the range function because it generates a sequence of numbers for the for loop. Here, we want to repeat the loop five times; therefore, we need a sequence that starts at 1 with every integer number up to but not including 6. We get this sequence by calling the function range(1,6).", "Note that the name that we choose for the loop variable in the inner loop should be different from the outer for loop. Here, i is the loop variable in the outer loop and j is the loop variable in the inner loop. Also, note that the inner for loop need to be indented with respect to the outer for loop." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "cc77ef5a-983c-442f-b47b-93682dcc4456",
+    "name" : "Printing A Sequence of Repeated Numbers (Case 2) ",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_repeated_sequence",
+    "fileName" : "py_repeated_sequence2.py",
+    "goalDescription" : "Construct a program that receives an integer N from the user and prints a sequence of space-separated numbers from 1 to N such that the N-th number in the sequence is repeated N times.",
+    "correctOutput" : "Enter the integer N: \n1\n2\n2\n3\n3\n3\n4\n4\n4\n4\n5\n5\n5\n5\n5",
+    "userInputList" : [ "5" ],
+    "userInput" : "5",
+    "lineList" : [ {
+      "id" : "900a0f29-d0fd-4675-a8b4-41969d97aa22",
+      "number" : 1,
+      "content" : "#Step 1: Read the integer N that the user enters",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ada9dc60-8336-4294-b1a0-d2c38b2487ee",
+      "number" : 2,
+      "content" : "N = int(input(\"Enter the integer N: \"))",
+      "commentList" : [ "We need to read and process the integer N that user enters. To read the user input from command line, we use the input() function. This statement prints a text on the screen \"Enter the integer N: \", then reads the text entered by the user.<br><br>The value that will be read is a string and we need to convert it to an integer. We convert the input string to its integer representation by using the int() function. ", "The conversion of the value from string to int can only be done if the string actually presents an integer. Also note that we do not necessarily have to store the returned value from the input function in a variable. We could use the input function call directly as the int function parameter." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a773736d-c232-415a-bfe9-f9bfb5eda022",
+      "number" : 3,
+      "content" : "#Step 2: Print N space-separated numbers",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f8d5d589-06af-4ca8-8cf4-f2d69c1bf81b",
+      "number" : 4,
+      "content" : "for i in range(1, N+1):  ",
+      "commentList" : [ "The 1st number is printed one time, the 2nd number is printed two times. In general, the i-th number is printed i-th times. We can print this sequence by using two for loops. The outer for loop will iterate through the numbers from 1 to N whereas the inner for loop will print the i-th number i times.<br><br>This statement is the outer for loop. We use the range function because it generates a sequence of numbers for the for loop. Here, we want the loop to iterate through 1 to N; therefore, we need a sequence that starts at 1 with every integer number up to but not including N+1. We get this sequence by calling the function range(1,N+1).", "Note that all statements inside the loop need to be indented with respect to the loop header." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "64939049-7ab3-4f00-a0d5-fd17b4362e54",
+      "number" : 5,
+      "content" : "    #Step 2.1: Print the i-th number i times",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "770777e8-dcd5-40cc-833e-968ca2c0e39e",
+      "number" : 6,
+      "content" : "    for j in range(1, i+1): ",
+      "commentList" : [ "This statement is the inner for loop. Each iteration of inner loop will print the i-th number once. For the i-th number, the inner loop will iterate i times; thus, printing the i-th number i times.<br><br>For the inner loop, we use the range function because it generates a sequence of numbers for the for loop. Here, we want to repeat the loop i times; therefore, we need a sequence that starts at 1 with every integer number up to but not including i+1. We get this sequence by calling the function range(1,i+1).", "Note that the name that we choose for the loop variable in the inner loop should be different from the outer for loop. Here, i is the loop variable in the outer loop and j is the loop variable in the inner loop. Also, note that the inner for loop need to be indented with respect to the outer for loop." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a7b4d43c-3906-4ca0-a4c8-4a4b56bce40a",
+      "number" : 7,
+      "content" : "        print(i) ",
+      "commentList" : [ "This statement prints the i-th number. The printed number is followed by the end-of-line character at the end", "Note that all statements inside the loop need to be indented with respect to the loop header." ],
+      "indentLevel" : 2
+    } ],
+    "distractorList" : [ {
+      "id" : "d6f62983-3670-4f43-a691-2a81582f341f",
+      "line" : {
+        "id" : "f9647ecd-ea07-43b2-b944-838b352f4e66",
+        "number" : 0,
+        "content" : "for j in range(1, i):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "90321603-9aca-44fc-aebb-9d1aaee1b13f",
+      "line" : {
+        "id" : "09521306-75de-4274-ba16-d0449043a479",
+        "number" : 0,
+        "content" : "for j in range(1, N+1):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "48fc6d20-b454-4771-9a73-5cd61b357044",
+      "line" : {
+        "id" : "27bea72d-3ca9-4d87-b25a-3622ce07aeb6",
+        "number" : 0,
+        "content" : "for j in range(1, N-i+1):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "c20c0063-547a-43ed-9577-eddb54344598",
+      "line" : {
+        "id" : "135afbaa-50f8-43e2-9e94-63150716df2c",
+        "number" : 0,
+        "content" : "for i in range(i, N-i+1):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "ba29a4ba-6f1b-4a11-b841-5a3c3f1bc143",
+      "line" : {
+        "id" : "770777e8-dcd5-40cc-833e-968ca2c0e39e",
+        "number" : 6,
+        "content" : "    for j in range(1, i+1): ",
+        "commentList" : [ "This statement is the inner for loop. Each iteration of inner loop will print the i-th number once. For the i-th number, the inner loop will iterate i times; thus, printing the i-th number i times.<br><br>For the inner loop, we use the range function because it generates a sequence of numbers for the for loop. Here, we want to repeat the loop i times; therefore, we need a sequence that starts at 1 with every integer number up to but not including i+1. We get this sequence by calling the function range(1,i+1).", "Note that the name that we choose for the loop variable in the inner loop should be different from the outer for loop. Here, i is the loop variable in the outer loop and j is the loop variable in the inner loop. Also, note that the inner for loop need to be indented with respect to the outer for loop." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "This statement is the inner for loop. Each iteration of inner loop will print the i-th number once. For the i-th number, the inner loop will iterate i times; thus, printing the i-th number i times.<br><br>For the inner loop, we use the range function because it generates a sequence of numbers for the for loop. Here, we want to repeat the loop i times; therefore, we need a sequence that starts at 1 with every integer number up to but not including i+1. We get this sequence by calling the function range(1,i+1).", "Note that the name that we choose for the loop variable in the inner loop should be different from the outer for loop. Here, i is the loop variable in the outer loop and j is the loop variable in the inner loop. Also, note that the inner for loop need to be indented with respect to the outer for loop." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "6d25eaf3-f2fa-4845-9a1d-f08fde6bf58b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "5"
+    }, {
+      "id" : "eb3c5de4-ad6c-4b96-8ea0-1b4c707980a9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "5"
+    }, {
+      "id" : "89b16ed1-f86d-4db4-8c05-b45b83e1a927",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "5"
+    }, {
+      "id" : "f11eafc3-5648-4c95-b567-89f1d7ec4113",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "5"
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

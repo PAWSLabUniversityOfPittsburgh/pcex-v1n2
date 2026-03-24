@@ -1,0 +1,436 @@
+{
+  "id" : "7199906b-0f57-443f-8713-5f854ab048f7",
+  "language" : "JAVA",
+  "activityName" : "csedpad.19.ExceptionHandling.exceptionhandling_1",
+  "activityGoals" : [ {
+    "id" : "8e5efa06-3fce-44bc-895c-66b74c8d1898",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.19.ExceptionHandling.exceptionhandling_1",
+    "fileName" : "CheckOrderQuantityFormat.java",
+    "goalDescription" : "This program checks that an input for an order is in the correct format, demonstrating how a NumberFormatException can occur.",
+    "correctOutput" : "NumberFormatException\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "c4286311-13ea-4521-b58e-88903151e3a7",
+      "number" : 1,
+      "content" : "public class CheckOrderQuantityFormat{",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e268ccba-6879-489f-826a-14fed9697637",
+      "number" : 2,
+      "content" : "  public static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "eee1c8f0-2c25-4235-a442-fe65f44ad76c",
+      "number" : 3,
+      "content" : "//Initalize a String variable called quantity and assign the string \"five\".",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "77605175-be87-48d9-8383-623809d5e108",
+      "number" : 4,
+      "content" : "    String quantity = \"five\";",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6bbd3b62-26e5-4f47-9692-383beb7e71bd",
+      "number" : 5,
+      "content" : "//Within a try block, attempt to parse the String quantity into an integer.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "db4389a9-126d-414b-9ff5-0ae83bfe94b6",
+      "number" : 6,
+      "content" : "    try {",
+      "commentList" : [ "Try executing code, providing opportunity to catch and handle errors" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9617c178-780e-4e3c-979b-dd9be80fe357",
+      "number" : 7,
+      "content" : "      int num = Integer.parseInt(quantity); ",
+      "commentList" : [ "Method to convert a string into an integer" ],
+      "indentLevel" : 3
+    }, {
+      "id" : "722a70af-f315-4103-a6c3-3b40af6b375e",
+      "number" : 8,
+      "content" : "      System.out.println(num);",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "83e75cb9-72ac-42ef-8372-00e4fb901108",
+      "number" : 9,
+      "content" : "//Catch exceptions thrown by the previous method parseInt and print out the name of the exception.",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "eb272ddf-52c8-4a15-bc4a-59c923376a1c",
+      "number" : 10,
+      "content" : "    } catch(NumberFormatException e) { ",
+      "commentList" : [ "This exception is thrown when trying to convert a string with an inappropriate format to one of the numeric types" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "40c70c0b-a81a-4a67-b381-264b019082f4",
+      "number" : 11,
+      "content" : "        System.out.println(\"NumberFormatException\"); ",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "e397a3ac-3f47-4e89-94b7-c7be42f44ac3",
+      "number" : 12,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f6b4c85e-f8d0-47e8-a926-f70ac0dd58d6",
+      "number" : 13,
+      "content" : "  }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "7f9b3ed9-6374-406e-9489-2bb542573733",
+      "number" : 14,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "f30bdfd2-d04f-4428-8c7d-be2167b1ff4a",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.19.ExceptionHandling.exceptionhandling_1",
+    "fileName" : "ArrayException.java",
+    "goalDescription" : "This program demonstrates how arrays are initalized and how an ArrayIndexOutOfBoundsException can occur.",
+    "correctOutput" : "1\n3\n0\n4\nArrayIndexOutOfBoundsException\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "b4320406-d4c3-4602-ab0f-8d7c3401d7ad",
+      "number" : 1,
+      "content" : "public class ArrayException {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c5905a60-3787-4234-bf9a-d00da3d1abde",
+      "number" : 2,
+      "content" : "  public static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c93ba54e-4f79-414e-ac30-8356b6073a37",
+      "number" : 3,
+      "content" : "//Initalize an array variable called num of type integer, and of size 4.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "77058e7e-b0c6-4eb2-9408-ed7e1209a60e",
+      "number" : 4,
+      "content" : "    int[] num = new int[4];",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "725c9b9a-6905-4dc8-860f-6a654343645e",
+      "number" : 5,
+      "content" : "//Assign integer values 1, 3, and 4 to indexes 0, 1, and 3 of the array.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "765aad5b-8373-48f3-87f8-447726f21ab6",
+      "number" : 6,
+      "content" : "    num[0] = 1;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2bd740b5-58b5-4181-8dbc-c27588ad95f0",
+      "number" : 7,
+      "content" : "    num[1] = 3;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0b65049c-69e8-47a1-ad76-3d2e2072b1dd",
+      "number" : 8,
+      "content" : "    num[3] = 4;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5308a872-a16f-4d6c-af98-0604f427ce38",
+      "number" : 9,
+      "content" : "//Within a try block, loop through array num outputing the item at each index.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5722b3c2-d37d-4555-9091-797fa6d7f996",
+      "number" : 10,
+      "content" : "    try {",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8d60cfe2-9840-41ac-90e2-7068251f83c0",
+      "number" : 11,
+      "content" : "      for (int i = 0; i <= num.length; i++) {",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "97be8547-319a-4b5c-8be6-447cec8bd5f5",
+      "number" : 12,
+      "content" : "        System.out.println(num[i]);",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "fd823e90-7e13-42d2-8834-adb29f98862e",
+      "number" : 13,
+      "content" : "      }",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "04a60be3-8550-45f0-9779-1d314acc993a",
+      "number" : 14,
+      "content" : "//Catch exceptions thrown by the previous loop, printing out the name of the exception.",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "1ec17d7f-d3ec-4f6b-ae9b-f0f161ffc382",
+      "number" : 15,
+      "content" : "    }catch (ArrayIndexOutOfBoundsException exception) {",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4b501fe2-6092-4700-81c5-ea60c1143b4c",
+      "number" : 16,
+      "content" : "      System.out.println(\"ArrayIndexOutOfBoundsException\");",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "ab52520c-0cdc-4e6c-98cd-94ae4aca7263",
+      "number" : 17,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9e308800-84e7-491c-97d6-8f43c159cd9f",
+      "number" : 18,
+      "content" : "  }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "ae9670e7-4f89-4c90-8461-b36313f3b0db",
+      "number" : 19,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "5cad9e49-0b6e-4a67-a4de-38338b0ee1bd",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.19.ExceptionHandling.exceptionhandling_1",
+    "fileName" : "IndexOut.java",
+    "goalDescription" : "You wrote a setence about a  fruit that you love. You are trying to find out whether you can find",
+    "correctOutput" : "StringIndexOutOfBoundsException\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "9b0ed6ab-579e-4489-abec-83d0e2c92c23",
+      "number" : 1,
+      "content" : "public class IndexOut {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "cbef3e11-8106-476d-81b7-286bdd2ef7cc",
+      "number" : 2,
+      "content" : "  public static void main(String args[]) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e3402162-b074-4657-a646-f676c7a36ec0",
+      "number" : 3,
+      "content" : "//Declare a variable called fruit.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4b6a2aea-7390-4a33-96c2-2a484d07a1dc",
+      "number" : 4,
+      "content" : "    String fruit = \"I love apple \";",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "93abae5d-e29e-4eb8-8874-418d9478af5d",
+      "number" : 5,
+      "content" : "//Within a try block, find the character present at 13th index position.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "584a6fa7-8591-4692-b8ae-6b95d06a9599",
+      "number" : 6,
+      "content" : "    try {",
+      "commentList" : [ "Tries executing code, providing opportunity to catch and handle errors question_1: Please explain what the following block of code does? answer_1: Tries executing code, providing opportunity to catch and handle errors" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4d4b738c-a15f-41a8-b02b-f79fc5c51032",
+      "number" : 7,
+      "content" : "      System.out.println(fruit.charAt(13));",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "c7ca6554-ec06-4982-848a-32ef66a64efa",
+      "number" : 8,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "206829f4-dc55-4695-8b3e-f4f892db8fbc",
+      "number" : 9,
+      "content" : "//Catch any exceptions thrown by the previous try block. Then print out the name of the exception.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "fb5de6be-eeaf-4d36-8029-0a4ec6ae73ab",
+      "number" : 10,
+      "content" : "    catch (StringIndexOutOfBoundsException e) {",
+      "commentList" : [ "StringIndexOutofBounds Exception is thrown when we try to access the index of a string beyond its length. question_1: Please explain what the following code block does?. answer_1: StringIndexOutofBounds Exception is thrown when we try to access the index of a string beyond its length." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "871d8e7b-9392-43e5-bedb-b6a31afc744c",
+      "number" : 11,
+      "content" : "      System.out.println(\"StringIndexOutOfBoundsException\");",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "ab42a673-4d32-47de-b59d-ce6f7a2f65e4",
+      "number" : 12,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "eda3cc70-7b48-41aa-bb84-cc6206584c8d",
+      "number" : 13,
+      "content" : "  }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "6ecbaa6c-be98-4e8b-a9eb-4f24074e97b7",
+      "number" : 14,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "eb28c42c-9292-4a34-98a5-1881112b1a07",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.19.ExceptionHandling.exceptionhandling_1",
+    "fileName" : "NullExpect.java",
+    "goalDescription" : "You have an empty string. You are trying to find out whether you can find",
+    "correctOutput" : "NullPointerException\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "551150e5-6c32-4da2-88e5-3747441ff85c",
+      "number" : 1,
+      "content" : "public class NullExpect {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "455be0df-5b43-4beb-a717-0f837149364c",
+      "number" : 2,
+      "content" : "  public static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "8fc6d01a-e43f-4095-af32-e30af609003a",
+      "number" : 3,
+      "content" : "//Declare a variable called empty to hold a string.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "364e5abd-b87d-4f75-b71b-3fd85ca38cb2",
+      "number" : 4,
+      "content" : "    String empty = null;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "43a6dc61-e041-4df0-a2e8-7f0c29f34eea",
+      "number" : 5,
+      "content" : "//Within a try block, find the character present at 0th index position.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "33aadadd-b332-4bfe-a736-c6b6faa4bfeb",
+      "number" : 6,
+      "content" : "    try {",
+      "commentList" : [ "Tries executing code, providing opportunity to catch and handle errors question_1: Please explain what the following block of code does? answer_1: Tries executing code, providing opportunity to catch and handle errors" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "63083293-591f-4304-9cd1-330949ecc470",
+      "number" : 7,
+      "content" : "      System.out.println(empty.charAt(0));",
+      "commentList" : [ "printing out the character present at index position 0 in the variable empty. question_1: Please explain what the following block of code does? answer_1: printing out the character present at index position 0 in the variable empty." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "dd16dbef-6249-4908-a578-da5bf46bf66b",
+      "number" : 8,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5be477bc-9629-42bf-b324-5d56346e45cf",
+      "number" : 9,
+      "content" : "//Catch exceptions thrown by the previous try block. Then print out the name of the exception.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "16759dbb-4e49-48c3-8203-6a467211f411",
+      "number" : 10,
+      "content" : "    catch (NullPointerException e) {",
+      "commentList" : [ "NullPointer Exception is thrown when we try to access the index of a string which is null. question_1: Please explain what the following block of code does? answer_1: NullPointer Exception is thrown when we try to access the index of a string which is null." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d274c1eb-8a35-4a30-ab05-14797dc1e5cb",
+      "number" : 11,
+      "content" : "      System.out.println(\"NullPointerException\");",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "f212c528-fadd-46bc-9394-224e2df700ce",
+      "number" : 12,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "fb314f06-7a90-4780-8cbf-b629b9babd0b",
+      "number" : 13,
+      "content" : "  }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "4b0f91ce-d55b-4678-aad0-9eb832621216",
+      "number" : 14,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

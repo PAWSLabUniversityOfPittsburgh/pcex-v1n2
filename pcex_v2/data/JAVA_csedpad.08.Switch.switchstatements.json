@@ -1,0 +1,250 @@
+{
+  "id" : "85ecbb9c-c860-4d60-a6e7-046a0cadc2f8",
+  "language" : "JAVA",
+  "activityName" : "csedpad.08.Switch.switchstatements",
+  "activityGoals" : [ {
+    "id" : "7281ddd6-7753-4e96-b1d1-adf455a83456",
+    "name" : "Numeric Day of the Week to Name Conversion",
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.08.Switch.switchstatements",
+    "fileName" : "ConvertWeekdayNumberToName.java",
+    "goalDescription" : "Given a user-supplied numeric day of the week (1, 2, 3, etc.), output the corresponding name for the day (Monday, Tuesday, Wednesday, etc.).",
+    "correctOutput" : "java.util.NoSuchElementException\njava.base/java.util.Scanner.throwFor(Scanner.java:937)\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "a7ad540d-9a63-4d43-80d0-5bee45310d75",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "297ec044-4a00-416a-be98-93f30c572a87",
+      "number" : 2,
+      "content" : "public class ConvertWeekdayNumberToName {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "63d6879a-43bd-4ffd-a898-a99708f00993",
+      "number" : 3,
+      "content" : "    public static void main(String args[]) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "f9528a1a-8252-4ba9-b729-b9addeb5c0e0",
+      "number" : 4,
+      "content" : "//Input a numeric day of the week.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9d3a3ea0-f7ba-4243-8b2d-bd8f0dda2a1a",
+      "number" : 5,
+      "content" : "        Scanner scan = new Scanner(System.in);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b9cb105f-a114-4813-9ee3-33b067f115a1",
+      "number" : 6,
+      "content" : "        System.out.print(\"\\nEnter a numeric day of the week (a number between 1 and 7): \");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "da575ed8-3c6c-4a44-a187-e40891b6dfce",
+      "number" : 7,
+      "content" : "        int day = scan.nextInt();",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "437c365c-fc20-47f2-8210-ac595a9b5452",
+      "number" : 8,
+      "content" : "        scan.close();",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "cddc8494-7027-4e5d-a025-526aa6f6cf99",
+      "number" : 9,
+      "content" : "        System.out.println(\"\");",
+      "commentList" : [ "Print a blank line to separate the input from the output." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "bec2d030-c95f-45d4-acda-c64b19904417",
+      "number" : 10,
+      "content" : "//Print the name of the weekday (Monday, Tuesday, etc.) based on the numeric day of the week that was inputted.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "74edb669-1f01-41c3-bee4-4053062ab9ba",
+      "number" : 11,
+      "content" : "        switch (day) {",
+      "commentList" : [ "The value of each `case` label in the switch body is checked to see if it is equal to the value of the `day` variable. The statements in the switch body begin executing at the first label that matches." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "253a84c8-6e7f-4873-a55d-389999cc954c",
+      "number" : 12,
+      "content" : "        case 1:",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "bef9fca0-d937-479c-810a-3964bc806da2",
+      "number" : 13,
+      "content" : "            System.out.println(\"Monday\");",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "22aaebf1-ed97-49ec-9834-82cf49f87f6e",
+      "number" : 14,
+      "content" : "            break;",
+      "commentList" : [ "The `break` statement causes execution to jump to the end of the switch body." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "70b1f3ee-9408-4d39-894d-921113cdcdaa",
+      "number" : 15,
+      "content" : "        case 2:",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "94d57adf-cc4f-4e0e-b78e-518b7e6e4c3a",
+      "number" : 16,
+      "content" : "            System.out.println(\"Tuesday\");",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "bd33e7c2-7d5f-46e7-93b3-0af042e7fb34",
+      "number" : 17,
+      "content" : "            break;",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "a531f47f-4843-4ef2-aa96-2ba2ac14d30b",
+      "number" : 18,
+      "content" : "        case 3:",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "0618f0e9-c7ab-4a98-ae36-6d6bb0019477",
+      "number" : 19,
+      "content" : "            System.out.println(\"Wednesday\");",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "8731f8e5-5ac4-4894-a1a1-15cc9ee0cb34",
+      "number" : 20,
+      "content" : "            break;",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "459488ef-aee4-4e72-9ea9-8a2c300cb7fe",
+      "number" : 21,
+      "content" : "        case 4:",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "a5228e83-c26f-4e11-b9d0-2142e505ec23",
+      "number" : 22,
+      "content" : "            System.out.println(\"Thursday\");",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "1f36a31c-fc07-4700-8068-db7575b3485d",
+      "number" : 23,
+      "content" : "            break;",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "2de37870-edf4-4b2c-9467-4211c5f723b0",
+      "number" : 24,
+      "content" : "        case 5:",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "2f82d052-12b0-4fca-9e2e-dc188ad6dcc5",
+      "number" : 25,
+      "content" : "            System.out.println(\"Friday\");",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "1d2c5dea-ab20-4207-97d9-60899292157c",
+      "number" : 26,
+      "content" : "            break;",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "150e245e-a474-4ab9-ba8b-9dff2f9517d9",
+      "number" : 27,
+      "content" : "        case 6:",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "2c6ccac9-d191-4dd7-a35c-41106f1777b0",
+      "number" : 28,
+      "content" : "            System.out.println(\"Saturday\");",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "e30efedc-f372-4431-9914-8085f74cb408",
+      "number" : 29,
+      "content" : "            break;",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "52c8a635-d61a-4316-bff7-7edc066f9546",
+      "number" : 30,
+      "content" : "        case 7:",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "1b448a7e-a34d-4b25-8065-abdc91d5e545",
+      "number" : 31,
+      "content" : "            System.out.println(\"Sunday\");",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "e2ffcf6b-fa80-4fd3-af3c-ad14d7d87d11",
+      "number" : 32,
+      "content" : "            break;",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "1d70bfbc-ba38-47df-8e8f-a7bf2264f671",
+      "number" : 33,
+      "content" : "        default:",
+      "commentList" : [ "If no other `case` label value matches the value of `day`, the `default` label will effectively match by default, and the statements following the label will execute." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "15db18fd-22e8-4102-9d6a-d434d26aa1cb",
+      "number" : 34,
+      "content" : "            System.out.println(\"Error: \" + day + \" is not a valid numeric day of the week\");",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "1078dc4d-dc0c-4e7f-a9a6-5df8ff9614e9",
+      "number" : 35,
+      "content" : "            break;",
+      "commentList" : [ "Although a `break` statement at the end of the switch body is essentially redundant, it is considered a best practice to have it for sake of consistency with the other labeled sections." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "c6414c5f-058f-42f6-9b6c-433c9a1b4dfd",
+      "number" : 36,
+      "content" : "        }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a4ef9eee-7ba3-48c5-8002-c091efa5d519",
+      "number" : 37,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "521092cb-659c-48b9-ae53-d953fba9a409",
+      "number" : 38,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

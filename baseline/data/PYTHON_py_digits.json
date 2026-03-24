@@ -1,0 +1,790 @@
+{
+  "id" : "5d358d04-bf33-459e-8560-bed92a25305a",
+  "language" : "PYTHON",
+  "activityName" : "py_digits",
+  "activityGoals" : [ {
+    "id" : "411d13cc-9695-4cc9-a5ec-ada456e39501",
+    "name" : "Printing Digits of an Integer from Right to Left",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_digits",
+    "fileName" : "py_print_digits_reverse.py",
+    "goalDescription" : "Construct a program that prints the digits of an integer from right to left.",
+    "correctOutput" : "4\n3\n2\n1",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "185c00a5-3f7b-4b34-add9-5c9638529fb9",
+      "number" : 1,
+      "content" : "#Step 1: Assign initial values to the variables which we need for this program",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "19d04a8a-0aff-4ac6-9318-70e3142148d5",
+      "number" : 2,
+      "content" : "num = 1234",
+      "commentList" : [ "We need variable num to store the integer that we want to print its digits." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "3c4ed591-3a1e-4633-91b6-22d1bb7ffba9",
+      "number" : 3,
+      "content" : "#Step 2: Print the digits of the integer from right to left",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6ac1bb9a-f1b3-42b1-937c-11a7cb7af137",
+      "number" : 4,
+      "content" : "while num > 0 :",
+      "commentList" : [ "We need to process the digits of the integer from right to left and print them. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether there are more digits left that we have not processed yet.<br><br>We could check whether the are more digits left by checking whether the variable num, which gets updated in the body of the loop, is greater than zero. If variable num is greater than zero, then it must have at least one digit, and in that case, the body of the do loop will be repeated again.", "The body of the while loop is repeated as long as there are more digits left that we have not processed yet. The loop terminates when the loop condition evaluates to False, that is when we run out of digits to process." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "aac8b12e-5f35-4a7c-8dd1-4c39e24c85e1",
+      "number" : 5,
+      "content" : "    #Step 2.1: Get the last digit in the integer",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c41be8ec-3c91-40e8-a2d3-4b125cbf96e6",
+      "number" : 6,
+      "content" : "    last_digit = num % 10",
+      "commentList" : [ "We need to extract the last digit in the 1's position of the integer. For example, if the integer is 1234, we want to extract the digit 4 that is in 1's position of the integer. We do this by calculating the remainder of the division of the integer by 10." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "18cbf1b7-012c-4544-9b57-5c9e7344d6b0",
+      "number" : 7,
+      "content" : "    #Step 2.2: Print the extracted digit",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "23c8d9b5-deae-4936-9802-36ba55fbd5d0",
+      "number" : 8,
+      "content" : "    print(last_digit)",
+      "commentList" : [ "This statement prints each digit in the integer to the default standard output stream. Each printed digit is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "0491e376-a2ee-4afc-b891-fb5ad3fd5f42",
+      "number" : 9,
+      "content" : "    #Step 2.3: Remove the last digit from the integer",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "780d4230-fff3-4cae-9509-6a40fce5c057",
+      "number" : 10,
+      "content" : "    num = num // 10",
+      "commentList" : [ "We truncate the extracted digit that we processed from the original integer by dividing the integer by 10. Note that we want to truncate the fractional part of the result, if there is any. Therefore, we need to use the floor division by using // operator. Therefore, this division will remove the digit that we processed (last_digit) and we can move on to the next digit." ],
+      "indentLevel" : 1
+    } ],
+    "distractorList" : [ {
+      "id" : "4cbbe128-9052-46f4-ac95-29dc7581e0aa",
+      "line" : {
+        "id" : "0536e77e-415a-4187-90bf-ae5d33690e58",
+        "number" : 0,
+        "content" : "while num > 1 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "f8922bb3-2b41-410a-a87b-b0a28521ecef",
+      "line" : {
+        "id" : "2664a2ad-f79b-4fa3-bc2c-75d7d2cb3f1b",
+        "number" : 0,
+        "content" : "while num >= 0 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "efa0536a-64e8-4561-b953-4c074211df38",
+      "line" : {
+        "id" : "3f04e5d5-e9ca-41cb-9f8b-31cdfbd50499",
+        "number" : 0,
+        "content" : "while num == 0 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "8eb07019-c99b-4eef-b637-4f65175ae558",
+      "line" : {
+        "id" : "6ac1bb9a-f1b3-42b1-937c-11a7cb7af137",
+        "number" : 4,
+        "content" : "while num > 0 :",
+        "commentList" : [ "We need to process the digits of the integer from right to left and print them. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether there are more digits left that we have not processed yet.<br><br>We could check whether the are more digits left by checking whether the variable num, which gets updated in the body of the loop, is greater than zero. If variable num is greater than zero, then it must have at least one digit, and in that case, the body of the do loop will be repeated again.", "The body of the while loop is repeated as long as there are more digits left that we have not processed yet. The loop terminates when the loop condition evaluates to False, that is when we run out of digits to process." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We need to process the digits of the integer from right to left and print them. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether there are more digits left that we have not processed yet.<br><br>We could check whether the are more digits left by checking whether the variable num, which gets updated in the body of the loop, is greater than zero. If variable num is greater than zero, then it must have at least one digit, and in that case, the body of the do loop will be repeated again.", "The body of the while loop is repeated as long as there are more digits left that we have not processed yet. The loop terminates when the loop condition evaluates to False, that is when we run out of digits to process." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "16a0b4f2-89b8-4b37-a988-a8c43dbb97c7",
+    "name" : "The Digit Sum of an Integer",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_digits",
+    "fileName" : "py_sum_digits.py",
+    "goalDescription" : "Construct a program that calculates the sum of the digits of an integer.",
+    "correctOutput" : "last digit: 4 , sum: 4 , integer: 123\nlast digit: 3 , sum: 7 , integer: 12\nlast digit: 2 , sum: 9 , integer: 1\nlast digit: 1 , sum: 10 , integer: 0\nThe sum of the digits: 10",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "1a0f3b12-93ff-4779-bec0-a2cf4e6f1adc",
+      "number" : 1,
+      "content" : "#Step 1: Assign initial values to the variables which we need for this program",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b9ffff94-95cc-4182-b3fb-9c56df2c58a5",
+      "number" : 2,
+      "content" : "num = 1234",
+      "commentList" : [ "We need variable num to store the integer that we want to sum up its digits." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0fbab844-bd25-4e68-8b69-d791c55d4f0e",
+      "number" : 3,
+      "content" : "total = 0",
+      "commentList" : [ "We need variable total to store the sum of the digits of the integer. We initialize it to 0." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "7f57e0e3-f4a1-4b8a-ab06-68dcdb9681d2",
+      "number" : 4,
+      "content" : "#Step 2: Sum up the digits of the integer ",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "67c23f52-1677-43f5-afb7-9d65dbcc10cc",
+      "number" : 5,
+      "content" : "while num > 0 :",
+      "commentList" : [ "We need to process the digits of the integer from right to left and print them. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether there are more digits left that we have not processed yet.<br><br>We could check whether the are more digits left by checking whether the variable num, which gets updated in the body of the loop, is greater than zero. If variable num is greater than zero, then it must have at least one digit, and in that case, the body of the do loop will be repeated again.", "The body of the while loop is repeated as long as there are more digits left that we have not processed yet. The loop terminates when the loop condition evaluates to False, that is when we run out of digits to process." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "8c6fc2ec-7f2f-49de-8972-b8b591d55ac1",
+      "number" : 6,
+      "content" : "    #Step 2.1: Get the last digit in the integer",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "82d1367a-1024-45ee-a5d6-f3eecec176df",
+      "number" : 7,
+      "content" : "    last_digit = num % 10",
+      "commentList" : [ "We need to extract the last digit in the 1's position of the integer. For example, if the integer is 1234, we want to extract the digit 4 that is in 1's position of the integer. We do this by calculating the remainder of the division of the integer by 10." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "9df85807-0b88-4b1d-a3ad-7d14fdba44c9",
+      "number" : 8,
+      "content" : "    #Step 2.2:?Add the last digit to the sum of digits so far",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c2f9252b-a27c-42b6-a19f-126efbc19c46",
+      "number" : 9,
+      "content" : "    total = total + last_digit",
+      "commentList" : [ "We add the extracted digit to the variable total that stores the sum of the digits of the integer and store the result back into the variable total." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "3a0fcaff-9ae0-41c5-95a2-86b59ff049f0",
+      "number" : 10,
+      "content" : "    #Step 2.3: Remove the last digit from the integer",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "2a1f60ea-498e-4e4a-ba99-fcb135fef936",
+      "number" : 11,
+      "content" : "    num = num // 10",
+      "commentList" : [ "We truncate the extracted digit that we processed from the original integer by dividing the integer by 10. Note that we want to truncate the fractional part of the result, if there is any. Therefore, we need to use the floor division by using // operator. Therefore, this division will remove the digit that we processed (last_digit) and we can move on to the next digit." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "9d5d8575-857a-4800-b4f5-9b2ed9478cc2",
+      "number" : 12,
+      "content" : "    print(\"last digit:\", last_digit, \", sum:\", total, \", integer:\", num)",
+      "commentList" : [ "Each time the body of the do loop is repeated, this statement prints to the default standard output stream the updated values of the variables that we use to find the sum of the digits in the integer.<br>The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "70afa8e0-d624-4b94-989f-6a0aa658043c",
+      "number" : 13,
+      "content" : "print(\"The sum of the digits:\", total)",
+      "commentList" : [ "This statement prints to the default standard output stream the text \"The sum of the digits:\" and the value of variable total.<br>The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "990c4201-3581-4dbb-9831-42a87f92fa5a",
+      "line" : {
+        "id" : "ba59adc4-dcc7-4bbc-b7ff-6ff3dcca2a29",
+        "number" : 0,
+        "content" : "while num > 1 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "19b6ba5f-2876-46ba-a50d-c6716f6db3d1",
+      "line" : {
+        "id" : "c2e61ab6-e3b4-4e48-8b5d-c5f1f3c27341",
+        "number" : 0,
+        "content" : "while num > -1 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "e15f141f-41a0-4c84-a8c6-259230065720",
+      "line" : {
+        "id" : "37848839-ac4b-41b2-8ec4-d7dfdb315c5d",
+        "number" : 0,
+        "content" : "total = last_digit",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "3901e0eb-fe34-4002-acd8-6bba72adcc4a",
+      "line" : {
+        "id" : "4f998573-5ce3-471f-8e4c-d3e46ac6fc78",
+        "number" : 0,
+        "content" : "total = num + last_digit",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "09ccc8d8-75be-4cd1-9642-6ec489967165",
+      "line" : {
+        "id" : "be15b85f-d7e9-4149-8620-33495090723e",
+        "number" : 0,
+        "content" : "total += 1",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "6c6a52b2-6722-4694-be76-a4a0b1bd790d",
+      "line" : {
+        "id" : "67c23f52-1677-43f5-afb7-9d65dbcc10cc",
+        "number" : 5,
+        "content" : "while num > 0 :",
+        "commentList" : [ "We need to process the digits of the integer from right to left and print them. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether there are more digits left that we have not processed yet.<br><br>We could check whether the are more digits left by checking whether the variable num, which gets updated in the body of the loop, is greater than zero. If variable num is greater than zero, then it must have at least one digit, and in that case, the body of the do loop will be repeated again.", "The body of the while loop is repeated as long as there are more digits left that we have not processed yet. The loop terminates when the loop condition evaluates to False, that is when we run out of digits to process." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We need to process the digits of the integer from right to left and print them. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether there are more digits left that we have not processed yet.<br><br>We could check whether the are more digits left by checking whether the variable num, which gets updated in the body of the loop, is greater than zero. If variable num is greater than zero, then it must have at least one digit, and in that case, the body of the do loop will be repeated again.", "The body of the while loop is repeated as long as there are more digits left that we have not processed yet. The loop terminates when the loop condition evaluates to False, that is when we run out of digits to process." ]
+    }, {
+      "id" : "1f32552f-fa2b-4f15-b1b1-dbf8ef34dbba",
+      "line" : {
+        "id" : "c2f9252b-a27c-42b6-a19f-126efbc19c46",
+        "number" : 9,
+        "content" : "    total = total + last_digit",
+        "commentList" : [ "We add the extracted digit to the variable total that stores the sum of the digits of the integer and store the result back into the variable total." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "We add the extracted digit to the variable total that stores the sum of the digits of the integer and store the result back into the variable total." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "4f16861d-68b9-4a89-8a96-597f70ef1ed6",
+      "alternativeTileIds" : "c2f9252b-a27c-42b6-a19f-126efbc19c46,67c23f52-1677-43f5-afb7-9d65dbcc10cc",
+      "output" : "  File \"<string>\", line 5\n    total = total + last_digit\n    ^\nIndentationError: unexpected indent",
+      "userInput" : ""
+    }, {
+      "id" : "bef251c4-d1b6-4aea-a747-5bf2d9c17acb",
+      "alternativeTileIds" : "c2f9252b-a27c-42b6-a19f-126efbc19c46,c2e61ab6-e3b4-4e48-8b5d-c5f1f3c27341",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b31c01ea-b625-46c2-9223-563154d33fba",
+      "alternativeTileIds" : "c2e61ab6-e3b4-4e48-8b5d-c5f1f3c27341,c2f9252b-a27c-42b6-a19f-126efbc19c46",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "befe26b4-9726-4abc-88d7-ee97d26790bb",
+      "alternativeTileIds" : "67c23f52-1677-43f5-afb7-9d65dbcc10cc,c2e61ab6-e3b4-4e48-8b5d-c5f1f3c27341",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "80353773-1367-410b-9564-7d88ace51659",
+      "alternativeTileIds" : "c2e61ab6-e3b4-4e48-8b5d-c5f1f3c27341,67c23f52-1677-43f5-afb7-9d65dbcc10cc",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "98d93c38-9fd0-4db9-87d0-d8389e6eb8f1",
+      "alternativeTileIds" : "c2f9252b-a27c-42b6-a19f-126efbc19c46,be15b85f-d7e9-4149-8620-33495090723e",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b09e741e-4acf-4bed-bab9-d2e50c867ead",
+      "alternativeTileIds" : "be15b85f-d7e9-4149-8620-33495090723e,c2f9252b-a27c-42b6-a19f-126efbc19c46",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c29ac92e-0b4c-43cc-9a90-34634211b71f",
+      "alternativeTileIds" : "67c23f52-1677-43f5-afb7-9d65dbcc10cc,be15b85f-d7e9-4149-8620-33495090723e",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f9f35641-23ba-4cda-98a2-dbc9e3fd29c1",
+      "alternativeTileIds" : "be15b85f-d7e9-4149-8620-33495090723e,67c23f52-1677-43f5-afb7-9d65dbcc10cc",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0dc1cd4c-e97a-421a-b5ad-71fc4ce696aa",
+      "alternativeTileIds" : "c2e61ab6-e3b4-4e48-8b5d-c5f1f3c27341,be15b85f-d7e9-4149-8620-33495090723e",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f5ee6b26-cbce-46d5-9a47-fcc1b6bfb396",
+      "alternativeTileIds" : "be15b85f-d7e9-4149-8620-33495090723e,c2e61ab6-e3b4-4e48-8b5d-c5f1f3c27341",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9b7cac08-20a6-4acf-ac00-2ea326da9416",
+      "alternativeTileIds" : "c2f9252b-a27c-42b6-a19f-126efbc19c46,4f998573-5ce3-471f-8e4c-d3e46ac6fc78",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "88c460e2-a392-401b-b8e6-55f77ee03414",
+      "alternativeTileIds" : "4f998573-5ce3-471f-8e4c-d3e46ac6fc78,c2f9252b-a27c-42b6-a19f-126efbc19c46",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "decaa65e-39da-48bd-ad51-cb3fc4d5deb0",
+      "alternativeTileIds" : "67c23f52-1677-43f5-afb7-9d65dbcc10cc,4f998573-5ce3-471f-8e4c-d3e46ac6fc78",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b80cee28-79ca-49b3-8675-fdb8cfec5a53",
+      "alternativeTileIds" : "4f998573-5ce3-471f-8e4c-d3e46ac6fc78,67c23f52-1677-43f5-afb7-9d65dbcc10cc",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "592df861-c761-4943-a4b2-fa9b7ec160ae",
+      "alternativeTileIds" : "c2e61ab6-e3b4-4e48-8b5d-c5f1f3c27341,4f998573-5ce3-471f-8e4c-d3e46ac6fc78",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5fa9aca3-84a1-4c25-8241-c2b35874fb91",
+      "alternativeTileIds" : "4f998573-5ce3-471f-8e4c-d3e46ac6fc78,c2e61ab6-e3b4-4e48-8b5d-c5f1f3c27341",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e21fa296-6482-4649-bb70-c67665ff37b6",
+      "alternativeTileIds" : "be15b85f-d7e9-4149-8620-33495090723e,4f998573-5ce3-471f-8e4c-d3e46ac6fc78",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "db07e0be-ac1b-45dd-b9b1-8e59c1659a20",
+      "alternativeTileIds" : "4f998573-5ce3-471f-8e4c-d3e46ac6fc78,be15b85f-d7e9-4149-8620-33495090723e",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7f13de56-c82c-4ebf-9a2f-43fe575cc98f",
+      "alternativeTileIds" : "c2f9252b-a27c-42b6-a19f-126efbc19c46,ba59adc4-dcc7-4bbc-b7ff-6ff3dcca2a29",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a52669fb-3141-416c-a241-cfb30673d74e",
+      "alternativeTileIds" : "ba59adc4-dcc7-4bbc-b7ff-6ff3dcca2a29,c2f9252b-a27c-42b6-a19f-126efbc19c46",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "795b7c08-afda-4746-acb5-c707cba33508",
+      "alternativeTileIds" : "67c23f52-1677-43f5-afb7-9d65dbcc10cc,ba59adc4-dcc7-4bbc-b7ff-6ff3dcca2a29",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "51cd522d-0624-4591-b46e-999e36e521c1",
+      "alternativeTileIds" : "ba59adc4-dcc7-4bbc-b7ff-6ff3dcca2a29,67c23f52-1677-43f5-afb7-9d65dbcc10cc",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "85bec0f6-8498-4e10-b0f3-7c089f5c71d1",
+      "alternativeTileIds" : "c2e61ab6-e3b4-4e48-8b5d-c5f1f3c27341,ba59adc4-dcc7-4bbc-b7ff-6ff3dcca2a29",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "016f3930-fb27-414a-89d8-109fbe084b37",
+      "alternativeTileIds" : "ba59adc4-dcc7-4bbc-b7ff-6ff3dcca2a29,c2e61ab6-e3b4-4e48-8b5d-c5f1f3c27341",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3ce9de7b-467f-4654-acf9-8d4ce669bfa6",
+      "alternativeTileIds" : "be15b85f-d7e9-4149-8620-33495090723e,ba59adc4-dcc7-4bbc-b7ff-6ff3dcca2a29",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "dc7686e9-096a-4e5b-bdef-9bd423e02402",
+      "alternativeTileIds" : "ba59adc4-dcc7-4bbc-b7ff-6ff3dcca2a29,be15b85f-d7e9-4149-8620-33495090723e",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "64d5a2b0-e6ac-4cc8-8f7e-fc804bda3160",
+      "alternativeTileIds" : "4f998573-5ce3-471f-8e4c-d3e46ac6fc78,ba59adc4-dcc7-4bbc-b7ff-6ff3dcca2a29",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d7f8a6c3-b2bd-4301-9edb-ece2156148cb",
+      "alternativeTileIds" : "ba59adc4-dcc7-4bbc-b7ff-6ff3dcca2a29,4f998573-5ce3-471f-8e4c-d3e46ac6fc78",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "21c3ba5d-b2d8-4adb-9dc7-46134895bf5e",
+      "alternativeTileIds" : "c2f9252b-a27c-42b6-a19f-126efbc19c46,37848839-ac4b-41b2-8ec4-d7dfdb315c5d",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7f740c6e-cfb5-4f05-871f-a08f45000afc",
+      "alternativeTileIds" : "37848839-ac4b-41b2-8ec4-d7dfdb315c5d,c2f9252b-a27c-42b6-a19f-126efbc19c46",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "61a1d52c-bd45-4afc-826b-7d1799484922",
+      "alternativeTileIds" : "67c23f52-1677-43f5-afb7-9d65dbcc10cc,37848839-ac4b-41b2-8ec4-d7dfdb315c5d",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "830b6d08-2b75-4829-b589-81a4787bcda5",
+      "alternativeTileIds" : "37848839-ac4b-41b2-8ec4-d7dfdb315c5d,67c23f52-1677-43f5-afb7-9d65dbcc10cc",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a53a4365-629b-4c56-84d4-a38588abd0ec",
+      "alternativeTileIds" : "c2e61ab6-e3b4-4e48-8b5d-c5f1f3c27341,37848839-ac4b-41b2-8ec4-d7dfdb315c5d",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "616be6ee-b23a-4d92-be3e-66d473858fbd",
+      "alternativeTileIds" : "37848839-ac4b-41b2-8ec4-d7dfdb315c5d,c2e61ab6-e3b4-4e48-8b5d-c5f1f3c27341",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "dfc6653b-e8b1-409a-8110-f3ff8df9751d",
+      "alternativeTileIds" : "be15b85f-d7e9-4149-8620-33495090723e,37848839-ac4b-41b2-8ec4-d7dfdb315c5d",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6c65a39c-d5b2-4c3f-a152-cf255d325a3a",
+      "alternativeTileIds" : "37848839-ac4b-41b2-8ec4-d7dfdb315c5d,be15b85f-d7e9-4149-8620-33495090723e",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "307eaf14-4f8c-4550-8baa-ea3ca65a28c4",
+      "alternativeTileIds" : "4f998573-5ce3-471f-8e4c-d3e46ac6fc78,37848839-ac4b-41b2-8ec4-d7dfdb315c5d",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "376c0808-ebb1-4714-994d-21f47289e9ca",
+      "alternativeTileIds" : "37848839-ac4b-41b2-8ec4-d7dfdb315c5d,4f998573-5ce3-471f-8e4c-d3e46ac6fc78",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "dd1a1c81-86f6-4486-850a-986071e50445",
+      "alternativeTileIds" : "ba59adc4-dcc7-4bbc-b7ff-6ff3dcca2a29,37848839-ac4b-41b2-8ec4-d7dfdb315c5d",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7892b94d-3c6b-4d3c-88ff-f7472b971626",
+      "alternativeTileIds" : "37848839-ac4b-41b2-8ec4-d7dfdb315c5d,ba59adc4-dcc7-4bbc-b7ff-6ff3dcca2a29",
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  }, {
+    "id" : "cebd5ebc-b943-4902-88a2-4d544c62d7c9",
+    "name" : "Reversing the Digits of an Integer",
+    "order" : 2,
+    "language" : "PYTHON",
+    "activityName" : "py_digits",
+    "fileName" : "py_reverse_number.py",
+    "goalDescription" : "Construct a program that reverses the digits of an integer mathematically.",
+    "correctOutput" : "last digit: 4 , reverse: 4 , integer: 123\nlast digit: 3 , reverse: 43 , integer: 12\nlast digit: 2 , reverse: 432 , integer: 1\nlast digit: 1 , reverse: 4321 , integer: 0\nThe reversed integer is: 4321",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "46279cb5-219d-479e-949e-0eadf85789f6",
+      "number" : 1,
+      "content" : "#Step 1: Assign initial values to the variables which we need for this program",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f700faf0-8365-4de4-bb7a-0e98388369c3",
+      "number" : 2,
+      "content" : "num = 1234",
+      "commentList" : [ "We need variable num to store the integer that we want to reverse it." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "feb4da1e-9249-467a-8bb4-4176929118a8",
+      "number" : 3,
+      "content" : "reverse = 0",
+      "commentList" : [ "We need variable reverse to store the reversed integer. We initialize it to 0." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "dfaf3bc7-a559-4834-9bf7-4c5de66bc0ba",
+      "number" : 4,
+      "content" : "#Step 2: Reverse the digits of the integer mathematically",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "4ba0d772-8492-4415-8449-bde5f62bf92a",
+      "number" : 5,
+      "content" : "while num > 0 :",
+      "commentList" : [ "We need to process the digits of the integer from right to left and print them. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether there are more digits left that we have not processed yet.<br><br>We could check whether the are more digits left by checking whether the variable num, which gets updated in the body of the loop, is greater than zero. If variable num is greater than zero, then it must have at least one digit, and in that case, the body of the do loop will be repeated again.", "The body of the while loop is repeated as long as there are more digits left that we have not processed yet. The loop terminates when the loop condition evaluates to False, that is when we run out of digits to process." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6820b0d8-6a2e-433b-8c7f-f115132aa4ce",
+      "number" : 6,
+      "content" : "    #Step 2.1: Get the last digit in the integer",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "1d795b08-b6a0-4f6c-834f-a1429b3f48cf",
+      "number" : 7,
+      "content" : "    last_digit = num % 10",
+      "commentList" : [ "We need to extract the last digit in the 1's position of the integer. For example, if the integer is 1234, we want to extract the digit 4 that is in 1's position of the integer. We do this by calculating the remainder of the division of the integer by 10." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d7108638-e753-41d9-9608-6e069fce9925",
+      "number" : 8,
+      "content" : "    #Step 2.2:?Append the last digit to reverse",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "0e14e18a-eb4a-472b-9314-d710b0d25252",
+      "number" : 9,
+      "content" : "    reverse = (reverse * 10) + last_digit",
+      "commentList" : [ "To build the reversed number we need to append the last digit that we extracted onto the end of the reversed integer. Remember that both the last digit and the reversed integer are numbers so we can not simply concatenate them. Therefore, we need to first multiply the reversed integer by 10 so that the ones column becomes the tens column, the tens column becomes the hundreds column, and so on. This also leaves us with a new ones column where we can add the last digit. After the reversed integer is multiplied by 10, we need to add the last digit to the reversed integer." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "5264f20a-9b2f-4ef2-8223-0f3b480bf064",
+      "number" : 10,
+      "content" : "    #Step 2.3: Remove the last digit from the integer",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "3b4205c9-81ac-415a-9d75-328ebee0e9f9",
+      "number" : 11,
+      "content" : "    num = num // 10",
+      "commentList" : [ "We truncate the extracted digit that we processed from the original integer by dividing the integer by 10. Note that we want to truncate the fractional part of the result, if there is any. Therefore, we need to use the floor division by using // operator. Therefore, this division will remove the digit that we processed (last_digit) and we can move on to the next digit." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "69bf1504-f895-45a5-9084-c766a2d0e5f1",
+      "number" : 12,
+      "content" : "    print(\"last digit:\", last_digit, \", reverse:\", reverse, \", integer:\", num)",
+      "commentList" : [ "Each time the body of the do loop is repeated, this statement prints to the default standard output stream the updated values of the variables that we use to find the reversed integer.<br>The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "4baeffcb-3b73-4892-a199-b10cce9f4ed8",
+      "number" : 13,
+      "content" : "print(\"The reversed integer is:\", reverse)",
+      "commentList" : [ "This statement prints to the default standard output stream the text \"The reversed integer is:\" and the value of variable reverse.<br>The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "b723567f-5a0a-4125-83f2-91c249e024e4",
+      "line" : {
+        "id" : "7fcb8f87-1b4b-490e-8a80-748f970850a7",
+        "number" : 0,
+        "content" : "reverse = (reverse * 100) + last_digit",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "e40ebd0f-5a6f-4b6a-95d6-2f5d55365b7f",
+      "line" : {
+        "id" : "94ebf6b4-560c-4ad8-a4f8-4997fff20efb",
+        "number" : 0,
+        "content" : "reverse = reverse + last_digit",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "c9954f89-953d-451e-bc24-4488f9e851bc",
+      "line" : {
+        "id" : "403279ff-bb86-411e-9f29-bf18bb916973",
+        "number" : 0,
+        "content" : "num = num // 100",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "0b64e69e-24dd-4c6d-a318-7270ee25e6dc",
+      "line" : {
+        "id" : "769fc189-ed7b-47c9-8f37-f21f86be9850",
+        "number" : 0,
+        "content" : "num = num // 1000",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "58d6ae68-8c00-4a8a-bf62-799c4054f15e",
+      "line" : {
+        "id" : "4ba0d772-8492-4415-8449-bde5f62bf92a",
+        "number" : 5,
+        "content" : "while num > 0 :",
+        "commentList" : [ "We need to process the digits of the integer from right to left and print them. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether there are more digits left that we have not processed yet.<br><br>We could check whether the are more digits left by checking whether the variable num, which gets updated in the body of the loop, is greater than zero. If variable num is greater than zero, then it must have at least one digit, and in that case, the body of the do loop will be repeated again.", "The body of the while loop is repeated as long as there are more digits left that we have not processed yet. The loop terminates when the loop condition evaluates to False, that is when we run out of digits to process." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We need to process the digits of the integer from right to left and print them. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether there are more digits left that we have not processed yet.<br><br>We could check whether the are more digits left by checking whether the variable num, which gets updated in the body of the loop, is greater than zero. If variable num is greater than zero, then it must have at least one digit, and in that case, the body of the do loop will be repeated again.", "The body of the while loop is repeated as long as there are more digits left that we have not processed yet. The loop terminates when the loop condition evaluates to False, that is when we run out of digits to process." ]
+    }, {
+      "id" : "546f5597-3a06-4ebe-9ea8-c23fde2669e4",
+      "line" : {
+        "id" : "0e14e18a-eb4a-472b-9314-d710b0d25252",
+        "number" : 9,
+        "content" : "    reverse = (reverse * 10) + last_digit",
+        "commentList" : [ "To build the reversed number we need to append the last digit that we extracted onto the end of the reversed integer. Remember that both the last digit and the reversed integer are numbers so we can not simply concatenate them. Therefore, we need to first multiply the reversed integer by 10 so that the ones column becomes the tens column, the tens column becomes the hundreds column, and so on. This also leaves us with a new ones column where we can add the last digit. After the reversed integer is multiplied by 10, we need to add the last digit to the reversed integer." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "To build the reversed number we need to append the last digit that we extracted onto the end of the reversed integer. Remember that both the last digit and the reversed integer are numbers so we can not simply concatenate them. Therefore, we need to first multiply the reversed integer by 10 so that the ones column becomes the tens column, the tens column becomes the hundreds column, and so on. This also leaves us with a new ones column where we can add the last digit. After the reversed integer is multiplied by 10, we need to add the last digit to the reversed integer." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "d773ef2f-478c-4e41-8036-baf83ef86518",
+      "alternativeTileIds" : "94ebf6b4-560c-4ad8-a4f8-4997fff20efb,4ba0d772-8492-4415-8449-bde5f62bf92a",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "287ab3ff-2024-4d10-afe9-730b257592cc",
+      "alternativeTileIds" : "4ba0d772-8492-4415-8449-bde5f62bf92a,94ebf6b4-560c-4ad8-a4f8-4997fff20efb",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9385681c-fd52-42e0-891b-a479ba4d72d3",
+      "alternativeTileIds" : "94ebf6b4-560c-4ad8-a4f8-4997fff20efb,769fc189-ed7b-47c9-8f37-f21f86be9850",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "789dd9ba-e9f8-4d47-8a2c-0bf41c546880",
+      "alternativeTileIds" : "769fc189-ed7b-47c9-8f37-f21f86be9850,94ebf6b4-560c-4ad8-a4f8-4997fff20efb",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "eb544f92-29cd-4ca9-a5f9-619883c98df2",
+      "alternativeTileIds" : "4ba0d772-8492-4415-8449-bde5f62bf92a,769fc189-ed7b-47c9-8f37-f21f86be9850",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3651dfa7-f49c-44d7-9363-4748f5ea48b3",
+      "alternativeTileIds" : "769fc189-ed7b-47c9-8f37-f21f86be9850,4ba0d772-8492-4415-8449-bde5f62bf92a",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7676d503-1642-4425-829e-4185134d5306",
+      "alternativeTileIds" : "94ebf6b4-560c-4ad8-a4f8-4997fff20efb,0e14e18a-eb4a-472b-9314-d710b0d25252",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "627b6006-1485-4d10-b0c6-a952e96f21e1",
+      "alternativeTileIds" : "0e14e18a-eb4a-472b-9314-d710b0d25252,94ebf6b4-560c-4ad8-a4f8-4997fff20efb",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "23099c4a-dd58-49e7-852f-35eadbfc6c44",
+      "alternativeTileIds" : "0e14e18a-eb4a-472b-9314-d710b0d25252,4ba0d772-8492-4415-8449-bde5f62bf92a",
+      "output" : "  File \"<string>\", line 5\n    reverse = (reverse * 10) + last_digit\n    ^\nIndentationError: unexpected indent",
+      "userInput" : ""
+    }, {
+      "id" : "8d783aa1-cb6d-41ed-b04a-574b304f2de9",
+      "alternativeTileIds" : "769fc189-ed7b-47c9-8f37-f21f86be9850,0e14e18a-eb4a-472b-9314-d710b0d25252",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fd45c640-20c3-47ad-9f9f-9d6d4806b9f9",
+      "alternativeTileIds" : "0e14e18a-eb4a-472b-9314-d710b0d25252,769fc189-ed7b-47c9-8f37-f21f86be9850",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "183cf704-6681-409d-88ee-337a4c2fa598",
+      "alternativeTileIds" : "94ebf6b4-560c-4ad8-a4f8-4997fff20efb,7fcb8f87-1b4b-490e-8a80-748f970850a7",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "edd904d7-d411-4fab-b2b7-3a59fbc03167",
+      "alternativeTileIds" : "7fcb8f87-1b4b-490e-8a80-748f970850a7,94ebf6b4-560c-4ad8-a4f8-4997fff20efb",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3adb1d23-6d6b-47db-a922-2471d46f2639",
+      "alternativeTileIds" : "4ba0d772-8492-4415-8449-bde5f62bf92a,7fcb8f87-1b4b-490e-8a80-748f970850a7",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0e886db0-bf35-4850-b1df-505e8413000c",
+      "alternativeTileIds" : "7fcb8f87-1b4b-490e-8a80-748f970850a7,4ba0d772-8492-4415-8449-bde5f62bf92a",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "97f149a1-d585-4b52-a0e9-28067857e3e0",
+      "alternativeTileIds" : "769fc189-ed7b-47c9-8f37-f21f86be9850,7fcb8f87-1b4b-490e-8a80-748f970850a7",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fd7c8a06-a29c-4428-b718-75315bec0258",
+      "alternativeTileIds" : "7fcb8f87-1b4b-490e-8a80-748f970850a7,769fc189-ed7b-47c9-8f37-f21f86be9850",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "727f3808-4e73-488c-a092-3bbd93b350e0",
+      "alternativeTileIds" : "0e14e18a-eb4a-472b-9314-d710b0d25252,7fcb8f87-1b4b-490e-8a80-748f970850a7",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f9e32171-ff20-46a2-86f7-15bf422a7942",
+      "alternativeTileIds" : "7fcb8f87-1b4b-490e-8a80-748f970850a7,0e14e18a-eb4a-472b-9314-d710b0d25252",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b4c783e0-81ec-4c6e-ae06-f48472a4c3c1",
+      "alternativeTileIds" : "94ebf6b4-560c-4ad8-a4f8-4997fff20efb,403279ff-bb86-411e-9f29-bf18bb916973",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "dbc34430-7fa7-4550-81aa-6a8336f6f0f0",
+      "alternativeTileIds" : "403279ff-bb86-411e-9f29-bf18bb916973,94ebf6b4-560c-4ad8-a4f8-4997fff20efb",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "06e56b07-38da-4c41-ab6b-7b693e1d63ec",
+      "alternativeTileIds" : "4ba0d772-8492-4415-8449-bde5f62bf92a,403279ff-bb86-411e-9f29-bf18bb916973",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "faa08b07-a56a-48f6-9d56-82a8560b07d0",
+      "alternativeTileIds" : "403279ff-bb86-411e-9f29-bf18bb916973,4ba0d772-8492-4415-8449-bde5f62bf92a",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c59f8cf8-07a8-442b-af43-4f79de6864d4",
+      "alternativeTileIds" : "769fc189-ed7b-47c9-8f37-f21f86be9850,403279ff-bb86-411e-9f29-bf18bb916973",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "567f8ab8-9377-4178-9090-0142f29a0614",
+      "alternativeTileIds" : "403279ff-bb86-411e-9f29-bf18bb916973,769fc189-ed7b-47c9-8f37-f21f86be9850",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "640dfa4b-cab2-4563-94ad-5dfab15bab85",
+      "alternativeTileIds" : "0e14e18a-eb4a-472b-9314-d710b0d25252,403279ff-bb86-411e-9f29-bf18bb916973",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "771061ad-2917-4c1b-83ca-b81bb4d9ee85",
+      "alternativeTileIds" : "403279ff-bb86-411e-9f29-bf18bb916973,0e14e18a-eb4a-472b-9314-d710b0d25252",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a02b0653-897c-4a80-80cd-20a76bfad403",
+      "alternativeTileIds" : "7fcb8f87-1b4b-490e-8a80-748f970850a7,403279ff-bb86-411e-9f29-bf18bb916973",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "076e9aa3-e65b-4b89-a31f-c32ed6357e2c",
+      "alternativeTileIds" : "403279ff-bb86-411e-9f29-bf18bb916973,7fcb8f87-1b4b-490e-8a80-748f970850a7",
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

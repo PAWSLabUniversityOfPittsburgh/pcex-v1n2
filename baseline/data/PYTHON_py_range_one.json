@@ -1,0 +1,206 @@
+{
+  "id" : "45d179d7-6eb5-421a-b801-e710a8b09ccc",
+  "language" : "PYTHON",
+  "activityName" : "py_range_one",
+  "activityGoals" : [ {
+    "id" : "34d90668-c582-492a-aebd-e98124dbfe9d",
+    "name" : "Printing Consecutive Numbers Starting from Zero (Case 1) ",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_range_one",
+    "fileName" : "py_range1_1.py",
+    "goalDescription" : "Construct a program that prints a sequence of numbers from 0 (inclusive) to 10 (exclusive).",
+    "correctOutput" : "0\n1\n2\n3\n4\n5\n6\n7\n8\n9",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "8091c6a8-cc64-479a-935d-c33461aafcc4",
+      "number" : 1,
+      "content" : "#Step 1: Iterate through the numbers in the sequence",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ff3d4177-ccc1-4b1f-a984-8ea6a3da7373",
+      "number" : 2,
+      "content" : "for num in range(10): ",
+      "commentList" : [ "We need to repeat printing the numbers that are in a sequence from 0 (inclusive) to 10 (exclusive). To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop 10 times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop.<br><br>We use the range function because it generates a sequence of numbers for the for loop. Here, we want a sequence that starts at 0 with every integer number up to but not including 10. We get this sequence by calling the function range(10).", "We do not need to provide the integer value at which the sequence begins because the sequence returned by the range function start at 0 (inclusive) by default.<br><br>Note that all statements inside the loop need to be indented with respect to the loop header." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "038d47f5-ee7a-40b8-80bf-54a32546d370",
+      "number" : 3,
+      "content" : "    #Step 1.1: Print each number in the sequence",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "3b371e75-68ac-4e4e-8308-113318bb8859",
+      "number" : 4,
+      "content" : "    print(num)",
+      "commentList" : [ "This statement prints each number in the sequence to the default standard output stream. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    } ],
+    "distractorList" : [ {
+      "id" : "674040f8-49bf-4ace-8dc0-d8c41efb0aab",
+      "line" : {
+        "id" : "37717823-a1c1-4776-8d12-fbbf7800ab70",
+        "number" : 0,
+        "content" : "for num in range(9):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "58fc787b-7da7-45b4-9a71-9e71a699d9e0",
+      "line" : {
+        "id" : "62aaf766-de60-4968-834b-4ea0dcb7193c",
+        "number" : 0,
+        "content" : "for num in range(11):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "4fa92f31-8220-4c61-aaa3-b566d68c1668",
+      "line" : {
+        "id" : "b933c4f2-a315-4287-bea5-08d3728e700d",
+        "number" : 0,
+        "content" : "for num in range(12):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "73da1e64-0881-4539-8c49-ec60b6443a13",
+      "line" : {
+        "id" : "e0f899bf-910f-4bd3-ad92-0175874e6eb4",
+        "number" : 0,
+        "content" : "for num in range(8):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "20a56f53-3692-469e-9a94-d72a0c0bd23f",
+      "line" : {
+        "id" : "ff3d4177-ccc1-4b1f-a984-8ea6a3da7373",
+        "number" : 2,
+        "content" : "for num in range(10): ",
+        "commentList" : [ "We need to repeat printing the numbers that are in a sequence from 0 (inclusive) to 10 (exclusive). To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop 10 times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop.<br><br>We use the range function because it generates a sequence of numbers for the for loop. Here, we want a sequence that starts at 0 with every integer number up to but not including 10. We get this sequence by calling the function range(10).", "We do not need to provide the integer value at which the sequence begins because the sequence returned by the range function start at 0 (inclusive) by default.<br><br>Note that all statements inside the loop need to be indented with respect to the loop header." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We need to repeat printing the numbers that are in a sequence from 0 (inclusive) to 10 (exclusive). To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop 10 times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop.<br><br>We use the range function because it generates a sequence of numbers for the for loop. Here, we want a sequence that starts at 0 with every integer number up to but not including 10. We get this sequence by calling the function range(10).", "We do not need to provide the integer value at which the sequence begins because the sequence returned by the range function start at 0 (inclusive) by default.<br><br>Note that all statements inside the loop need to be indented with respect to the loop header." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "6a664936-5815-4c89-8247-135655097126",
+    "name" : "Printing Consecutive Numbers Starting from Zero (Case 2) ",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_range_one",
+    "fileName" : "py_range1_2.py",
+    "goalDescription" : "Construct a program that prints a sequence of numbers from 0 (inclusive) to 6 (exclusive).",
+    "correctOutput" : "0\n1\n2\n3\n4\n5",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "020b31a7-58bf-4ddb-aa43-7aa573da2157",
+      "number" : 1,
+      "content" : "#Step 1: Iterate through the numbers in the sequence",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "8796de23-2b0d-45a1-aae2-f124fe8335d1",
+      "number" : 2,
+      "content" : "for num in range(6): ",
+      "commentList" : [ "We need to repeat printing the numbers that are in a sequence from 0 (inclusive) to 6 (exclusive). To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop 6 times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop.<br><br>We use the range function because it generates a sequence of numbers for the for loop. Here, we want a sequence that starts at 0 with every integer number up to but not including 6. We get this sequence by calling the function range(6).", "We do not need to provide the integer value at which the sequence begins because the sequence returned by the range function start at 0 (inclusive) by default.<br><br>Note that all statements inside the loop need to be indented with respect to the loop header." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c68bde46-2a71-4606-8d79-dde2ffaa22d5",
+      "number" : 3,
+      "content" : "    #Step 1.1: Print each number in the sequence",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "ee24c858-b769-4fde-bf9b-f231ae66e1b9",
+      "number" : 4,
+      "content" : "    print(num)",
+      "commentList" : [ "This statement prints each number in the sequence to the default standard output stream. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    } ],
+    "distractorList" : [ {
+      "id" : "dfa46661-9535-4c18-9444-1cbf2bd314f1",
+      "line" : {
+        "id" : "611f20e3-0fdc-4061-9c60-95975ee8a2df",
+        "number" : 0,
+        "content" : "for num in range(5):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "25e64313-671f-44d9-b6dd-69d621fe2de8",
+      "line" : {
+        "id" : "d04bca98-738f-440d-b12f-079c88f423b2",
+        "number" : 0,
+        "content" : "for num in range(7):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "f1575a10-d07f-4f8b-8fba-490612005094",
+      "line" : {
+        "id" : "50166a56-3021-47c7-9129-61688ad486af",
+        "number" : 0,
+        "content" : "for num in range(8):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "8bd599c9-38a1-4c77-bc05-4d42a09f9a13",
+      "line" : {
+        "id" : "331b45c1-b379-40a5-8569-cdc223e8a4aa",
+        "number" : 0,
+        "content" : "for num in range(4):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "e59e2a03-0b4a-4c7d-9ed5-42ee9d54e29c",
+      "line" : {
+        "id" : "8796de23-2b0d-45a1-aae2-f124fe8335d1",
+        "number" : 2,
+        "content" : "for num in range(6): ",
+        "commentList" : [ "We need to repeat printing the numbers that are in a sequence from 0 (inclusive) to 6 (exclusive). To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop 6 times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop.<br><br>We use the range function because it generates a sequence of numbers for the for loop. Here, we want a sequence that starts at 0 with every integer number up to but not including 6. We get this sequence by calling the function range(6).", "We do not need to provide the integer value at which the sequence begins because the sequence returned by the range function start at 0 (inclusive) by default.<br><br>Note that all statements inside the loop need to be indented with respect to the loop header." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We need to repeat printing the numbers that are in a sequence from 0 (inclusive) to 6 (exclusive). To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop 6 times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop.<br><br>We use the range function because it generates a sequence of numbers for the for loop. Here, we want a sequence that starts at 0 with every integer number up to but not including 6. We get this sequence by calling the function range(6).", "We do not need to provide the integer value at which the sequence begins because the sequence returned by the range function start at 0 (inclusive) by default.<br><br>Note that all statements inside the loop need to be indented with respect to the loop header." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "7e32e03b-6d4e-4099-b1e7-22889d7be39a",
+      "alternativeTileIds" : "331b45c1-b379-40a5-8569-cdc223e8a4aa",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8d2623a8-4439-4974-b3ad-386cf791a4f0",
+      "alternativeTileIds" : "611f20e3-0fdc-4061-9c60-95975ee8a2df",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fa738540-c6e5-43cd-9b71-4b7fc12d35eb",
+      "alternativeTileIds" : "d04bca98-738f-440d-b12f-079c88f423b2",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9b9e7915-e110-4ef4-9ae7-dfb24eff0f8b",
+      "alternativeTileIds" : "50166a56-3021-47c7-9129-61688ad486af",
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

@@ -1,0 +1,378 @@
+{
+  "id" : "349e0089-3e63-41ca-a1e1-e05c9253bc41",
+  "language" : "JAVA",
+  "activityName" : "csedpad.07.IfElse.no_topic_1",
+  "activityGoals" : [ {
+    "id" : "6cf80219-23ec-4fb1-89b8-02ee62aafe8b",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.07.IfElse.no_topic_1",
+    "fileName" : "TeamAssignment.java",
+    "goalDescription" : "This program assigns a jersey to one of two teams, teamE if jersey number is even else to teamO",
+    "correctOutput" : "assigned to teamE \n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "f9fbcf33-a3c5-4ed1-a747-8aaa6624e725",
+      "number" : 1,
+      "content" : "public class TeamAssignment {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ebda37d0-5e34-4d84-8df2-53776a49abca",
+      "number" : 2,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "1c2a1507-072b-44c2-939a-2fa969b8506c",
+      "number" : 3,
+      "content" : "//Declare a variable called jersey_number to specify the jersey number",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d6c71548-bd39-4b19-9dc3-db428518c5c6",
+      "number" : 4,
+      "content" : "\t\tint jersey_number = 10;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3417f70f-f77e-4fc0-a082-b1126d60548c",
+      "number" : 5,
+      "content" : "//Check if the jersey jersey_number is even or odd and assign accordingly to a team .",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "12980976-71a5-4874-af80-4affe61e9481",
+      "number" : 6,
+      "content" : "\t\tif (jersey_number % 2 == 0) {",
+      "commentList" : [ "If condition checks if the remainder of the variable jersey_number divided by 2 is 0 or not.Becuase the remainder of 10 divided by 2 is 0, the jersey is assigned to teamE question_1: Please explain what does the following if-else statement does? answer_1: T If condition checks if the remainder of the variable jersey_number divided by 2 is 0 or not.Becuase the remainder of 10 divided by 2 is 0, the jersey is assigned to teamE" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "87648b05-e8d0-4e1e-a457-791885ae8abb",
+      "number" : 7,
+      "content" : "\t\t\tSystem.out.println(\"assigned to teamE \");",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "5474383f-c58c-49b2-a4d0-c520cce89e06",
+      "number" : 8,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2b9314e7-7230-4739-abdc-c348ddfc783e",
+      "number" : 9,
+      "content" : "\t\telse {",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "bd7f0c22-2264-4fdf-844b-e4f287f6c8f5",
+      "number" : 10,
+      "content" : "\t\t\tSystem.out.println(\"assigned to teamO \");",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "1137f55e-9f44-4556-ac45-2319761fd4af",
+      "number" : 11,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8cd102d0-6f8a-4d6a-96d7-5e26d7d12a7a",
+      "number" : 12,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "ae067bd6-d3cb-4c55-9c8d-42e405dbfea9",
+      "number" : 13,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "4a641725-51db-49e0-982a-f9a35dabb3a4",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.07.IfElse.no_topic_1",
+    "fileName" : "TemperatureConversion.java",
+    "goalDescription" : "Conversion of temperature from one scale to the other.",
+    "correctOutput" : "temperature : 100.00  deg  C\ntemperature : 212.00  deg  F",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "0906ce8d-d03a-4f3e-8348-0e79f88b2580",
+      "number" : 1,
+      "content" : "public class TemperatureConversion",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2e03d139-ef8c-4c40-b01a-e3b86c87fb29",
+      "number" : 2,
+      "content" : "{",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "dc960fa3-7f3c-41b0-a413-9317905c0db9",
+      "number" : 3,
+      "content" : "    public static void main( String[] args )",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "765693e9-0a3e-433e-a36b-2b1c632583c2",
+      "number" : 4,
+      "content" : "    {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "bb56b4fb-d2c4-4673-90ce-07a064311279",
+      "number" : 5,
+      "content" : "//Specify the current temperature scale, current temperature and initialise a variable to store the value",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0f18cc1e-becb-4ff1-b355-22e92a7ed7af",
+      "number" : 6,
+      "content" : "        char scale='C';",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7768f0f1-1864-4ba0-8d1e-7343a79c35d0",
+      "number" : 7,
+      "content" : "        double temp=100;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b4dd90ff-ff62-4b7a-b2f4-626a96154535",
+      "number" : 8,
+      "content" : "        double tempConverted=0.0;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f3278ad7-a406-4fa6-8667-cd6263606919",
+      "number" : 9,
+      "content" : "//Convert the temperature from one scale to another",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0af427ea-3ad3-4d59-8f78-69ee6bb583a1",
+      "number" : 10,
+      "content" : "        System.out.printf(\"temperature : %.2f %s %c\", temp,\" deg \",scale);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9f4baf98-d481-413b-be7e-56de46ac38ab",
+      "number" : 11,
+      "content" : "        if(scale=='C'){",
+      "commentList" : [ "The temperature is converted from one scale to scale. Because the current scale is in celcius, the temperature(100) in degree celcius is converted to degree fahreheit. question_1:Please eplain what does the following if-else statemnte does? answer_1:  The temperature is converted from one scale to scale. Because the current scale is in celcius, the temperature(100) in degree celcius is converted to degree fahreheit." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "755410c4-1786-42ce-987e-5913ef73a402",
+      "number" : 12,
+      "content" : "            tempConverted = ( temp + 40.0 ) * ( 9.0/5.0 ) - 40.0;",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "2a032840-e53b-42ae-83ca-5112541be8d5",
+      "number" : 13,
+      "content" : "            scale='F';",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "71c43c40-8cdc-4702-a85e-0f21b5bdc708",
+      "number" : 14,
+      "content" : "        }else if(scale=='F'){",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7630283e-b068-4caf-adf8-033f18eeabd6",
+      "number" : 15,
+      "content" : "            tempConverted = ( temp + 40.0 ) * ( 5.0/9.0 ) - 40.0;",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "49796712-5ae6-4937-9cc5-08ed8c413186",
+      "number" : 16,
+      "content" : "            scale='C';",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "1d05cddb-570e-4c90-b3ba-361a5b7855c5",
+      "number" : 17,
+      "content" : "        }else{",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0ff6a129-0a81-4568-b4ab-9fcfdee670d5",
+      "number" : 18,
+      "content" : "            System.out.println(\"Not a valid temperature scale\");",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "33432bcb-deba-4e4b-b888-ba998ea8f922",
+      "number" : 19,
+      "content" : "        }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "726bdba4-a5ef-4496-bf49-67b99de2dc7e",
+      "number" : 20,
+      "content" : "        System.out.println();",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "41f7285b-de39-434a-b43b-80a51ba8e3b8",
+      "number" : 21,
+      "content" : "        System.out.printf(\"temperature : %.2f %s %c\", tempConverted,\" deg \",scale);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e5511eb3-82a6-497a-ba0a-426e5c2740de",
+      "number" : 22,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "045ae009-9049-4bdc-b8d4-ae91c2082dc1",
+      "number" : 23,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "1694c8d1-1b5f-46bc-9697-ec7762fbd27f",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.07.IfElse.no_topic_1",
+    "fileName" : "Grades.java",
+    "goalDescription" : "Assign letter grades to a given score by comparing the test score with the test score range for a given grade",
+    "correctOutput" : "Grade = A\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "592fe08c-1c98-4a41-94d9-daf79a0196d8",
+      "number" : 1,
+      "content" : "public class Grades {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "645b3450-6fb8-4637-8197-39616853985b",
+      "number" : 2,
+      "content" : "    public static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "49c2f4be-cdf8-4bdf-afe4-f3b6f154b93c",
+      "number" : 3,
+      "content" : "//Specify the test score",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "13394ab7-f9e4-488d-9c0e-f347b89c3749",
+      "number" : 4,
+      "content" : "        int testScore = 90;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7b00fb71-13f7-405a-b7a7-d55701aee713",
+      "number" : 5,
+      "content" : "        char grade;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "63b1cdcd-7aff-4916-ac76-a964765560b4",
+      "number" : 6,
+      "content" : "//assign the grade to a given test score.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6dbc7c47-a0ea-4b16-a2f8-6248e81559bb",
+      "number" : 7,
+      "content" : "        if (testScore >= 90) {",
+      "commentList" : [ "The if-else condition compares the testScore with different values and assigns an appopriate letter grade. Since the value of test score is 90, it is assigned. question_1: Please explain what does the follwoing if-else block do? answer_1: The if-else condition compares the testScore with different values and assigns an appopriate letter grade. Since the value of test score is 90, it is assigned to grade A." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1ad008d2-b984-417f-b301-bb1ebf6a6eb1",
+      "number" : 8,
+      "content" : "            grade = 'A';",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "41548adc-17df-42e8-b37b-361d65a68fcd",
+      "number" : 9,
+      "content" : "        } else if (testScore >= 80) {",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a1d80b7b-bd7a-4106-a864-8197b706caa3",
+      "number" : 10,
+      "content" : "            grade = 'B';",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "74b37844-52d8-413c-aa39-18bbe9c4981f",
+      "number" : 11,
+      "content" : "        } else if (testScore >= 70) {",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e070b73d-6fa3-401a-8554-5bd67dd1fd79",
+      "number" : 12,
+      "content" : "            grade = 'C';",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "9253c79f-5c9c-416b-888d-2c4e3f759378",
+      "number" : 13,
+      "content" : "        } else {",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9255996e-ed30-402c-8db1-f8e21f20ffd3",
+      "number" : 14,
+      "content" : "            grade = 'F';",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "c3e311cc-673c-4501-80f9-b77ff3d434bd",
+      "number" : 15,
+      "content" : "        }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5e8a7bff-0c06-4bc9-aed9-c5d6157ca2fc",
+      "number" : 16,
+      "content" : "        System.out.println(\"Grade = \" + grade);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c0925836-5bee-44fc-8198-87b6503e481e",
+      "number" : 17,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "241ff4ce-b3fa-4bad-a190-1dac7ab7afb1",
+      "number" : 18,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

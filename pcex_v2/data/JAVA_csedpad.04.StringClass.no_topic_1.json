@@ -1,0 +1,140 @@
+{
+  "id" : "5d60577a-e080-4934-91cd-d764afde3c3d",
+  "language" : "JAVA",
+  "activityName" : "csedpad.04.StringClass.no_topic_1",
+  "activityGoals" : [ {
+    "id" : "4d51deb1-e757-4128-b483-92b9137ad94e",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.04.StringClass.no_topic_1",
+    "fileName" : "StringCompare.java",
+    "goalDescription" : "Given two names of two places, the program checks if they are equal in length.",
+    "correctOutput" : "false\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "f3c7ce1f-9822-4150-8ea4-c497a984324e",
+      "number" : 1,
+      "content" : "public class StringCompare {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ab6dcbe7-e0e2-43cb-a89c-b4f296965fa5",
+      "number" : 2,
+      "content" : "  public static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "bf4045e7-6219-49ed-9aa1-de53b0b926c1",
+      "number" : 3,
+      "content" : "//Declare two variables called first_place and second_place to specify the name of the places.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1c19c5a0-fcf9-4695-aaa4-51e1c6f21f18",
+      "number" : 4,
+      "content" : "    String first_place = \"Memphis\";",
+      "commentList" : [ "String variable is declared using the keyword String. question_1: How is string variable declared? answer_1: String variable is declared using the keyword String." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3acb6a0c-6a31-4925-b96e-2ae08f23c811",
+      "number" : 5,
+      "content" : "    String second_place = \"Nashille\";",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d8da7823-3f72-4110-ac2b-89e1469c1c4b",
+      "number" : 6,
+      "content" : "//Check whether two places name are equal in length or not and prints the result.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "497a06e8-5ef9-4bde-9ffb-e5206731573a",
+      "number" : 7,
+      "content" : "    System.out.println(second_place.equals(first_place));",
+      "commentList" : [ "Prints the result of the string comparision. question_1: Please explain what the following code block does?. answer_1: Prints the result of the string comparision." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8a915f1f-59d7-45fa-a809-3b50d1c04b2f",
+      "number" : 8,
+      "content" : "  }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "56f4c854-7b06-415a-8cc4-50d34f8de706",
+      "number" : 9,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "53dae9a2-af5e-4574-be30-627d40e4be9b",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.04.StringClass.no_topic_1",
+    "fileName" : "StringLength.java",
+    "goalDescription" : "Given a person name, the program finds out the length, i.e., the number of characters, of the name.",
+    "correctOutput" : "Length of Lebron James is: 12\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "668d3114-5047-4366-a243-73ef5091a3ac",
+      "number" : 1,
+      "content" : "public class StringLength {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "1a4a8a36-0f29-4186-8ab8-76cdba8f8751",
+      "number" : 2,
+      "content" : "  public static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "7d816e94-f477-4f35-8649-03feccd3ab83",
+      "number" : 3,
+      "content" : "//Declare a variable called person_name to hold name of a person.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b249ae37-5886-4b73-80b3-5c3947111a98",
+      "number" : 4,
+      "content" : "    String person_name = \"Lebron James\";",
+      "commentList" : [ "String variable is declared using the keyword String. question_1: How is string variable declared? answer_1: String variable is declared using the keyword String." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "aaf93f87-5397-4216-ad49-1c2621b7fc02",
+      "number" : 5,
+      "content" : "//Find the length of the name of a person and print out the result.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "19ac433a-8c5a-4832-87b8-a3c40a68dba7",
+      "number" : 6,
+      "content" : "    System.out.println(\"Length of \" + person_name + \" is: \" + person_name.length());",
+      "commentList" : [ "Prints the length of the variable person_name. question_1: Please explain what the following code block does?. answer_1: Prints the length of the variable person_name." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "35b69c9f-c4dc-4edd-b7ab-1db9a11b829f",
+      "number" : 7,
+      "content" : "  }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "ac4e0717-d464-4dc4-9f87-f2ef280a023d",
+      "number" : 8,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

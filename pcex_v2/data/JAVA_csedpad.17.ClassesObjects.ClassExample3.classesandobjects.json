@@ -1,0 +1,76 @@
+{
+  "id" : "2936a5cb-afb7-4acc-9d87-b60e59f4f814",
+  "language" : "JAVA",
+  "activityName" : "csedpad.17.ClassesObjects.ClassExample3.classesandobjects",
+  "activityGoals" : [ {
+    "id" : "ad09dff3-87f6-4a06-8214-703f00aeda26",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.17.ClassesObjects.ClassExample3.classesandobjects",
+    "fileName" : "GroceriesDetail.java",
+    "goalDescription" : "This program calls Groceries static and instance method by creating new object of Groceries",
+    "correctOutput" : "/GroceriesDetail.java:4: error: cannot find symbol\n\t\tGroceries.onlineGroceries();\n\t\t^\n  symbol:   variable Groceries\n  location: class GroceriesDetail\n/GroceriesDetail.java:6: error: cannot find symbol\n\t    Groceries otherGroceries = new Groceries();\n\t    ^\n  symbol:   class Groceries\n  location: class GroceriesDetail\n/GroceriesDetail.java:6: error: cannot find symbol\n\t    Groceries otherGroceries = new Groceries();\n\t                                   ^\n  symbol:   class Groceries\n  location: class GroceriesDetail\n3 errors\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "469df45d-2d98-4329-9f6b-ddb2b5367348",
+      "number" : 1,
+      "content" : "class GroceriesDetail {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "548f2959-5be9-45b4-bb97-6972aabaae1c",
+      "number" : 2,
+      "content" : "  \tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "2519d00a-eb3a-4afe-a1c3-061996734f6a",
+      "number" : 3,
+      "content" : "//Call a static method from Groceries. This requires a class name in front of the static method name, i.e; here Groceries.onlineGroceries() calls the static method of Groceries.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5d6524d2-d3c9-4076-a71d-9f412f7c8b60",
+      "number" : 4,
+      "content" : "\t\tGroceries.onlineGroceries();",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3e1955f4-4394-4df9-96af-74170b6de4c1",
+      "number" : 5,
+      "content" : "//To create an object of Groceries, we need to specify the class name, followed by the object name, and use the keyword new.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f363c96e-67a8-480a-8c1e-16038cb21cc2",
+      "number" : 6,
+      "content" : "\t    Groceries otherGroceries = new Groceries();",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ea4d8760-c0a7-4215-bd0b-3a0e6e385064",
+      "number" : 7,
+      "content" : "\t    otherGroceries.otherGroceries(); ",
+      "commentList" : [ "Calls the instance method question_1: Why it needs an object of the class to access the instance method? answer_1: To call the instance method it requires an object of the class in front of the method to access it." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "aec88440-5dc4-4afd-8418-7343f46daca0",
+      "number" : 8,
+      "content" : "  \t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "fad6fbcc-63f0-4b2a-9838-e3bae17e6a24",
+      "number" : 9,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

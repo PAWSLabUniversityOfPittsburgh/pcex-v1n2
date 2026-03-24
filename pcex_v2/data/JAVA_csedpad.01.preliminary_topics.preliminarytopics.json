@@ -1,0 +1,82 @@
+{
+  "id" : "59026625-5a1f-45cb-854a-15629f73ef5d",
+  "language" : "JAVA",
+  "activityName" : "csedpad.01.preliminary_topics.preliminarytopics",
+  "activityGoals" : [ {
+    "id" : "d8e10327-00c0-489a-aec4-3bfe8d194f20",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.01.preliminary_topics.preliminarytopics",
+    "fileName" : "ComputeAreaWithConstan.java",
+    "goalDescription" : "This program cacluates the area of circle.",
+    "correctOutput" : "/ComputeAreaWithConstan.java:1: error: class ComputeAreaWithConstant is public, should be declared in a file named ComputeAreaWithConstant.java\npublic class ComputeAreaWithConstant {\n       ^\n1 error\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "be6568fd-d340-481e-8f7b-48a300c99758",
+      "number" : 1,
+      "content" : "public class ComputeAreaWithConstant {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "020f50b9-d254-46b1-a760-94d950ab77ad",
+      "number" : 2,
+      "content" : "  public static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d511cb13-1dbf-4276-bbba-e5c7a2e76164",
+      "number" : 3,
+      "content" : "//declares the variable to store value of PI, radius and area of circle.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "136e1b01-d58d-47d2-9736-2cf74eaeae6b",
+      "number" : 4,
+      "content" : "    final double PI = 3.14159; // Declare a constant // final keyword is used to declare constant",
+      "commentList" : [ "final keyword is used to declare constant question_1: Why is final keyword used for ? answer_1: final keyword is used to declare constant" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d06ee0e3-c78b-4889-91fa-6abdc0de0121",
+      "number" : 5,
+      "content" : "    double radius = 5.8; // variable, primitive data type",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c8b4319a-2b0d-4ffc-ad49-7fb5778be7c4",
+      "number" : 6,
+      "content" : "//Cacluate the Area of cirlce and prints the value",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1c6174e7-2e2d-43e6-85d5-4f9a6a09f19f",
+      "number" : 7,
+      "content" : "    double area = radius * radius * PI;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f8541493-fd77-4515-85fc-73c4bfc6f3fe",
+      "number" : 8,
+      "content" : "    System.out.printf(\"The area for the circle of radius %.2f is %.2f \", radius, area);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d815db24-495f-4562-b614-877b749c040d",
+      "number" : 9,
+      "content" : "  }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "20561e58-404f-4f3a-9b3e-1cc2b503abe2",
+      "number" : 10,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

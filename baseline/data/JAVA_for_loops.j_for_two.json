@@ -1,0 +1,266 @@
+{
+  "id" : "4949a0b9-f338-4403-b57b-15019bc02868",
+  "language" : "JAVA",
+  "activityName" : "for_loops.j_for_two",
+  "activityGoals" : [ {
+    "id" : "bada85fe-c19f-4f40-ae07-a8ed71b3b980",
+    "name" : "Printing Consecutive Numbers Within a Specified Range (Case 1) ",
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "for_loops.j_for_two",
+    "fileName" : "JForTwo1.java",
+    "goalDescription" : "Construct a program that prints a sequence of numbers from 1 (inclusive) to 9 (inclusive).",
+    "correctOutput" : "1\n2\n3\n4\n5\n6\n7\n8\n9\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "155e42a6-fa0c-46b6-926d-4b49e91cf3e5",
+      "number" : 1,
+      "content" : "public class JForTwo1 {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "5f846569-3fb9-4756-938b-fddab10f6b13",
+      "number" : 2,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "87537467-d94e-4d94-a8d6-2ae3d77216a6",
+      "number" : 3,
+      "content" : "\t\t//Step 1: Iterate through the numbers in the sequence",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e4118556-ebd0-4d88-aea3-0133c7b0bcbc",
+      "number" : 4,
+      "content" : "\t\tfor (int num = 1; num <= 9; num++) {",
+      "commentList" : [ "We need to repeat printing the numbers that are in a sequence from 1 (inclusive) to 9 (inclusive). To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop 9 times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop. Here, we want the for loop to start counting from 1 with every integer number up to (including) 9.<br><br>To do this, we initialize variable num to 1, loop until reaching 9 (inclusive), and increment num by 1 after each iteration of the loop.", "In the first part of the loop header, we define a control variable num and initialize it to 1. In the second part of the loop header, we test whether the control variable has reached the termination threshold. The loop is repeated if the control variable is less than or equal to 9 and terminates when the control variable reaches 10. In the third part of the loop header, we increment the control variable by 1 after each iteration of the loop.", "Note that the first part is executed once before the loop starts, the second part is executed before each iteration, and the third part is executed after each iteration of the loop.<br><br>Also note that the increment operator (++) adds 1 to the value of variable num and the result is stored back into the variable num. Therefore, it is functionally equivalent to the statement num = num + 1. " ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3c7009ce-f772-4dec-8a50-011cdee7ad68",
+      "number" : 5,
+      "content" : "\t\t\t//Step 1.1: Print each number in the sequence",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "c1e27296-89b0-421d-8f05-6f8377f4fa71",
+      "number" : 6,
+      "content" : "\t\t\tSystem.out.println(num);",
+      "commentList" : [ "This statement prints each number in the sequence to the default standard output stream. Each printed value is followed by the end-of-line character at the end." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "b426da0d-002a-434b-925b-b6b31dc43a79",
+      "number" : 7,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3c0787fc-5131-4056-bac6-d78f89874160",
+      "number" : 8,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "7f8f5be8-9ed6-4bd5-aa0d-1a009fb2c67a",
+      "number" : 9,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "a263f24f-c985-45c4-91aa-352443868b5f",
+      "line" : {
+        "id" : "3341655d-71d3-4193-a0c9-e67123c8a028",
+        "number" : 0,
+        "content" : "for (int num = 0; num < 10; num++) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "8a66ac05-607d-40f4-9083-6440cfdaa081",
+      "line" : {
+        "id" : "e59e81cd-9570-4b8a-8c45-c71943b0a2c6",
+        "number" : 0,
+        "content" : "for (int num = 1; num <= 10; num++) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "7c523aae-8b65-4a07-855b-2af0d0b81fc7",
+      "line" : {
+        "id" : "ed36dbd1-8704-4cc5-a7cb-2c04ff18a246",
+        "number" : 0,
+        "content" : "for (int num = 0; num <= 9; num++) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "c28e85ef-fe89-41ba-8104-bda2700b8b39",
+      "line" : {
+        "id" : "ba551cfb-85f9-4f2f-ab4f-06919fae749d",
+        "number" : 0,
+        "content" : "for (int num = 10; num < 0; num++) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "14d2aae1-f140-4a4c-af49-22b2c675b8d2",
+      "line" : {
+        "id" : "e4118556-ebd0-4d88-aea3-0133c7b0bcbc",
+        "number" : 4,
+        "content" : "\t\tfor (int num = 1; num <= 9; num++) {",
+        "commentList" : [ "We need to repeat printing the numbers that are in a sequence from 1 (inclusive) to 9 (inclusive). To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop 9 times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop. Here, we want the for loop to start counting from 1 with every integer number up to (including) 9.<br><br>To do this, we initialize variable num to 1, loop until reaching 9 (inclusive), and increment num by 1 after each iteration of the loop.", "In the first part of the loop header, we define a control variable num and initialize it to 1. In the second part of the loop header, we test whether the control variable has reached the termination threshold. The loop is repeated if the control variable is less than or equal to 9 and terminates when the control variable reaches 10. In the third part of the loop header, we increment the control variable by 1 after each iteration of the loop.", "Note that the first part is executed once before the loop starts, the second part is executed before each iteration, and the third part is executed after each iteration of the loop.<br><br>Also note that the increment operator (++) adds 1 to the value of variable num and the result is stored back into the variable num. Therefore, it is functionally equivalent to the statement num = num + 1. " ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need to repeat printing the numbers that are in a sequence from 1 (inclusive) to 9 (inclusive). To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop 9 times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop. Here, we want the for loop to start counting from 1 with every integer number up to (including) 9.<br><br>To do this, we initialize variable num to 1, loop until reaching 9 (inclusive), and increment num by 1 after each iteration of the loop.", "In the first part of the loop header, we define a control variable num and initialize it to 1. In the second part of the loop header, we test whether the control variable has reached the termination threshold. The loop is repeated if the control variable is less than or equal to 9 and terminates when the control variable reaches 10. In the third part of the loop header, we increment the control variable by 1 after each iteration of the loop.", "Note that the first part is executed once before the loop starts, the second part is executed before each iteration, and the third part is executed after each iteration of the loop.<br><br>Also note that the increment operator (++) adds 1 to the value of variable num and the result is stored back into the variable num. Therefore, it is functionally equivalent to the statement num = num + 1. " ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "0438cacf-ca5f-4135-99fa-bcb0714a3533",
+    "name" : "Printing Consecutive Numbers Within a Specified Range (Case 2) ",
+    "order" : 1,
+    "language" : "JAVA",
+    "activityName" : "for_loops.j_for_two",
+    "fileName" : "JForTwo2.java",
+    "goalDescription" : "Construct a program that prints a sequence of numbers from 8 (inclusive) to 14 (inclusive).",
+    "correctOutput" : "8\n9\n10\n11\n12\n13\n14\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "f50fb047-734e-42bc-bbca-2319cfddade4",
+      "number" : 1,
+      "content" : "public class JForTwo2 {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "8ccae054-eb5d-4be7-a0ad-0bb6b89342c5",
+      "number" : 2,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "4a1d58cc-8d32-4eba-997e-fed6cba497fa",
+      "number" : 3,
+      "content" : "\t\t//Step 1: Iterate through the numbers in the sequence",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1b63a6b7-bb8b-4b89-9d69-a38be28bb33e",
+      "number" : 4,
+      "content" : "\t\tfor (int num = 8; num <= 14; num++) {",
+      "commentList" : [ "We need to repeat printing the numbers that are in a sequence from 8 (inclusive) to 14 (inclusive). To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop 7 times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop. Here, we want the for loop to start counting from 8 with every integer number up to (including) 14.<br><br>To do this, we initialize variable num to 8, loop until reaching 14 (inclusive), and increment num by 1 after each iteration of the loop.", "In the first part of the loop header, we define a control variable num and initialize it to 8. In the second part of the loop header, we test whether the control variable has reached the termination threshold. The loop is repeated if the control variable is less than or equal to 14 and terminates when the control variable reaches 15. In the third part of the loop header, we increment the control variable by 1 after each iteration of the loop.", "Note that the first part is executed once before the loop starts, the second part is executed before each iteration, and the third part is executed after each iteration of the loop.<br><br>Also note that the increment operator (++) adds 1 to the value of variable num and the result is stored back into the variable num. Therefore, it is functionally equivalent to the statement num = num + 1. " ],
+      "indentLevel" : 2
+    }, {
+      "id" : "dbf5b9db-a145-426a-bf62-8c3283d80461",
+      "number" : 5,
+      "content" : "\t\t\t//Step 1.1: Print each number in the sequence",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "9048139b-d5cc-4cc3-8a13-645b3fee4f36",
+      "number" : 6,
+      "content" : "\t\t\tSystem.out.println(num);",
+      "commentList" : [ "This statement prints each number in the sequence to the default standard output stream. Each printed value is followed by the end-of-line character at the end." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "4a910aa6-2ada-4b31-872f-6d0af2380fbe",
+      "number" : 7,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c9123f87-83a6-40b9-b3b5-3a589a5b76e5",
+      "number" : 8,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "9158093f-429e-4936-8073-c6a91f97e48e",
+      "number" : 9,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "459d9e8e-f8c5-4992-8128-1104dc9bd538",
+      "line" : {
+        "id" : "9030ad1e-0c85-42fe-a4c0-1ada50c3dbd7",
+        "number" : 0,
+        "content" : "for (int num = 8; num < 16; num++) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "d177bccc-a4ac-432e-b0b8-81691d4bc1a0",
+      "line" : {
+        "id" : "a24e510a-3dd9-448a-ba87-04a735057b62",
+        "number" : 0,
+        "content" : "for (int num = 8; num <= 15; num++) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "fb0815f9-6337-4acd-8d68-47a0e3bb3e03",
+      "line" : {
+        "id" : "676598df-ab05-4328-8018-dcdbed5d2aba",
+        "number" : 0,
+        "content" : "for (int num = 7; num <= 14; num++) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "643be7b9-b648-442c-8058-92e24e570b60",
+      "line" : {
+        "id" : "0fceb11c-0f97-4edc-af9c-caa47a4d40ec",
+        "number" : 0,
+        "content" : "for (int num = 9; num < 15; num++) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "7cec82ae-e875-412f-8653-64132d146977",
+      "line" : {
+        "id" : "1b63a6b7-bb8b-4b89-9d69-a38be28bb33e",
+        "number" : 4,
+        "content" : "\t\tfor (int num = 8; num <= 14; num++) {",
+        "commentList" : [ "We need to repeat printing the numbers that are in a sequence from 8 (inclusive) to 14 (inclusive). To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop 7 times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop. Here, we want the for loop to start counting from 8 with every integer number up to (including) 14.<br><br>To do this, we initialize variable num to 8, loop until reaching 14 (inclusive), and increment num by 1 after each iteration of the loop.", "In the first part of the loop header, we define a control variable num and initialize it to 8. In the second part of the loop header, we test whether the control variable has reached the termination threshold. The loop is repeated if the control variable is less than or equal to 14 and terminates when the control variable reaches 15. In the third part of the loop header, we increment the control variable by 1 after each iteration of the loop.", "Note that the first part is executed once before the loop starts, the second part is executed before each iteration, and the third part is executed after each iteration of the loop.<br><br>Also note that the increment operator (++) adds 1 to the value of variable num and the result is stored back into the variable num. Therefore, it is functionally equivalent to the statement num = num + 1. " ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need to repeat printing the numbers that are in a sequence from 8 (inclusive) to 14 (inclusive). To do this, we need to use a loop structure. We use for loops instead of a while loop because we need to repeat the loop 7 times, and for loops are best-suited in cases like this when we know ahead of time the number of times that we need to repeat the loop. Here, we want the for loop to start counting from 8 with every integer number up to (including) 14.<br><br>To do this, we initialize variable num to 8, loop until reaching 14 (inclusive), and increment num by 1 after each iteration of the loop.", "In the first part of the loop header, we define a control variable num and initialize it to 8. In the second part of the loop header, we test whether the control variable has reached the termination threshold. The loop is repeated if the control variable is less than or equal to 14 and terminates when the control variable reaches 15. In the third part of the loop header, we increment the control variable by 1 after each iteration of the loop.", "Note that the first part is executed once before the loop starts, the second part is executed before each iteration, and the third part is executed after each iteration of the loop.<br><br>Also note that the increment operator (++) adds 1 to the value of variable num and the result is stored back into the variable num. Therefore, it is functionally equivalent to the statement num = num + 1. " ]
+    } ],
+    "alternatives" : [ {
+      "id" : "67dfe968-42c4-44fc-9b84-6f6d9a0f3ace",
+      "alternativeTileIds" : "0fceb11c-0f97-4edc-af9c-caa47a4d40ec",
+      "output" : "9\n10\n11\n12\n13\n14\n",
+      "userInput" : ""
+    }, {
+      "id" : "b9dc8c00-951c-457e-bd97-611398bc04d2",
+      "alternativeTileIds" : "a24e510a-3dd9-448a-ba87-04a735057b62",
+      "output" : "8\n9\n10\n11\n12\n13\n14\n15\n",
+      "userInput" : ""
+    }, {
+      "id" : "e1eaea31-ad66-40f6-a2bf-7b3918604d36",
+      "alternativeTileIds" : "9030ad1e-0c85-42fe-a4c0-1ada50c3dbd7",
+      "output" : "8\n9\n10\n11\n12\n13\n14\n15\n",
+      "userInput" : ""
+    }, {
+      "id" : "76d15e15-527b-4c85-9765-ade0cce17df9",
+      "alternativeTileIds" : "676598df-ab05-4328-8018-dcdbed5d2aba",
+      "output" : "7\n8\n9\n10\n11\n12\n13\n14\n",
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

@@ -1,0 +1,387 @@
+{
+  "id" : "30a94d34-bc00-44fc-9e04-6f8e1941c083",
+  "language" : "PYTHON",
+  "activityName" : "py_if_else_grade",
+  "activityGoals" : [ {
+    "id" : "d0ff07e5-4122-41c4-b887-6f50a8defa0a",
+    "name" : "Determining the Letter Grade Of a Student",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_if_else_grade",
+    "fileName" : "py_ifelseif_grade1.py",
+    "goalDescription" : "Construct a program that receives a score from the user and determines the grade as follows:\\nA for scores ≥ 90\\nB for scores ≥ 80\\nC for scores ≥ 70\\nD for scores ≥ 60\\nF for scores < 60\\n",
+    "correctOutput" : "Enter a score: \nGrade = C",
+    "userInputList" : [ "75" ],
+    "userInput" : "75",
+    "lineList" : [ {
+      "id" : "1a205723-4986-4d06-a56d-88010f3cf30c",
+      "number" : 1,
+      "content" : "#Step 1: Read the score ",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "873ca802-6dbf-4952-8f1e-6da95c196ddb",
+      "number" : 2,
+      "content" : "text = input(\"Enter a score: \") ",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the score, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "5b074ff1-6d9a-43bf-97ea-778d87127837",
+      "number" : 3,
+      "content" : "score = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9b500086-3759-47af-aa87-178e3cb189f0",
+      "number" : 4,
+      "content" : "#Step 2: Determine the grade for the score ",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "db9d9d88-59ee-4655-89e4-f82adddb79ce",
+      "number" : 5,
+      "content" : "if score >= 90 : ",
+      "commentList" : [ "We have 5 possible letter grades that are A, B, C, D, and F. We could determine the letter grade for the score by performing four tests that check whether the score range matches the grade A, B, C, or D. If all of these tests fail, then we could conclude that the grade is F.<br><br>The conditions that we want to use to test the score range are not mutually exclusive (i.e., more than one of the conditions can be true, for example, if the score is 85, all the conditions that test whether the score is greater than or equal to 60, 70, and 80 evaluate to true) therefore, the order that we perform these tests matters and we should test the general conditions only after we have tested the specific conditions first. The most specific condition that we have is the one that tests whether the score is greater than or equal to 90. The second most specific condition that we have is the one that tests whether the score is greater than or equal to 80, and so on. We use if-else if statements instead of sequential if statements because we should stop performing the tests as soon as we find the test that evaluates to true.<br>Based on what is explained above, we need to first test if the score is greater than or equal to 90.", "To check if the letter grade is A, we need to check whether the score is greater than or equal to 90.", "If the score is greater than or equal to 90, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "eaefbe81-b71f-42d5-b218-b7af1be8a1f0",
+      "number" : 6,
+      "content" : "    grade = \"A\"",
+      "commentList" : [ "This statement assigns A to the grade (only if score is greater than or equal to 90)." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "9a34fc8d-1a6f-4801-ad5c-413a1acf7d1a",
+      "number" : 7,
+      "content" : "elif score >= 80 :",
+      "commentList" : [ "If the first test fails (i.e., when score is less than 90), we need to test if the score is greater than or equal to 80.", "If the first test fails (i.e., when score is less than 90), the body of the previous if statement will not be executed, instead the program jumps to this else if statement, where we test whether the score is greater than or equal to 80.<br><br>If score is greater than or equal to 80, then the body of the else if statement is executed. Otherwise, the body of the else if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a111efcc-da98-4599-ba46-650bb3f363da",
+      "number" : 8,
+      "content" : "    grade = \"B\"",
+      "commentList" : [ "This statement assigns B to the grade only if the first if statement is false (i.e., when score is less than 90) and the else if statement is true (i.e., when score is greater than or equal to 80)." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e7e08cf9-461c-4dbb-b540-1387747c5e5c",
+      "number" : 9,
+      "content" : "elif score >= 70 :",
+      "commentList" : [ "If all of the above tests fail, we need to test if the score is greater than or equal to 70.", "If all of the above tests fail, the body of the previous else if statement will not be executed, instead the program jumps to this else if statement, where we test whether the score is greater than or equal to 70.<br><br>If score is greater than or equal to 70, then the body of this else if statement gets executed. Otherwise, the body of this else if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "1ba825ba-74ce-434b-9310-ccf8fc610c75",
+      "number" : 10,
+      "content" : "    grade = \"C\"",
+      "commentList" : [ "This statement assigns C to the grade only if the previous tests fail, i.e., when the score is greater than or equal to 70 but less than 80." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "3c663641-7483-4e8d-bee7-66ca3fe1423d",
+      "number" : 11,
+      "content" : "elif score >= 60 :",
+      "commentList" : [ "If all of the above tests fail, we need to test if the score is greater than or equal to 60.", "If all of the above tests fail, the body of the previous else if statement will not be executed, instead the program jumps to this else if statement, where we test whether the score is greater than or equal to 60.<br><br>If score is greater than or equal to 60, then the body of this else if statement gets executed. Otherwise, the body of this else if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "88fb214a-6e2b-46bc-b881-97a35b034627",
+      "number" : 12,
+      "content" : "    grade = \"D\"",
+      "commentList" : [ "This statement assigns D to the grade only if the previous tests fail, i.e., when the score is greater than or equal to 60 but less than 70." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b8dfb1dd-79ab-43d4-8cb3-719ff1d7eaa5",
+      "number" : 13,
+      "content" : "else :",
+      "commentList" : [ "We need to end the above if-else if statements with an else statement that its body is executed when none of the above tests are true, that is when the score is less than 60.", "The body of the else statement gets executed only if the score is less than 60.", "Note than when we end series of if-else if statements with an else statement, we make sure to execute the body of exactly one of those statements." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "cd1de726-abef-4206-9fac-d0644fda7971",
+      "number" : 14,
+      "content" : "    grade = \"F\"",
+      "commentList" : [ "This statement assigns F to the grade only if all of the previous tests fail, i.e., when the score is less than 60." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "55c5ad15-ce40-4195-ac2d-2d229c2ce014",
+      "number" : 15,
+      "content" : "#Step 3: Print the grade",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "768b6e95-25ff-49dc-9db9-7713781ad7a0",
+      "number" : 16,
+      "content" : "print(\"Grade =\", grade)    ",
+      "commentList" : [ "This statement prints to the default standard output stream the text \"Grade =\" and the value of variable grade.<br>The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "4bfddc5f-a50d-45d8-a04f-84dc368d2ccd",
+      "line" : {
+        "id" : "d7755e51-f110-4fca-a50e-ef74ba254be5",
+        "number" : 0,
+        "content" : "elif score < 70 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "dcc32c19-cbe6-4fc4-88da-21500cf15019",
+      "line" : {
+        "id" : "f89f07f0-c4b0-48fe-81c5-f4b1eed12edc",
+        "number" : 0,
+        "content" : "if score < 60 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "0b8c253a-0db5-4cde-a635-576cb493f768",
+      "line" : {
+        "id" : "e920e38b-6a2f-4f1c-a639-43904e87f2c4",
+        "number" : 0,
+        "content" : "if score >= 60 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "cc40344c-b647-43df-bcef-f049a26b67f4",
+      "line" : {
+        "id" : "8017625d-51a6-47c2-8f5a-968f92e07395",
+        "number" : 0,
+        "content" : "if score < 70 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "17a5a758-faa8-4ca0-921d-89d11e345328",
+      "line" : {
+        "id" : "e7e08cf9-461c-4dbb-b540-1387747c5e5c",
+        "number" : 9,
+        "content" : "elif score >= 70 :",
+        "commentList" : [ "If all of the above tests fail, we need to test if the score is greater than or equal to 70.", "If all of the above tests fail, the body of the previous else if statement will not be executed, instead the program jumps to this else if statement, where we test whether the score is greater than or equal to 70.<br><br>If score is greater than or equal to 70, then the body of this else if statement gets executed. Otherwise, the body of this else if statement is skipped." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "If all of the above tests fail, we need to test if the score is greater than or equal to 70.", "If all of the above tests fail, the body of the previous else if statement will not be executed, instead the program jumps to this else if statement, where we test whether the score is greater than or equal to 70.<br><br>If score is greater than or equal to 70, then the body of this else if statement gets executed. Otherwise, the body of this else if statement is skipped." ]
+    }, {
+      "id" : "50aebbe5-3704-4b88-83e6-5a5954c9c3e8",
+      "line" : {
+        "id" : "3c663641-7483-4e8d-bee7-66ca3fe1423d",
+        "number" : 11,
+        "content" : "elif score >= 60 :",
+        "commentList" : [ "If all of the above tests fail, we need to test if the score is greater than or equal to 60.", "If all of the above tests fail, the body of the previous else if statement will not be executed, instead the program jumps to this else if statement, where we test whether the score is greater than or equal to 60.<br><br>If score is greater than or equal to 60, then the body of this else if statement gets executed. Otherwise, the body of this else if statement is skipped." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "If all of the above tests fail, we need to test if the score is greater than or equal to 60.", "If all of the above tests fail, the body of the previous else if statement will not be executed, instead the program jumps to this else if statement, where we test whether the score is greater than or equal to 60.<br><br>If score is greater than or equal to 60, then the body of this else if statement gets executed. Otherwise, the body of this else if statement is skipped." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "1f7412c7-4279-4127-85b3-6149952b1bdd",
+    "name" : "Converting the Letter Grade of a Student to It's Numeric Range",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_if_else_grade",
+    "fileName" : "py_ifelseif_grade2.py",
+    "goalDescription" : "Construct a program that receives a grade from the user and prints the numeric range for that grade using the following grading rules:\\nA for scores ≥ 90\\nB for scores ≥ 80\\nC for scores ≥ 70\\nD for scores ≥ 60\\nF for scores < 60\\nFor example, if the user enters the grade D, the program prints \"Score is in range [60-70)\". ",
+    "correctOutput" : "Enter a grade letter in uppercase: \nScore is in range [80-90).",
+    "userInputList" : [ "B" ],
+    "userInput" : "B",
+    "lineList" : [ {
+      "id" : "79d8ada2-6adc-4aa4-86d3-b4baea08c2d8",
+      "number" : 1,
+      "content" : "#Step 1: Read the letter grade",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "751395b8-44e9-4d93-8072-19ac05fbfc92",
+      "number" : 2,
+      "content" : "grade = input(\"Enter a grade letter in uppercase: \") ",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter a grade (in uppercase), then reads the text entered by the user and places it in the variable grade. The value that will be stored in variable grade is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a9215f4e-55f3-45e9-9f9a-9c39c88ed1d2",
+      "number" : 3,
+      "content" : "#Step 2: Determine and print the numeric range for the input letter grade",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ff9374d8-46e6-4161-b593-854da3b7bd60",
+      "number" : 4,
+      "content" : "if grade == \"A\" : ",
+      "commentList" : [ "We have 5 possible letter grades that are A, B, C, D, and F. We could determine the score range by testing whether the letter grade matches the grade A, B, C, or D. If all of these tests fail, then we could conclude that the grade is F.<br><br>The conditions that we want to use to test what is the letter grade are mutually exclusive (i.e., one and only one condition can be true) therefore, the order that we perform these tests does not matter. Also, it's better to use if-else if statements instead of sequential if statements because each grade corresponds to only one score range and once we find the matching grade, we don't need to perform more tests.<br>In this program, we first test if the grade is A.", "To test if the grade is A, we need to compare the grade with string A using the == operator.<br><br>Note that we assign the input received from the user to variable grade. Therefore variable grade has a string value.", "If the grade is equal to A (including case), then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0fea7615-01de-4c03-bb19-2a2fd5466b0c",
+      "number" : 5,
+      "content" : "    print(\"Score is greater than or equal 90.\")",
+      "commentList" : [ "This statement prints that the score is greater than or equal to 90. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e617ff60-2784-4ee2-9eca-b19358cbad6a",
+      "number" : 6,
+      "content" : "elif grade == \"B\" :",
+      "commentList" : [ "If the first test failed (i.e., when grade is not A), we test if the grade is B.", "To test if the grade is B, we need to compare the grade with string B using the == operator.<br><br>Note that we assign the input received from the user to variable grade. Therefore variable grade has a string value.", "If the grade is not equal to A (including case), then the body of the previous if statement will not be executed, instead the program jumps to this else if statement, where we test whether the grade is B.<br><br>If the grade is B (including case), The body of this else if statement gets executed. Otherwise, the body of this else if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "4a67a5af-a7e1-4200-b8d5-1935183faace",
+      "number" : 7,
+      "content" : "    print(\"Score is in range [80-90).\")",
+      "commentList" : [ "This statement prints that the score is in range [80-90). The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "871d49e2-f8f5-4170-8dbc-7a761e9c6d98",
+      "number" : 8,
+      "content" : "elif grade == \"C\" :",
+      "commentList" : [ "If all of the above tests fail, we test if the grade is C.", "We compare the grade with string C using the == operator.<br><br>Note that we assign the input received from the user to variable grade. Therefore variable grade has a string value.", "If all of the above tests fail, the body of the previous else if statements will not be executed, instead the program jumps to this else if statement, where we test whether the grade is C.<br><br>If the grade is equal to C (including case), then the body of this else if statement gets executed. Otherwise, the body of this else if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "bf22d0b5-c62b-4261-907c-c75351f1363d",
+      "number" : 9,
+      "content" : "    print(\"Score is in range [70-80).\")",
+      "commentList" : [ "This statement prints that the score is in range [70-80). The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "ee9b522a-e321-4c1a-a20b-769c07b96809",
+      "number" : 10,
+      "content" : "elif grade == \"D\" :",
+      "commentList" : [ "If all of the above tests fail, we need to test if the grade is D.", "We compare the grade with string D using the == operator.<br><br>Note that we assign the input received from the user to variable grade. Therefore variable grade has a string value.", "If all of the above tests fail, the body of the previous else if statements will not be executed, instead the program jumps to this else if statement, where we test whether the grade is D.<br><br>If the grade is equal to D (including case), then the body of this else if statement gets executed. Otherwise, the body of this else if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f6cbc418-9a82-4363-8ff1-b270f0ef697c",
+      "number" : 11,
+      "content" : "    print(\"Score is in range [60-70).\")",
+      "commentList" : [ "This statement prints that the score is in range [60-70). The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e146c44c-bc90-406d-a77c-cd1b66ead531",
+      "number" : 12,
+      "content" : "else :",
+      "commentList" : [ "We need to end the above if-else if statements with an else statement that its body is executed when none of the above tests are true, that is when the grade is not A, B, C, or D.", "The body of the else statement gets executed only if the grade is F.", "Note than when we end series of if-else if statements with an else statement, we make sure to execute the body of exactly one of those statements." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "21698467-4984-4a17-8315-a7e14a7d8863",
+      "number" : 13,
+      "content" : "    print(\"Score is below 60.\")",
+      "commentList" : [ "This statement prints that the score is below 60. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    } ],
+    "distractorList" : [ {
+      "id" : "6f17c6e4-4ead-4f47-a17e-4b148909ad88",
+      "line" : {
+        "id" : "170d6a54-2705-4546-8e96-2345ea6a00b5",
+        "number" : 0,
+        "content" : "if grade != \"A\" :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "853a59bd-6596-495a-9632-8499057f2f16",
+      "line" : {
+        "id" : "01bc179c-730b-42ce-a94d-0209a0df97c8",
+        "number" : 0,
+        "content" : "elif grade == \"B\" :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "ec8e24fc-3ac2-4887-a4c0-787ea3337d9d",
+      "line" : {
+        "id" : "4a061a82-c582-4404-9d5c-6cdcd864287f",
+        "number" : 0,
+        "content" : "if grade == \"B\" :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "bab336a1-8d3c-42fa-9d79-6b5463e2a9f2",
+      "line" : {
+        "id" : "1c0c7dfc-e33d-4250-b46c-49931a65c79d",
+        "number" : 0,
+        "content" : "if grade != \"A\" :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "6a97f7a5-562a-4c34-8ab8-563c8d295608",
+      "line" : {
+        "id" : "ff9374d8-46e6-4161-b593-854da3b7bd60",
+        "number" : 4,
+        "content" : "if grade == \"A\" : ",
+        "commentList" : [ "We have 5 possible letter grades that are A, B, C, D, and F. We could determine the score range by testing whether the letter grade matches the grade A, B, C, or D. If all of these tests fail, then we could conclude that the grade is F.<br><br>The conditions that we want to use to test what is the letter grade are mutually exclusive (i.e., one and only one condition can be true) therefore, the order that we perform these tests does not matter. Also, it's better to use if-else if statements instead of sequential if statements because each grade corresponds to only one score range and once we find the matching grade, we don't need to perform more tests.<br>In this program, we first test if the grade is A.", "To test if the grade is A, we need to compare the grade with string A using the == operator.<br><br>Note that we assign the input received from the user to variable grade. Therefore variable grade has a string value.", "If the grade is equal to A (including case), then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We have 5 possible letter grades that are A, B, C, D, and F. We could determine the score range by testing whether the letter grade matches the grade A, B, C, or D. If all of these tests fail, then we could conclude that the grade is F.<br><br>The conditions that we want to use to test what is the letter grade are mutually exclusive (i.e., one and only one condition can be true) therefore, the order that we perform these tests does not matter. Also, it's better to use if-else if statements instead of sequential if statements because each grade corresponds to only one score range and once we find the matching grade, we don't need to perform more tests.<br>In this program, we first test if the grade is A.", "To test if the grade is A, we need to compare the grade with string A using the == operator.<br><br>Note that we assign the input received from the user to variable grade. Therefore variable grade has a string value.", "If the grade is equal to A (including case), then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ]
+    }, {
+      "id" : "c75f5873-8f3a-41af-9f2c-0ca7e661faf0",
+      "line" : {
+        "id" : "e617ff60-2784-4ee2-9eca-b19358cbad6a",
+        "number" : 6,
+        "content" : "elif grade == \"B\" :",
+        "commentList" : [ "If the first test failed (i.e., when grade is not A), we test if the grade is B.", "To test if the grade is B, we need to compare the grade with string B using the == operator.<br><br>Note that we assign the input received from the user to variable grade. Therefore variable grade has a string value.", "If the grade is not equal to A (including case), then the body of the previous if statement will not be executed, instead the program jumps to this else if statement, where we test whether the grade is B.<br><br>If the grade is B (including case), The body of this else if statement gets executed. Otherwise, the body of this else if statement is skipped." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "If the first test failed (i.e., when grade is not A), we test if the grade is B.", "To test if the grade is B, we need to compare the grade with string B using the == operator.<br><br>Note that we assign the input received from the user to variable grade. Therefore variable grade has a string value.", "If the grade is not equal to A (including case), then the body of the previous if statement will not be executed, instead the program jumps to this else if statement, where we test whether the grade is B.<br><br>If the grade is B (including case), The body of this else if statement gets executed. Otherwise, the body of this else if statement is skipped." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "939217a1-d04f-444f-a2cb-c2d4c8fd7b7f",
+      "alternativeTileIds" : "170d6a54-2705-4546-8e96-2345ea6a00b5,ff9374d8-46e6-4161-b593-854da3b7bd60",
+      "output" : null,
+      "userInput" : "B"
+    }, {
+      "id" : "e7ca542d-f0fa-4514-8de3-ad8b5ea188d8",
+      "alternativeTileIds" : "ff9374d8-46e6-4161-b593-854da3b7bd60,170d6a54-2705-4546-8e96-2345ea6a00b5",
+      "output" : null,
+      "userInput" : "B"
+    }, {
+      "id" : "c3f174c7-1033-4a3f-b338-11c9eafd3430",
+      "alternativeTileIds" : "170d6a54-2705-4546-8e96-2345ea6a00b5,e617ff60-2784-4ee2-9eca-b19358cbad6a",
+      "output" : null,
+      "userInput" : "B"
+    }, {
+      "id" : "9af2a752-3644-454e-960c-39a52ffd0ca6",
+      "alternativeTileIds" : "e617ff60-2784-4ee2-9eca-b19358cbad6a,170d6a54-2705-4546-8e96-2345ea6a00b5",
+      "output" : null,
+      "userInput" : "B"
+    }, {
+      "id" : "3e521e5d-7f8b-4f0a-a861-df560b04e867",
+      "alternativeTileIds" : "e617ff60-2784-4ee2-9eca-b19358cbad6a,ff9374d8-46e6-4161-b593-854da3b7bd60",
+      "output" : "  File \"<string>\", line 4\n    elif grade == 'B' :\n       ^\nSyntaxError: invalid syntax",
+      "userInput" : "B"
+    }, {
+      "id" : "33f5b149-4f59-40c8-808b-d8e617b23df5",
+      "alternativeTileIds" : "170d6a54-2705-4546-8e96-2345ea6a00b5,4a061a82-c582-4404-9d5c-6cdcd864287f",
+      "output" : null,
+      "userInput" : "B"
+    }, {
+      "id" : "b85d925e-d620-4349-9bd1-d136ea16fe9b",
+      "alternativeTileIds" : "4a061a82-c582-4404-9d5c-6cdcd864287f,170d6a54-2705-4546-8e96-2345ea6a00b5",
+      "output" : null,
+      "userInput" : "B"
+    }, {
+      "id" : "162a786f-5e99-42ac-b35c-a91ad5c7cb4d",
+      "alternativeTileIds" : "ff9374d8-46e6-4161-b593-854da3b7bd60,4a061a82-c582-4404-9d5c-6cdcd864287f",
+      "output" : null,
+      "userInput" : "B"
+    }, {
+      "id" : "42e6cd8d-6eda-4ff6-90dd-edac9a7512bf",
+      "alternativeTileIds" : "4a061a82-c582-4404-9d5c-6cdcd864287f,ff9374d8-46e6-4161-b593-854da3b7bd60",
+      "output" : null,
+      "userInput" : "B"
+    }, {
+      "id" : "020694b6-1e2f-4cbf-afb7-997d3b460a65",
+      "alternativeTileIds" : "e617ff60-2784-4ee2-9eca-b19358cbad6a,4a061a82-c582-4404-9d5c-6cdcd864287f",
+      "output" : null,
+      "userInput" : "B"
+    }, {
+      "id" : "ff0f8872-4510-4c50-8eb9-12d730495b14",
+      "alternativeTileIds" : "4a061a82-c582-4404-9d5c-6cdcd864287f,e617ff60-2784-4ee2-9eca-b19358cbad6a",
+      "output" : null,
+      "userInput" : "B"
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

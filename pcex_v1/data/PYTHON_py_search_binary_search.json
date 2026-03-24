@@ -1,0 +1,921 @@
+{
+  "id" : "249df953-164e-446b-9291-f6d7958ce1e3",
+  "language" : "PYTHON",
+  "activityName" : "py_search_binary_search",
+  "activityGoals" : [ {
+    "id" : "418947f0-40c7-48fc-91c2-0e175ff78079",
+    "name" : "Binary search",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_search_binary_search",
+    "fileName" : "binary_search_ex.py",
+    "goalDescription" : "Binary Search operates by dividing an array in half, and then determining whether or not the target value would be in the larger or smaller half. Then, this process repeats by dividing whichever half must contain the target in half again, over and over until the target is found.\nConstruct a function that performs binary search on a given array and returns the index of the target value if it is found in the array. Assume that the target will be in the array (in other words, do not handle the case where the target does not exist in the array).",
+    "correctOutput" : "5",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "6fcc845b-40c8-4c26-a3b7-991dbe540162",
+      "number" : 1,
+      "content" : "# Define a binary search function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "13495676-1e72-4d8a-96ae-0edcbfa35ec9",
+      "number" : 2,
+      "content" : "def binary_search(data, key):",
+      "commentList" : [ "We first need to define a function that takes in the sorted array (data) and the target value (key) that we are searching for." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "cfa99f63-d563-405f-951b-85b5703c6a44",
+      "number" : 3,
+      "content" : "    found = False",
+      "commentList" : [ "We’ll need to track whether or not we’ve found the key in the data. At the start of the function, we haven’t found it yet, so it must be initialized to False." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "f2c23bb2-c594-49db-a60d-25cd84844e72",
+      "number" : 4,
+      "content" : "    low = 0",
+      "commentList" : [ "Binary search narrows down its search area over time. When the search begins, the entire array is considered, so we initialize the lower bound of the search range to be index 0 (the first element) of the array" ],
+      "indentLevel" : 1
+    }, {
+      "id" : "68925787-49ab-4d74-b079-eea02d90c5f7",
+      "number" : 5,
+      "content" : "    high = len(data)-1",
+      "commentList" : [ "The upper bound of the search range is set to the index of the last element of the array (length-1)." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "75c4015e-fdb0-4541-985a-f84ef5fd8d01",
+      "number" : 6,
+      "content" : "    while not found:",
+      "commentList" : [ "We must keep searching until we find the element, so we will use a while loop that will run until found = True." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "03eb53a1-6f69-419a-9fa1-c8311f04f85d",
+      "number" : 7,
+      "content" : "        guess = (high+low)//2",
+      "commentList" : [ "In each iteration, we guess that the target value is in the middle of the search area." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ff7a5fc4-fbaa-48ac-a65b-f0f0e2e82f66",
+      "number" : 8,
+      "content" : "        if (key == data[guess]):",
+      "commentList" : [ "We check if the current element at the middle index is our key " ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d6a9c7a8-8525-4e23-bdc0-507b511bea2d",
+      "number" : 9,
+      "content" : "            found = True",
+      "commentList" : [ "If it is found, we set found = True, which will end the while loop." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "493a5b7e-5be3-4775-991e-d3e03b328805",
+      "number" : 10,
+      "content" : "        else:",
+      "commentList" : [ "Otherwise, if we have not found the value, we will continue the search" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "18c04359-209e-433b-9317-5cd2039ea720",
+      "number" : 11,
+      "content" : "            if (key<data[guess]):",
+      "commentList" : [ " We will determine where to make our guess based on whether or not the target value is lower or higher than the number at the index of our previous guess (remember: binary search assumes that the array is already sorted!)." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "e3b2a3d7-074b-4e91-96a9-65e84da72a41",
+      "number" : 12,
+      "content" : "                high = guess-1",
+      "commentList" : [ "If the target value is less than the value at the guessed index, then we narrow the search range by lowering the upper bound." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "0883acc3-9a6a-4961-9ebe-bb9bbd407695",
+      "number" : 13,
+      "content" : "            else:",
+      "commentList" : [ "Otherwise, we narrow the search by increasing the lower bound" ],
+      "indentLevel" : 3
+    }, {
+      "id" : "8cd84b52-4829-4810-8eed-4199ea07b913",
+      "number" : 14,
+      "content" : "                low = guess+1",
+      "commentList" : [ "We instead raise the lower bound. " ],
+      "indentLevel" : 4
+    }, {
+      "id" : "642208c8-1b43-41b2-8bcf-135365e3e58d",
+      "number" : 15,
+      "content" : "    return guess",
+      "commentList" : [ " This line returns the index of the target within the array to the caller." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d44f20d9-bbf5-4e34-a14f-dfc468ce6d6f",
+      "number" : 16,
+      "content" : "data = [1, 5, 7, 9, 11, 13]",
+      "commentList" : [ "We initialize the list" ],
+      "indentLevel" : 0
+    }, {
+      "id" : "cfba0e25-c7e6-479d-9638-2ab8d2cc3b89",
+      "number" : 17,
+      "content" : "print(binary_search(data, 13))",
+      "commentList" : [ "We want to call binarySearch on the array. This particular implementation of binarySearch assumes that the target value exists within the array, so we must specify a key that we know to be in the array. This function call is enclosed within a print statement so that the returned value is then printed." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "f362d0a3-a76e-4a61-b9c4-3c56a9738e62",
+    "name" : "Binary search",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_search_binary_search",
+    "fileName" : "binary_search_ch.py",
+    "goalDescription" : "Binary Search operates by dividing an array in half, and then determining whether or not the target value would be in the larger or smaller half. Then, this process repeats by dividing whichever half must contain the target in half again, over and over until the target is found.\nConstruct a function that performs binary search on a given array and returns the index of the target value if it is found, and -1 if it is not.",
+    "correctOutput" : "-1",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "11382c95-04c4-45b8-996f-8efc6fd114f3",
+      "number" : 1,
+      "content" : "# Define a binary search function that also detects if the key in the given list.",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "3a39a85a-fa7f-4ed6-9464-4de939ee834e",
+      "number" : 2,
+      "content" : "def binary_search(data, key):",
+      "commentList" : [ "We first need to define a function that takes in the sorted array (data) and the target value (key) that we are searching for." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "68d9d87f-b22b-49d1-9ef6-8cf0f6b44433",
+      "number" : 3,
+      "content" : "    found = False",
+      "commentList" : [ "We’ll need to track whether or not we’ve found the key in the data. At the start of the function, we haven’t found it yet, so it must be initialized to False. " ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e17711d2-f8ad-42e9-95c3-ef5999053a8f",
+      "number" : 4,
+      "content" : "    low = 0",
+      "commentList" : [ "Binary search narrows down its search area over time. When the search begins, the entire array is considered, so we initialize the lower bound of the search range to be index 0 (the first element) of the array" ],
+      "indentLevel" : 1
+    }, {
+      "id" : "deca604d-8fc3-48f2-9dff-12810c510d96",
+      "number" : 5,
+      "content" : "    high = len(data)-1",
+      "commentList" : [ "The upper bound of the search range is set to the index of the last element of the array (length-1). " ],
+      "indentLevel" : 1
+    }, {
+      "id" : "dd274fae-c14d-49e1-9ac3-0a57b7df1380",
+      "number" : 6,
+      "content" : "    # Using while to conduct a search iteration",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "cfa4cccf-bf7b-444c-8b73-8ec5ee692b32",
+      "number" : 7,
+      "content" : "    while (not found and low <= high):",
+      "commentList" : [ "We must keep searching until we either find the element, or conclude that the target value is not in the array because the upper and lower bounds of the search area have intersected with no data remaining between them. " ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a25589b7-98a3-4b33-9fbf-4a42f08804f5",
+      "number" : 8,
+      "content" : "        guess = (high + low) // 2",
+      "commentList" : [ "In each iteration, we guess that the target value is in the middle of the search area. " ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c97dc298-f3c9-4723-977b-86b66cd3f279",
+      "number" : 9,
+      "content" : "        if (key == data[guess]):",
+      "commentList" : [ "We check if the current element at the middle index is our key " ],
+      "indentLevel" : 2
+    }, {
+      "id" : "475e243d-88a8-4362-b770-2cebbf3155d0",
+      "number" : 10,
+      "content" : "            found = True",
+      "commentList" : [ "If it is found, we set found = True, which will end the while loop." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "cec29ebb-d2ae-47bf-94b7-2e8009e51d10",
+      "number" : 11,
+      "content" : "        else:",
+      "commentList" : [ "Otherwise, if we have not found the value, we will continue the search" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4bc09bd0-2b32-4986-8319-9e90de748c2c",
+      "number" : 12,
+      "content" : "            if (key<data[guess]):",
+      "commentList" : [ " We will determine where to make our guess based on whether or not the target value is lower or higher than the number at the index of our previous guess (remember: binary search assumes that the array is already sorted!)." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "25b86f96-a3a4-435f-bac1-2edb7cd14dcc",
+      "number" : 13,
+      "content" : "                high = guess-1",
+      "commentList" : [ "If the target value is less than the value at the guessed index, then we narrow the search range by lowering the upper bound." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "039b5a7b-de2d-41c3-b067-2fd955f5c933",
+      "number" : 14,
+      "content" : "            else:",
+      "commentList" : [ "Otherwise, we narrow the search by increasing the lower bound" ],
+      "indentLevel" : 3
+    }, {
+      "id" : "33f6e537-b696-4d37-848f-e44f773adb75",
+      "number" : 15,
+      "content" : "                low = guess+1",
+      "commentList" : [ "We instead raise the lower bound. " ],
+      "indentLevel" : 4
+    }, {
+      "id" : "2cb68dd6-fac9-4dab-81c3-d4e69c2d24c1",
+      "number" : 16,
+      "content" : "    # After one of the while conditions is not satisfied anymore, we need to check if the key is found",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a4705870-1518-45f6-878c-f0ae3a58f8ec",
+      "number" : 17,
+      "content" : "    if not found:",
+      "commentList" : [ "If the while loop exits and found = False, then the target value does not exist in the array. " ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d7943631-f4c6-4d6b-80c8-4789a210f259",
+      "number" : 18,
+      "content" : "        guess = -1",
+      "commentList" : [ "Because the target value is not in the array, we return -1 to indicate that no valid index exists." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "fbf6111a-d6ca-40a4-9f72-4cbc1aef3554",
+      "number" : 19,
+      "content" : "    return guess",
+      "commentList" : [ "This line returns the index of the target within the array or the value -1 to the caller, depending on whether or not the value was found in the array." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "0c830fbc-c19b-4754-a5c8-dbf430673080",
+      "number" : 20,
+      "content" : "data = [1, 5, 7, 9, 11, 13]",
+      "commentList" : [ "Initializing the list" ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ed844df6-699d-4b2e-856a-f355df759934",
+      "number" : 21,
+      "content" : "print(binary_search(data, 14))",
+      "commentList" : [ "We want to call binarySearch on the array. This function call is enclosed within a print statement so that the returned value is then printed." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "d702b6df-220c-443e-b559-b93837774c29",
+      "line" : {
+        "id" : "fcb1d4ff-1885-4e17-a515-c6d1fc40c280",
+        "number" : 0,
+        "content" : "while not found:",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "8866c375-15bd-440c-84fb-4f40ead136e3",
+      "line" : {
+        "id" : "2a5025b6-ce7a-41a4-885b-c194e15a076e",
+        "number" : 0,
+        "content" : "if found:",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "302dcf71-2f1b-4a37-9ab6-f3e35d3fd05c",
+      "line" : {
+        "id" : "faf39573-d4ef-40c0-8731-ab901bd2c4c8",
+        "number" : 0,
+        "content" : "guess = low",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "de17ff8a-aa39-44ab-bb8c-8b4bd2a69cbe",
+      "line" : {
+        "id" : "cfa4cccf-bf7b-444c-8b73-8ec5ee692b32",
+        "number" : 7,
+        "content" : "    while (not found and low <= high):",
+        "commentList" : [ "We must keep searching until we either find the element, or conclude that the target value is not in the array because the upper and lower bounds of the search area have intersected with no data remaining between them. " ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "We must keep searching until we either find the element, or conclude that the target value is not in the array because the upper and lower bounds of the search area have intersected with no data remaining between them. " ]
+    }, {
+      "id" : "04789dc9-3392-4cd0-9bde-898b8d401151",
+      "line" : {
+        "id" : "a4705870-1518-45f6-878c-f0ae3a58f8ec",
+        "number" : 17,
+        "content" : "    if not found:",
+        "commentList" : [ "If the while loop exits and found = False, then the target value does not exist in the array. " ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "If the while loop exits and found = False, then the target value does not exist in the array. " ]
+    }, {
+      "id" : "bdebb62b-976c-46f8-b2bd-139b1354080b",
+      "line" : {
+        "id" : "d7943631-f4c6-4d6b-80c8-4789a210f259",
+        "number" : 18,
+        "content" : "        guess = -1",
+        "commentList" : [ "Because the target value is not in the array, we return -1 to indicate that no valid index exists." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "Because the target value is not in the array, we return -1 to indicate that no valid index exists." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "09e67aa9-6175-4554-98a4-024b22b19582",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6176551d-eba2-4fdc-9c15-2287c49951c0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e359dd9a-f67d-4dc6-bde8-416166a75e0d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4343e989-2ecb-45c1-9331-27135c070881",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "765c4c54-4811-4e26-8c29-62d76a76cc58",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "40f6fdf8-d4d4-4c5d-9bf8-1efa0aac21d9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9aae5500-43a9-4485-b9ad-31feca4adc9c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "88013f20-029f-47ce-9014-4069a1e599a2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "127146d7-caa7-425d-92ac-9d0ccf071d70",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ece065f2-a99e-4877-919a-bc798273f896",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "789b05d3-1772-4927-b1e1-5849ee69544a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3021f21f-ddab-4f4e-ba44-58187476c4c2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ebb67317-5b3f-44dc-bb7a-9fc587fdd31c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5484b55e-351e-4948-9364-28e91a981d22",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8f7b5946-764d-4838-a3a7-ccfa9531e9d6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8c888b11-afd0-4b96-8f7b-45a547e6e8cf",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "505ee433-99c4-43b0-92d7-6e4798ca269b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "37bc8baf-d981-42c8-a479-f5c681e023e6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7457f0e5-7440-4404-8b3f-96c430f95848",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "15d55da1-4164-4619-b5c6-f0f3342ed47a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d5d684af-f7a4-4c86-934b-2d054af65652",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4fd33ddb-f2f0-4a38-ae92-f68e9b48350d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e4602501-e54c-41c7-8bac-3d7395cb9693",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f2d679d1-b38e-4808-93a5-c3fc501b11f2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e166dda5-33c2-4d45-8cd0-0bff3abe4cf0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "89c82db4-78d2-4a15-96d6-82749ce787b9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8319f6e8-7eb9-4e78-bc52-82395ef4ec40",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "18756b99-3381-4195-b83f-010e74a08557",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "79e3a263-9e82-483e-ba69-c91bcbe089ad",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "97318700-341f-4fd7-875a-170e747c6d1a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "14f63be5-65a9-4256-aee3-a4f300f4150b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "bb5aca89-53b9-4267-8526-edc8a9a2471b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a67fb4d2-f3de-4eae-96b4-9dfcab9fe00b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "108bfad4-8c9a-4ccb-9324-cc4d9c0ee3ca",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8e2765e2-3df7-4b83-8d32-0fe1f0645eab",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8a730406-43dd-4ce3-8db0-621d327b5b9a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "59a6df07-3ce0-4b8c-8457-4e20536c9300",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c6e7f7a5-a79b-4f56-a4a5-ff92d7801d94",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "dbd214ee-ab11-4f3e-bf96-f5b134e338df",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "02f31073-84c7-4d19-8e79-4526064e2424",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "706affde-80d9-46d8-8017-edc0473b7524",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "283507c6-259e-43ea-89dd-68e4da8e4c02",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6d3c3b00-6b24-486c-a05c-33a086385aee",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ab9a9dc4-5459-4f68-804b-5e1e8a3857a8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4ce921d9-cfbb-42e5-aadf-6f14bf0803ab",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a8f09dcf-8340-41d5-b41c-29eebfe2c6a5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "070c5fd0-ce97-4e3b-b498-6e1b66461096",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2f70e872-1765-46cc-a4e7-da6150c3060a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8b60bb45-5514-467a-bd2e-4f098e8d7565",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0a17bccc-30c7-443f-beb2-9c857c2177ea",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9144d410-a483-4e92-9ee0-64d16b2a37c8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d3b17c08-df04-4c80-82d0-d59f0034ac7e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "863065d0-6fc1-4e22-85d2-b284aa41ef30",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "461aae3e-f000-4e19-bb06-8d9db1d3478a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "54043088-f4f9-4353-99b6-0774f45d5bc1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c2be1dac-f969-400f-8b02-9b9d418420d7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c8a41704-f184-4cd6-8a69-16f134ceed21",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "24616dcb-fbb6-4aa2-84ca-3b6f91f5969d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9461b714-e1c4-469f-a9bd-7389294977cb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0e347e1f-2894-4a27-9c04-db10d8642778",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b6a31c4c-85e9-4512-9ce8-c995a363fedf",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8e7001fb-d45d-4881-943d-6fa608820df8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8ca98c44-fa5b-434c-9136-6a4f5bdad49f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5744337a-3cba-4bff-83cb-d1b7eaeac9ec",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7dd2dd97-0e85-4ec0-ac7f-5d23216079f8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4d153d5d-1352-46b7-b971-30faede9b990",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2263636a-a72e-445c-bf32-39a8d461ba12",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ed2bae27-ce08-4a70-8cf6-037e13d2b720",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c138d9a5-ef5a-4b76-8aae-efbe221f5699",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9a6bfe59-74d1-4229-884e-cf08fec55819",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b44e07a9-d433-403f-add5-db5309a832b1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "bee243e8-2ae5-472a-918c-c3dab38aa444",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "19e2eaa6-1c63-434b-ad86-afb04ad35ab8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7e86f9e4-4752-4fd5-8601-62a29e618640",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "206aafe7-bd02-4fc4-b5cf-2ff6d7d43a4f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "10e1c287-4770-4f72-b7ca-0a3e4fa22ee6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "93e235a0-058e-49e8-8ee2-9215731296d2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5407e176-d299-457b-a29a-23d547fc67e6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e9c8a58c-8f15-4c25-b987-813e44f20973",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "45ca5de2-1189-467b-818b-27a6b9d39c15",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "20fbf691-dc20-4493-a208-b03357d1e9df",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3e7a98bf-a381-4cb4-806b-3d4294daf976",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8c5eeb7b-a12c-4d67-9878-71a4f3239b0f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f4d4ddd7-6b9f-452f-9c3a-75fb8d8b022a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "19f781cc-8c4c-47df-bb4f-2f6cbbc2f864",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1d04b70b-d595-428d-874f-b6ad3c408c2a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c526ad68-6952-4d29-8626-a941a7992c4d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ac5e4b44-718c-4804-af32-2d8855584d35",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "bdc735c6-4810-4d52-8d26-3a1d591f3b0f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "813e20e2-b05e-4bb2-bccf-3ef0aad90356",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "67c085cb-d97b-4d26-a5c1-548cdd908881",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "374629bd-9fbd-438b-95e3-38cdb77e525c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4b11dd1b-c563-4f2a-a33b-30ed67bae25a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3e407f15-2852-4e42-9fa1-ad5038f30c76",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "707a47d1-97fa-40bd-b458-750445af939b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9d63cd35-855b-46b9-ab28-4a15d430a125",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0636a2f9-6b9f-43ff-825d-81091e177d15",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fba305fd-706c-4dc1-8b37-4d0300dcdbe2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "36a1c396-a9ce-4cc9-aee6-ed690407f3db",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3f7ea52a-932b-47d2-aef1-512f506b77de",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "17131c6b-f169-4914-abb7-67ba799e8d5b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f45d5391-bfbd-49c7-bedb-77d6dad99416",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ed4f15b6-7faa-4b4d-8815-c23fee2b28bf",
+      "alternativeTileIds" : "d7943631-f4c6-4d6b-80c8-4789a210f259,a4705870-1518-45f6-878c-f0ae3a58f8ec,cfa4cccf-bf7b-444c-8b73-8ec5ee692b32",
+      "output" : "  File \"<string>\", line 7\n    guess = -1\n    ^\nIndentationError: unexpected indent",
+      "userInput" : ""
+    }, {
+      "id" : "4bd8e3d0-fadb-42f6-87ae-4d1868254b74",
+      "alternativeTileIds" : "d7943631-f4c6-4d6b-80c8-4789a210f259,cfa4cccf-bf7b-444c-8b73-8ec5ee692b32,a4705870-1518-45f6-878c-f0ae3a58f8ec",
+      "output" : "  File \"<string>\", line 7\n    guess = -1\n    ^\nIndentationError: unexpected indent",
+      "userInput" : ""
+    }, {
+      "id" : "6924c7a5-57cf-4083-b9c3-29f0a6a22dc0",
+      "alternativeTileIds" : "cfa4cccf-bf7b-444c-8b73-8ec5ee692b32,d7943631-f4c6-4d6b-80c8-4789a210f259,a4705870-1518-45f6-878c-f0ae3a58f8ec",
+      "output" : "  File \"<string>\", line 19\n    return guess\n         ^\nIndentationError: expected an indented block",
+      "userInput" : ""
+    }, {
+      "id" : "dd05f51a-69b0-4811-897f-1bad9b49cdb1",
+      "alternativeTileIds" : "a4705870-1518-45f6-878c-f0ae3a58f8ec,cfa4cccf-bf7b-444c-8b73-8ec5ee692b32,d7943631-f4c6-4d6b-80c8-4789a210f259",
+      "output" : "Your program has an infinite loop",
+      "userInput" : ""
+    }, {
+      "id" : "80408f00-11c4-4a0c-adaa-c44491fc23cc",
+      "alternativeTileIds" : "a4705870-1518-45f6-878c-f0ae3a58f8ec,d7943631-f4c6-4d6b-80c8-4789a210f259,cfa4cccf-bf7b-444c-8b73-8ec5ee692b32",
+      "output" : "  File \"<string>\", line 19\n    return guess\n         ^\nIndentationError: expected an indented block",
+      "userInput" : ""
+    }, {
+      "id" : "413e022e-01be-4f52-811c-181f32aa4da2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "eef5f35a-7992-4436-a0e4-d4fce466c396",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "039f5374-e278-485f-9e3e-375928a34430",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "343465f9-5c68-4238-85f0-317b2cd028af",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "dbd8391d-de0f-438a-89e1-446fd8daedde",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ab87e173-993b-4c9a-bcd6-d7cc2c3139c8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "00922268-e314-4bbb-bb5c-0d341b5e7e2b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "bd630ef4-6f2b-4b95-8973-84e052265487",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e908c632-2546-4886-83bf-8641604e67b0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2cd94567-5c31-4c94-9cbd-0ac238ba0831",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9309a83e-758f-4ef5-984f-fd2a99715d59",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "20ffef3f-000c-47e9-8869-b4964a17b1b7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

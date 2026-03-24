@@ -1,0 +1,793 @@
+{
+  "id" : "bb126a0b-5ae1-4e29-8d2f-4b23f254acfc",
+  "language" : "JAVA",
+  "activityName" : "while_loops.j_check_adjacent",
+  "activityGoals" : [ {
+    "id" : "5dd40572-81d7-42d1-9ddc-8149c5219f5d",
+    "name" : "Finding Adjacent Duplicates in a Sequence of Numbers",
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "while_loops.j_check_adjacent",
+    "fileName" : "JAdjacentDuplicates.java",
+    "goalDescription" : "Construct a program that checks whether a sequence of numbers, entered one at a time, contains adjacent duplicates. The user enters -1 to indicate the end of the input.\\nFor example, 4 is a duplicate in the sequence of numbers 1, 3, 4, 4, -1.",
+    "correctOutput" : "Enter the numbers separated by spaces or new line (enter -1 to quit): \nDuplicate input for number: 3.0\nDuplicate input for number: 1.0\nDuplicate input for number: 4.0\n",
+    "userInputList" : [ "1,3,3,1,1,-2,4,4,-1" ],
+    "userInput" : "1 3 3 1 1 -2 4 4 -1",
+    "lineList" : [ {
+      "id" : "7506e8b7-607b-43b2-bb7c-5489c123dc1c",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2d3015a3-b3c3-468a-9f84-0cdb7ede9c3b",
+      "number" : 2,
+      "content" : "public class JAdjacentDuplicates {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e91f35b9-5980-4780-a326-9e3f199a4715",
+      "number" : 3,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "33e1a267-0ca6-479c-a0af-81a9730e1ed1",
+      "number" : 4,
+      "content" : "\t\t//Step 1: Read the first number that the user enters",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b4803951-9b7b-48b8-8937-6303d78ff43c",
+      "number" : 5,
+      "content" : "\t\tSystem.out.println(\"Enter the numbers separated by spaces or new line (enter -1 to quit): \");",
+      "commentList" : [ "We prompt the user to enter the numbers separated by spaces or new line. The user can enter -1 to quit." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "db4ebdd8-12f4-44e8-a88f-7ea498ca3252",
+      "number" : 6,
+      "content" : "\t\tScanner scan = new Scanner(System.in); ",
+      "commentList" : [ "We need to read and process the values that user enters. To read the input values from user, we need to define a Scanner object.", "We can create a Scanner object using the operator new, as shown in this statement. The System.in object represents the standard input stream, which by default is the keyboard. It tells the java compiler that the input will be provided through keyboard.<br><br>Note that, unless specified otherwise, a Scanner object assumes that whitespace characters (space characters, tabs, and new lines) are used to separate the input values from each other." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3237fde8-51c9-426b-9064-d183ad4d6559",
+      "number" : 7,
+      "content" : "\t\tdouble num = scan.nextDouble();",
+      "commentList" : [ "We read the first number that the user enters and store it in a variable. We read the input by calling the nextDouble() method because the input could have a decimal point.", "Note that this can only be done if user input could be translated into a valid double value." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "df4383af-c4bd-4d72-a3e8-f60ecdfe340f",
+      "number" : 8,
+      "content" : "\t\t//Step 2: Read the rest of the numbers that the user enters and check for adjacent duplicates",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c81bb838-9abf-412a-a997-1441b451b128",
+      "number" : 9,
+      "content" : "\t\twhile (num != -1) {",
+      "commentList" : [ "We need to repeat receiving the numbers from the user as long as the user enters a number that is different from -1. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input number is different from -1.", "The body of the while loop is repeated as long as the user enters a number that is different from -1. The loop terminates when the loop condition evaluates to false, that is when the user enters -1." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5d2679ce-5d59-43dd-936a-465ecd63ab1b",
+      "number" : 10,
+      "content" : "\t\t\tdouble previous = num;",
+      "commentList" : [ "We store the number that the user entered in a variable called previous because we want to later compare it with the next number that user will enter to check if they are adjacent duplicate." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "80c49e5d-9d38-4a14-a9f9-c8313fc41ac3",
+      "number" : 11,
+      "content" : "\t\t\tnum = scan.nextDouble();",
+      "commentList" : [ "We need to read the next number that the user enters. The call to nextDouble() method returns the next number that the user enters. Note that if the input consists of a sequence of numbers separated by spaces or new line, each call to nextDouble() method would return the next number in the sequence.", "Note that this can only be done if user input could be translated into a valid double value." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "b8441fa8-8ace-46ee-9748-8b634f3e3aef",
+      "number" : 12,
+      "content" : "\t\t\tif (num == previous) {",
+      "commentList" : [ "We check whether the number that the user entered is the duplicate of the previous number that the user entered. To determine if the two numbers are duplicate we need to test whether they are equal.", "If the number that the user entered is equal to the previous number that was entered, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "4825359e-a6d4-423e-9395-90faa6ebccff",
+      "number" : 13,
+      "content" : "\t\t\t\tSystem.out.println(\"Duplicate input for number: \" + num); ",
+      "commentList" : [ "This statement prints the duplicate number to the default standard output stream. The printed text is followed by the end-of-line character at the end.", "The expression in the argument of the println method returns a string that is obtained by concatenating the given string and value of the variable." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "97c12151-0e93-4f0c-91b5-3fbff78331cc",
+      "number" : 14,
+      "content" : "\t\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "23ed20ce-1a23-43aa-8a7b-3eb2f9cb5acd",
+      "number" : 15,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "44a8d698-854a-4ee5-9c65-ea87a3b744b7",
+      "number" : 16,
+      "content" : "\t\tscan.close();",
+      "commentList" : [ "We close the scanner as we do not want to process any input from the user in the rest of the program." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f29048d7-7e5b-4ec6-ba36-842cb48bdc91",
+      "number" : 17,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "4c02535d-e7dc-4268-a8db-13a0fb94d9a3",
+      "number" : 18,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "188eba69-2305-48b5-b1e6-c9131860d070",
+      "line" : {
+        "id" : "4cdd8023-d795-44ce-b4ec-798209a89edc",
+        "number" : 0,
+        "content" : "while (num != 0) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "da5b5ff9-4d47-4b49-a986-9ed6f817a94e",
+      "line" : {
+        "id" : "374071fd-38f7-4f34-9381-a133d1a833a0",
+        "number" : 0,
+        "content" : "while (num == 0) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "954ea448-9c50-461a-a539-85026fe5ab32",
+      "line" : {
+        "id" : "1b559a99-c219-4e3a-91c2-f178110b6593",
+        "number" : 0,
+        "content" : "while (num > 0) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "5d4b37a4-a916-473c-83b5-7f818add51e7",
+      "line" : {
+        "id" : "f27bbba5-517d-499c-ad53-5dec6f46e203",
+        "number" : 0,
+        "content" : "if (num != previous) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "7a5d1a59-9234-4120-899d-22365f64dce9",
+      "line" : {
+        "id" : "8ba432f8-268a-469d-a12c-3c18bfaaa27d",
+        "number" : 0,
+        "content" : "if (num = previous) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "0125ce30-d3dd-4a4d-ab19-a61ef868bd91",
+      "line" : {
+        "id" : "c81bb838-9abf-412a-a997-1441b451b128",
+        "number" : 9,
+        "content" : "\t\twhile (num != -1) {",
+        "commentList" : [ "We need to repeat receiving the numbers from the user as long as the user enters a number that is different from -1. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input number is different from -1.", "The body of the while loop is repeated as long as the user enters a number that is different from -1. The loop terminates when the loop condition evaluates to false, that is when the user enters -1." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need to repeat receiving the numbers from the user as long as the user enters a number that is different from -1. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input number is different from -1.", "The body of the while loop is repeated as long as the user enters a number that is different from -1. The loop terminates when the loop condition evaluates to false, that is when the user enters -1." ]
+    }, {
+      "id" : "c60c30ec-cd68-4921-8253-fb534873f488",
+      "line" : {
+        "id" : "b8441fa8-8ace-46ee-9748-8b634f3e3aef",
+        "number" : 12,
+        "content" : "\t\t\tif (num == previous) {",
+        "commentList" : [ "We check whether the number that the user entered is the duplicate of the previous number that the user entered. To determine if the two numbers are duplicate we need to test whether they are equal.", "If the number that the user entered is equal to the previous number that was entered, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+        "indentLevel" : 3
+      },
+      "helpList" : [ "We check whether the number that the user entered is the duplicate of the previous number that the user entered. To determine if the two numbers are duplicate we need to test whether they are equal.", "If the number that the user entered is equal to the previous number that was entered, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "d651b612-9f1e-41b6-a877-688a74bc79ba",
+    "name" : "Finding Adjacent Consecutive Numbers in a Sequence of Integers",
+    "order" : 1,
+    "language" : "JAVA",
+    "activityName" : "while_loops.j_check_adjacent",
+    "fileName" : "JAdjacentConsecutives.java",
+    "goalDescription" : "Construct a program that checks whether a sequence of integers, entered one at a time, contains adjacent integers that are consecutive. The user enters -1 to indicate the end of the input.\\nNote that integers which follow each other in order, without gaps, from smallest to largest are consecutive numbers. For example, 12, 13, 14 and 15 are consecutive numbers.",
+    "correctOutput" : "Enter the integers separated by spaces or new line (enter -1 to quit): \n6 7 are consecutive.\n",
+    "userInputList" : [ "12,9,2,6,7,6,3,-2,-1" ],
+    "userInput" : "12 9 2 6 7 6 3 -2 -1",
+    "lineList" : [ {
+      "id" : "9650802c-58b0-438e-bd17-2a02628006a6",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "4ee2618b-0a1c-4aa6-9fad-b8c326a43002",
+      "number" : 2,
+      "content" : "public class JAdjacentConsecutives {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d259b5fd-75fb-4044-b794-677cc387c9ed",
+      "number" : 3,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e6a34398-6e89-47ce-9201-ce2d42514801",
+      "number" : 4,
+      "content" : "\t\t//Step 1: Read the first integer that the user enters",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e8356ed9-a64d-4aa3-b742-e4866510e84b",
+      "number" : 5,
+      "content" : "\t\tSystem.out.println(\"Enter the integers separated by spaces or new line (enter -1 to quit): \");",
+      "commentList" : [ "We prompt the user to enter the integer separated by spaces or new line. The user can enter -1 to quit." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "746f8d2e-f3fc-40c1-a6a7-4a5f64dca59e",
+      "number" : 6,
+      "content" : "\t\tScanner scan = new Scanner(System.in); ",
+      "commentList" : [ "We need to read and process the values that user enters. To read the input values from user, we need to define a Scanner object.", "We can create a Scanner object using the operator new, as shown in this statement. The System.in object represents the standard input stream, which by default is the keyboard. It tells the java compiler that the input will be provided through keyboard.<br><br>Note that, unless specified otherwise, a Scanner object assumes that whitespace characters (space characters, tabs, and new lines) are used to separate the input values from each other." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d1e3f35e-256c-4ba9-bfb3-d2bc29aabe8f",
+      "number" : 7,
+      "content" : "\t\tint num = scan.nextInt();",
+      "commentList" : [ "We need to read the first integer that the user enters and store it in a variable. We read the integer by calling the nextInt() method because this input is an integer.", "Note that if the user provides a non-integer number, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., int." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "57915570-2950-416d-b4e3-413f90195048",
+      "number" : 8,
+      "content" : "\t\t//Step 2: Read the rest of the integers that the user enters and check for adjacent consecutive numbers",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "87c31d36-4fc5-474e-b50e-ad929ada8c1f",
+      "number" : 9,
+      "content" : "\t\twhile (num != -1) {",
+      "commentList" : [ "We need to repeat receiving the integers from the user as long as the user enters an integer that is different from -1. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input integer is different from -1.", "The body of the while loop is repeated as long as the user enters an integer that is different from -1. The loop terminates when the loop condition evaluates to false, that is when the user enters -1." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "93a64ed1-23db-4ace-8290-84e62da922b4",
+      "number" : 10,
+      "content" : "\t\t\tint previous = num;",
+      "commentList" : [ "We store the integer that the user entered in a variable called previous because we want to later compare it with the next integer that user will enter to check if they are consecutive numbers." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "13d807b5-48a9-4772-8932-291eb3294c36",
+      "number" : 11,
+      "content" : "\t\t\tnum = scan.nextInt();",
+      "commentList" : [ "We need to read the next integer that the user enters. The call to nextInt() method returns the next integer that the user enters. Note that if the input consists of a sequence of integers separated by spaces or new line, each call to nextInt() method would return the next integer in the sequence.", "Note that if the user provides a non-integer number, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., int." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "0e53454d-7bad-47e2-a327-8e687612bab8",
+      "number" : 12,
+      "content" : "\t\t\tif ( num != -1 && num - previous == 1 ) {",
+      "commentList" : [ " We need to test if the integer that the user entered is different from -1 because -1 indicates the end of the input and we need to skip it. We also need to test whether the integer that the user entered and its previous integer are consecutive numbers. To determine if the two integers are consecutive we need to test whether the difference between the two integers is 1 (consecutive numbers must differ by 1). ", "If the integer that the user entered is different from -1 and differs by 1 from its previous integer, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped.", "Note that the && operator yields the result true if both conditions are true." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "0b1c3bbf-ded3-40a9-b297-62f524dd55ac",
+      "number" : 13,
+      "content" : "\t\t\t\tSystem.out.println(previous + \" \" +num + \" are consecutive.\"); ",
+      "commentList" : [ "This statement prints to the default standard output stream, the two adjacent integers that are consecutive. The printed text is followed by the end-of-line character at the end.", "The expression in the argument of the println method returns a string that is obtained by concatenating the given string and value of the variables." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "81289598-62e5-4239-abd4-1daf6f542f3a",
+      "number" : 14,
+      "content" : "\t\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "7deaef4c-c9db-481c-9a7f-fe6695a4d59d",
+      "number" : 15,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9a84d3a1-c7e0-47b4-aa50-c94a6ad3e4bd",
+      "number" : 16,
+      "content" : "\t\tscan.close();",
+      "commentList" : [ "We close the scanner as we do not want to process any input from the user in the rest of the program." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "331015f5-ba6a-4c3c-b6f9-4b9c8033a881",
+      "number" : 17,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "0d33aae9-a0c6-4f3c-a902-b8efeea5179b",
+      "number" : 18,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "6e41d60a-e4a9-451e-8f5b-4d4ee031912d",
+      "line" : {
+        "id" : "d1246152-5483-4d83-9cc5-9e2853bb297a",
+        "number" : 0,
+        "content" : "if ( num != -1 && num - previous = 1 ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "91825737-49cf-4f8c-9d61-60bfc39be24d",
+      "line" : {
+        "id" : "9bb350fa-4fad-49a2-9e70-d97f66d3613e",
+        "number" : 0,
+        "content" : "if ( num = -1 || num - previous = 1 ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "c683d46d-6f2c-42d8-bab0-a526da22ad96",
+      "line" : {
+        "id" : "7415a9ae-0471-46f7-8b07-da8ef4a433d1",
+        "number" : 0,
+        "content" : "if ( num - previous == 1 ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "933c95af-64b6-4efb-85d5-5d4d9130bdfb",
+      "line" : {
+        "id" : "adc87910-2362-4a4f-81d1-d25dacb22407",
+        "number" : 0,
+        "content" : "if ( num > previous ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "7bca89c0-e26a-4e44-b80d-638c98d96d32",
+      "line" : {
+        "id" : "0e53454d-7bad-47e2-a327-8e687612bab8",
+        "number" : 12,
+        "content" : "\t\t\tif ( num != -1 && num - previous == 1 ) {",
+        "commentList" : [ " We need to test if the integer that the user entered is different from -1 because -1 indicates the end of the input and we need to skip it. We also need to test whether the integer that the user entered and its previous integer are consecutive numbers. To determine if the two integers are consecutive we need to test whether the difference between the two integers is 1 (consecutive numbers must differ by 1). ", "If the integer that the user entered is different from -1 and differs by 1 from its previous integer, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped.", "Note that the && operator yields the result true if both conditions are true." ],
+        "indentLevel" : 3
+      },
+      "helpList" : [ " We need to test if the integer that the user entered is different from -1 because -1 indicates the end of the input and we need to skip it. We also need to test whether the integer that the user entered and its previous integer are consecutive numbers. To determine if the two integers are consecutive we need to test whether the difference between the two integers is 1 (consecutive numbers must differ by 1). ", "If the integer that the user entered is different from -1 and differs by 1 from its previous integer, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped.", "Note that the && operator yields the result true if both conditions are true." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "8818185a-7d07-4deb-8748-8cba6e47870a",
+      "alternativeTileIds" : "9bb350fa-4fad-49a2-9e70-d97f66d3613e",
+      "output" : "/JAdjacentConsecutives.java:12: error: bad operand types for binary operator '||'\nif ( num = -1 || num - previous = 1 ) {\n              ^\n  first type:  int\n  second type: int\n/JAdjacentConsecutives.java:12: error: incompatible types: int cannot be converted to boolean\nif ( num = -1 || num - previous = 1 ) {\n         ^\n2 errors\n",
+      "userInput" : "12 9 2 6 7 6 3 -2 -1"
+    }, {
+      "id" : "8d47a56f-b40b-4013-b1a5-59ae4301c53f",
+      "alternativeTileIds" : "7415a9ae-0471-46f7-8b07-da8ef4a433d1",
+      "output" : "Enter the integers separated by spaces or new line (enter -1 to quit): \n6 7 are consecutive.\n-2 -1 are consecutive.\n",
+      "userInput" : "12 9 2 6 7 6 3 -2 -1"
+    }, {
+      "id" : "d9d92cc9-b63f-433d-9f72-c7d3fbfba6fd",
+      "alternativeTileIds" : "adc87910-2362-4a4f-81d1-d25dacb22407",
+      "output" : "Enter the integers separated by spaces or new line (enter -1 to quit): \n2 6 are consecutive.\n6 7 are consecutive.\n-2 -1 are consecutive.\n",
+      "userInput" : "12 9 2 6 7 6 3 -2 -1"
+    }, {
+      "id" : "132b86bd-f79c-4517-9a5c-4eb7ec30bb92",
+      "alternativeTileIds" : "d1246152-5483-4d83-9cc5-9e2853bb297a",
+      "output" : "/JAdjacentConsecutives.java:12: error: bad operand types for binary operator '&&'\nif ( num != -1 && num - previous = 1 ) {\n               ^\n  first type:  boolean\n  second type: int\n1 error\n",
+      "userInput" : "12 9 2 6 7 6 3 -2 -1"
+    } ],
+    "fullyWorkedOut" : false
+  }, {
+    "id" : "024cb07b-4ab3-4efe-abb1-4ee3ef6382b8",
+    "name" : "Finding Adjacent Numbers in Ascending Order in a Sequence of Numbers",
+    "order" : 2,
+    "language" : "JAVA",
+    "activityName" : "while_loops.j_check_adjacent",
+    "fileName" : "JAdjacentGreater.java",
+    "goalDescription" : "Construct a program that checks whether a sequence of non-zero numbers, entered one at a time, contains adjacent numbers in ascending order. Numbers are said to be in ascending order when they are arranged from the smallest to the largest number. For example, 5, 9, 13, 17 and 21 are arranged in ascending order.\\nNote that you need to think what value should the program use to indicate the end of the input.",
+    "correctOutput" : "Enter the numbers separated by spaces or new line: \n-30.0 -2.0 are in ascending order.\n-10.0 3.0 are in ascending order.\n3.0 5.0 are in ascending order.\n5.0 6.0 are in ascending order.\n",
+    "userInputList" : [ "-10,-30,-2,-9,-10,3,5,6,-1,0" ],
+    "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0",
+    "lineList" : [ {
+      "id" : "5fb73160-0d64-4a82-bf61-486e4a39b313",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6fc9a841-2609-45a3-bda8-8faff31d2954",
+      "number" : 2,
+      "content" : "public class JAdjacentGreater {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6b269af1-78f8-48dc-a4f6-50dfa88f6446",
+      "number" : 3,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "ce589268-db95-40ac-8293-4d8ff7565f04",
+      "number" : 4,
+      "content" : "\t\t//Step 1: Read the first number that the user enters",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e9b5e902-d4d3-4cd6-8992-865b0f98ae07",
+      "number" : 5,
+      "content" : "\t\tSystem.out.println(\"Enter the numbers separated by spaces or new line: \");",
+      "commentList" : [ "We prompt the user to enter the numbers separated by spaces or new line." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3a5dd838-f40e-4dda-8457-3825c8bc8b1d",
+      "number" : 6,
+      "content" : "\t\tScanner scan = new Scanner(System.in); ",
+      "commentList" : [ "We need to read and process the values that user enters. To read the input values from user, we need to define a Scanner object.", "We can create a Scanner object using the operator new, as shown in this statement. The System.in object represents the standard input stream, which by default is the keyboard. It tells the java compiler that the input will be provided through keyboard.<br><br>Note that, unless specified otherwise, a Scanner object assumes that whitespace characters (space characters, tabs, and new lines) are used to separate the input values from each other." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "42a23644-d0b4-41c0-9c35-8d6462f24438",
+      "number" : 7,
+      "content" : "\t\tdouble num = scan.nextDouble();",
+      "commentList" : [ "We read the first number that the user enters and store it in a variable. We read the input by calling the nextDouble() method because the input could have a decimal point.", "Note that this can only be done if user input could be translated into a valid double value." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "adf69275-12b2-40e3-92fc-4ec1c0d23b32",
+      "number" : 8,
+      "content" : "\t\t//Step 2: Read the rest of the numbers that the user enters and check for adjacent numbers in ascending order",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "acbe667e-ea9c-4e7a-ac95-139000b8ce22",
+      "number" : 9,
+      "content" : "\t\twhile (num != 0) {",
+      "commentList" : [ "We need to repeat receiving the number from the user as long as the user enters a non-zero number. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input number is not equal to the value that indicates the end of the input. In this program, we designate 0 to indicate the end of the input because it is outside the normal range of numbers that the user will enter. ", "The body of the while loop is repeated as long as the user enters a number that is different from 0. The loop terminates when the loop condition evaluates to false, that is when the user enters 0." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "cf0845ed-d306-44bd-bfa6-36be2f7444c1",
+      "number" : 10,
+      "content" : "\t\t\tdouble previous = num;",
+      "commentList" : [ "We store the number that the user entered in a variable called previous because we want to later compare it with the next number that user will enter to check if they are in ascending order." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "844bf8c8-0871-46cb-a03d-60a0e8e47338",
+      "number" : 11,
+      "content" : "\t\t\tnum = scan.nextDouble();\t",
+      "commentList" : [ "We need to read the next number that the user enters. The call to nextDouble() method returns the next number that the user enters. Note that if the input consists of a sequence of numbers separated by spaces or new line, each call to nextDouble() method would return the next number in the sequence.", "Note that this can only be done if user input could be translated into a valid double value." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "a3659d91-0e8a-4c8c-9ffa-fd0cc3c1b660",
+      "number" : 12,
+      "content" : "\t\t\tif ( num != 0 && num > previous ) {",
+      "commentList" : [ " We need to test if the number that the user entered is different from 0 because 0 indicates the end of the input and we need to skip it. We also need to test whether the number that the user entered and its previous number are in ascending order. To determine if the two number are in ascending order we need to check if the value of variable num is greater than the value of variable previous.", "If the number that the user entered is different from zero and greater than its previous number, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped.", "Note that the && operator yields the result true if both conditions are true." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "d63909a9-8991-4cee-9f6f-311a7c0bcac7",
+      "number" : 13,
+      "content" : "\t\t\t\tSystem.out.println(previous + \" \" + num + \" are in ascending order.\"); ",
+      "commentList" : [ "This statement prints to the default standard output stream, the two adjacent numbers that are in ascending order. The printed text is followed by the end-of-line character at the end.", "The expression in the argument of the println method returns a string that is obtained by concatenating the given string and value of the variables." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "df236bbc-b290-40ab-b984-016caa1d663f",
+      "number" : 14,
+      "content" : "\t\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "3555a443-5181-4b34-a9a3-4b25e1f35d59",
+      "number" : 15,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "77b46ff5-d55a-4a7c-a382-3b71d68919ea",
+      "number" : 16,
+      "content" : "\t\tscan.close();",
+      "commentList" : [ "We close the scanner as we do not want to process any input from the user in the rest of the program." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "45cc30e7-efb2-4c75-bf5f-351b83d8f659",
+      "number" : 17,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "4f6ab1a0-576d-4fab-a189-ede0402ed7af",
+      "number" : 18,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "718e3d0f-f082-45d5-be6b-ec0555cbce06",
+      "line" : {
+        "id" : "acc637db-98ed-4c1c-96e6-ef77289b4d75",
+        "number" : 0,
+        "content" : "if ( num != -1 && previous > num ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "d4d26b9d-5ae2-48ee-8e52-a5ee7553c143",
+      "line" : {
+        "id" : "b0e7e5a1-0634-4ee6-a850-f5f19caab10d",
+        "number" : 0,
+        "content" : "if ( num = 0 || num > previous ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "390a630b-70ee-4991-b7b0-0daff0e0a567",
+      "line" : {
+        "id" : "8085d9c8-f68f-446c-a03b-c5b6ff1a2824",
+        "number" : 0,
+        "content" : "if ( num > previous ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "d64e26a8-1a1f-4b30-a226-2ced1c034907",
+      "line" : {
+        "id" : "d815251a-9e3b-4297-bacd-c98f2520b809",
+        "number" : 0,
+        "content" : "if ( previous > num ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "59861120-5d1e-42b9-a8d9-3d698ef14d67",
+      "line" : {
+        "id" : "d3c0a458-396f-465a-91a9-4d17677dfb0d",
+        "number" : 0,
+        "content" : "if ( num != 0 && previous > num ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "69dcae87-6d6a-4ef5-b654-a20c6a744e7c",
+      "line" : {
+        "id" : "acbe667e-ea9c-4e7a-ac95-139000b8ce22",
+        "number" : 9,
+        "content" : "\t\twhile (num != 0) {",
+        "commentList" : [ "We need to repeat receiving the number from the user as long as the user enters a non-zero number. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input number is not equal to the value that indicates the end of the input. In this program, we designate 0 to indicate the end of the input because it is outside the normal range of numbers that the user will enter. ", "The body of the while loop is repeated as long as the user enters a number that is different from 0. The loop terminates when the loop condition evaluates to false, that is when the user enters 0." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need to repeat receiving the number from the user as long as the user enters a non-zero number. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input number is not equal to the value that indicates the end of the input. In this program, we designate 0 to indicate the end of the input because it is outside the normal range of numbers that the user will enter. ", "The body of the while loop is repeated as long as the user enters a number that is different from 0. The loop terminates when the loop condition evaluates to false, that is when the user enters 0." ]
+    }, {
+      "id" : "3c67b059-82b2-414c-9327-9ab3f6d4033a",
+      "line" : {
+        "id" : "a3659d91-0e8a-4c8c-9ffa-fd0cc3c1b660",
+        "number" : 12,
+        "content" : "\t\t\tif ( num != 0 && num > previous ) {",
+        "commentList" : [ " We need to test if the number that the user entered is different from 0 because 0 indicates the end of the input and we need to skip it. We also need to test whether the number that the user entered and its previous number are in ascending order. To determine if the two number are in ascending order we need to check if the value of variable num is greater than the value of variable previous.", "If the number that the user entered is greater than its previous number, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped.", "Note that the && operator yields the result true if both conditions are true." ],
+        "indentLevel" : 3
+      },
+      "helpList" : [ " We need to test if the number that the user entered is different from 0 because 0 indicates the end of the input and we need to skip it. We also need to test whether the number that the user entered and its previous number are in ascending order. To determine if the two number are in ascending order we need to check if the value of variable num is greater than the value of variable previous.", "If the number that the user entered is greater than its previous number, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped.", "Note that the && operator yields the result true if both conditions are true." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "1fe8bd89-440f-4c11-8bf8-d30ebc4e3dbb",
+      "alternativeTileIds" : "acbe667e-ea9c-4e7a-ac95-139000b8ce22,d815251a-9e3b-4297-bacd-c98f2520b809",
+      "output" : "Enter the numbers separated by spaces or new line: \n-10.0 -30.0 are in ascending order.\n-2.0 -9.0 are in ascending order.\n-9.0 -10.0 are in ascending order.\n6.0 -1.0 are in ascending order.\n",
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "029eb6e0-930e-4bc3-8ac4-ada73b5aa5a6",
+      "alternativeTileIds" : "d815251a-9e3b-4297-bacd-c98f2520b809,acbe667e-ea9c-4e7a-ac95-139000b8ce22",
+      "output" : "/JAdjacentGreater.java:9: error: cannot find symbol\nif ( previous > num ) {\n     ^\n  symbol:   variable previous\n  location: class JAdjacentGreater\n1 error\n",
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "08b3c85e-1749-4fa8-a9dc-03b95aa8be97",
+      "alternativeTileIds" : "acbe667e-ea9c-4e7a-ac95-139000b8ce22,acc637db-98ed-4c1c-96e6-ef77289b4d75",
+      "output" : "Enter the numbers separated by spaces or new line: \n-10.0 -30.0 are in ascending order.\n-2.0 -9.0 are in ascending order.\n-9.0 -10.0 are in ascending order.\n",
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "e3c4420b-abfb-472a-b149-7d4ea594456c",
+      "alternativeTileIds" : "acc637db-98ed-4c1c-96e6-ef77289b4d75,acbe667e-ea9c-4e7a-ac95-139000b8ce22",
+      "output" : "/JAdjacentGreater.java:9: error: cannot find symbol\nif ( num != -1 && previous > num ) {\n                  ^\n  symbol:   variable previous\n  location: class JAdjacentGreater\n1 error\n",
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "2c73c290-b4f6-4967-9a29-6f737f0b1ee4",
+      "alternativeTileIds" : "d815251a-9e3b-4297-bacd-c98f2520b809,acc637db-98ed-4c1c-96e6-ef77289b4d75",
+      "output" : "/JAdjacentGreater.java:9: error: cannot find symbol\nif ( previous > num ) {\n     ^\n  symbol:   variable previous\n  location: class JAdjacentGreater\n1 error\n",
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "b7ff9949-6751-49ef-942b-2eab30342e34",
+      "alternativeTileIds" : "acc637db-98ed-4c1c-96e6-ef77289b4d75,d815251a-9e3b-4297-bacd-c98f2520b809",
+      "output" : "/JAdjacentGreater.java:9: error: cannot find symbol\nif ( num != -1 && previous > num ) {\n                  ^\n  symbol:   variable previous\n  location: class JAdjacentGreater\n1 error\n",
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "e3d22b10-e157-494b-882b-41be8e03b44b",
+      "alternativeTileIds" : "a3659d91-0e8a-4c8c-9ffa-fd0cc3c1b660,acbe667e-ea9c-4e7a-ac95-139000b8ce22",
+      "output" : "/JAdjacentGreater.java:9: error: cannot find symbol\n\t\t\tif ( num != 0 && num > previous ) {\n\t\t\t                       ^\n  symbol:   variable previous\n  location: class JAdjacentGreater\n1 error\n",
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "219d2f6a-a49b-416b-8d16-b6ae30f3e0ca",
+      "alternativeTileIds" : "d815251a-9e3b-4297-bacd-c98f2520b809,a3659d91-0e8a-4c8c-9ffa-fd0cc3c1b660",
+      "output" : "/JAdjacentGreater.java:9: error: cannot find symbol\nif ( previous > num ) {\n     ^\n  symbol:   variable previous\n  location: class JAdjacentGreater\n1 error\n",
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "7cf31735-def3-4cca-94b5-0a0a1c08b72e",
+      "alternativeTileIds" : "a3659d91-0e8a-4c8c-9ffa-fd0cc3c1b660,d815251a-9e3b-4297-bacd-c98f2520b809",
+      "output" : "/JAdjacentGreater.java:9: error: cannot find symbol\n\t\t\tif ( num != 0 && num > previous ) {\n\t\t\t                       ^\n  symbol:   variable previous\n  location: class JAdjacentGreater\n1 error\n",
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "f1847484-df26-4a2d-ade3-89bbbd1c5ad5",
+      "alternativeTileIds" : "acc637db-98ed-4c1c-96e6-ef77289b4d75,a3659d91-0e8a-4c8c-9ffa-fd0cc3c1b660",
+      "output" : "/JAdjacentGreater.java:9: error: cannot find symbol\nif ( num != -1 && previous > num ) {\n                  ^\n  symbol:   variable previous\n  location: class JAdjacentGreater\n1 error\n",
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "6fa1367e-f3fd-4ea9-848d-28f2795ca346",
+      "alternativeTileIds" : "a3659d91-0e8a-4c8c-9ffa-fd0cc3c1b660,acc637db-98ed-4c1c-96e6-ef77289b4d75",
+      "output" : "/JAdjacentGreater.java:9: error: cannot find symbol\n\t\t\tif ( num != 0 && num > previous ) {\n\t\t\t                       ^\n  symbol:   variable previous\n  location: class JAdjacentGreater\n1 error\n",
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "11eca1b0-468a-4a9b-8794-e77609710856",
+      "alternativeTileIds" : "acbe667e-ea9c-4e7a-ac95-139000b8ce22,8085d9c8-f68f-446c-a03b-c5b6ff1a2824",
+      "output" : "Enter the numbers separated by spaces or new line: \n-30.0 -2.0 are in ascending order.\n-10.0 3.0 are in ascending order.\n3.0 5.0 are in ascending order.\n5.0 6.0 are in ascending order.\n-1.0 0.0 are in ascending order.\n",
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "ee077764-3add-48a4-8622-09ed7560de99",
+      "alternativeTileIds" : "8085d9c8-f68f-446c-a03b-c5b6ff1a2824,acbe667e-ea9c-4e7a-ac95-139000b8ce22",
+      "output" : "/JAdjacentGreater.java:9: error: cannot find symbol\nif ( num > previous ) {\n           ^\n  symbol:   variable previous\n  location: class JAdjacentGreater\n1 error\n",
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "d324f07a-85ae-428f-9d97-fc199178d152",
+      "alternativeTileIds" : "d815251a-9e3b-4297-bacd-c98f2520b809,8085d9c8-f68f-446c-a03b-c5b6ff1a2824",
+      "output" : "/JAdjacentGreater.java:9: error: cannot find symbol\nif ( previous > num ) {\n     ^\n  symbol:   variable previous\n  location: class JAdjacentGreater\n1 error\n",
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "2c683fa9-6bd6-4226-b932-f1c01aaf0d92",
+      "alternativeTileIds" : "8085d9c8-f68f-446c-a03b-c5b6ff1a2824,d815251a-9e3b-4297-bacd-c98f2520b809",
+      "output" : "/JAdjacentGreater.java:9: error: cannot find symbol\nif ( num > previous ) {\n           ^\n  symbol:   variable previous\n  location: class JAdjacentGreater\n1 error\n",
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "9f2db91e-457f-4241-9522-84de135ffa49",
+      "alternativeTileIds" : "acc637db-98ed-4c1c-96e6-ef77289b4d75,8085d9c8-f68f-446c-a03b-c5b6ff1a2824",
+      "output" : "/JAdjacentGreater.java:9: error: cannot find symbol\nif ( num != -1 && previous > num ) {\n                  ^\n  symbol:   variable previous\n  location: class JAdjacentGreater\n1 error\n",
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "c5ae9bb4-730d-40e1-8673-9dd1cad6db4b",
+      "alternativeTileIds" : "8085d9c8-f68f-446c-a03b-c5b6ff1a2824,acc637db-98ed-4c1c-96e6-ef77289b4d75",
+      "output" : "/JAdjacentGreater.java:9: error: cannot find symbol\nif ( num > previous ) {\n           ^\n  symbol:   variable previous\n  location: class JAdjacentGreater\n1 error\n",
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "77d49065-1ffd-494a-8624-d2fae04a77d7",
+      "alternativeTileIds" : "a3659d91-0e8a-4c8c-9ffa-fd0cc3c1b660,8085d9c8-f68f-446c-a03b-c5b6ff1a2824",
+      "output" : "/JAdjacentGreater.java:9: error: cannot find symbol\n\t\t\tif ( num != 0 && num > previous ) {\n\t\t\t                       ^\n  symbol:   variable previous\n  location: class JAdjacentGreater\n1 error\n",
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "ad7734a5-893d-4613-a47c-0babaf5d02ed",
+      "alternativeTileIds" : "8085d9c8-f68f-446c-a03b-c5b6ff1a2824,a3659d91-0e8a-4c8c-9ffa-fd0cc3c1b660",
+      "output" : "/JAdjacentGreater.java:9: error: cannot find symbol\nif ( num > previous ) {\n           ^\n  symbol:   variable previous\n  location: class JAdjacentGreater\n1 error\n",
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "0925cef9-fae0-4d69-aa47-5e82329d73de",
+      "alternativeTileIds" : "acbe667e-ea9c-4e7a-ac95-139000b8ce22,d3c0a458-396f-465a-91a9-4d17677dfb0d",
+      "output" : "Enter the numbers separated by spaces or new line: \n-10.0 -30.0 are in ascending order.\n-2.0 -9.0 are in ascending order.\n-9.0 -10.0 are in ascending order.\n6.0 -1.0 are in ascending order.\n",
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "061b64e0-2d58-4c1a-bb76-07d06acd20fe",
+      "alternativeTileIds" : "d3c0a458-396f-465a-91a9-4d17677dfb0d,acbe667e-ea9c-4e7a-ac95-139000b8ce22",
+      "output" : "/JAdjacentGreater.java:9: error: cannot find symbol\nif ( num != 0 && previous > num ) {\n                 ^\n  symbol:   variable previous\n  location: class JAdjacentGreater\n1 error\n",
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "2c89dcb5-c6d7-4627-81ad-f480ff6af28b",
+      "alternativeTileIds" : "d815251a-9e3b-4297-bacd-c98f2520b809,d3c0a458-396f-465a-91a9-4d17677dfb0d",
+      "output" : "/JAdjacentGreater.java:9: error: cannot find symbol\nif ( previous > num ) {\n     ^\n  symbol:   variable previous\n  location: class JAdjacentGreater\n1 error\n",
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "ff05cadc-90bc-43e0-8eba-3544c8f02b32",
+      "alternativeTileIds" : "d3c0a458-396f-465a-91a9-4d17677dfb0d,d815251a-9e3b-4297-bacd-c98f2520b809",
+      "output" : "/JAdjacentGreater.java:9: error: cannot find symbol\nif ( num != 0 && previous > num ) {\n                 ^\n  symbol:   variable previous\n  location: class JAdjacentGreater\n1 error\n",
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "59037309-c47b-4553-a20f-61142fe11977",
+      "alternativeTileIds" : "acc637db-98ed-4c1c-96e6-ef77289b4d75,d3c0a458-396f-465a-91a9-4d17677dfb0d",
+      "output" : "/JAdjacentGreater.java:9: error: cannot find symbol\nif ( num != -1 && previous > num ) {\n                  ^\n  symbol:   variable previous\n  location: class JAdjacentGreater\n1 error\n",
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "6939dc04-e212-46a2-b3b4-7112becfe103",
+      "alternativeTileIds" : "d3c0a458-396f-465a-91a9-4d17677dfb0d,acc637db-98ed-4c1c-96e6-ef77289b4d75",
+      "output" : "/JAdjacentGreater.java:9: error: cannot find symbol\nif ( num != 0 && previous > num ) {\n                 ^\n  symbol:   variable previous\n  location: class JAdjacentGreater\n1 error\n",
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "d3767399-5400-43a6-bdb7-ae86fe141dba",
+      "alternativeTileIds" : "a3659d91-0e8a-4c8c-9ffa-fd0cc3c1b660,d3c0a458-396f-465a-91a9-4d17677dfb0d",
+      "output" : "/JAdjacentGreater.java:9: error: cannot find symbol\n\t\t\tif ( num != 0 && num > previous ) {\n\t\t\t                       ^\n  symbol:   variable previous\n  location: class JAdjacentGreater\n1 error\n",
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "2f9a734a-f53f-4685-bf4c-9a6c9008ae84",
+      "alternativeTileIds" : "d3c0a458-396f-465a-91a9-4d17677dfb0d,a3659d91-0e8a-4c8c-9ffa-fd0cc3c1b660",
+      "output" : "/JAdjacentGreater.java:9: error: cannot find symbol\nif ( num != 0 && previous > num ) {\n                 ^\n  symbol:   variable previous\n  location: class JAdjacentGreater\n1 error\n",
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "38b6e932-28f7-4d77-87c8-5e123f3282e9",
+      "alternativeTileIds" : "8085d9c8-f68f-446c-a03b-c5b6ff1a2824,d3c0a458-396f-465a-91a9-4d17677dfb0d",
+      "output" : "/JAdjacentGreater.java:9: error: cannot find symbol\nif ( num > previous ) {\n           ^\n  symbol:   variable previous\n  location: class JAdjacentGreater\n1 error\n",
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "94112e69-866e-4baa-8296-6dc94d04261c",
+      "alternativeTileIds" : "d3c0a458-396f-465a-91a9-4d17677dfb0d,8085d9c8-f68f-446c-a03b-c5b6ff1a2824",
+      "output" : "/JAdjacentGreater.java:9: error: cannot find symbol\nif ( num != 0 && previous > num ) {\n                 ^\n  symbol:   variable previous\n  location: class JAdjacentGreater\n1 error\n",
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "e05db5ad-7c6a-4e0b-8903-8fbde55bbf1f",
+      "alternativeTileIds" : "acbe667e-ea9c-4e7a-ac95-139000b8ce22,b0e7e5a1-0634-4ee6-a850-f5f19caab10d",
+      "output" : "/JAdjacentGreater.java:12: error: bad operand types for binary operator '||'\nif ( num = 0 || num > previous ) {\n             ^\n  first type:  int\n  second type: boolean\n/JAdjacentGreater.java:12: error: incompatible types: double cannot be converted to boolean\nif ( num = 0 || num > previous ) {\n         ^\n2 errors\n",
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "4bdb65e0-8f6c-43fd-ac53-a05d8e427534",
+      "alternativeTileIds" : "b0e7e5a1-0634-4ee6-a850-f5f19caab10d,acbe667e-ea9c-4e7a-ac95-139000b8ce22",
+      "output" : "/JAdjacentGreater.java:9: error: cannot find symbol\nif ( num = 0 || num > previous ) {\n                      ^\n  symbol:   variable previous\n  location: class JAdjacentGreater\n/JAdjacentGreater.java:9: error: incompatible types: double cannot be converted to boolean\nif ( num = 0 || num > previous ) {\n         ^\n2 errors\n",
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "e6fa5edf-a58e-43be-96a6-a59e2cf0b48a",
+      "alternativeTileIds" : "d815251a-9e3b-4297-bacd-c98f2520b809,b0e7e5a1-0634-4ee6-a850-f5f19caab10d",
+      "output" : "/JAdjacentGreater.java:9: error: cannot find symbol\nif ( previous > num ) {\n     ^\n  symbol:   variable previous\n  location: class JAdjacentGreater\n/JAdjacentGreater.java:12: error: bad operand types for binary operator '||'\nif ( num = 0 || num > previous ) {\n             ^\n  first type:  int\n  second type: boolean\n/JAdjacentGreater.java:12: error: incompatible types: double cannot be converted to boolean\nif ( num = 0 || num > previous ) {\n         ^\n3 errors\n",
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "b1f243cd-8140-4a89-be87-51523476188f",
+      "alternativeTileIds" : "b0e7e5a1-0634-4ee6-a850-f5f19caab10d,d815251a-9e3b-4297-bacd-c98f2520b809",
+      "output" : "/JAdjacentGreater.java:9: error: cannot find symbol\nif ( num = 0 || num > previous ) {\n                      ^\n  symbol:   variable previous\n  location: class JAdjacentGreater\n/JAdjacentGreater.java:9: error: incompatible types: double cannot be converted to boolean\nif ( num = 0 || num > previous ) {\n         ^\n2 errors\n",
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "d08cf143-0eb8-4522-8500-09be414d1d99",
+      "alternativeTileIds" : "acc637db-98ed-4c1c-96e6-ef77289b4d75,b0e7e5a1-0634-4ee6-a850-f5f19caab10d",
+      "output" : "/JAdjacentGreater.java:9: error: cannot find symbol\nif ( num != -1 && previous > num ) {\n                  ^\n  symbol:   variable previous\n  location: class JAdjacentGreater\n/JAdjacentGreater.java:12: error: bad operand types for binary operator '||'\nif ( num = 0 || num > previous ) {\n             ^\n  first type:  int\n  second type: boolean\n/JAdjacentGreater.java:12: error: incompatible types: double cannot be converted to boolean\nif ( num = 0 || num > previous ) {\n         ^\n3 errors\n",
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "00fb5136-05e5-4f9f-abfc-2f85589b1974",
+      "alternativeTileIds" : "b0e7e5a1-0634-4ee6-a850-f5f19caab10d,acc637db-98ed-4c1c-96e6-ef77289b4d75",
+      "output" : "/JAdjacentGreater.java:9: error: cannot find symbol\nif ( num = 0 || num > previous ) {\n                      ^\n  symbol:   variable previous\n  location: class JAdjacentGreater\n/JAdjacentGreater.java:9: error: incompatible types: double cannot be converted to boolean\nif ( num = 0 || num > previous ) {\n         ^\n2 errors\n",
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "f155d8ba-a8c1-4972-b72c-62ef32c7b4af",
+      "alternativeTileIds" : "a3659d91-0e8a-4c8c-9ffa-fd0cc3c1b660,b0e7e5a1-0634-4ee6-a850-f5f19caab10d",
+      "output" : "/JAdjacentGreater.java:9: error: cannot find symbol\n\t\t\tif ( num != 0 && num > previous ) {\n\t\t\t                       ^\n  symbol:   variable previous\n  location: class JAdjacentGreater\n/JAdjacentGreater.java:12: error: bad operand types for binary operator '||'\nif ( num = 0 || num > previous ) {\n             ^\n  first type:  int\n  second type: boolean\n/JAdjacentGreater.java:12: error: incompatible types: double cannot be converted to boolean\nif ( num = 0 || num > previous ) {\n         ^\n3 errors\n",
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "ad243c53-3371-4c45-9daf-89fdb3c9653a",
+      "alternativeTileIds" : "b0e7e5a1-0634-4ee6-a850-f5f19caab10d,a3659d91-0e8a-4c8c-9ffa-fd0cc3c1b660",
+      "output" : "/JAdjacentGreater.java:9: error: cannot find symbol\nif ( num = 0 || num > previous ) {\n                      ^\n  symbol:   variable previous\n  location: class JAdjacentGreater\n/JAdjacentGreater.java:9: error: incompatible types: double cannot be converted to boolean\nif ( num = 0 || num > previous ) {\n         ^\n2 errors\n",
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "db2c99cd-81e9-47ab-9acc-ef50e9a4df93",
+      "alternativeTileIds" : "8085d9c8-f68f-446c-a03b-c5b6ff1a2824,b0e7e5a1-0634-4ee6-a850-f5f19caab10d",
+      "output" : "/JAdjacentGreater.java:9: error: cannot find symbol\nif ( num > previous ) {\n           ^\n  symbol:   variable previous\n  location: class JAdjacentGreater\n/JAdjacentGreater.java:12: error: bad operand types for binary operator '||'\nif ( num = 0 || num > previous ) {\n             ^\n  first type:  int\n  second type: boolean\n/JAdjacentGreater.java:12: error: incompatible types: double cannot be converted to boolean\nif ( num = 0 || num > previous ) {\n         ^\n3 errors\n",
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "ca09d241-555f-40a9-9e4d-97ba18fcfb8e",
+      "alternativeTileIds" : "b0e7e5a1-0634-4ee6-a850-f5f19caab10d,8085d9c8-f68f-446c-a03b-c5b6ff1a2824",
+      "output" : "/JAdjacentGreater.java:9: error: cannot find symbol\nif ( num = 0 || num > previous ) {\n                      ^\n  symbol:   variable previous\n  location: class JAdjacentGreater\n/JAdjacentGreater.java:9: error: incompatible types: double cannot be converted to boolean\nif ( num = 0 || num > previous ) {\n         ^\n2 errors\n",
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "f8a3b0f8-055f-4b0b-a701-fbe8f332b756",
+      "alternativeTileIds" : "d3c0a458-396f-465a-91a9-4d17677dfb0d,b0e7e5a1-0634-4ee6-a850-f5f19caab10d",
+      "output" : "/JAdjacentGreater.java:9: error: cannot find symbol\nif ( num != 0 && previous > num ) {\n                 ^\n  symbol:   variable previous\n  location: class JAdjacentGreater\n/JAdjacentGreater.java:12: error: bad operand types for binary operator '||'\nif ( num = 0 || num > previous ) {\n             ^\n  first type:  int\n  second type: boolean\n/JAdjacentGreater.java:12: error: incompatible types: double cannot be converted to boolean\nif ( num = 0 || num > previous ) {\n         ^\n3 errors\n",
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "b1c768de-4642-4de3-b9d7-0784f1772bd0",
+      "alternativeTileIds" : "b0e7e5a1-0634-4ee6-a850-f5f19caab10d,d3c0a458-396f-465a-91a9-4d17677dfb0d",
+      "output" : "/JAdjacentGreater.java:9: error: cannot find symbol\nif ( num = 0 || num > previous ) {\n                      ^\n  symbol:   variable previous\n  location: class JAdjacentGreater\n/JAdjacentGreater.java:9: error: incompatible types: double cannot be converted to boolean\nif ( num = 0 || num > previous ) {\n         ^\n2 errors\n",
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

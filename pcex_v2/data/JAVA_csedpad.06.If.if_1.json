@@ -1,0 +1,158 @@
+{
+  "id" : "4d3617b6-4ab0-44e5-9c02-e4bdd037bdab",
+  "language" : "JAVA",
+  "activityName" : "csedpad.06.If.if_1",
+  "activityGoals" : [ {
+    "id" : "e64b48e9-dc53-448e-933e-8c460a77451a",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.06.If.if_1",
+    "fileName" : "IfBankAccountBalance.java",
+    "goalDescription" : "Given a bank account balance, this program reports if the bank account balance is positive.",
+    "correctOutput" : "The bank account balance is positive.\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "9ec7f7f0-54a4-4004-9486-a9a75ec054cf",
+      "number" : 1,
+      "content" : "public class IfBankAccountBalance{",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b1ec6371-db71-43dd-8f39-a121990a1503",
+      "number" : 2,
+      "content" : "\tpublic static void main(String[] args){",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a09f6e27-c1b3-4237-a322-06b611e6ef5a",
+      "number" : 3,
+      "content" : "//Specify the balance of the bank account.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "cb2cfbc0-0383-4a45-a7ea-6b336851ad29",
+      "number" : 4,
+      "content" : "\t\tint bankAccountBalance = 56;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e943b448-9b69-434d-b3dc-491cdc6a895a",
+      "number" : 5,
+      "content" : "//Check if the balance on the account is positive and if so, print a message stating the balance is positive.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "55316277-25d7-4524-ba96-caa1d07503ca",
+      "number" : 6,
+      "content" : "\t\tif ( bankAccountBalance > 0){",
+      "commentList" : [ "The condition of the if-statement checks whether the value of the bankAccountBalance is positive, i.e., greater than 0. question_1: Please explain what the following if statement does? answer_1: The condition of the if-statement checks whether the value of the bankAccountBalance is positive, i.e., greater than 0." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "093f7e84-f1f5-48c9-9b02-9ad11507ce2f",
+      "number" : 7,
+      "content" : "\t\t\tSystem.out.println(\"The bank account balance is positive.\");",
+      "commentList" : [ "Because the bankAccountBalance which equals 56 is positive, i.e., greater than 0, the message \"The given number is positive.\" is printed. question_1: Please explain when and how the following statement runs? answer_1: Because the bankAccountBalance which equals 56 is positive, i.e., greater than 0, the message \"The given number is positive.\" is printed." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "d42385d3-4b7f-49a1-8cdf-0f56a9ece101",
+      "number" : 8,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e251c912-7ca3-473c-8be4-1ede7cb56265",
+      "number" : 9,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "8ab8587b-ee75-4d27-a967-509d9698b91c",
+      "number" : 10,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "9ddd3ab5-1c0b-4bc6-ad8c-dbad64bc1191",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.06.If.if_1",
+    "fileName" : "TemperatureCheck.java",
+    "goalDescription" : "You are give temperature of today and your goal is to find out whether it is hot today.",
+    "correctOutput" : "The temperature is hot today\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "97db7688-06af-470f-be52-cc7918eff1e9",
+      "number" : 1,
+      "content" : "public class TemperatureCheck{",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "718e7849-e963-4366-af2c-2f3d47cfb627",
+      "number" : 2,
+      "content" : "\tpublic static void main(String[] args){",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "1b7395b4-42b5-4274-a02b-aee7e71a7418",
+      "number" : 3,
+      "content" : "//Declare a variable temperature to specify the temperature of today.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "458527ae-a74b-4444-833d-dedcc306635e",
+      "number" : 4,
+      "content" : "\t\tint temperature = 110;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7b84a24f-2168-48e0-9b91-712a58e96427",
+      "number" : 5,
+      "content" : "//Check if the temperature is hot or not, if so print a message stating the temperature is hot today.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "438bbad2-f991-4b22-a7df-feb9e8c63f10",
+      "number" : 6,
+      "content" : "\t\tif ( temperature >= 90){",
+      "commentList" : [ "The condition of the if-statement checks whether the value of the temperature is greater than or equal to 90. question_1: Please explain what the following if statement does? answer_1: The condition of the if-statement checks whether the value of the temperature is greater than or equal to 90." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "89c2988a-a6b6-4f58-8cb6-a1ff9b65d25a",
+      "number" : 7,
+      "content" : "\t\t\tSystem.out.println(\"The temperature is hot today\");",
+      "commentList" : [ "The  value of the variable temperature is 1110 which is greater than 90, the message \"The temperature is hot today\" is printed. question_1: Please explain when and how the following statement runs? answer_1:  The  value of the variable temperature is 1110 which is greater than 90, the message \"The temperature is hot today\" is printed." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "4e5c4690-fbb3-4722-8fc8-7bca5300cf7d",
+      "number" : 8,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "bc1d0780-c8e2-40a9-8f60-e8f6ae21aa0c",
+      "number" : 9,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "cc540116-ca33-4005-8bbb-d82d69068645",
+      "number" : 10,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

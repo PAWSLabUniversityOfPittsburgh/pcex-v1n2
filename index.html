@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+	<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+	<meta http-equiv="Pragma" content="no-cache" />
+	<meta http-equiv="Expires" content="0" />
+	
+    <title>Program Construction Examples</title>
+    <script type="text/javascript"> 
+		
+		/*Fall2017
+		This redirection is made for Fall2017 Studies in PCEX. 
+		If the group parameter includes 'CONTROL' or 'G0', it redirects to baseline PCEX application, if not, to experimental/original PCEX application*/
+		
+		var groupParameter = findGetParameter('grp')
+		var isControlGroup = false
+			
+		if(groupParameter) {
+			isControlGroup = groupParameter.includes('CONTROL') || groupParameter.includes('G0');
+		}
+		
+		// var location = window.location
+		
+		if(isControlGroup) {
+			window.location.replace("baseline/index.html" + location.search)
+		} else {
+			//window.location.replace("pcex_v1/index.html" + location.search)
+			
+			/*Spring2018
+			Redirection is made for python domain to point to PCEX set due to studies in Turkey.
+			In Java domain, it is pointing to separated examples/challenges. 
+			*/
+			/*Summer 2020
+            For studies in Australian Institute, we studied the effect of separating PCEX examples and challenges in Python.
+            Thus, for Python domain, for specific groups and for specific students in these groups received separated versions.
+            This is achieved by checking the cid parameter (cid=394)
+            */
+		    /*Fall 2020
+            For studies in Aalto University, we studied the effect of separating PCEX examples and challenges in Python.
+            Thus, for Python domain, for specific groups and for specific students in these groups received separated versions.
+            This is achieved by checking the cid parameter (cid=404)
+            */
+        
+            var domain = findGetParameter('lang')
+            var isPython = false
+                
+            if(domain) {
+                isPython = domain.includes('PYTHON');
+            }
+            
+            if(isPython) {
+				var cidParameter = findGetParameter('cid')
+				if(cidParameter == '394') {
+					window.location.replace("pcex_v2/index.html" + location.search + "&v=201803162257")
+				} else if(cidParameter == '404' || cidParameter=='459' || cidParameter=='460' || cidParameter=='454',
+					cidParameter == '457' || cidParameter=='461' || cidParameter=='463' ) {// 459 and 460 are python CMU courses were PCEX examples has to be separate from challenges
+					window.location.replace("pcex_v2/index.html" + location.search + "&v=201803162257&split=true")
+				} else {
+					var grp = findGetParameter('grp')
+					var sid = findGetParameter('sid')
+					var ch = findGetParameter('ch')
+
+					if(grp == 'admins' && sid == 'preview' && ch != null) {// Course authoring tool 
+						window.location.replace("pcex_v2/index.html" + location.search + "&v=201803162257&split=true")
+					} else {
+						window.location.replace("pcex_v1/index.html" + location.search + "&v=201803162257")
+					}
+				}
+               
+            } else {
+                window.location.replace("pcex_v2/index.html" + location.search + "&v=201803162257")
+            }
+		}
+		
+		/**
+		To find URL parameter in vanilla JavaScript
+		*/
+		function findGetParameter(parameterName) {
+			var result = null, tmp = [];
+			
+			var items = location.search.substr(1).split("&")
+			for (var index = 0; index < items.length; index++) {
+				tmp = items[index].split("=")
+				if (tmp[0] === parameterName) result = decodeURIComponent(tmp[1])
+			}
+			return result
+		}
+	</script>
+</head>
+
+
+
+</html>

@@ -1,0 +1,649 @@
+{
+  "id" : "ff83d958-7b39-4722-b17b-5c64719fc2d2",
+  "language" : "PYTHON",
+  "activityName" : "py_check_adjacent",
+  "activityGoals" : [ {
+    "id" : "bc85bbdb-ede7-4148-8336-f2d73ab3c444",
+    "name" : "Finding Adjacent Duplicates in a Sequence of Numbers",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_check_adjacent",
+    "fileName" : "py_adjacent_duplicates.py",
+    "goalDescription" : "Construct a program that checks whether a sequence of numbers, entered one at a time, contains adjacent duplicates. The user enters -1 to indicate the end of the input.\\nFor example, 4 is a duplicate in the sequence of numbers 1, 3, 4, 4, -1.",
+    "correctOutput" : "Enter a number: \nEnter a number: \nEnter a number: \nDuplicate input for number: 3.0\nEnter a number: \nEnter a number: \nDuplicate input for number: 1.0\nEnter a number: \nEnter a number: \nEnter a number: \nDuplicate input for number: 4.0\nEnter a number: ",
+    "userInputList" : [ "1", "3", "3", "1", "1", "-2", "4", "4", "-1" ],
+    "userInput" : "1 3 3 1 1 -2 4 4 -1",
+    "lineList" : [ {
+      "id" : "51f58a84-b7a1-479d-b6a7-aa34540d0ee1",
+      "number" : 1,
+      "content" : "#Step 1: Read the first number that the user enters",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b265185b-e215-44b5-94c8-fa7cd691460a",
+      "number" : 2,
+      "content" : "text = input(\"Enter a number: \")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the first number. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "4c202da8-6774-4922-a31a-dc283b498da6",
+      "number" : 3,
+      "content" : "num = float(text)",
+      "commentList" : [ "We need to convert the input text to its float representation because the number could have a decimal point. For this purpose, we use the conversion function float().", "Note that this can only be done if user input could be translated into a valid floating-point value." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "27d2e77f-4743-4bc8-b9c5-9adebc079d78",
+      "number" : 4,
+      "content" : "#Step 2: Read the rest of the numbers that the user enters and check for adjacent duplicates",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "770f7c4c-4608-4245-87a1-3f59dd40c6cb",
+      "number" : 5,
+      "content" : "while num != -1 :",
+      "commentList" : [ "We need to repeat receiving the numbers from the user as long as the user enters a number that is different from -1. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input number is different from -1.", "The body of the while loop is repeated as long as the user enters a number that is different from -1. The loop terminates when the loop condition evaluates to False, that is when the user enters -1." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "7b6c7016-9aa5-47bd-9821-c00c3a7764bc",
+      "number" : 6,
+      "content" : "    previous = num",
+      "commentList" : [ "We store the number that the user entered in a variable called previous because we want to later compare it with the next number that user will enter to check if they are adjacent duplicate." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "8f0069e1-4342-4e3f-8187-d6a384c412c3",
+      "number" : 7,
+      "content" : "    text = input(\"Enter a number: \")",
+      "commentList" : [ "We need to read and process the next number that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the next number. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "bbf57157-98bf-4a75-827c-bd106cc7065c",
+      "number" : 8,
+      "content" : "    num = float(text)    ",
+      "commentList" : [ "We need to convert the input text to its float representation because the number could have a decimal point. For this purpose, we use the conversion function float().", "Note that this can only be done if user input could be translated into a valid floating-point value." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "5849521c-52c7-4412-849d-ba9d84e9d79a",
+      "number" : 9,
+      "content" : "    if num == previous :",
+      "commentList" : [ "We check whether the number that the user entered is the duplicate of the previous number that the user entered. To determine if the two numbers are duplicate we need to test whether they are equal.", "If the number that the user entered is equal to the previous number that was entered, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "19c02146-d941-4b22-a390-10d05ac6c1d0",
+      "number" : 10,
+      "content" : "        print(\"Duplicate input for number:\", num) ",
+      "commentList" : [ "This statement prints to the default standard output stream the text \"Duplicate input for number:\" and the value of variable num.<br>The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 2
+    } ],
+    "distractorList" : [ {
+      "id" : "9cdfb6ed-d09b-4660-a406-1ce45e36d2a8",
+      "line" : {
+        "id" : "7678493e-b96e-4460-b029-4a8779c82297",
+        "number" : 0,
+        "content" : "while num != 0 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "e46f89e0-d3b0-4695-93a8-543ff8bd7bf0",
+      "line" : {
+        "id" : "e77f8470-872c-46ee-b73e-d48f61a47369",
+        "number" : 0,
+        "content" : "while num == 0 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "be75ce6f-8522-42c1-ba4f-71569f4aa2c4",
+      "line" : {
+        "id" : "ef01f669-5a33-4726-b2b0-e627d27303fc",
+        "number" : 0,
+        "content" : "while num > 0 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "dd6796b3-ad74-470b-aed9-25243ba2c6d3",
+      "line" : {
+        "id" : "0558e06c-58ca-44b1-aeb4-d2aea1d56a88",
+        "number" : 0,
+        "content" : "if num != previous :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "dad1b37a-b631-44c1-9925-cdedbf0f16a3",
+      "line" : {
+        "id" : "125d9f2b-f8ee-467a-ba44-fdf3bdc76585",
+        "number" : 0,
+        "content" : "if num = previous :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "ce0f370a-8a45-41cb-8b28-6f9097115d63",
+      "line" : {
+        "id" : "770f7c4c-4608-4245-87a1-3f59dd40c6cb",
+        "number" : 5,
+        "content" : "while num != -1 :",
+        "commentList" : [ "We need to repeat receiving the numbers from the user as long as the user enters a number that is different from -1. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input number is different from -1.", "The body of the while loop is repeated as long as the user enters a number that is different from -1. The loop terminates when the loop condition evaluates to False, that is when the user enters -1." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We need to repeat receiving the numbers from the user as long as the user enters a number that is different from -1. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input number is different from -1.", "The body of the while loop is repeated as long as the user enters a number that is different from -1. The loop terminates when the loop condition evaluates to False, that is when the user enters -1." ]
+    }, {
+      "id" : "8fce3dc9-67bf-48d6-9fdc-dfe8ece210e3",
+      "line" : {
+        "id" : "5849521c-52c7-4412-849d-ba9d84e9d79a",
+        "number" : 9,
+        "content" : "    if num == previous :",
+        "commentList" : [ "We check whether the number that the user entered is the duplicate of the previous number that the user entered. To determine if the two numbers are duplicate we need to test whether they are equal.", "If the number that the user entered is equal to the previous number that was entered, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "We check whether the number that the user entered is the duplicate of the previous number that the user entered. To determine if the two numbers are duplicate we need to test whether they are equal.", "If the number that the user entered is equal to the previous number that was entered, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "d9e1a5bd-f3b4-4548-8e93-49cab7820d2f",
+    "name" : "Finding Adjacent Consecutive Numbers in a Sequence of Integers",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_check_adjacent",
+    "fileName" : "py_adjacent_consecutive.py",
+    "goalDescription" : "Construct a program that checks whether a sequence of integers, entered one at a time, contains adjacent integers that are consecutive. The user enters -1 to indicate the end of the input.\\nNote that integers which follow each other in order, without gaps, from smallest to largest are consecutive numbers. For example, 12, 13, 14 and 15 are consecutive numbers.",
+    "correctOutput" : "Enter an integer: \nEnter an integer: \nEnter an integer: \nEnter an integer: \nEnter an integer: \n6 and 7 are consecutive.\nEnter an integer: \nEnter an integer: \nEnter an integer: \nEnter an integer: ",
+    "userInputList" : [ "12", "9", "2", "6", "7", "6", "3", "-2", "-1" ],
+    "userInput" : "12 9 2 6 7 6 3 -2 -1",
+    "lineList" : [ {
+      "id" : "17a1b201-3c38-4c8f-88e1-e9b78adf88a0",
+      "number" : 1,
+      "content" : "#Step 1: Read the first integer that the user enters",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "8e5b1483-477c-43b9-98c2-606c634503a2",
+      "number" : 2,
+      "content" : "text = input(\"Enter an integer: \")",
+      "commentList" : [ "We need to read and process the first integer that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the first integer. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "595db42e-8a6b-4e9d-9a7f-2f844ff9eda3",
+      "number" : 3,
+      "content" : "num = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f7ad2254-2afb-407e-9665-b2324f2e85ff",
+      "number" : 4,
+      "content" : "#Step 2: Read the rest of the integers that the user enters and check for adjacent consecutive numbers",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c0f72f9a-e7f2-4180-825b-dbb2dff106b0",
+      "number" : 5,
+      "content" : "while num != -1 :",
+      "commentList" : [ "We need to repeat receiving the integers from the user as long as the user enters an integer that is different from -1. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input integer is different from -1.", "The body of the while loop is repeated as long as the user enters an integer that is different from -1. The loop terminates when the loop condition evaluates to False, that is when the user enters -1." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b5d0b55a-0612-4593-a9aa-49946e336235",
+      "number" : 6,
+      "content" : "    previous = num",
+      "commentList" : [ "We store the integer that the user entered in a variable called previous because we want to later compare it with the next integer that user will enter to check if they are consecutive numbers." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e65ca313-c446-4f8c-8be5-564a96d285bd",
+      "number" : 7,
+      "content" : "    text = input(\"Enter an integer: \")",
+      "commentList" : [ "We need to read and process the next integer that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the next integer. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "2d00e8b3-310b-45ea-8a70-4d148c42052c",
+      "number" : 8,
+      "content" : "    num = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "4c419612-764d-462a-91ab-402cbd4da24e",
+      "number" : 9,
+      "content" : "    if num != -1 and num - previous == 1 :",
+      "commentList" : [ " We need to test if the integer that the user entered is different from -1 because -1 indicates the end of the input and we need to skip it. We also need to test whether the integer that the user entered and its previous integer are consecutive numbers. To determine if the two integers are consecutive we need to test whether the difference between the two integers is 1 (consecutive numbers must differ by 1). ", "If the integer that the user entered is different from -1 and differs by 1 from its previous integer, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped.", "Note that the and operator yields the result True if both conditions are True." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "64b8eba1-61bb-44a1-900f-3b3bcc1d7434",
+      "number" : 10,
+      "content" : "        print(previous, \"and\", num, \"are consecutive.\") ",
+      "commentList" : [ "This statement prints to the default standard output stream, the two adjacent integers that are consecutive. <br>The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 2
+    } ],
+    "distractorList" : [ {
+      "id" : "07b7c2ad-03e1-41d5-88e0-a6c9d4ad1c11",
+      "line" : {
+        "id" : "0c7829c3-348d-4185-9571-eebe41195e93",
+        "number" : 0,
+        "content" : "if num != -1 and num - previous = 1 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "4c446947-ab7b-48cb-9ab9-62d5001f2fdc",
+      "line" : {
+        "id" : "22e92700-7481-4aa4-b0ec-5ed28dc2aafc",
+        "number" : 0,
+        "content" : "if num = -1 or num - previous = 1 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "8bf47c09-45b2-4f67-9429-10a29518dce1",
+      "line" : {
+        "id" : "2679f55e-e2a7-4951-9dd6-2b730bd16c16",
+        "number" : 0,
+        "content" : "if num - previous == 1 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "66cae045-593f-45c5-86bd-5d46da403f53",
+      "line" : {
+        "id" : "2e0422ed-b27e-4f3d-9a59-da78e5a48d51",
+        "number" : 0,
+        "content" : "if num > previous :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "c1e6441f-fb2d-4de9-962f-29e0bc574061",
+      "line" : {
+        "id" : "4c419612-764d-462a-91ab-402cbd4da24e",
+        "number" : 9,
+        "content" : "    if num != -1 and num - previous == 1 :",
+        "commentList" : [ " We need to test if the integer that the user entered is different from -1 because -1 indicates the end of the input and we need to skip it. We also need to test whether the integer that the user entered and its previous integer are consecutive numbers. To determine if the two integers are consecutive we need to test whether the difference between the two integers is 1 (consecutive numbers must differ by 1). ", "If the integer that the user entered is different from -1 and differs by 1 from its previous integer, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped.", "Note that the and operator yields the result True if both conditions are True." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ " We need to test if the integer that the user entered is different from -1 because -1 indicates the end of the input and we need to skip it. We also need to test whether the integer that the user entered and its previous integer are consecutive numbers. To determine if the two integers are consecutive we need to test whether the difference between the two integers is 1 (consecutive numbers must differ by 1). ", "If the integer that the user entered is different from -1 and differs by 1 from its previous integer, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped.", "Note that the and operator yields the result True if both conditions are True." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "3e09827e-f7fb-413f-8037-bc572c20e76e",
+      "alternativeTileIds" : "0c7829c3-348d-4185-9571-eebe41195e93",
+      "output" : null,
+      "userInput" : "12 9 2 6 7 6 3 -2 -1"
+    }, {
+      "id" : "c6f6fa4c-8fcf-4712-abfd-9b0e610f69ce",
+      "alternativeTileIds" : "2679f55e-e2a7-4951-9dd6-2b730bd16c16",
+      "output" : null,
+      "userInput" : "12 9 2 6 7 6 3 -2 -1"
+    }, {
+      "id" : "66e16b65-0d4e-4b4e-9858-98197cdd1fee",
+      "alternativeTileIds" : "22e92700-7481-4aa4-b0ec-5ed28dc2aafc",
+      "output" : null,
+      "userInput" : "12 9 2 6 7 6 3 -2 -1"
+    }, {
+      "id" : "3d87b40f-cbc4-4e42-a8e4-4cbf7e4e7029",
+      "alternativeTileIds" : "2e0422ed-b27e-4f3d-9a59-da78e5a48d51",
+      "output" : null,
+      "userInput" : "12 9 2 6 7 6 3 -2 -1"
+    } ],
+    "fullyWorkedOut" : false
+  }, {
+    "id" : "f01285d5-c4a6-449c-bbc5-6017cd89e2d6",
+    "name" : "Finding Adjacent Numbers in Ascending Order in a Sequence of Numbers",
+    "order" : 2,
+    "language" : "PYTHON",
+    "activityName" : "py_check_adjacent",
+    "fileName" : "py_adjacent_greater.py",
+    "goalDescription" : "Construct a program that checks whether a sequence of non-zero numbers, entered one at a time, contains adjacent numbers in ascending order. Numbers are said to be in ascending order when they are arranged from the smallest to the largest number. For example, 5, 9, 13, 17 and 21 are arranged in ascending order.\\nNote that you need to think what value should the program use to indicate the end of the input.",
+    "correctOutput" : "Enter a number: \nEnter a number: \nEnter a number: \n-30.0 and -2.0 are in ascending order.\nEnter a number: \nEnter a number: \nEnter a number: \n-10.0 and 3.0 are in ascending order.\nEnter a number: \n3.0 and 5.0 are in ascending order.\nEnter a number: \n5.0 and 6.0 are in ascending order.\nEnter a number: \nEnter a number: ",
+    "userInputList" : [ "-10", "-30", "-2", "-9", "-10", "3", "5", "6", "-1", "0" ],
+    "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0",
+    "lineList" : [ {
+      "id" : "68e9deb3-05cc-4ecf-bc66-3b6d2d4c13e6",
+      "number" : 1,
+      "content" : "#Step 1: Read the first number that the user enters",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f2d34db4-3df6-47cf-936a-014915cb4f9b",
+      "number" : 2,
+      "content" : "text = input(\"Enter a number: \")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the first number. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "59529c8a-69e0-4863-834f-92b280c63c7b",
+      "number" : 3,
+      "content" : "num = float(text)",
+      "commentList" : [ "We need to convert the input text to its float representation because the number could have a decimal point. For this purpose, we use the conversion function float().", "Note that this can only be done if user input could be translated into a valid floating-point value." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "742b0dc4-360a-47f9-a986-ac8d74cc4b65",
+      "number" : 4,
+      "content" : "#Step 2: Read the rest of the numbers that the user enters and check for adjacent numbers in ascending order",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f9e5aabc-10e5-4c97-8083-a6b4e5235c54",
+      "number" : 5,
+      "content" : "while num != 0 :",
+      "commentList" : [ "We need to repeat receiving the number from the user as long as the user enters a non-zero number. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input number is not equal to the value that indicates the end of the input. In this program, we designate 0 to indicate the end of the input because it is outside the normal range of numbers that the user will enter. ", "The body of the while loop is repeated as long as the user enters a number that is different from 0. The loop terminates when the loop condition evaluates to False, that is when the user enters 0." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9f020148-48d3-47c3-aeb5-4f47f1dc23e4",
+      "number" : 6,
+      "content" : "    previous = num",
+      "commentList" : [ "We store the number that the user entered in a variable called previous because we want to later compare it with the next number that user will enter to check if they are in ascending order." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c7e97770-d37b-4227-81d0-092325cb13f0",
+      "number" : 7,
+      "content" : "    text = input(\"Enter a number: \")",
+      "commentList" : [ "We need to read and process the next number that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the next number. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "56ffa85e-ba2b-4779-a28d-6f637c091ef3",
+      "number" : 8,
+      "content" : "    num = float(text)     ",
+      "commentList" : [ "We need to convert the input text to its float representation because the number could have a decimal point. For this purpose, we use the conversion function float().", "Note that this can only be done if user input could be translated into a valid floating-point value." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b3b39edd-a68f-4cb6-a9f9-1193272b150c",
+      "number" : 9,
+      "content" : "    if num != 0 and num > previous :",
+      "commentList" : [ " We need to test if the number that the user entered is different from 0 because 0 indicates the end of the input and we need to skip it. We also need to test whether the number that the user entered and its previous number are in ascending order. To determine if the two number are in ascending order we need to check if the value of variable num is greater than the value of variable previous.", "If the number that the user entered is different from zero and greater than its previous number, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped.", "Note that the and operator yields the result True if both conditions are True." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e9c5e667-574a-4cf4-a3e1-2d83290fd6d7",
+      "number" : 10,
+      "content" : "        print(previous,\"and\", num, \"are in ascending order.\") ",
+      "commentList" : [ "This statement prints to the default standard output stream, the two adjacent integers that are in ascending order. <br>The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 2
+    } ],
+    "distractorList" : [ {
+      "id" : "6d355ba3-98ac-47cf-ba47-289035de69f7",
+      "line" : {
+        "id" : "2d85c14c-0c8b-47ea-84fb-5f14b7ad7f48",
+        "number" : 0,
+        "content" : "if num != -1 and previous > num :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "b2ce3423-6758-4e1d-9ff5-d68d812cf353",
+      "line" : {
+        "id" : "1ac590db-85ca-4c2a-b990-ae309aacb488",
+        "number" : 0,
+        "content" : "if num = 0 or num > previous :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "50fd8218-559a-40ee-9c23-d1f3463cc0b5",
+      "line" : {
+        "id" : "4ec336df-64c5-4917-9dd9-570ca770f043",
+        "number" : 0,
+        "content" : "if num > previous :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "6258edcf-4ee9-4626-9d65-3a8f6b4b302d",
+      "line" : {
+        "id" : "fa888de6-c723-4ce0-8e4b-75e612d69fdb",
+        "number" : 0,
+        "content" : "if previous > num :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "2c87813f-04f7-4681-979f-024b4eeb129b",
+      "line" : {
+        "id" : "244c7764-c5c4-40aa-86db-4a8b5d7753d3",
+        "number" : 0,
+        "content" : "if num != 0 and previous > num :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "42fb4001-bfb0-4ebd-880c-97c5e5fbacae",
+      "line" : {
+        "id" : "f9e5aabc-10e5-4c97-8083-a6b4e5235c54",
+        "number" : 5,
+        "content" : "while num != 0 :",
+        "commentList" : [ "We need to repeat receiving the number from the user as long as the user enters a non-zero number. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input number is not equal to the value that indicates the end of the input. In this program, we designate 0 to indicate the end of the input because it is outside the normal range of numbers that the user will enter. ", "The body of the while loop is repeated as long as the user enters a number that is different from 0. The loop terminates when the loop condition evaluates to False, that is when the user enters 0." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We need to repeat receiving the number from the user as long as the user enters a non-zero number. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input number is not equal to the value that indicates the end of the input. In this program, we designate 0 to indicate the end of the input because it is outside the normal range of numbers that the user will enter. ", "The body of the while loop is repeated as long as the user enters a number that is different from 0. The loop terminates when the loop condition evaluates to False, that is when the user enters 0." ]
+    }, {
+      "id" : "9c8a8570-2912-4079-8f69-70b5be993fb2",
+      "line" : {
+        "id" : "b3b39edd-a68f-4cb6-a9f9-1193272b150c",
+        "number" : 9,
+        "content" : "    if num != 0 and num > previous :",
+        "commentList" : [ " We need to test if the number that the user entered is different from 0 because 0 indicates the end of the input and we need to skip it. We also need to test whether the number that the user entered and its previous number are in ascending order. To determine if the two number are in ascending order we need to check if the value of variable num is greater than the value of variable previous.", "If the number that the user entered is different from zero and greater than its previous number, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped.", "Note that the and operator yields the result True if both conditions are True." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ " We need to test if the number that the user entered is different from 0 because 0 indicates the end of the input and we need to skip it. We also need to test whether the number that the user entered and its previous number are in ascending order. To determine if the two number are in ascending order we need to check if the value of variable num is greater than the value of variable previous.", "If the number that the user entered is different from zero and greater than its previous number, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped.", "Note that the and operator yields the result True if both conditions are True." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "c57167ad-c24d-44d7-a659-da0c6c3fdc38",
+      "alternativeTileIds" : "1ac590db-85ca-4c2a-b990-ae309aacb488,b3b39edd-a68f-4cb6-a9f9-1193272b150c",
+      "output" : null,
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "b1cf5c25-1a80-4532-ab37-b3c32ebe9f82",
+      "alternativeTileIds" : "b3b39edd-a68f-4cb6-a9f9-1193272b150c,1ac590db-85ca-4c2a-b990-ae309aacb488",
+      "output" : null,
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "3aa280fa-6c64-48bb-8da2-73a067fe2244",
+      "alternativeTileIds" : "1ac590db-85ca-4c2a-b990-ae309aacb488,244c7764-c5c4-40aa-86db-4a8b5d7753d3",
+      "output" : null,
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "8547476f-d3ca-43c0-9e0c-c13fa072cc48",
+      "alternativeTileIds" : "244c7764-c5c4-40aa-86db-4a8b5d7753d3,1ac590db-85ca-4c2a-b990-ae309aacb488",
+      "output" : null,
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "98bd0ea8-444b-4dda-bfe7-f457d5497736",
+      "alternativeTileIds" : "b3b39edd-a68f-4cb6-a9f9-1193272b150c,244c7764-c5c4-40aa-86db-4a8b5d7753d3",
+      "output" : null,
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "a17f7ce7-99c8-4788-b1eb-2e5b54c0dd0c",
+      "alternativeTileIds" : "244c7764-c5c4-40aa-86db-4a8b5d7753d3,b3b39edd-a68f-4cb6-a9f9-1193272b150c",
+      "output" : null,
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "ccf0f742-1d1a-459d-a297-24174b55b8df",
+      "alternativeTileIds" : "1ac590db-85ca-4c2a-b990-ae309aacb488,2d85c14c-0c8b-47ea-84fb-5f14b7ad7f48",
+      "output" : null,
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "793df658-2db7-4714-80ef-fe8487d4b220",
+      "alternativeTileIds" : "2d85c14c-0c8b-47ea-84fb-5f14b7ad7f48,1ac590db-85ca-4c2a-b990-ae309aacb488",
+      "output" : null,
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "47a022de-f170-47d9-87bb-2134947e5757",
+      "alternativeTileIds" : "b3b39edd-a68f-4cb6-a9f9-1193272b150c,2d85c14c-0c8b-47ea-84fb-5f14b7ad7f48",
+      "output" : null,
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "1d3a7bd2-c162-4e04-a904-f02dbba39cd0",
+      "alternativeTileIds" : "2d85c14c-0c8b-47ea-84fb-5f14b7ad7f48,b3b39edd-a68f-4cb6-a9f9-1193272b150c",
+      "output" : null,
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "fe1c2fe6-baee-480f-8f6a-64542552df16",
+      "alternativeTileIds" : "244c7764-c5c4-40aa-86db-4a8b5d7753d3,2d85c14c-0c8b-47ea-84fb-5f14b7ad7f48",
+      "output" : null,
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "4e929ebf-f59b-487a-9eea-cde84bbc661b",
+      "alternativeTileIds" : "2d85c14c-0c8b-47ea-84fb-5f14b7ad7f48,244c7764-c5c4-40aa-86db-4a8b5d7753d3",
+      "output" : null,
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "57d08de6-97a7-48d9-bbe7-da301662530c",
+      "alternativeTileIds" : "1ac590db-85ca-4c2a-b990-ae309aacb488,f9e5aabc-10e5-4c97-8083-a6b4e5235c54",
+      "output" : null,
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "9c09c152-d684-4481-9f4d-9d235641552c",
+      "alternativeTileIds" : "f9e5aabc-10e5-4c97-8083-a6b4e5235c54,1ac590db-85ca-4c2a-b990-ae309aacb488",
+      "output" : null,
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "d43a7217-3d5e-4644-8e01-9a08ff68760c",
+      "alternativeTileIds" : "b3b39edd-a68f-4cb6-a9f9-1193272b150c,f9e5aabc-10e5-4c97-8083-a6b4e5235c54",
+      "output" : "  File \"<string>\", line 5\n    if num != 0 and num > previous :\n    ^\nIndentationError: unexpected indent",
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "8568d9b3-ed7e-4533-81eb-a30fdadfe7b9",
+      "alternativeTileIds" : "244c7764-c5c4-40aa-86db-4a8b5d7753d3,f9e5aabc-10e5-4c97-8083-a6b4e5235c54",
+      "output" : null,
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "91d51eb8-fc3d-40ec-943f-cc86ee39c4be",
+      "alternativeTileIds" : "f9e5aabc-10e5-4c97-8083-a6b4e5235c54,244c7764-c5c4-40aa-86db-4a8b5d7753d3",
+      "output" : null,
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "c461321d-011d-47d1-b174-7deee097671c",
+      "alternativeTileIds" : "2d85c14c-0c8b-47ea-84fb-5f14b7ad7f48,f9e5aabc-10e5-4c97-8083-a6b4e5235c54",
+      "output" : null,
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "5306a11d-d87a-4581-a3ab-b224ac96282a",
+      "alternativeTileIds" : "f9e5aabc-10e5-4c97-8083-a6b4e5235c54,2d85c14c-0c8b-47ea-84fb-5f14b7ad7f48",
+      "output" : null,
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "ac6e5aac-d1a3-46b8-a540-6d5400900e89",
+      "alternativeTileIds" : "1ac590db-85ca-4c2a-b990-ae309aacb488,fa888de6-c723-4ce0-8e4b-75e612d69fdb",
+      "output" : null,
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "d48fb286-76c1-49d5-ad06-04f0e607d170",
+      "alternativeTileIds" : "fa888de6-c723-4ce0-8e4b-75e612d69fdb,1ac590db-85ca-4c2a-b990-ae309aacb488",
+      "output" : null,
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "7e0d1cae-1e42-485f-ae7a-14b56e860f77",
+      "alternativeTileIds" : "b3b39edd-a68f-4cb6-a9f9-1193272b150c,fa888de6-c723-4ce0-8e4b-75e612d69fdb",
+      "output" : null,
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "207d45c4-b36e-477d-8ae4-a45b235f751e",
+      "alternativeTileIds" : "fa888de6-c723-4ce0-8e4b-75e612d69fdb,b3b39edd-a68f-4cb6-a9f9-1193272b150c",
+      "output" : null,
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "3750722a-fb2e-499e-b47e-938a872e46ec",
+      "alternativeTileIds" : "244c7764-c5c4-40aa-86db-4a8b5d7753d3,fa888de6-c723-4ce0-8e4b-75e612d69fdb",
+      "output" : null,
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "a48cb5d3-467b-4b51-abee-b1bbdb4cfc0b",
+      "alternativeTileIds" : "fa888de6-c723-4ce0-8e4b-75e612d69fdb,244c7764-c5c4-40aa-86db-4a8b5d7753d3",
+      "output" : null,
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "c50ecf7d-9815-44e0-809e-177d12a14588",
+      "alternativeTileIds" : "2d85c14c-0c8b-47ea-84fb-5f14b7ad7f48,fa888de6-c723-4ce0-8e4b-75e612d69fdb",
+      "output" : null,
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "e086cfba-98ef-4db2-96dc-d9be7ee73007",
+      "alternativeTileIds" : "fa888de6-c723-4ce0-8e4b-75e612d69fdb,2d85c14c-0c8b-47ea-84fb-5f14b7ad7f48",
+      "output" : null,
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "613a0c37-953b-4480-aa47-6a2cbea412b7",
+      "alternativeTileIds" : "f9e5aabc-10e5-4c97-8083-a6b4e5235c54,fa888de6-c723-4ce0-8e4b-75e612d69fdb",
+      "output" : null,
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "8d5c58a6-f175-499b-9e11-2b3ab2bd3c08",
+      "alternativeTileIds" : "fa888de6-c723-4ce0-8e4b-75e612d69fdb,f9e5aabc-10e5-4c97-8083-a6b4e5235c54",
+      "output" : null,
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "3fffc26b-f021-4bc6-9030-5dbecf636ea6",
+      "alternativeTileIds" : "1ac590db-85ca-4c2a-b990-ae309aacb488,4ec336df-64c5-4917-9dd9-570ca770f043",
+      "output" : null,
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "dba6289e-0462-4a52-a548-fc5825d46bbf",
+      "alternativeTileIds" : "4ec336df-64c5-4917-9dd9-570ca770f043,1ac590db-85ca-4c2a-b990-ae309aacb488",
+      "output" : null,
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "c60da6cf-36c7-4e30-aeda-8bb2ce51168d",
+      "alternativeTileIds" : "b3b39edd-a68f-4cb6-a9f9-1193272b150c,4ec336df-64c5-4917-9dd9-570ca770f043",
+      "output" : null,
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "0e8b1fce-2c72-45e0-a35c-27b3aa1f17eb",
+      "alternativeTileIds" : "4ec336df-64c5-4917-9dd9-570ca770f043,b3b39edd-a68f-4cb6-a9f9-1193272b150c",
+      "output" : null,
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "adea8d69-9615-43ea-b324-4d4699cf6277",
+      "alternativeTileIds" : "244c7764-c5c4-40aa-86db-4a8b5d7753d3,4ec336df-64c5-4917-9dd9-570ca770f043",
+      "output" : null,
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "08e7fd7d-e1ac-4a01-974d-6a88171afa97",
+      "alternativeTileIds" : "4ec336df-64c5-4917-9dd9-570ca770f043,244c7764-c5c4-40aa-86db-4a8b5d7753d3",
+      "output" : null,
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "a2b048fc-807b-4e56-8527-091754f6fa2b",
+      "alternativeTileIds" : "2d85c14c-0c8b-47ea-84fb-5f14b7ad7f48,4ec336df-64c5-4917-9dd9-570ca770f043",
+      "output" : null,
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "26e550e6-0e30-4ef3-88e2-88b214b07df8",
+      "alternativeTileIds" : "4ec336df-64c5-4917-9dd9-570ca770f043,2d85c14c-0c8b-47ea-84fb-5f14b7ad7f48",
+      "output" : null,
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "bbd7a5c8-398a-4318-9699-dfff31ce1a7a",
+      "alternativeTileIds" : "f9e5aabc-10e5-4c97-8083-a6b4e5235c54,4ec336df-64c5-4917-9dd9-570ca770f043",
+      "output" : null,
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "a3284a0b-e5c6-4249-8209-f6bde31e3024",
+      "alternativeTileIds" : "4ec336df-64c5-4917-9dd9-570ca770f043,f9e5aabc-10e5-4c97-8083-a6b4e5235c54",
+      "output" : null,
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "30d38916-3399-430c-95cb-2298ecca62c8",
+      "alternativeTileIds" : "fa888de6-c723-4ce0-8e4b-75e612d69fdb,4ec336df-64c5-4917-9dd9-570ca770f043",
+      "output" : null,
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    }, {
+      "id" : "2e4b5697-1df1-4902-ba07-16d4d82f56d3",
+      "alternativeTileIds" : "4ec336df-64c5-4917-9dd9-570ca770f043,fa888de6-c723-4ce0-8e4b-75e612d69fdb",
+      "output" : null,
+      "userInput" : "-10 -30 -2 -9 -10 3 5 6 -1 0"
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

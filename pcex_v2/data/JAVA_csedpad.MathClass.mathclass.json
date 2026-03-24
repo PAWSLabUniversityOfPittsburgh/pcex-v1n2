@@ -1,0 +1,118 @@
+{
+  "id" : "69f2cacf-d5bd-4d91-a5df-f4bf10228b90",
+  "language" : "JAVA",
+  "activityName" : "csedpad.MathClass.mathclass",
+  "activityGoals" : [ {
+    "id" : "cc796bcb-4fdd-4e09-93be-477e09e13f45",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.MathClass.mathclass",
+    "fileName" : "MathExample1.java",
+    "goalDescription" : "Demonisterate the understanding of Math class concepts by construct a program that finds the length of the hypotenuse in of a right triangle by using the Pythagoras theorem then finds the angles of that triangle.",
+    "correctOutput" : "The length of the hypotenuse (c) is: 10.0\nAngles are A = 36.87, B = 53.13, C = 90\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "03cab287-0879-40e9-b80b-7acd3049e490",
+      "number" : 1,
+      "content" : "public class MathExample1 {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6d2d5925-2912-481e-b20b-376b042911e8",
+      "number" : 2,
+      "content" : "  public static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "90bb7f77-cc37-43d2-89ef-70385770254e",
+      "number" : 3,
+      "content" : "//Declare double variables called a, b, and c to represent each side of the triangle and assign a to 6 and b to 8.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "759e0575-2d36-47c2-9fae-9964d3710984",
+      "number" : 4,
+      "content" : "    double a = 6, b = 8, c;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5eb97075-6dc3-4c42-a8b6-212b4282969e",
+      "number" : 5,
+      "content" : "//Calculate the length of the hypotenuse (c) by using the Pythagoras theorem.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7cfa1b64-2ac2-41f9-b3af-fc732059e17b",
+      "number" : 6,
+      "content" : "    c = Math.sqrt(Math.pow(a, 2) + Math.pow(b, 2));",
+      "commentList" : [ "Assign the result of sqr root of a^2 + b^2 to c" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "22b866c2-38e2-48c7-8be5-1509f552ba5c",
+      "number" : 7,
+      "content" : "//Declare two double variables A and B and assign it the calculated value the angles of the right triangle.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6c72dd54-c506-4b9e-9927-63eebd521af3",
+      "number" : 8,
+      "content" : "    double A = Math.acos((b * b + c * c - a * a) / (2 * b * c));",
+      "commentList" : [ "Initialize the variables A to the value of arc cosine((b * b + c * c - a * a) / (2 * b * c))" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "eaa8cfa1-d19c-4665-9eca-8095c5323c7d",
+      "number" : 9,
+      "content" : "    A = (A * 180) / Math.PI;",
+      "commentList" : [ "Assign the variable A to the value of (A * 180) divided by PI" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "39a08224-0e3e-4645-92f3-deabbd970988",
+      "number" : 10,
+      "content" : "    double B = Math.acos((a * a + c * c - b * b) / (2 * a * c));",
+      "commentList" : [ "Initialize the variables B to the value of arc cosine((a * a + c * c - b * b) / (2 * a * c))" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ed8ae98b-27a6-4caa-90b2-70bf6ef58acb",
+      "number" : 11,
+      "content" : "    B = (B * 180) / Math.PI;",
+      "commentList" : [ "Assign the variable B to the value of (B * 180) divided by PI" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0a5e6a04-34d4-49e9-89ab-4d4da7ec009e",
+      "number" : 12,
+      "content" : "//Print the length of the hypotenuse (c) and the angles of A and B. logical_step_details: First, it prints the length of the hypotenuse (c), then it prints the angles of A and B in a new line.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4f8c386a-2a46-4ddf-9b03-cbf4ad7fa288",
+      "number" : 13,
+      "content" : "    System.out.println(\"The length of the hypotenuse (c) is: \" + c);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1552d31b-b314-4211-aef4-f21aed089c4e",
+      "number" : 14,
+      "content" : "    System.out.printf(\"Angles are A = %.02f, B = %.02f, C = 90\\n\", A, B);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c8fe267e-4219-4e35-8b72-363962f64bec",
+      "number" : 15,
+      "content" : "  }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a717b3ad-8679-41e8-a40a-3cef3024ccab",
+      "number" : 16,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

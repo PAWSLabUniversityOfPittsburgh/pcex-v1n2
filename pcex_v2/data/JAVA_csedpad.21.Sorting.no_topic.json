@@ -1,0 +1,190 @@
+{
+  "id" : "53fcf58d-3506-4e61-a797-13ac1ffecdf8",
+  "language" : "JAVA",
+  "activityName" : "csedpad.21.Sorting.no_topic",
+  "activityGoals" : [ {
+    "id" : "c3d14601-f44a-4040-9159-90a9b50fe8ed",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.21.Sorting.no_topic",
+    "fileName" : "InsertionSort.java",
+    "goalDescription" : "Given a list of unsorted game cards, sort them in ascending order using the insertion sort algorithm.",
+    "correctOutput" : "5 6 11 12 13 \n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "ca30d840-cdee-40c2-9982-a3d59aa9f3fd",
+      "number" : 1,
+      "content" : "public class InsertionSort {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c9d44fd0-9cc4-4652-a6f8-54cb264d6afd",
+      "number" : 2,
+      "content" : "//Declare a static method sort() which will sort a given unsorted array in ascending order.",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "fbdd4262-fe98-4fe0-b1c8-c1b23035cbb4",
+      "number" : 3,
+      "content" : "    public void sort(int arr[]) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "64f34db4-8b34-4e8f-82bd-904c1786f660",
+      "number" : 4,
+      "content" : "        int n = arr.length;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "81d623be-5e64-4fcc-bc2c-22bdf8827aa4",
+      "number" : 5,
+      "content" : "        for (int i = 1; i < n; ++i) {",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d6b7378a-057d-4238-972d-14da6c7e9457",
+      "number" : 6,
+      "content" : "            int key = arr[i];",
+      "commentList" : [ "starting from the 2nd array element as key" ],
+      "indentLevel" : 3
+    }, {
+      "id" : "0de5f7a0-37b6-4140-98d5-e4b9b45c2619",
+      "number" : 7,
+      "content" : "            int j = i - 1;",
+      "commentList" : [ "define j as elements to be compared with key element(elements on the left side of key)" ],
+      "indentLevel" : 3
+    }, {
+      "id" : "972d3873-f60a-4b31-af40-3df3a05a611c",
+      "number" : 8,
+      "content" : "            while (j >= 0 && arr[j] > key) {",
+      "commentList" : [ "compare each element with key until j >= 0. if arr[j] > key then swap element with key" ],
+      "indentLevel" : 3
+    }, {
+      "id" : "d3111233-2726-455f-87b9-3feb3f989d26",
+      "number" : 9,
+      "content" : "                arr[j + 1] = arr[j];",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "4307e3c2-d4fe-43ec-a78b-dfc7506a0a14",
+      "number" : 10,
+      "content" : "                j = j - 1;",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "22e423f0-48e0-4665-8fed-110046368606",
+      "number" : 11,
+      "content" : "            }",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "ac773060-83eb-4650-a7e8-b87fbffcce03",
+      "number" : 12,
+      "content" : "            arr[j + 1] = key;",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "ac7d5631-1d0b-4205-bb00-b9edc9918ad5",
+      "number" : 13,
+      "content" : "        }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "377b4bcc-78d6-47e5-919d-5db23b3874dd",
+      "number" : 14,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "95aa7e84-e308-4037-9b48-71946c68250b",
+      "number" : 15,
+      "content" : "    public static void printArray(int arr[]) {",
+      "commentList" : [ "define method printArray that will print any given array as parameter" ],
+      "indentLevel" : 1
+    }, {
+      "id" : "835564f0-6db5-4aa3-8df0-db4828908b39",
+      "number" : 16,
+      "content" : "        int n = arr.length;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "da5ec1f9-8a78-4cb0-88da-57cc939b9b77",
+      "number" : 17,
+      "content" : "        for (int i = 0; i < n; ++i)",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f5557a1a-37ed-4163-a1b0-862e5e4d1728",
+      "number" : 18,
+      "content" : "            System.out.print(arr[i] + \" \");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "889c8053-0dca-4ede-9986-78cf7a280300",
+      "number" : 19,
+      "content" : "        System.out.println();",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b825d1ab-910a-4a29-8cac-a5c44a89df96",
+      "number" : 20,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d1404834-3925-4817-b82d-f4a697c2784f",
+      "number" : 21,
+      "content" : "    public static void main(String args[]) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "52cc7232-a20b-427b-b5b1-cead9f986e6b",
+      "number" : 22,
+      "content" : "//Declare an array with elements in it, call the method sort, and pass the array as a parameter.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "441b5e25-98f2-4570-b3e7-df9b97da0d36",
+      "number" : 23,
+      "content" : "        int arr[] = { 12, 11, 13, 5, 6 };",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ed640edd-6c13-4f0f-8d3b-092a35e7305e",
+      "number" : 24,
+      "content" : "        InsertionSort ob = new InsertionSort();",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "98230b61-ee18-4606-88b0-df9b3fcaeb14",
+      "number" : 25,
+      "content" : "        ob.sort(arr);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "63615ee2-4c3b-4f68-adbf-33ec19096221",
+      "number" : 26,
+      "content" : "        printArray(arr);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "da17818c-cd0e-4cdc-8f6b-ed91e0fa41f9",
+      "number" : 27,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "638faafe-82da-4572-b276-efa9aff65a18",
+      "number" : 28,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

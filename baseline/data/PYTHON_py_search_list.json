@@ -1,0 +1,1676 @@
+{
+  "id" : "6f6f72a0-ae7b-497c-8afb-907817c3dff3",
+  "language" : "PYTHON",
+  "activityName" : "py_search_list",
+  "activityGoals" : [ {
+    "id" : "b7b789dd-2522-4712-8a3f-9291d76982e1",
+    "name" : "Printing Common Elements in Two Lists",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_search_list",
+    "fileName" : "py_search_list_of_values.py",
+    "goalDescription" : "Construct a program that has a function that receives two lists and prints the values in the 2nd list that exist in the 1st list.",
+    "correctOutput" : "11 exists in both list.\n3 exists in both list.",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "b2add4d8-e5b8-4617-8577-71f883781736",
+      "number" : 1,
+      "content" : "#Step 1: Define the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "62348674-68aa-4241-9cd7-4db4dac50b32",
+      "number" : 2,
+      "content" : "def search_lists(lst1, lst2):",
+      "commentList" : [ "We need to first declare the function so that we can call it later. The following lines declare the function search_lists that takes two lists and prints the elements in the 2nd list (the list referred by variable lst2) that exist in the 1st list (the list referred by variable lst1).<br><br>Note that all statements following the header line are indented." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0aba0ef2-972c-4e9a-9c87-2017e7ea09b8",
+      "number" : 3,
+      "content" : "    #Step 1.1: Iterate through the values in the 2nd list",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "ee12ccf0-50f3-4092-9e1e-189da149f67e",
+      "number" : 4,
+      "content" : "    for val2 in lst2:",
+      "commentList" : [ "We want to iterate over the list lst2 and check whether each element of the 2nd list exists in the 1st list. We iterate through the values in the 2nd list using for loop because for loop can step across any kind of sequence object including lists.", "This for loop assigns the name val2 to each of the values in the list lst2 in turn, from left to right, and then the statements in the loop body will be executed for each.", "Note that all statements inside the loop need to be indented with respect to the loop header." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b9a24f32-ea8c-4b07-89e4-d640ad426f1b",
+      "number" : 5,
+      "content" : "        #Step 1.1.1: Print the value in the 2nd list if it exists in the 1st list",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "237ac42e-72e6-402e-a5d7-eb0e7a43ab9b",
+      "number" : 6,
+      "content" : "        if val2 in lst1: ",
+      "commentList" : [ "To determine if the visited value in the 2nd list exists in the 1st list, we employ the in operator to test membership. Because the in operator implicitly scans the list looking for a match.", "If the visited value in the 2nd list (val2) exists in the 1st list, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "cd4bd3bb-c9ed-40bb-a441-b31468bdb7f8",
+      "number" : 7,
+      "content" : "            print(val2, \"exists in both list.\")",
+      "commentList" : [ "This statement prints to the default standard output stream the value in the 2nd list that exists in the 1st list followed by the text \"exists in both list\".<br>The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "2a2c6160-a978-4560-8b09-0eee774a99ad",
+      "number" : 8,
+      "content" : "#Step 2: Call the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "1a17896e-3a19-49c5-b09d-4617c8dd62e3",
+      "number" : 9,
+      "content" : "values_1 = [2.0, 11, 4, 5, 3, 3.5, 4, 10, 16]",
+      "commentList" : [ "We define list referred by variable values_1 to hold the values in the 1st list. We initialize the list by separating elements with a comma and enclosing the collection in square brackets [ ]." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "53a77331-3eb4-4fb0-b268-b86acdf456e9",
+      "number" : 10,
+      "content" : "values_2 =  [7, 11, 3]",
+      "commentList" : [ "We define list referred by variable values_2 to hold the values in the 2nd list. We initialize the list by separating elements with a comma and enclosing the collection in square brackets [ ]." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ead57575-a7db-4096-ac04-56a2355ab340",
+      "number" : 11,
+      "content" : "search_lists(values_1, values_2)",
+      "commentList" : [ "This statement calls the search_lists function and passes the 1st and 2nd list as its arguments. Note that the function call must be done after the function is declared." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "eee9d474-79bf-4036-baae-d69e7cec0a75",
+      "line" : {
+        "id" : "ca5c1724-e8c5-4cc7-aa16-0d154182b2c1",
+        "number" : 0,
+        "content" : "for val2 in lst1:",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "16965be4-ad89-47f5-93a4-6bf510e5a059",
+      "line" : {
+        "id" : "34dba149-e4da-4308-b9b0-a408ade57919",
+        "number" : 0,
+        "content" : "for val1 in lst1:",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "a981135a-491e-49ec-a8c0-7e55fdde1222",
+      "line" : {
+        "id" : "56606108-d19a-439c-b974-71e65421165f",
+        "number" : 0,
+        "content" : "if val2 == lst1:",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "356332de-e428-4d59-92c5-c31741752a67",
+      "line" : {
+        "id" : "ee12ccf0-50f3-4092-9e1e-189da149f67e",
+        "number" : 4,
+        "content" : "    for val2 in lst2:",
+        "commentList" : [ "We want to iterate over the list lst2 and check whether each element of the 2nd list exists in the 1st list. We iterate through the values in the 2nd list using for loop because for loop can step across any kind of sequence object including lists.", "This for loop assigns the name val2 to each of the values in the list lst2 in turn, from left to right, and then the statements in the loop body will be executed for each.", "Note that all statements inside the loop need to be indented with respect to the loop header." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "We want to iterate over the list lst2 and check whether each element of the 2nd list exists in the 1st list. We iterate through the values in the 2nd list using for loop because for loop can step across any kind of sequence object including lists.", "This for loop assigns the name val2 to each of the values in the list lst2 in turn, from left to right, and then the statements in the loop body will be executed for each.", "Note that all statements inside the loop need to be indented with respect to the loop header." ]
+    }, {
+      "id" : "c669f1ca-2ea1-40cd-9ad0-557aabeeb42c",
+      "line" : {
+        "id" : "237ac42e-72e6-402e-a5d7-eb0e7a43ab9b",
+        "number" : 6,
+        "content" : "        if val2 in lst1: ",
+        "commentList" : [ "To determine if the visited value in the 2nd list exists in the 1st list, we employ the in operator to test membership. Because the in operator implicitly scans the list looking for a match.", "If the visited value in the 2nd list (val2) exists in the 1st list, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "To determine if the visited value in the 2nd list exists in the 1st list, we employ the in operator to test membership. Because the in operator implicitly scans the list looking for a match.", "If the visited value in the 2nd list (val2) exists in the 1st list, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "6a98c773-7dba-4e90-b056-91c373e839ec",
+    "name" : "Printing the Total Number of Times Elements of One List Appear in Another List",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_search_list",
+    "fileName" : "py_search_list_total_count.py",
+    "goalDescription" : "Construct a program that has a function that receives two lists and prints the total number of times the elements in the 2nd list appear in the 1st list. For example, if the 1st list is [1, 2, 3, 3, 4, 4, 5, 6] and the 2nd list is [3, 4, 5, 6, 7], then the total number of times that the elements in the 2nd list appear in the 1st list is 6.\\nNote that we need to count matches for all values in the 2nd list (including duplicate values, if any).",
+    "correctOutput" : "Total number of times the elements in the 2nd list appear in the 1st list is 4",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "23edf757-6170-454a-bc0e-e433c494918e",
+      "number" : 1,
+      "content" : "#Step 1: Define the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "7bffd2e0-d522-4a81-9aca-e444808605f5",
+      "number" : 2,
+      "content" : "def search_lists(lst1, lst2):",
+      "commentList" : [ "We need to first declare the function so that we can call it later. The following lines declare the function search_lists that takes two lists and prints the total number of times the elements in the 2nd list (referred by variable lst2) appear in the 1st list (referred by variable lst1).<br><br>Note that all statements following the header line are indented." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f469b014-22c5-47f2-8960-0cba5e26f019",
+      "number" : 3,
+      "content" : "    #Step 1.1: Iterate through the values in the 2nd list",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "2b2f1858-f086-4ad7-baa1-30062adbcab6",
+      "number" : 4,
+      "content" : "    count = 0",
+      "commentList" : [ "We need this variable to count how many times the elements in the 2nd list appear in the 1st list. We initialize count with 0 because we have not started counting yet." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d5ca3841-8a56-4d54-b8a0-12f70bb31ba2",
+      "number" : 5,
+      "content" : "    for val2 in lst2:",
+      "commentList" : [ "We need to iterate through the 2nd list because we want to count the total number of times elements in the 2nd list appear in the 1st list. We iterate through the 2nd list using for loop because for loop can step across any kind of sequence object including lists.", "This for loop assigns the name val2 to each of the values in the 2nd list in turn, from left to right, and then the statements in the loop body will be executed for each.", "Note that all statements inside the loop need to be indented with respect to the loop header." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "3dbace4f-0b5c-43c6-a2c4-2c6a8a84db53",
+      "number" : 6,
+      "content" : "        #Step 1.1.1: Iterate through the values in the 1st list",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "946e9f48-3460-42bb-8c3f-3e84fe33592a",
+      "number" : 7,
+      "content" : "        for val1 in lst1:",
+      "commentList" : [ "We need to iterate through the values in the 1st list to count the total number of times the value that we visited in the 2nd list (val2) appear in 1st list. We iterate through the 1st list using for loop because for loop can step across any kind of sequence object including lists.", "This for loop assigns the name val1 to each of the values in the 1st list in turn, from left to right, and then the statements in the loop body will be executed for each.", "Note that all statements inside the loop need to be indented with respect to the loop header." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "05430ecf-2b6e-423f-ab21-9a8746f0f48e",
+      "number" : 8,
+      "content" : "            #Step 1.1.1.1: Increment the number of matches if we find a match",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "487cc680-4cb3-49e0-a296-0116ea65b085",
+      "number" : 9,
+      "content" : "            if val2 == val1: ",
+      "commentList" : [ "We check for match between the val1 and val2 using the == operator.", "If the visited value in the 2nd list (val2) matches the visited values in the 1st list (val1), then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "6c93d821-6fe7-435c-998b-48b5ca268b76",
+      "number" : 10,
+      "content" : "                count += 1",
+      "commentList" : [ "When we find a match between values of the two list, we increment the total number of matches stored in variable count by 1.", "The += operator adds 1 to the value of variable count and the result is stored into the variable count. Therefore, it is functionally equivalent to the statement count = count + 1." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "c9b1c295-39e6-4c63-8166-dd993e2f897f",
+      "number" : 11,
+      "content" : "    print(\"Total number of times the elements in the 2nd list appear in the 1st list is\", count)",
+      "commentList" : [ "This statement prints to the default standard output stream the text \"Total number of times the elements in the 2nd list appear in the 1st list is\" and the value stored in variable count.<br><br>The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "04f64f6e-4296-45db-a1f9-37e18abb1d89",
+      "number" : 12,
+      "content" : "#Step 2: Call the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "19c4d5a5-e2b4-41d2-834a-9fa0c7d37e84",
+      "number" : 13,
+      "content" : "values_1 = [2.0, 11, 11, 4, 5, 3, 3, 3.5, 4, 10, 16]",
+      "commentList" : [ "We define list referred by variable values_1 to hold the values in the 1st list. We initialize the list by separating elements with a comma and enclosing the collection in square brackets [ ]." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c50eaa9d-3bb2-4b59-aa41-645cb0819062",
+      "number" : 14,
+      "content" : "values_2 =  [7, 11, 3]",
+      "commentList" : [ "We define list referred by variable values_2 to hold the values in the 2nd list. We initialize the list by separating elements with a comma and enclosing the collection in square brackets [ ]." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "7b92fa1b-9c16-4b4a-af39-03502725c2b8",
+      "number" : 15,
+      "content" : "search_lists(values_1, values_2)",
+      "commentList" : [ "This statement calls the search_lists function and passes the 1st and 2nd list as its arguments. Note that the function call must be done after the function is declared." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "c5d26c22-d64b-436a-9b9e-d6dca1ee9372",
+      "line" : {
+        "id" : "4d0d8cd6-5b9c-4277-92b6-a21e3fb7ef7d",
+        "number" : 0,
+        "content" : "for val1 in lst2:",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "20624785-80db-46d1-9432-b29adcba77af",
+      "line" : {
+        "id" : "905498b5-4def-4911-addf-8a97295d9713",
+        "number" : 0,
+        "content" : "if val2 in lst1:",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "e53e1c49-cb14-40e5-b176-bd3bc85c809c",
+      "line" : {
+        "id" : "74d2db5c-333c-4acb-a169-b2be525a9659",
+        "number" : 0,
+        "content" : "if val1 == lst2:",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "ec11e222-52c1-4c0e-abac-b52199cc96d7",
+      "line" : {
+        "id" : "8925ba01-8928-4769-bdfb-e15b1487c7d7",
+        "number" : 0,
+        "content" : "if val1 in lst2:",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "023e8862-493c-4da3-81bf-6340da7640e4",
+      "line" : {
+        "id" : "946e9f48-3460-42bb-8c3f-3e84fe33592a",
+        "number" : 7,
+        "content" : "        for val1 in lst1:",
+        "commentList" : [ "We need to iterate through the values in the 1st list to count the total number of times the value that we visited in the 2nd list (val2) appear in 1st list. We iterate through the 1st list using for loop because for loop can step across any kind of sequence object including lists.", "This for loop assigns the name val1 to each of the values in the 1st list in turn, from left to right, and then the statements in the loop body will be executed for each.", "Note that all statements inside the loop need to be indented with respect to the loop header." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need to iterate through the values in the 1st list to count the total number of times the value that we visited in the 2nd list (val2) appear in 1st list. We iterate through the 1st list using for loop because for loop can step across any kind of sequence object including lists.", "This for loop assigns the name val1 to each of the values in the 1st list in turn, from left to right, and then the statements in the loop body will be executed for each.", "Note that all statements inside the loop need to be indented with respect to the loop header." ]
+    }, {
+      "id" : "047c2c93-b530-4f44-9df4-3d21e89e216a",
+      "line" : {
+        "id" : "487cc680-4cb3-49e0-a296-0116ea65b085",
+        "number" : 9,
+        "content" : "            if val2 == val1: ",
+        "commentList" : [ "We check for match between the val1 and val2 using the == operator.", "If the visited value in the 2nd list (val2) matches the visited values in the 1st list (val1), then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+        "indentLevel" : 3
+      },
+      "helpList" : [ "We check for match between the val1 and val2 using the == operator.", "If the visited value in the 2nd list (val2) matches the visited values in the 1st list (val1), then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ]
+    }, {
+      "id" : "30163fd3-e0ab-455c-925a-7ca4739395fa",
+      "line" : {
+        "id" : "6c93d821-6fe7-435c-998b-48b5ca268b76",
+        "number" : 10,
+        "content" : "                count += 1",
+        "commentList" : [ "When we find a match between values of the two list, we increment the total number of matches stored in variable count by 1.", "The += operator adds 1 to the value of variable count and the result is stored into the variable count. Therefore, it is functionally equivalent to the statement count = count + 1." ],
+        "indentLevel" : 4
+      },
+      "helpList" : [ "When we find a match between values of the two list, we increment the total number of matches stored in variable count by 1.", "The += operator adds 1 to the value of variable count and the result is stored into the variable count. Therefore, it is functionally equivalent to the statement count = count + 1." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "c00ed387-8fe0-489a-989d-71b6adabfd57",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "74f8b1b8-6056-495b-a175-1a40f1e3d78e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "33eb4cfb-7cb0-438d-9864-18142e93ccd1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f41a39a1-a54a-436b-8e08-bf9644a35c05",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fa16ffc8-881e-455c-b9fe-2d0eaec03dd7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7b53b8fe-6c3b-4d6c-b595-1cb15e2e8e06",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b7a5dc0c-c370-4871-a5a1-eaaabccead08",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c7a2e548-7b85-4dac-bf67-62a0959a67f0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2411b718-0819-428a-9935-9c5de75b0dd2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "96540bc7-7afb-4aff-bf90-722841bd9f81",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "28c22808-30dd-49d5-87cc-30ee8b643bf1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a5be2c83-fb06-4b84-abee-84c9a6c452d7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "afd65a9e-f0fb-46cc-aba8-76349ee85551",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "101bd227-d601-4ba2-a166-533e147f0ace",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "00fd6365-69d3-40d1-8cfb-fcd411cd9799",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1cc08da1-a246-4ec4-877a-d9db8277c075",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "99c84099-c7b1-4445-bdc0-74088ce09d9c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b79a299b-3163-418d-b105-e94e943bd34f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "45e0c67d-0e58-4cda-84eb-26e5e03a36aa",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f8abcb8d-0587-456e-a212-03812d4c1956",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d2a98790-6b12-4776-b02e-f472f26972df",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "341ff35c-715a-4b7b-8285-2a715a98d99c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3c2c5fba-c664-4e21-9485-40fc457ea09d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "18edc17c-f068-4112-802e-91b23d622e6d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8a38fce0-a065-4b15-8ab5-18e0c7957290",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "33dc5086-2372-411c-9e86-360692b786fe",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2458fda1-ede4-4997-a9d9-b63909b94a05",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d30778a9-8ab4-4694-9fd5-df31d0967bcc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "926edf7e-46d4-42ee-87e7-3586714484b7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "71a17de3-dd4c-49eb-9e92-1fb95647b3fb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d5321673-336d-47e1-aaea-b8df82d7645e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a368962e-85e5-42ce-a1b0-aefca8309ef2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7058fe7d-81a2-4e2c-90c0-32be0d7ca8d9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "48e74607-601a-4913-a35e-fcad133a64f2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c4902c44-5fef-4e13-b723-7166ea970c17",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0ae67922-8e61-4431-b30f-1bfb01721dbd",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a3a46565-9c22-4b3c-b0b3-5c2053c4cb59",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ce95c9d9-335d-474e-9af2-ee961ad8e340",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "624db9f4-1181-43f1-92bb-e4735492e79c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "81dde2db-529f-463d-bc70-05c707f18595",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "586a5ba1-0cf3-46b6-8eba-aef3642d6194",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fea8ae2a-fdd3-47ff-84e8-06fd35aab69d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d15b1967-8db4-410c-b9d4-492612fb34ce",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1d992fa8-16de-4bec-9843-fcdf79addfb9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "514125a9-e14d-4d2a-9b30-2da3f5da423d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "53234c87-0250-435d-beae-40c385b27b7f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "07d1edb6-b1fe-4466-9f6a-c59b12645e15",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "90a55f58-c1da-4e04-a2d7-c45467f4354e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "be8b1bd2-d289-4c76-ab02-b9eb0c5f87ce",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3db03a7f-7628-421d-83a3-c7973ba5f4d5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e4cfb875-32ac-49c2-8b98-032f67e61e99",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "757f07c6-7068-4f62-8cf1-ad982aa7295d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6588f2e4-1c3f-4a7d-a8fb-1136dda47599",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ceea1df3-1ef4-40c5-91ea-a1799d8f54cf",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "bed500d1-1bac-4794-b146-7caf8b820a6c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "69330080-b743-4dbd-9e97-6128aedb593a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ad41f5b9-c51b-4d8f-b3ea-c45b6074d3f9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9d52d753-5881-45d5-aefe-ce14c660cf11",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "23fee767-5da5-4b72-af09-0ef5e6be0984",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "39499b9d-9448-45ae-a92c-b0d8ae7b230a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3ef79d2a-54e0-4aee-a1a4-6c16b3315ffa",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4b080f07-93ae-4d86-96d6-61bbfd4ca941",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9d4e0117-9697-40a9-ac8d-4736ad402cd5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "16872f51-53cf-49a6-aea4-f0dbf7882413",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3ca70664-9a37-4ad5-8ccc-d1df4a869c5c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2006e2ca-4e24-4a1a-ab44-b35551eba301",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "44e4713d-657b-4181-9d83-1f33a402bbd9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "73811a91-ed8b-4a67-819f-32577bdd9e63",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "217426fa-0663-4c7b-86cf-4437e4e12dd4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c2b57d8c-e6fa-4dd6-bd56-1787ca74843e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "478ea0e5-1b58-42a1-a663-9b2f389fc802",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7d300cf2-24f8-4632-aa59-0828598fe033",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "96aeb722-5532-4468-8da2-54aae2fd4f31",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "28a4d14d-77ad-42ca-82e2-c93f8d0e9df6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "603df2e6-fd09-4a7e-9304-d73b549550d9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "35ec03ea-b0a0-402e-9b30-d2e84ab21795",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "bf8070ca-dcbe-479a-a973-8e53525713b9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1d722eee-b006-41f0-878a-f7c67f78d33b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2ff2cf8f-eafe-4081-a1ee-b63fa5c184eb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "bb5e85d6-5340-4fea-8a43-c654de25e375",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a0a7a5ab-5b82-492c-a4e0-1dfd2b5b307e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9567a311-dfd9-4552-8d55-d4db5aa72f58",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9a3edc67-a7e2-444e-969e-aa8544817323",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1b7fc0fa-b7bf-455c-86aa-67a118b0d3e4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "eecd2d03-da55-4f10-9147-3e24e23622df",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "affbe9fe-ab98-484a-b8a4-2d0ded4698ca",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5bdd8bf6-c592-45d6-b1da-6b8c5fcdfc57",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f611130b-70d0-4c63-a22f-bb53c5d350d5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "803732cf-63ae-4bff-a367-17c7d0ed5e4f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7b96afb3-bc0f-4ad0-9142-59c196dea038",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "222ca70f-e535-498f-8db3-b6908a40963c",
+      "alternativeTileIds" : "946e9f48-3460-42bb-8c3f-3e84fe33592a,6c93d821-6fe7-435c-998b-48b5ca268b76,487cc680-4cb3-49e0-a296-0116ea65b085",
+      "output" : "  File \"<string>\", line 10\n    if val2 == val1: \n                    ^\nIndentationError: unindent does not match any outer indentation level",
+      "userInput" : ""
+    }, {
+      "id" : "b1a3f400-676a-4c90-b726-fccf671d83ec",
+      "alternativeTileIds" : "487cc680-4cb3-49e0-a296-0116ea65b085,946e9f48-3460-42bb-8c3f-3e84fe33592a,6c93d821-6fe7-435c-998b-48b5ca268b76",
+      "output" : "  File \"<string>\", line 9\n    for val1 in lst1:\n                    ^\nIndentationError: unindent does not match any outer indentation level",
+      "userInput" : ""
+    }, {
+      "id" : "6293b4d5-6fd3-48e2-8ebb-b4688e0ec592",
+      "alternativeTileIds" : "487cc680-4cb3-49e0-a296-0116ea65b085,6c93d821-6fe7-435c-998b-48b5ca268b76,946e9f48-3460-42bb-8c3f-3e84fe33592a",
+      "output" : "  File \"<string>\", line 10\n    for val1 in lst1:\n                    ^\nIndentationError: unindent does not match any outer indentation level",
+      "userInput" : ""
+    }, {
+      "id" : "da0017bb-7de0-4fa9-92da-9a92717fb01e",
+      "alternativeTileIds" : "6c93d821-6fe7-435c-998b-48b5ca268b76,487cc680-4cb3-49e0-a296-0116ea65b085,946e9f48-3460-42bb-8c3f-3e84fe33592a",
+      "output" : "  File \"<string>\", line 9\n    if val2 == val1: \n                    ^\nIndentationError: unindent does not match any outer indentation level",
+      "userInput" : ""
+    }, {
+      "id" : "ade5b56c-3911-4c13-8bc6-c39b977458ca",
+      "alternativeTileIds" : "6c93d821-6fe7-435c-998b-48b5ca268b76,946e9f48-3460-42bb-8c3f-3e84fe33592a,487cc680-4cb3-49e0-a296-0116ea65b085",
+      "output" : "  File \"<string>\", line 9\n    for val1 in lst1:\n                    ^\nIndentationError: unindent does not match any outer indentation level",
+      "userInput" : ""
+    }, {
+      "id" : "cf51477b-1dbd-44c2-82d4-8c8ef42394ce",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7ff44705-f677-4a15-8c27-6158d419cb22",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d4ee1eff-d442-4fe6-bf4b-afb8291d9187",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "05256237-123a-4e9d-a57f-ccb64e688042",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ccf93e3f-0204-469d-ade6-5e11a5df79fe",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1c4d1fc5-0851-49b9-bf4e-be5ee2f16bae",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "244b5b66-6462-4862-8c7a-f4d41e76e929",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3b86b581-3311-494b-aec5-4a499b9e3cdb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "29b206f2-1560-4926-80af-542fb5ab6213",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "53f90a8f-45b6-4985-89ca-eefdf4400318",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0c353dcd-9eb8-4d2a-bfa1-cf0349d007ff",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ee0df59c-ac6a-492e-9102-e1b3b06a55c4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "445e520a-01bb-4730-913d-197889eea5e3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "987169a4-fab3-4701-a408-cef795434158",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "add13d7f-b970-4b7e-bfd3-83bb67efeb7c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c58b4d19-337e-4624-8c0e-72914495d18c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "860ca030-4400-471e-ad31-cafe29f29d79",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f459dcb4-2be8-4706-b254-25800022babc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b73a3251-14b3-482d-86a0-881a18eae04d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1f82765c-0ac4-4193-8ed9-a6595bb7b459",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "69345c14-86f7-4531-bc8b-2f1378e20586",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a246e2f7-5a46-4a27-9058-bb4883caf27e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "84440852-2af2-4169-900b-f3852eada846",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "85d7b100-2f62-41a9-9b1c-4210fd0caaec",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c4d3fdb8-1bb1-4f49-a10a-fedbcf4427b7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ad0bc130-df10-4f55-8d88-126faadf2835",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0a8c3fb3-bc76-4db6-a767-3d2f907c3846",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a709f067-2443-4265-a732-e72e4ca87ffd",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "41ad6038-edf5-4562-8944-b55416ca47af",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5aa34c1a-6a5c-4de1-a985-d67fd0431af5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d7f0d39b-f780-40d3-ae48-20c0b17315e2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "33549de7-7879-4fd1-83d6-19c263b68919",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "83425b6a-305c-43c3-b079-d640f88e1cc1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "62729987-a32a-4195-8f71-6a40a8a88af4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "966851aa-841a-411b-82fc-e90d64d7876f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5baf0d38-beb0-4886-8d99-86b401c4d59d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e56bb501-8d4f-43a1-9324-701aab9e7295",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "55436bb1-eb8a-4c36-aaf2-19c6b8327434",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b695ff32-4b99-40ac-9b59-b5b243d0801c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8e2a57b3-7c13-4ad7-982f-36868e3d3236",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "13241bb3-36d5-462f-90c7-6bbee4d05f18",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ee19662b-1ad4-450f-b179-e3b386bb80c5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "01ecb67b-aa03-4896-bb98-1877070c8993",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6a542896-9086-4d1e-bb58-8edbb29e4688",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b0402456-8839-4567-b801-e0d4efbf78ea",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a22baf45-a3c1-4f01-81d8-f4eaa6a3b9f4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9fbb174c-51ab-4d4f-8a49-20a82da3ae10",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "516fb91e-de9b-45fd-80f2-e1373dc2ea8a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c309d524-7484-450d-868c-5086a34dc78b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "07db5690-63d7-45f1-bb18-9026e1965a1d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "36026797-e8b1-4acc-a902-f3486cc7f3eb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5e7104e3-49b2-4d97-8860-a3bbfb6323a1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d19ce986-4b53-449b-874b-6868cf2517cf",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "60025b06-c32e-4fea-a3eb-9697d32000ec",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e2620e06-3070-486f-9ee1-f414ab5fc9fc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b1deaaaa-e840-4215-9a45-291dfb971b44",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6e6bfc97-4878-4834-9f82-cdc098687712",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9627774c-a123-4f7d-82a4-1586c2df741a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "94219895-65c0-4b40-8ee0-9bf9f40780f9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "122f6d80-fade-4bd5-a8a7-f12308872fb0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8cd2caf3-d1c2-4f8e-8465-78a554329824",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fe3d0a0a-2117-42ad-9c3d-414078e78ca1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "70f6f59a-88bf-4b34-801a-6844545d173a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ffd1c752-9469-4af4-b487-6cb40a1657ec",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "38bb7da3-0702-4bde-86da-33291e92d46f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3d17182d-bd8c-4f1e-9309-56980715142c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e868b2d5-a114-42d0-8655-bcfd217472ad",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "05d73c73-0555-459b-9ad7-a8fac308de88",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9630a981-6c02-4ffd-b4ff-35e160235d6f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "69becd3d-a74c-47e4-8286-d44e6dd447c7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3dcbd1fb-a395-4b7d-b94a-bda14fe97556",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "bb0c2b62-b447-4938-ba80-206c109c0927",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "15cd11a5-32a9-4c38-ba4d-07d4718dd5a2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "99d0c30c-2153-43a4-8c6a-e0890286d51f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7375e1b2-8516-4d00-8e71-a74a385afef3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f79f5bef-8979-452d-82ed-079753134b0c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "04655150-7f9b-4ce9-8cb2-9f138a0256d9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "47090918-588c-46bb-9255-83473a46f704",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e13dbbbb-945b-411a-a8b5-a2960d18c4d2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "67a0291f-c471-494f-831d-8f48328d2a9f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5f01bb95-cfc2-4e17-b45b-a702d5237481",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9319f1cf-a463-4fc1-8a1e-0c19d441588f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "55069cc2-6c2e-4891-8dbc-e0686561a8a9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0b0cc88f-a3d7-4a5f-a4b1-4e8b20319d67",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f4213077-4472-46c4-853f-2979f2945f6a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b490b5af-c68d-47f5-9352-5f9a871b5c20",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6f015e7f-3b11-4d25-aa2d-9f8876a4e94f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9c57bec2-6123-4a88-be70-68fb8589ac81",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a4d9e620-b907-4f03-b06b-e7ca02ec335b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1f1ad5aa-8e96-40eb-b075-190e4125c373",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6c93c93c-003e-474f-856f-99adac5e3869",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1a186ead-b552-4708-a711-2f778f786ad9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c2cd848b-00a8-4983-a090-94acda0fdd22",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "18eadaca-4998-4af4-968c-0aec1c96aa1a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "468bb8f1-fe38-4a90-8005-4fa5e6b3e7b8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "08af5a5f-9fad-44c9-ad3d-83bc14dea336",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c57ddd0c-42c0-4c4b-86d8-a2fe6161a697",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4e95051b-f8e7-40a1-ac24-09d136512486",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "33d5ae15-aae6-4697-ac21-901047ba4e93",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b5707ba8-c59b-49ca-939f-9d2a5adc2b65",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6561abcf-0f22-4659-9f3f-706e2c642d30",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "172ebc00-ae07-4c7a-bd52-2be95dcfee8a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "84dcb4bb-eccc-46c3-93b9-7b8ebec7061a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "670ae793-fcd6-484e-8e06-14c53f4ec52c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c1a3c253-9cee-400a-8028-fb5fe798dd4d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b5e0561f-19df-4100-8e46-840491c7acd8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9ca5491e-44b0-48fb-aed9-b53fc27cfa9b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "68c56714-c81f-48e0-ba70-70be62dd1727",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "44d53522-8d06-46d6-98d7-439879f06518",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5d34ceb9-11d4-490f-8726-cf9b81899a5f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8d34b3d4-3774-4748-9415-4043b705b188",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "bceae0d7-324d-448b-bde2-8845e08a234f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "001b0df0-455c-46fd-9401-596be2775537",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "db460ca5-fa5d-48e1-99c8-9e98e63aecf7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  }, {
+    "id" : "d0fda372-4867-4b56-82bb-dcb3ab7fdea6",
+    "name" : "Creating a List that Contains the Numbers of Times Each Element of One List Appears in Another List",
+    "order" : 2,
+    "language" : "PYTHON",
+    "activityName" : "py_search_list",
+    "fileName" : "py_search_list_count_each.py",
+    "goalDescription" : "Construct a program that has a function that receives two lists and creates a list that contains the number of times each element in the 2nd list appears in the 1st list. For example, if the 1st list is [1, 2, 3, 3, 4, 4, 5, 6] and the 2nd list is [3, 4, 5, 6, 7], then the list that contains the number of times each element in the 2nd list appears in the 1st list is [2, 2, 1, 1, 0].\\nAssume that all elements in the 2nd list are unique.",
+    "correctOutput" : "The list that contains the number of times each element in the 2nd list appears in the 1st list: [0, 2, 2]",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "f367202b-7050-4603-9b67-4c1f0027f1c1",
+      "number" : 1,
+      "content" : "#Step 1: Define the function ",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "70d24b7f-2fd8-42a8-8ef2-b854aee561ff",
+      "number" : 2,
+      "content" : "def search_lists(lst1, lst2):",
+      "commentList" : [ "We need to first declare the function so that we can call it later. The following lines declares the function search_lists that takes two lists and creates a list that contains the  the number of times each element in the 2nd list appears in the 1st list.<br><br>Note that all statements following the header line are indented." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e5e292ca-b102-4017-bfaa-4e89b132c016",
+      "number" : 3,
+      "content" : "    #Step 1.1: Create a list that we need to store the number of matches",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c4ac37ff-c0e9-48e8-9774-79afc3a47416",
+      "number" : 4,
+      "content" : "    counts = [0] * len(lst2)",
+      "commentList" : [ "We need N variables to store the number of matches for each element in the 2nd list; that means a list is a great way to store this data. Therefore, we need to create a list with the same length as the 2nd list and fill it with 0s as we have not started counting yet. In general, the element at index i in this list will be used for storing the number of times the element at index i in the 2nd list appears in the 1st list.", "The repetition operator * makes N copies of the list [0] and joins them all together into a single list, where N is the number of elements in the 2nd list.", "Note that the function len(lst2) returns the number of elements in the 2nd list. Also, note that when the operand on the left side of the * is a list, it becomes the repetition operator and not the multiplication." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "16ad8f36-9bdc-46d0-8d3d-116d56217fe2",
+      "number" : 5,
+      "content" : "    #Step 1.2: Iterate through the values in the 2nd list",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "24cc8755-cd2f-4339-b9ae-4f17e11b9a7b",
+      "number" : 6,
+      "content" : "    for val2 in lst2:",
+      "commentList" : [ "We want to iterate through the 2nd list and count how many times each element of 2nd list appears in the 1st list. We iterate through the 2nd list using for loop because for loop can step across any kind of sequence object including lists.", "This for loop assigns the name val2 to each of the elements in the 2nd list in turn, from left to right, and then the statements in the loop body will be executed for each." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "ed485250-a691-4437-b83b-0cc70851bc0d",
+      "number" : 7,
+      "content" : "        #Step 1.2.1: Iterate through the values in the 1st list",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "79a95037-5376-4fea-8b0d-f7ed732de046",
+      "number" : 8,
+      "content" : "        for val1 in lst1:",
+      "commentList" : [ "We need to iterate through the 1st list and count how many times the value that we visited in the 2nd list (val2) appears in the 1st list. We iterate through the 1st list using for loop because for loop can step across any kind of sequence object including lists.", "This for loop assigns the name val1 to each of the values in the 1st list in turn, from left to right, and then the statements in the loop body will be executed for each." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "bb40628e-c55e-4a52-a770-7a819be960e4",
+      "number" : 9,
+      "content" : "            #Step 1.2.1.1: Increment the number of matches for val2 if we find a match for that",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "d39e9397-1998-44fa-8ee1-8f0854b2e6f8",
+      "number" : 10,
+      "content" : "            if val2 == val1: ",
+      "commentList" : [ "We check for match between the val1 and val2 using the == operator.", "If the visited value in the 2nd list (val2) matches the visited values in the 1st list (val1), then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "a32fd148-e85a-4364-995e-af76e9f1609a",
+      "number" : 11,
+      "content" : "                counts[ lst2.index(val2) ] += 1",
+      "commentList" : [ "This statement increments the number of matches for val2 (the value that we visited in the 2nd list) by 1 every time we find a match between val2 and a value in the 1st list.<br><br>To update the number of matches that corresponds to val2, we need to find the index in the counts that corresponds to val2. When we find the index, we increment the value that is stored at that index by 1.", "The index function returns the lowest index in 2nd list that val2 appears. Since all elements of the 2nd list are unique, each value in the 2nd list appears in only one index; and thus, we always get the right index for val2.<br><br> When the returned index is i, we increment the number of matches for the value at index i in the 2nd list.", "Note that we do not necessarily have to store the returned value from the index function in a variable. We could use the index function call directly as the list index.", "Note that the += operator adds 1 to the value stored in counts[lst2.index(val2)] and the result is stored into the element counts[lst2.index(val2)]. Therefore, it is functionally equivalent to the statement counts[lst2.index(val2)] = counts[lst2.index(val2)] + 1." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "f404b802-f54e-4da2-beee-7065a8a181be",
+      "number" : 12,
+      "content" : "    print(\"The list that contains the number of times each element in the 2nd list appears in the 1st list:\", counts)",
+      "commentList" : [ "This statement prints to the default standard output stream the given text followed by the list that contains the number of times each element in the 2nd list appears in the 1st list. The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "4dd5ba98-54e3-485d-bead-02717706bc92",
+      "number" : 13,
+      "content" : "#Step 2: Call the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e9b3ebdb-b2c8-4fc9-9318-0d0872ef414d",
+      "number" : 14,
+      "content" : "values_1 = [2.0, 11, 11, 4, 5, 3, 3, 3.5, 4, 10, 16]",
+      "commentList" : [ "We define list referred by variable values_1 to hold the values in the 1st list. We initialize the list by separating elements with a comma and enclosing the collection in square brackets [ ]." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "dc825964-a8fe-4e30-bdf5-e78c618059dc",
+      "number" : 15,
+      "content" : "values_2 =  [7, 11, 3]",
+      "commentList" : [ "We define list referred by variable values_2 to hold the values in the 2nd list. We initialize the list by separating elements with a comma and enclosing the collection in square brackets [ ]." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "59714bc7-549c-4d79-9401-b1f974336b39",
+      "number" : 16,
+      "content" : "search_lists(values_1, values_2)",
+      "commentList" : [ "This statement calls the search_lists function and passes the 1st and 2nd list as its arguments. Note that the function call must be done after the function is declared." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "f4376ef1-5b23-47c9-a349-ebc25ba42a9a",
+      "line" : {
+        "id" : "38992364-dc75-490c-bdd2-e40c499461c9",
+        "number" : 0,
+        "content" : "counts = []",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "adc2557f-f9d2-46f4-9f82-1360a0f4fb1b",
+      "line" : {
+        "id" : "0d5e4675-9cab-4ba2-9fee-25c53971cbed",
+        "number" : 0,
+        "content" : "counts = [0] * len(lst1)",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "45f62bb1-dd78-4628-bf08-2469b4489489",
+      "line" : {
+        "id" : "2c1b9d6b-b3c8-4848-8e92-c091f825127d",
+        "number" : 0,
+        "content" : "counts[ lst1.index(val2) ] += 1",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "70298125-5147-474b-a1e3-776cdcedc1ee",
+      "line" : {
+        "id" : "393d723c-db34-463c-82bb-ba0b0f68b551",
+        "number" : 0,
+        "content" : "counts[ val2 ] += 1",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "e7b5bec5-5f04-48df-ac12-76a214cb019d",
+      "line" : {
+        "id" : "c4ac37ff-c0e9-48e8-9774-79afc3a47416",
+        "number" : 4,
+        "content" : "    counts = [0] * len(lst2)",
+        "commentList" : [ "We need N variables to store the number of matches for each element in the 2nd list; that means a list is a great way to store this data. Therefore, we need to create a list with the same length as the 2nd list and fill it with 0s as we have not started counting yet. In general, the element at index i in this list will be used for storing the number of times the element at index i in the 2nd list appears in the 1st list.", "The repetition operator * makes N copies of the list [0] and joins them all together into a single list, where N is the number of elements in the 2nd list.", "Note that the function len(lst2) returns the number of elements in the 2nd list. Also, note that when the operand on the left side of the * is a list, it becomes the repetition operator and not the multiplication." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "We need N variables to store the number of matches for each element in the 2nd list; that means a list is a great way to store this data. Therefore, we need to create a list with the same length as the 2nd list and fill it with 0s as we have not started counting yet. In general, the element at index i in this list will be used for storing the number of times the element at index i in the 2nd list appears in the 1st list.", "The repetition operator * makes N copies of the list [0] and joins them all together into a single list, where N is the number of elements in the 2nd list.", "Note that the function len(lst2) returns the number of elements in the 2nd list. Also, note that when the operand on the left side of the * is a list, it becomes the repetition operator and not the multiplication." ]
+    }, {
+      "id" : "afae99b9-8249-4496-bd9b-1485d10d60c9",
+      "line" : {
+        "id" : "a32fd148-e85a-4364-995e-af76e9f1609a",
+        "number" : 11,
+        "content" : "                counts[ lst2.index(val2) ] += 1",
+        "commentList" : [ "This statement increments the number of matches for val2 (the value that we visited in the 2nd list) by 1 every time we find a match between val2 and a value in the 1st list.<br><br>To update the number of matches that corresponds to val2, we need to find the index in the counts that corresponds to val2. When we find the index, we increment the value that is stored at that index by 1.", "The index function returns the lowest index in 2nd list that val2 appears. Since all elements of the 2nd list are unique, each value in the 2nd list appears in only one index; and thus, we always get the right index for val2.<br><br> When the returned index is i, we increment the number of matches for the value at index i in the 2nd list.", "Note that we do not necessarily have to store the returned value from the index function in a variable. We could use the index function call directly as the list index.", "Note that the += operator adds 1 to the value stored in counts[lst2.index(val2)] and the result is stored into the element counts[lst2.index(val2)]. Therefore, it is functionally equivalent to the statement counts[lst2.index(val2)] = counts[lst2.index(val2)] + 1." ],
+        "indentLevel" : 4
+      },
+      "helpList" : [ "This statement increments the number of matches for val2 (the value that we visited in the 2nd list) by 1 every time we find a match between val2 and a value in the 1st list.<br><br>To update the number of matches that corresponds to val2, we need to find the index in the counts that corresponds to val2. When we find the index, we increment the value that is stored at that index by 1.", "The index function returns the lowest index in 2nd list that val2 appears. Since all elements of the 2nd list are unique, each value in the 2nd list appears in only one index; and thus, we always get the right index for val2.<br><br> When the returned index is i, we increment the number of matches for the value at index i in the 2nd list.", "Note that we do not necessarily have to store the returned value from the index function in a variable. We could use the index function call directly as the list index.", "Note that the += operator adds 1 to the value stored in counts[lst2.index(val2)] and the result is stored into the element counts[lst2.index(val2)]. Therefore, it is functionally equivalent to the statement counts[lst2.index(val2)] = counts[lst2.index(val2)] + 1." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "b3823340-6ac2-43cf-aff0-3231b23ee426",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a07a0ec8-e0bd-4594-93f2-288e742df9ef",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "938b7130-2a6e-4fb6-8977-f87d04490e44",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f2b97f44-e384-4095-893a-082bd6cb0682",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "868d5444-11f5-4e5f-9cdf-4af45c24611e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "06f1acbd-633b-4741-8a4b-af987bf7576d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8876fbb5-d956-4dab-9394-0e9612864702",
+      "alternativeTileIds" : "a32fd148-e85a-4364-995e-af76e9f1609a,c4ac37ff-c0e9-48e8-9774-79afc3a47416",
+      "output" : "  File \"<string>\", line 6\n    for val2 in lst2:\n                    ^\nIndentationError: unindent does not match any outer indentation level",
+      "userInput" : ""
+    }, {
+      "id" : "6e54c30a-8374-4757-9c87-ef8cff79900d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "765958c2-d517-4b40-b26a-da5bcc7dcb49",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a4661488-ed07-415f-ae67-9bcaf215595a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d6c6b249-b43b-4c4b-b6d2-75216528ee28",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "43ff4f91-70fe-48fa-bc67-e9928d77b750",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e661e8b1-8f3a-4a96-9ec0-a3f2b961623c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "926f5f96-91f3-4b62-bc34-57a1dea6b8a2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "048e69a2-1ab9-4d5b-b96e-c9e060298dd2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ac79b533-a867-4da2-8142-2cbbd3747cf9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "84d7e7fb-5cf8-4b4f-8cf7-ec95c1347503",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ebe8cf05-c98c-4e02-b9a1-f1812bdbf412",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b787d07d-ed17-4f4d-8a56-772e218f70d1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1bc2bf5e-f488-49c9-83b0-bfb38c797eb3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4b5cee78-f4d4-4ffd-9d23-e4594d95d330",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7e5edb5e-0406-4a64-9460-7df19ee267a2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e5e2c191-c225-425b-8b3b-c49933c93b7c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8223f740-7d90-48f0-990c-7630fe988ae8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "362eb113-d16d-4a81-851b-a2aa8e936120",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a79aa14d-c30d-4878-ac6e-8689ac834483",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b946ec45-6f50-4a33-a147-43484535c9bc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "bcec6cf0-19bd-44d8-8445-7f970487c623",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6623f431-226f-490d-a243-acf8f4fb868d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

@@ -1,0 +1,214 @@
+{
+  "id" : "25e6f3c7-77fb-4c38-a631-4e56a202f33d",
+  "language" : "JAVA",
+  "activityName" : "csedpad.17.ClassesObjects.objects",
+  "activityGoals" : [ {
+    "id" : "4bcb7cf6-b5c1-4590-a99c-14ed58e0c0ae",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.17.ClassesObjects.objects",
+    "fileName" : "Point.java",
+    "goalDescription" : "This program shifts the x and y coordiantes by a given amount.",
+    "correctOutput" : "The new coordinates: (18, 8)\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "381342e6-4fa2-4cbd-b693-412e04f2f0df",
+      "number" : 1,
+      "content" : "public class Point {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b80d21ec-3911-4ed4-aea4-f28e281ab363",
+      "number" : 2,
+      "content" : "//Declare variables needed to store X and Y coordinates of point.",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a1fb23b9-6c65-4646-ba88-691d4a6fe112",
+      "number" : 3,
+      "content" : "    private int x;",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "90bd466e-cd00-4492-ac85-73f663d76f2b",
+      "number" : 4,
+      "content" : "    private int y;",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "f66844cb-e69e-457f-b04a-b8a8c2d11d0a",
+      "number" : 5,
+      "content" : "//Define getter and setter methods point x and y.",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "12c81de1-d76f-4bb3-b58f-aa4d9845ec57",
+      "number" : 6,
+      "content" : "    public void setX(int newX) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "5d78c8fe-b9a3-4774-96c3-0d2632d874a9",
+      "number" : 7,
+      "content" : "        this.x = newX;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "15a192d1-a483-4fe1-a87c-86caa5daee5e",
+      "number" : 8,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "3403b941-47ed-42c4-9afa-7d30d612034d",
+      "number" : 9,
+      "content" : "    public int getX() {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "4a17dcb0-f0b1-41a2-8aa2-5251f4ae5902",
+      "number" : 10,
+      "content" : "        return x;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "13b57611-d51c-4b72-8f9d-749eb882e5ab",
+      "number" : 11,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "52071ebd-464b-4913-893b-f6ae8c286a67",
+      "number" : 12,
+      "content" : "    public void setY(int newY) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "4cd4a413-65e0-4f00-a281-1fd222f9a046",
+      "number" : 13,
+      "content" : "        this.y = newY;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6c1b7a1f-6f64-474b-821d-745957565d3c",
+      "number" : 14,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "18d8bdcd-ff5a-4ea7-95d1-0b6ed5496237",
+      "number" : 15,
+      "content" : "    public int getY() {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "4667f47f-2c07-413d-a45a-441912cfb377",
+      "number" : 16,
+      "content" : "        return y;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0eaf7e26-b488-4434-8c9b-64b92451ed46",
+      "number" : 17,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "23d13680-ea04-4d92-a4de-38df74f4738b",
+      "number" : 18,
+      "content" : "//Declare the method called 'translate' to shift this point's location by the given amount.",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "417ea3ca-2817-48eb-8074-f71677f2dae3",
+      "number" : 19,
+      "content" : "    public void translate(int dx, int dy) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "4d2e61a8-2a72-4fd9-a112-0dc73847c93f",
+      "number" : 20,
+      "content" : "        x += dx;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ea48f009-49a5-417a-b74a-9988ca52cccf",
+      "number" : 21,
+      "content" : "        y += dy;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "53174829-7f36-4378-a07c-281b1efcd754",
+      "number" : 22,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a8a794f3-ab58-4e13-990b-9035da4deae4",
+      "number" : 23,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "382159f0-8387-4549-86e7-4db80a3185a6",
+      "number" : 24,
+      "content" : "//Createe an Object point by instantiating class Point and sets x and y values.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c8a41261-8d42-43e9-af73-9c64d0a6f29b",
+      "number" : 25,
+      "content" : "        Point point = new Point();",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "096c3502-cc73-4498-a002-c0a47e6957bf",
+      "number" : 26,
+      "content" : "        point.setX(7);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a1cccb0e-8465-4828-8398-86382527f529",
+      "number" : 27,
+      "content" : "        point.setY(2);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "71e56d16-4a13-4209-8c52-1884796d31c0",
+      "number" : 28,
+      "content" : "//Tanslate the value of x and y by given amount and prints new coordinates.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1d5762de-2363-4f67-acbb-6db321b40877",
+      "number" : 29,
+      "content" : "        point.translate(11, 6);",
+      "commentList" : [ "class the method translate of the point object." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "26a337b3-c72c-4363-b2a1-59f7a31b0b9d",
+      "number" : 30,
+      "content" : "        System.out.println(\"The new coordinates: (\" + point.getX() + \", \" + point.getY() + \")\");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "de4c0ef2-bc99-4182-92e0-7c9bd09ab8f7",
+      "number" : 31,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "05774f1a-691c-41e4-8008-8a76bf28a1e2",
+      "number" : 32,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

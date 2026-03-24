@@ -1,0 +1,374 @@
+{
+  "id" : "d92fe6c9-5a8e-4312-8313-97de2d00393e",
+  "language" : "JAVA",
+  "activityName" : "nested_for.repeated_sequence",
+  "activityGoals" : [ {
+    "id" : "f1ac18d5-e3d0-443f-8dd5-30862646d654",
+    "name" : "Printing A Sequence of Repeated Numbers (Case 1) ",
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "nested_for.repeated_sequence",
+    "fileName" : "JRepeatedSequence1.java",
+    "goalDescription" : "Construct a program that receives an integer N from the user and prints a sequence of space-separated numbers from 1 to N such that each number in the sequence is repeated 5 times. For example, if N is 6, the program will print the following sequence:\\n11111 22222 33333 44444 55555 66666",
+    "correctOutput" : "Enter the integer N: \n11111 22222 33333 44444 55555 66666 ",
+    "userInputList" : [ "6" ],
+    "userInput" : "6",
+    "lineList" : [ {
+      "id" : "113fc22f-f82b-4f75-8998-623fe5c14104",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6e15b9da-6cfa-4665-aef5-168587aef361",
+      "number" : 2,
+      "content" : "public class JRepeatedSequence1 {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "fb576259-71ec-4bb9-bf33-ccf819850382",
+      "number" : 3,
+      "content" : "\tpublic static void main(String[] args){",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "54371246-b114-4e18-baa5-66fe48ff1f56",
+      "number" : 4,
+      "content" : "\t\t//Step 1: Read the integer N that the user enters",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "dc709821-459d-473f-8cde-07377db8328d",
+      "number" : 5,
+      "content" : "\t\tScanner scan = new Scanner(System.in);",
+      "commentList" : [ "We need to read and process the integer that the user enters. To read the input integer from the user, we need to define a Scanner object.", "We can create a Scanner object using the operator new, as shown in this statement. The System.in object represents the standard input stream, which by default is the keyboard. It tells the java compiler that the input will be provided through keyboard." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1133943e-ea30-496a-ae1a-0ee818d6ea8f",
+      "number" : 6,
+      "content" : "\t\tSystem.out.println(\"Enter the integer N: \");",
+      "commentList" : [ "We prompt the user to enter the integer N." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "cea15cc2-ba72-4823-b03a-f66d0b16144b",
+      "number" : 7,
+      "content" : "\t\tint N = scan.nextInt();",
+      "commentList" : [ "We need to read the integer that the user enters and store it in a variable. We read the input integer by calling the nextInt() method because this input is an integer.", "Note that if the user provides a non-integer number, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., int." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "99f3c762-fd5b-43d3-8035-4ffbaac6f008",
+      "number" : 8,
+      "content" : "\t\tscan.close();",
+      "commentList" : [ "We close the scanner as we do not want to process any input from the user in the rest of the program." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6a6b7bdc-4e11-40a8-9afd-92be9dd15107",
+      "number" : 9,
+      "content" : "\t\t//Step 2: Print N space-separated numbers",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "53ee0b77-0505-4160-b005-0f63e6b282e7",
+      "number" : 10,
+      "content" : "\t\tfor (int i = 1; i <= N; i++) {",
+      "commentList" : [ "The 1st number is printed five times, the 2nd number is printed five times. In general, the i-th number is printed five times. We can print this sequence by using two for loops. The outer for loop will iterate through the numbers from 1 to N whereas the inner for loop will print the i-th number five times.<br><br>This statement is the outer for loop. For the outer loop, we initialize variable i to 1, loop until reaching N (inclusive), and increment i by 1 after each iteration of the loop.", "In the first part of the loop header, we define a control variable i and initialize it to 1. In the second part of the loop header, we test whether the control variable has reached the termination threshold. The loop is repeated if the control variable is less than or equal to N and terminates when the control variable reaches N+1. In the third part of the loop header, we increment the control variable by 1 after each iteration of the loop.", "Note that the first part is executed once before the loop starts, the second part is executed before each iteration, and the third part is executed after each iteration of the loop.<br><br>Also note that the increment operator (++) adds 1 to the value of variable i and the result is stored back into the variable i. Therefore, it is functionally equivalent to the statement i = i + 1. " ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2b6a7d5e-26f4-425f-980a-3f13c49ec80a",
+      "number" : 11,
+      "content" : "\t\t\t//Step 2.1: Print the i-th number five times",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "cca1c6ac-55cd-444b-9365-97752187f83f",
+      "number" : 12,
+      "content" : "\t\t    for (int j = 1; j <= 5; j++) {",
+      "commentList" : [ "This statement is the inner for loop. Each iteration of inner loop will print the i-th number once. For the i-th number, the inner loop will iterate five times; thus, printing the i-th number five times. Note that all of the numbers appear on the same line because we are using a print instead of a println.<br><br>For the inner loop, we initialize variable j to 1, loop until reaching 5 (inclusive), and increment j by 1 after each iteration of the loop.", "In the first part of the loop header, we define a control variable j and initialize it to 1. In the second part of the loop header, we test whether the control variable has reached the termination threshold. The loop is repeated if the control variable is less than or equal to 5 and terminates when the control variable reaches 6. In the third part of the loop header, we increment the control variable by 1 after each iteration of the loop.", "Note that the first part is executed once before the loop starts, the second part is executed before each iteration, and the third part is executed after each iteration of the loop.<br><br>Also note that the increment operator (++) adds 1 to the value of variable j and the result is stored back into the variable j. Therefore, it is functionally equivalent to the statement j = j + 1. ", "Note that the name that we choose for the control variable in the inner loop should be different from the outer for loop. Here, i is the control variable in the outer loop and j is the control variable in the inner loop." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "9cece7b3-7ee3-4244-9276-d773dc91238c",
+      "number" : 13,
+      "content" : "\t\t        System.out.print(i);    ",
+      "commentList" : [ "This statement prints the i-th number." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "a1c69a3f-8604-467c-a03a-7c201d528395",
+      "number" : 14,
+      "content" : "\t\t    } ",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "7cba843d-ca0c-4000-a7b1-7c62f006a27c",
+      "number" : 15,
+      "content" : "\t\t    System.out.print(\" \");",
+      "commentList" : [ "We want to separate the repeated numbers by a space character; therefore, after repeating the i-th number five times, we print a space character.<br><br>Note that the space character appear on the same line as the numbers because we are using a print instead of a println." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "e17cf80d-c70f-43ca-947b-f0d21a1d46b9",
+      "number" : 16,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "90a04790-6862-439e-9afb-d0e8527d2303",
+      "number" : 17,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "3bf3428b-ac67-417e-8d88-63ba4937a4e6",
+      "number" : 18,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "11232eb1-033a-441b-b303-f1d0b3cec929",
+      "line" : {
+        "id" : "4b55573b-487b-4d49-9890-f37361ba5da8",
+        "number" : 0,
+        "content" : "for (int j = 0; j <= 5; j++) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "75aea750-862f-446c-aa02-d857eb70c979",
+      "line" : {
+        "id" : "f391883e-fdb3-4b02-92f9-a7983921c8d7",
+        "number" : 0,
+        "content" : "for (int j = 1; j <= 6; j++) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "25ca0d1e-8921-48c2-b4ca-b2e1a5a0bc2f",
+      "line" : {
+        "id" : "4f1a9e8b-8494-4b2e-891d-b8060801187d",
+        "number" : 0,
+        "content" : "for (int j = 5; j <= N; j++) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "e1b12838-ac21-4d07-8f15-c693004ea46c",
+      "line" : {
+        "id" : "6b9fea7b-ac7d-464d-9b07-f1462bfa4af1",
+        "number" : 0,
+        "content" : "for (int j = 5; j < N - i; j++) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "f8d2ec0d-a20f-43ca-8440-44a0b506af26",
+      "line" : {
+        "id" : "cca1c6ac-55cd-444b-9365-97752187f83f",
+        "number" : 12,
+        "content" : "\t\t    for (int j = 1; j <= 5; j++) {",
+        "commentList" : [ "This statement is the inner for loop. Each iteration of inner loop will print the i-th number once. For the i-th number, the inner loop will iterate five times; thus, printing the i-th number five times. Note that all of the numbers appear on the same line because we are using a print instead of a println.<br><br>For the inner loop, we initialize variable j to 1, loop until reaching 5 (inclusive), and increment j by 1 after each iteration of the loop.", "In the first part of the loop header, we define a control variable j and initialize it to 1. In the second part of the loop header, we test whether the control variable has reached the termination threshold. The loop is repeated if the control variable is less than or equal to 5 and terminates when the control variable reaches 6. In the third part of the loop header, we increment the control variable by 1 after each iteration of the loop.", "Note that the first part is executed once before the loop starts, the second part is executed before each iteration, and the third part is executed after each iteration of the loop.<br><br>Also note that the increment operator (++) adds 1 to the value of variable j and the result is stored back into the variable j. Therefore, it is functionally equivalent to the statement j = j + 1. ", "Note that the name that we choose for the control variable in the inner loop should be different from the outer for loop. Here, i is the control variable in the outer loop and j is the control variable in the inner loop." ],
+        "indentLevel" : 3
+      },
+      "helpList" : [ "This statement is the inner for loop. Each iteration of inner loop will print the i-th number once. For the i-th number, the inner loop will iterate five times; thus, printing the i-th number five times. Note that all of the numbers appear on the same line because we are using a print instead of a println.<br><br>For the inner loop, we initialize variable j to 1, loop until reaching 5 (inclusive), and increment j by 1 after each iteration of the loop.", "In the first part of the loop header, we define a control variable j and initialize it to 1. In the second part of the loop header, we test whether the control variable has reached the termination threshold. The loop is repeated if the control variable is less than or equal to 5 and terminates when the control variable reaches 6. In the third part of the loop header, we increment the control variable by 1 after each iteration of the loop.", "Note that the first part is executed once before the loop starts, the second part is executed before each iteration, and the third part is executed after each iteration of the loop.<br><br>Also note that the increment operator (++) adds 1 to the value of variable j and the result is stored back into the variable j. Therefore, it is functionally equivalent to the statement j = j + 1. ", "Note that the name that we choose for the control variable in the inner loop should be different from the outer for loop. Here, i is the control variable in the outer loop and j is the control variable in the inner loop." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "a02faccc-1081-4a34-bbee-942acad254ce",
+    "name" : "Printing A Sequence of Repeated Numbers (Case 2) ",
+    "order" : 1,
+    "language" : "JAVA",
+    "activityName" : "nested_for.repeated_sequence",
+    "fileName" : "JRepeatedSequence2.java",
+    "goalDescription" : "Construct a program that receives an integer N from the user and prints a sequence of space-separated numbers from 1 to N such that the N-th number in the sequence is repeated N times. For example, if N is 6, the program will print the following sequence:\\n1 22 333 4444 55555 666666",
+    "correctOutput" : "Enter the integer N: \n1 22 333 4444 55555 666666 ",
+    "userInputList" : [ "6" ],
+    "userInput" : "6",
+    "lineList" : [ {
+      "id" : "8b7d8821-2f6e-4648-a925-79bc38028c78",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "1cb00a7f-4039-4172-90fa-24af9b2df62c",
+      "number" : 2,
+      "content" : "public class JRepeatedSequence2 {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "acbd986b-1728-4e26-8c7d-255a18e42dc0",
+      "number" : 3,
+      "content" : "\tpublic static void main(String[] args){",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b840b843-ab9e-4f43-a4b6-84295a07c1c9",
+      "number" : 4,
+      "content" : "\t\t//Step 1: Read the integer N that the user enters",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c1dc0b74-9f39-46be-88e2-647fa8ff51fe",
+      "number" : 5,
+      "content" : "\t\tScanner scan = new Scanner(System.in);",
+      "commentList" : [ "We need to read and process the integer that the user enters. To read the input integer from the user, we need to define a Scanner object.", "We can create a Scanner object using the operator new, as shown in this statement. The System.in object represents the standard input stream, which by default is the keyboard. It tells the java compiler that the input will be provided through keyboard." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7afa08c3-201f-4263-8487-424442b5a17a",
+      "number" : 6,
+      "content" : "\t\tSystem.out.println(\"Enter the integer N: \");",
+      "commentList" : [ "We prompt the user to enter the integer N." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f813f4e9-6d44-4a84-8966-1a3dc3ad5409",
+      "number" : 7,
+      "content" : "\t\tint N = scan.nextInt();",
+      "commentList" : [ "We need to read the integer that the user enters and store it in a variable. We read the input integer by calling the nextInt() method because this input is an integer.", "Note that if the user provides a non-integer number, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., int." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "be01e25b-fa0e-4d27-bbad-c6e6f5ab90a2",
+      "number" : 8,
+      "content" : "\t\tscan.close();",
+      "commentList" : [ "We close the scanner as we do not want to process any input from the user in the rest of the program." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "13360617-735e-4784-969b-a4b8dd9585c3",
+      "number" : 9,
+      "content" : "\t\t//Step 2: Print N space-separated numbers",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c95e3c5d-c103-456e-97e8-05cb187fac07",
+      "number" : 10,
+      "content" : "\t\tfor (int i = 1; i <= N; i++) {",
+      "commentList" : [ "The 1st number is printed one time, the 2nd number is printed two times. In general, the i-th number is printed i-th times. We can print this sequence by using two for loops. The outer for loop will iterate through the numbers from 1 to N whereas the inner for loop will print the i-th number i times.<br><br>This statement is the outer for loop. For the outer loop, we initialize variable i to 1, loop until reaching N (inclusive), and increment i by 1 after each iteration of the loop.", "In the first part of the loop header, we define a control variable i and initialize it to 1. In the second part of the loop header, we test whether the control variable has reached the termination threshold. The loop is repeated if the control variable is less than or equal to N and terminates when the control variable reaches N+1. In the third part of the loop header, we increment the control variable by 1 after each iteration of the loop.", "Note that the first part is executed once before the loop starts, the second part is executed before each iteration, and the third part is executed after each iteration of the loop.<br><br>Also note that the increment operator (++) adds 1 to the value of variable i and the result is stored back into the variable i. Therefore, it is functionally equivalent to the statement i = i + 1. " ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1a2a8823-1cee-4819-b438-9124aa252331",
+      "number" : 11,
+      "content" : "\t\t\t//Step 2.1: Print the i-th number i times",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "8d86f9e3-2df4-44ca-8c72-f26b521f2643",
+      "number" : 12,
+      "content" : "\t\t    for (int j = 1; j <= i; j++) {",
+      "commentList" : [ "This statement is the inner for loop. Each iteration of inner loop will print the i-th number once. For the i-th number, the inner loop will iterate i times; thus, printing the i-th number i times. Note that all of the numbers appear on the same line because we are using a print instead of a println.<br><br>For the inner loop, we initialize variable j to 1, loop until reaching i (inclusive), and increment j by 1 after each iteration of the loop.", "In the first part of the loop header, we define a control variable j and initialize it to 1. In the second part of the loop header, we test whether the control variable has reached the termination threshold. The loop is repeated if the control variable is less than or equal to i and terminates when the control variable reaches i+1. In the third part of the loop header, we increment the control variable by 1 after each iteration of the loop.", "Note that the first part is executed once before the loop starts, the second part is executed before each iteration, and the third part is executed after each iteration of the loop.<br><br>Also note that the increment operator (++) adds 1 to the value of variable j and the result is stored back into the variable j. Therefore, it is functionally equivalent to the statement j = j + 1. ", "Note that the name that we choose for the control variable in the inner loop should be different from the outer for loop. Here, i is the control variable in the outer loop and j is the control variable in the inner loop." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "87d4fad5-5330-4183-8428-7b46d7d70e0a",
+      "number" : 13,
+      "content" : "\t\t        System.out.print(i);    ",
+      "commentList" : [ "This statement prints the i-th number." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "ab357c64-f824-46d5-b563-8f6a8311a557",
+      "number" : 14,
+      "content" : "\t\t    } ",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "4deab374-3cb5-4d9b-90a5-c8071d7f263a",
+      "number" : 15,
+      "content" : "\t\t    System.out.print(\" \");",
+      "commentList" : [ "We want to separate the repeated numbers by a space character; therefore, after repeating the i-th number five times, we print a space character.<br><br>Note that the space character appear on the same line as the numbers because we are using a print instead of a println." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "3cd9662a-ce8a-434b-8ba4-5156394a96f4",
+      "number" : 16,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "399a2517-bd4e-4c56-8ee3-e04567e66009",
+      "number" : 17,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "508ec08a-14d1-405e-82f5-4e88d29e216c",
+      "number" : 18,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "78d3f916-d2af-455a-9ca7-fe633232fb33",
+      "line" : {
+        "id" : "d13bd7d4-c677-4060-a6f5-580b036718e0",
+        "number" : 0,
+        "content" : "for (int j = 1; j < i; j++) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "b448b2ca-52c1-4686-8e10-6c73dce5debb",
+      "line" : {
+        "id" : "63bfcb4a-d485-4fe6-be22-d180d61c430e",
+        "number" : 0,
+        "content" : "for (int j = 1; j <= N; j++) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "7b28bdf8-9bac-4ad3-b15d-211ab1a3afda",
+      "line" : {
+        "id" : "d77cba19-b5cb-47e1-ba5c-248656558abe",
+        "number" : 0,
+        "content" : "for (int j = 1; j <= N - i; j++) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "fa8d16cd-ed25-45f9-a37d-75f56e8f2d86",
+      "line" : {
+        "id" : "00c89105-d757-4c65-adbb-e1430e0bd279",
+        "number" : 0,
+        "content" : "for (int j = i; j <= N - i; j++) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "689cba05-24b3-4a1b-a663-4ff489e9be37",
+      "line" : {
+        "id" : "8d86f9e3-2df4-44ca-8c72-f26b521f2643",
+        "number" : 12,
+        "content" : "\t\t    for (int j = 1; j <= i; j++) {",
+        "commentList" : [ "This statement is the inner for loop. Each iteration of inner loop will print the i-th number once. For the i-th number, the inner loop will iterate i times; thus, printing the i-th number i times. Note that all of the numbers appear on the same line because we are using a print instead of a println.<br><br>For the inner loop, we initialize variable j to 1, loop until reaching i (inclusive), and increment j by 1 after each iteration of the loop.", "In the first part of the loop header, we define a control variable j and initialize it to 1. In the second part of the loop header, we test whether the control variable has reached the termination threshold. The loop is repeated if the control variable is less than or equal to i and terminates when the control variable reaches i+1. In the third part of the loop header, we increment the control variable by 1 after each iteration of the loop.", "Note that the first part is executed once before the loop starts, the second part is executed before each iteration, and the third part is executed after each iteration of the loop.<br><br>Also note that the increment operator (++) adds 1 to the value of variable j and the result is stored back into the variable j. Therefore, it is functionally equivalent to the statement j = j + 1. ", "Note that the name that we choose for the control variable in the inner loop should be different from the outer for loop. Here, i is the control variable in the outer loop and j is the control variable in the inner loop." ],
+        "indentLevel" : 3
+      },
+      "helpList" : [ "This statement is the inner for loop. Each iteration of inner loop will print the i-th number once. For the i-th number, the inner loop will iterate i times; thus, printing the i-th number i times. Note that all of the numbers appear on the same line because we are using a print instead of a println.<br><br>For the inner loop, we initialize variable j to 1, loop until reaching i (inclusive), and increment j by 1 after each iteration of the loop.", "In the first part of the loop header, we define a control variable j and initialize it to 1. In the second part of the loop header, we test whether the control variable has reached the termination threshold. The loop is repeated if the control variable is less than or equal to i and terminates when the control variable reaches i+1. In the third part of the loop header, we increment the control variable by 1 after each iteration of the loop.", "Note that the first part is executed once before the loop starts, the second part is executed before each iteration, and the third part is executed after each iteration of the loop.<br><br>Also note that the increment operator (++) adds 1 to the value of variable j and the result is stored back into the variable j. Therefore, it is functionally equivalent to the statement j = j + 1. ", "Note that the name that we choose for the control variable in the inner loop should be different from the outer for loop. Here, i is the control variable in the outer loop and j is the control variable in the inner loop." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "71d87f95-9920-48a2-8cb9-51b09f111608",
+      "alternativeTileIds" : "63bfcb4a-d485-4fe6-be22-d180d61c430e",
+      "output" : "Enter the integer N: \n111111 222222 333333 444444 555555 666666 ",
+      "userInput" : "6"
+    }, {
+      "id" : "a7b8e743-baf9-428e-9da9-b31371cea19c",
+      "alternativeTileIds" : "d13bd7d4-c677-4060-a6f5-580b036718e0",
+      "output" : "Enter the integer N: \n 2 33 444 5555 66666 ",
+      "userInput" : "6"
+    }, {
+      "id" : "b85564b7-b0e3-4adc-8386-5e0360374df2",
+      "alternativeTileIds" : "d77cba19-b5cb-47e1-ba5c-248656558abe",
+      "output" : "Enter the integer N: \n11111 2222 333 44 5  ",
+      "userInput" : "6"
+    }, {
+      "id" : "d3ffb69b-7c0e-464d-8f60-d7e5c7946425",
+      "alternativeTileIds" : "00c89105-d757-4c65-adbb-e1430e0bd279",
+      "output" : "Enter the integer N: \n11111 222 3    ",
+      "userInput" : "6"
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

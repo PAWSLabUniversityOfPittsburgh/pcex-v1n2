@@ -1,0 +1,381 @@
+{
+  "id" : "bfdba1ae-fccb-40bd-95d0-0b4df76521fb",
+  "language" : "PYTHON",
+  "activityName" : "py_json_agg_1",
+  "activityGoals" : [ {
+    "id" : "30238f64-1efa-467a-8d32-1d03e48b024b",
+    "name" : "JSON Aggregate 1",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_json_agg_1",
+    "fileName" : "py_json_agg_1_ex.py",
+    "goalDescription" : "How many employees in this company have salary greater than 30,000.  You're provided a json data assigned to a variable. only use simple python code, for loops",
+    "correctOutput" : "2",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "f3054ef5-32a8-41e7-8fd7-85863c6cede4",
+      "number" : 1,
+      "content" : "import json\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2b0f8243-52e6-4bba-9290-52e6aa45aca7",
+      "number" : 2,
+      "content" : "data = [\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "21acf8cd-dc16-4d21-9cc3-ba2765b21b71",
+      "number" : 3,
+      "content" : "    {\"name\": \"John\", \"salary\": 35000},\r",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "737c501d-7228-46d5-8b98-2fa4e835744c",
+      "number" : 4,
+      "content" : "    {\"name\": \"Sarah\", \"salary\": 25000},\r",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "6b58c54b-1ade-409e-a315-835067d22bda",
+      "number" : 5,
+      "content" : "    {\"name\": \"James\", \"salary\": 45000},\r",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "8e476f17-16c0-4902-82ae-323eb84b125e",
+      "number" : 6,
+      "content" : "    {\"name\": \"Emily\", \"salary\": 29000}\r",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "75965615-a991-4ebf-9cf2-06c6969f34dc",
+      "number" : 7,
+      "content" : "]\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f066f197-4b63-4567-84e0-655f0b8c78bd",
+      "number" : 8,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a06306c6-2e01-4f60-be51-c20146fad42f",
+      "number" : 9,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "3a2c503a-9f5e-48e7-bdf9-dc7ca0531820",
+      "number" : 10,
+      "content" : "count = 0\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c1a2219d-fae0-4d9c-b9d5-85fbb45e0b57",
+      "number" : 11,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9c1baee3-f566-41c5-beaa-c9e0cbcd0532",
+      "number" : 12,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "4490d49f-c31a-4ff6-b3a4-7f9dcf3b5473",
+      "number" : 13,
+      "content" : "for employee in data:\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "dbb98fcd-416f-4b22-8dcc-3fce5f9aebad",
+      "number" : 14,
+      "content" : "    if employee[\"salary\"] > 30000:\r",
+      "commentList" : [ "This line checks if the salary of the current employee is greater than 30,000. ", "The condition inside the 'if' statement evaluates to either True or False, determining whether the subsequent block of code (Line 15) will execute.", "The syntax 'employee[\"salary\"]' accesses the 'salary' key from the current employee dictionary. The use of double quotes inside the square brackets is necessary because the key is a string. ", "This is a common way to access values in a dictionary in Python." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e256e41e-aae2-4e93-9ff5-44d9b903ba9c",
+      "number" : 15,
+      "content" : "        count += 1\r",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b4a0ee09-fd8d-4052-afd4-3d73b1e1e599",
+      "number" : 16,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ae4c0f91-4a1a-425c-b339-07b2e4f61278",
+      "number" : 17,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0e30b92d-915b-49fe-9078-ec031a9cc1dc",
+      "number" : 18,
+      "content" : "print(count)\r",
+      "commentList" : [ "This line outputs the value of the 'count' variable, which represents the number of employees with a salary greater than 30,000. By using 'print(count)', you are displaying the result of your calculations to the user.", "The 'print' function is a built-in Python function that takes one or more arguments and outputs them to the console. In this case, 'count' is the argument being passed to 'print'." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a8daf958-0ad1-4144-93ef-cb863d9163b1",
+      "number" : 19,
+      "content" : "",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "42433aed-17a8-4cba-b04d-cd15fd498528",
+    "name" : "JSON Aggregate 1",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_json_agg_1",
+    "fileName" : "py_json_agg_1_ch.py",
+    "goalDescription" : "how many employees in this company with the highest salary.  You're provided a json data assigned to a variable. only use simple code, for loops",
+    "correctOutput" : "2",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "e036495c-9b63-48d0-a56b-2867b7c2c74a",
+      "number" : 1,
+      "content" : "import json\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "7ecc9892-2d10-4595-93ae-1ab1144efd6c",
+      "number" : 2,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c1d73727-80fc-4924-8f48-7dfdd403886a",
+      "number" : 3,
+      "content" : "data = [\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "48212f7b-a115-4415-a0cd-e0cbdc7d50f1",
+      "number" : 4,
+      "content" : "    {\"name\": \"John\", \"salary\": 35000},\r",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "ee801177-7b6e-4506-b157-098f4c4d2244",
+      "number" : 5,
+      "content" : "    {\"name\": \"Sarah\", \"salary\": 25000},\r",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d5326861-1945-49a1-bde1-3ac6f4b4f2c9",
+      "number" : 6,
+      "content" : "    {\"name\": \"James\", \"salary\": 45000},\r",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "50cdcc6c-5e83-4603-b45d-70dababebf48",
+      "number" : 7,
+      "content" : "    {\"name\": \"Emily\", \"salary\": 45000}\r",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a1d4d8c2-f8c7-4cb5-ae4c-e5ea221786fa",
+      "number" : 8,
+      "content" : "]\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "3c08ba48-d6c3-477f-aaf2-86221eb131cf",
+      "number" : 9,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "25415eba-cefc-4b10-955f-d5a7a6374e98",
+      "number" : 10,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "97ab6752-f7da-444f-8fa1-9cb1c11453e2",
+      "number" : 11,
+      "content" : "highest_salary = 0\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6cbdd24f-cae8-4370-ad03-b810a4c178a8",
+      "number" : 12,
+      "content" : "count = 0\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "8fd7c133-9593-46eb-ae84-b066d485993f",
+      "number" : 13,
+      "content" : "for employee in data:\r",
+      "commentList" : [ "This line checks if the current employee's salary is greater than the highest salary found so far. ", "You are using the 'if' statement to create a conditional that will execute the code block below it only if the condition is true.", "The syntax 'if employee[\"salary\"] > highest_salary:' uses square brackets to access the 'salary' key from the 'employee' dictionary. ", "Make sure you use the correct key name, as a typo will lead to a KeyError." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "52488c76-3df7-4562-872d-39f5cf1e1528",
+      "number" : 14,
+      "content" : "    if employee[\"salary\"] > highest_salary:\r",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "820eae64-0310-4408-87b4-db63e4a9e2c9",
+      "number" : 15,
+      "content" : "        highest_salary = employee[\"salary\"]\r",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6e933c48-5f40-49c9-a0f5-ff84f71d837c",
+      "number" : 16,
+      "content" : "        count += 1\r",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "34ff74ca-9fac-46d7-8e3f-13c75f202721",
+      "number" : 17,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "885da638-c777-4cdb-9fa3-2657f7a70501",
+      "number" : 18,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "1543ff6d-45a4-44a4-9e9f-a627e47d380a",
+      "number" : 19,
+      "content" : "print(count)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "eddb8194-b438-4b55-8c1c-4807b9b6d11a",
+      "line" : {
+        "id" : "268004a2-58c8-4986-9be8-78ba16c38596",
+        "number" : 0,
+        "content" : "if employee['salary'] > highest_salary:",
+        "commentList" : [ "If you were to use this line, you would be checking if an employee's salary is greater than the highest salary instead of equal to it. This would lead to incorrect counting because no employee can have a salary greater than the highest salary you just calculated. You might think that this would help you find employees with the highest salary, but in reality, it would result in a count of zero, as no employee can exceed the highest salary. The correct line checks for equality, which is essential for counting those who match the highest salary. By using this distractor, you would miss the employees who actually have the highest salary, leading to a significant error in your program's output." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "If you were to use this line, you would be checking if an employee's salary is greater than the highest salary instead of equal to it. This would lead to incorrect counting because no employee can have a salary greater than the highest salary you just calculated. You might think that this would help you find employees with the highest salary, but in reality, it would result in a count of zero, as no employee can exceed the highest salary. The correct line checks for equality, which is essential for counting those who match the highest salary. By using this distractor, you would miss the employees who actually have the highest salary, leading to a significant error in your program's output." ]
+    }, {
+      "id" : "86d5794d-975f-4057-b483-2b17cc2bd122",
+      "line" : {
+        "id" : "dc1408e5-14e0-4ea0-aad7-049589f9ff21",
+        "number" : 0,
+        "content" : "if employee['salary'] < highest_salary:",
+        "commentList" : [ "Using this line would mean you are trying to count employees who earn less than the highest salary, which is not what the problem is asking for. This would lead to a misunderstanding of the task, as you would end up counting employees who do not meet the criteria of having the highest salary. You might think this is a valid approach, but it completely misses the point of the problem. The correct line checks for equality, ensuring that you only count those who earn the highest salary. By using this distractor, you would end up with an incorrect count, as it would not reflect the actual number of employees with the highest salary." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "Using this line would mean you are trying to count employees who earn less than the highest salary, which is not what the problem is asking for. This would lead to a misunderstanding of the task, as you would end up counting employees who do not meet the criteria of having the highest salary. You might think this is a valid approach, but it completely misses the point of the problem. The correct line checks for equality, ensuring that you only count those who earn the highest salary. By using this distractor, you would end up with an incorrect count, as it would not reflect the actual number of employees with the highest salary." ]
+    }, {
+      "id" : "9ebc0765-1b74-4a9b-9f8d-3982a94dbfc3",
+      "line" : {
+        "id" : "c4a5c006-1000-49b1-8e60-9abb6e6b77a0",
+        "number" : 0,
+        "content" : "if employee['salary'] != highest_salary:",
+        "commentList" : [ "If you use this line, you would be counting employees whose salaries do not match the highest salary, which is the opposite of what you need to do. This distractor reflects a common misconception where students think they need to filter out those who do not meet a certain criterion. However, the task is to count those who do meet the criterion of having the highest salary. By using this line, you would end up with a count of employees who do not have the highest salary, leading to a completely incorrect result. The correct line checks for equality, which is crucial for accurately counting the employees with the highest salary." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "If you use this line, you would be counting employees whose salaries do not match the highest salary, which is the opposite of what you need to do. This distractor reflects a common misconception where students think they need to filter out those who do not meet a certain criterion. However, the task is to count those who do meet the criterion of having the highest salary. By using this line, you would end up with a count of employees who do not have the highest salary, leading to a completely incorrect result. The correct line checks for equality, which is crucial for accurately counting the employees with the highest salary." ]
+    }, {
+      "id" : "af33d4a3-3579-4f95-b6a7-7020395c0482",
+      "line" : {
+        "id" : "7fc95041-467e-4ae8-a8d6-d9c7bc4ec08f",
+        "number" : 0,
+        "content" : "count = count + 1",
+        "commentList" : [ "You might think that using 'count = count + 1' is a valid way to increment the count, but this is actually a common misconception. While this line of code will work, it is not the most efficient or idiomatic way to increment a variable in Python. The correct way to increment a variable is to use 'count += 1', which is a shorthand for the same operation. If you use 'count = count + 1', the program will still run correctly, but it may lead you to think that this is the only way to increment a variable, which is not true. Understanding the shorthand notation is important for writing cleaner and more readable code." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "You might think that using 'count = count + 1' is a valid way to increment the count, but this is actually a common misconception. While this line of code will work, it is not the most efficient or idiomatic way to increment a variable in Python. The correct way to increment a variable is to use 'count += 1', which is a shorthand for the same operation. If you use 'count = count + 1', the program will still run correctly, but it may lead you to think that this is the only way to increment a variable, which is not true. Understanding the shorthand notation is important for writing cleaner and more readable code." ]
+    }, {
+      "id" : "cbca1faf-194f-4379-b104-f72695f40452",
+      "line" : {
+        "id" : "3f94430f-1b58-4e76-acf4-a7de60f5121c",
+        "number" : 0,
+        "content" : "count = 1",
+        "commentList" : [ "If you choose 'count = 1', you might be thinking that you should start counting from 1 because you are looking for employees with the highest salary. However, this is a misunderstanding of how counting works in this context. You need to start counting from 0 because you haven't counted any employees yet. By initializing 'count' to 1, you would incorrectly assume that there is already one employee with the highest salary, which would lead to an inaccurate final count. This could cause you to misinterpret the results of your program." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "If you choose 'count = 1', you might be thinking that you should start counting from 1 because you are looking for employees with the highest salary. However, this is a misunderstanding of how counting works in this context. You need to start counting from 0 because you haven't counted any employees yet. By initializing 'count' to 1, you would incorrectly assume that there is already one employee with the highest salary, which would lead to an inaccurate final count. This could cause you to misinterpret the results of your program." ]
+    }, {
+      "id" : "30e38eef-c358-4c5e-b274-9b5e1afa5834",
+      "line" : {
+        "id" : "e6403a06-e298-4616-a605-078a640f6b3f",
+        "number" : 0,
+        "content" : "count = highest_salary",
+        "commentList" : [ "Choosing 'count = highest_salary' indicates a misunderstanding of what 'count' is supposed to represent. You might think that setting 'count' to the value of 'highest_salary' would give you the number of employees with that salary, but this is incorrect. 'highest_salary' is a numeric value representing the highest salary, not a count of employees. By using this line, you would overwrite the count variable with a salary value, which would lead to incorrect results when you try to print 'count' later. It's crucial to keep the roles of your variables clear to avoid such errors." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "Choosing 'count = highest_salary' indicates a misunderstanding of what 'count' is supposed to represent. You might think that setting 'count' to the value of 'highest_salary' would give you the number of employees with that salary, but this is incorrect. 'highest_salary' is a numeric value representing the highest salary, not a count of employees. By using this line, you would overwrite the count variable with a salary value, which would lead to incorrect results when you try to print 'count' later. It's crucial to keep the roles of your variables clear to avoid such errors." ]
+    }, {
+      "id" : "36d71189-6775-4606-b8f1-0f20d8a421aa",
+      "line" : {
+        "id" : "3230caff-ab10-4836-a7d5-f3d77a49f229",
+        "number" : 0,
+        "content" : "count += 2",
+        "commentList" : [ "If you select 'count += 2', you might be thinking that you want to count every two employees with the highest salary. However, this is a misunderstanding of how to accurately count occurrences. The goal is to count each employee with the highest salary, so you should increment by 1 for each match. By using 'count += 2', you would incorrectly double the count for each employee, leading to an inflated and inaccurate result. It's important to increment by the correct amount to ensure your count reflects the actual number of employees." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "If you select 'count += 2', you might be thinking that you want to count every two employees with the highest salary. However, this is a misunderstanding of how to accurately count occurrences. The goal is to count each employee with the highest salary, so you should increment by 1 for each match. By using 'count += 2', you would incorrectly double the count for each employee, leading to an inflated and inaccurate result. It's important to increment by the correct amount to ensure your count reflects the actual number of employees." ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "a329fa3f-f0b0-4927-b997-6de0ccaa83ba",
+      "line" : {
+        "id" : "8fd7c133-9593-46eb-ae84-b066d485993f",
+        "number" : 13,
+        "content" : "for employee in data:\r",
+        "commentList" : [ "This line checks if the current employee's salary is greater than the highest salary found so far. ", "You are using the 'if' statement to create a conditional that will execute the code block below it only if the condition is true.", "The syntax 'if employee[\"salary\"] > highest_salary:' uses square brackets to access the 'salary' key from the 'employee' dictionary. ", "Make sure you use the correct key name, as a typo will lead to a KeyError." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "This line checks if the current employee's salary is greater than the highest salary found so far. ", "You are using the 'if' statement to create a conditional that will execute the code block below it only if the condition is true.", "The syntax 'if employee[\"salary\"] > highest_salary:' uses square brackets to access the 'salary' key from the 'employee' dictionary. ", "Make sure you use the correct key name, as a typo will lead to a KeyError." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "a216eecf-d5a1-4c78-96c6-0797fc2a1fd8",
+      "alternativeTileIds" : "c4a5c006-1000-49b1-8e60-9abb6e6b77a0",
+      "output" : "Traceback (most recent call last):\n  File \"<string>\", line 13, in <module>\nNameError: name 'employee' is not defined",
+      "userInput" : ""
+    }, {
+      "id" : "109a0a8c-a5b0-4763-bdf1-9034202d9ce3",
+      "alternativeTileIds" : "3f94430f-1b58-4e76-acf4-a7de60f5121c",
+      "output" : "  File \"<string>\", line 14\n    if employee['salary'] > highest_salary:\nIndentationError: unexpected indent",
+      "userInput" : ""
+    }, {
+      "id" : "03c73523-633f-4fa6-a0d6-cd18308d2530",
+      "alternativeTileIds" : "e6403a06-e298-4616-a605-078a640f6b3f",
+      "output" : "  File \"<string>\", line 14\n    if employee['salary'] > highest_salary:\nIndentationError: unexpected indent",
+      "userInput" : ""
+    }, {
+      "id" : "942e0e2d-3c77-446f-be7a-0a386167e80f",
+      "alternativeTileIds" : "3230caff-ab10-4836-a7d5-f3d77a49f229",
+      "output" : "  File \"<string>\", line 14\n    if employee['salary'] > highest_salary:\nIndentationError: unexpected indent",
+      "userInput" : ""
+    }, {
+      "id" : "b123090e-90df-4c24-984e-de4d2c059770",
+      "alternativeTileIds" : "dc1408e5-14e0-4ea0-aad7-049589f9ff21",
+      "output" : "Traceback (most recent call last):\n  File \"<string>\", line 13, in <module>\nNameError: name 'employee' is not defined",
+      "userInput" : ""
+    }, {
+      "id" : "b87f1248-a6ba-4bd1-a815-4ebbf1ebe03c",
+      "alternativeTileIds" : "268004a2-58c8-4986-9be8-78ba16c38596",
+      "output" : "Traceback (most recent call last):\n  File \"<string>\", line 13, in <module>\nNameError: name 'employee' is not defined",
+      "userInput" : ""
+    }, {
+      "id" : "552c8936-8030-4c20-b226-12b401bcabff",
+      "alternativeTileIds" : "7fc95041-467e-4ae8-a8d6-d9c7bc4ec08f",
+      "output" : "  File \"<string>\", line 14\n    if employee['salary'] > highest_salary:\nIndentationError: unexpected indent",
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

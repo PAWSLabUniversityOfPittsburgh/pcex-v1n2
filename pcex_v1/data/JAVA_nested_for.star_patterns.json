@@ -1,0 +1,410 @@
+{
+  "id" : "6ef1bf1f-09e5-4868-85e4-83fd39de335d",
+  "language" : "JAVA",
+  "activityName" : "nested_for.star_patterns",
+  "activityGoals" : [ {
+    "id" : "c37c503b-5be2-4050-9ccc-8046becf99cb",
+    "name" : "Printing A Right Triangle Star Pattern",
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "nested_for.star_patterns",
+    "fileName" : "JStars1.java",
+    "goalDescription" : "A Right triangle star pattern contains N asterisks in N-th row. Construct a program that receives the number of rows in the right triangle star pattern and prints that triangle. For example, when the number of rows in the right triangle star pattern is 5, the program prints the following output:\\n*\\n**\\n***\\n****\\n*****",
+    "correctOutput" : "Enter the number of rows in the right triangle star pattern: \n*\n**\n***\n****\n*****\n",
+    "userInputList" : [ "5" ],
+    "userInput" : "5",
+    "lineList" : [ {
+      "id" : "19c8cecf-bd4b-428d-9ed5-d91f38b060d2",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e382eeef-ef9a-4634-bf2c-aa82a75c0c81",
+      "number" : 2,
+      "content" : "public class JStars1",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "5006199e-7d1e-4134-b075-c55fe58732cb",
+      "number" : 3,
+      "content" : "{",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c276d577-481c-4797-b9c0-fbb5e5b71aa2",
+      "number" : 4,
+      "content" : "\tpublic static void main (String[] args)",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "12ec09b8-3c7c-4321-ac1f-90e649bdfd2a",
+      "number" : 5,
+      "content" : "\t{\t\t",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "1a462ce8-29c2-4a01-97b9-0cc0f3cd1b74",
+      "number" : 6,
+      "content" : "\t\t//Step 1: Read the number of rows in the right triangle star pattern",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1b473ac4-ebd6-40d8-8356-d18ba812a7fd",
+      "number" : 7,
+      "content" : "\t\tScanner scan = new Scanner(System.in);",
+      "commentList" : [ "We need to read and process the integer that the user enters. To read the input integer from the user, we need to define a Scanner object.", "We can create a Scanner object using the operator new, as shown in this statement. The System.in object represents the standard input stream, which by default is the keyboard. It tells the java compiler that the input will be provided through keyboard." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3d081734-c313-4cbd-bcaf-d2e8d0f9df0f",
+      "number" : 8,
+      "content" : "\t\tSystem.out.println(\"Enter the number of rows in the right triangle star pattern: \");",
+      "commentList" : [ "We prompt the user to enter the number of rows in the right triangle star pattern." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "20ddb1ca-915f-49d9-8c2f-152c9793c7f2",
+      "number" : 9,
+      "content" : "\t\tint N = scan.nextInt();",
+      "commentList" : [ "We need to read the number of rows that the user enters and store it in a variable. We read the input integer by calling the nextInt() method because this input is an integer.", "Note that if the user provides a non-integer number, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., int." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "11353a0b-2f47-42ca-b7ed-8e147b706f33",
+      "number" : 10,
+      "content" : "\t\tscan.close();",
+      "commentList" : [ "We close the scanner as we do not want to process any input from the user in the rest of the program." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8dea98ff-67ba-4385-9ae0-9af30252f42a",
+      "number" : 11,
+      "content" : "\t\t//Step 2: Print the rows in the star pattern, one by one",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3f3b9f3c-4590-4cba-8597-6e68615e83f3",
+      "number" : 12,
+      "content" : "\t\tfor (int i = 1; i <= N; i++)",
+      "commentList" : [ "The 1st row contains 1 asterisk, 2nd row contains 2 asterisks. In general, the i-th row contains i asterisks. We can print this star pattern by using two for loops. The outer for loop will print one row in every iteration whereas the inner for loop will print i asterisks for the i-th row.<br><br>This statement is the outer for loop. For the outer loop, we initialize variable i to 1, loop until reaching N (inclusive), and increment i by 1 after each iteration of the loop.", "In the first part of the loop header, we define a control variable i and initialize it to 1. In the second part of the loop header, we test whether the control variable has reached the termination threshold. The loop is repeated if the control variable is less than or equal to N and terminates when the control variable reaches N+1. In the third part of the loop header, we increment the control variable by 1 after each iteration of the loop.", "Note that the first part is executed once before the loop starts, the second part is executed before each iteration, and the third part is executed after each iteration of the loop.<br><br>Also note that the increment operator (++) adds 1 to the value of variable i and the result is stored back into the variable i. Therefore, it is functionally equivalent to the statement i = i + 1. " ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3bc79bf6-9d75-482c-8349-830f311c3052",
+      "number" : 13,
+      "content" : "\t\t{",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a66606d5-10e5-4943-8c90-c0b1c3adb8f4",
+      "number" : 14,
+      "content" : "\t\t\t//Step 2.1: Print the asterisks in the i-th row",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "e8b5d7a3-b359-47e0-b6ca-9036164e7bf8",
+      "number" : 15,
+      "content" : "\t\t\tfor (int j = 1; j <= i; j++) {",
+      "commentList" : [ "This statement is the inner for loop. Each iteration of inner loop will print one asterisk (*). For the i-th row of the right triangle star pattern, the inner loop will iterate i times; thus, printing i asterisks in the same line. Note that all of the asterisks appear on the same line because we are using a print instead of a println.<br><br>For the inner loop, we initialize variable j to 1, loop until reaching i (inclusive), and increment j by 1 after each iteration of the loop.", "In the first part of the loop header, we define a control variable j and initialize it to 1. In the second part of the loop header, we test whether the control variable has reached the termination threshold. The loop is repeated if the control variable is less than or equal to i and terminates when the control variable reaches i+1. In the third part of the loop header, we increment the control variable by 1 after each iteration of the loop.", "Note that the first part is executed once before the loop starts, the second part is executed before each iteration, and the third part is executed after each iteration of the loop.<br><br>Also note that the increment operator (++) adds 1 to the value of variable j and the result is stored back into the variable j. Therefore, it is functionally equivalent to the statement j = j + 1. ", "Note that the name that we choose for the control variable in the inner loop should be different from the outer for loop. Here, i is the control variable in the outer loop and j is the control variable in the inner loop." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "c2d392c7-f283-40c8-942b-1e83a85507a1",
+      "number" : 16,
+      "content" : "\t\t\t\tSystem.out.print(\"*\");",
+      "commentList" : [ "This statement prints one asterisk in the current row." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "6fa0f4ce-d290-4e4f-9e33-cad03c7e4272",
+      "number" : 17,
+      "content" : "\t\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "351f22b3-b6ff-417d-864f-35d41a57ddbe",
+      "number" : 18,
+      "content" : "\t\t\tSystem.out.println();",
+      "commentList" : [ "After printing the i-th row of the right triangle star pattern, we need to perform a println to move to the next row." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "78a19c79-0d5a-47d2-8e74-cea2ae26a4b0",
+      "number" : 19,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7c44f471-1391-4f67-b535-7ece9b3fef70",
+      "number" : 20,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "fac7a1ff-450d-4037-bedc-e784c2d007cb",
+      "number" : 21,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "68a2fd39-b6b8-428b-88af-fba6f7372c56",
+      "line" : {
+        "id" : "4a3a5e6c-3196-4dfc-a26f-88389692d39c",
+        "number" : 0,
+        "content" : "for (int j = 0; j <= i; j++) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "e7e1b385-fb86-44a2-8bdb-fb39e6c8f567",
+      "line" : {
+        "id" : "e6971a9e-6967-43a8-94af-e1b30c39d363",
+        "number" : 0,
+        "content" : "for (int j = 1; j <= N; j++) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "abb29a78-c6fd-46b5-993c-e8c375689e64",
+      "line" : {
+        "id" : "7a23e119-dfcd-45fb-9139-6a0be42058ce",
+        "number" : 0,
+        "content" : "for (int j = 1; j <= N-i; j++) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "75243519-1847-43f7-b931-90087bb4dba5",
+      "line" : {
+        "id" : "f50d6137-4d74-4d22-9885-7e167b0d239e",
+        "number" : 0,
+        "content" : "for (int j = N-i; j <= i; j--) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "e9462ed2-5f2a-419b-a3dc-79bed52321c5",
+      "line" : {
+        "id" : "e8b5d7a3-b359-47e0-b6ca-9036164e7bf8",
+        "number" : 15,
+        "content" : "\t\t\tfor (int j = 1; j <= i; j++) {",
+        "commentList" : [ "This statement is the inner for loop. Each iteration of inner loop will print one asterisk (*). For the i-th row of the right triangle star pattern, the inner loop will iterate i times; thus, printing i asterisks in the same line. Note that all of the asterisks appear on the same line because we are using a print instead of a println.<br><br>For the inner loop, we initialize variable j to 1, loop until reaching i (inclusive), and increment j by 1 after each iteration of the loop.", "In the first part of the loop header, we define a control variable j and initialize it to 1. In the second part of the loop header, we test whether the control variable has reached the termination threshold. The loop is repeated if the control variable is less than or equal to i and terminates when the control variable reaches i+1. In the third part of the loop header, we increment the control variable by 1 after each iteration of the loop.", "Note that the first part is executed once before the loop starts, the second part is executed before each iteration, and the third part is executed after each iteration of the loop.<br><br>Also note that the increment operator (++) adds 1 to the value of variable j and the result is stored back into the variable j. Therefore, it is functionally equivalent to the statement j = j + 1. ", "Note that the name that we choose for the control variable in the inner loop should be different from the outer for loop. Here, i is the control variable in the outer loop and j is the control variable in the inner loop." ],
+        "indentLevel" : 3
+      },
+      "helpList" : [ "This statement is the inner for loop. Each iteration of inner loop will print one asterisk (*). For the i-th row of the right triangle star pattern, the inner loop will iterate i times; thus, printing i asterisks in the same line. Note that all of the asterisks appear on the same line because we are using a print instead of a println.<br><br>For the inner loop, we initialize variable j to 1, loop until reaching i (inclusive), and increment j by 1 after each iteration of the loop.", "In the first part of the loop header, we define a control variable j and initialize it to 1. In the second part of the loop header, we test whether the control variable has reached the termination threshold. The loop is repeated if the control variable is less than or equal to i and terminates when the control variable reaches i+1. In the third part of the loop header, we increment the control variable by 1 after each iteration of the loop.", "Note that the first part is executed once before the loop starts, the second part is executed before each iteration, and the third part is executed after each iteration of the loop.<br><br>Also note that the increment operator (++) adds 1 to the value of variable j and the result is stored back into the variable j. Therefore, it is functionally equivalent to the statement j = j + 1. ", "Note that the name that we choose for the control variable in the inner loop should be different from the outer for loop. Here, i is the control variable in the outer loop and j is the control variable in the inner loop." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "95ac192c-4356-4f63-80fa-7f4bf8d918c7",
+    "name" : "Printing an Inverted Right Triangle Star Pattern",
+    "order" : 1,
+    "language" : "JAVA",
+    "activityName" : "nested_for.star_patterns",
+    "fileName" : "JStars2.java",
+    "goalDescription" : "An inverted right triangle star pattern of N rows contains N-i+1 asterisks in the i-th row. Construct a program that receives the number of rows in the inverted right triangle star pattern and prints that triangle. For example, when the number of rows in the inverted right triangle star pattern is 5, the program prints the following output:\\n*****\\n****\\n***\\n**\\n*",
+    "correctOutput" : "Enter the number of rows in the inverted right triangle star pattern: \n*****\n****\n***\n**\n*\n",
+    "userInputList" : [ "5" ],
+    "userInput" : "5",
+    "lineList" : [ {
+      "id" : "060736c4-a731-458d-a465-0997de49874d",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a9958109-e7b7-49e5-90c2-e71d6b2306a6",
+      "number" : 2,
+      "content" : "public class JStars2",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "fae22346-1d1b-40e5-93c7-ad1488d56b03",
+      "number" : 3,
+      "content" : "{",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6e7757e4-ac09-4de1-b7e8-608127dd91bf",
+      "number" : 4,
+      "content" : "\tpublic static void main (String[] args)",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e2f1b13c-cb60-45d5-ac20-1f5a762c70c3",
+      "number" : 5,
+      "content" : "\t{\t\t",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "2a4350ba-0b78-4cb6-8350-378f51e319ba",
+      "number" : 6,
+      "content" : "\t\t//Step 1: Read the number of rows in the inverted right triangle star pattern",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "dc5d489b-9a6d-4fb1-8717-53b7e2a7bc3e",
+      "number" : 7,
+      "content" : "\t\tScanner scan = new Scanner(System.in);",
+      "commentList" : [ "We need to read and process the integer that the user enters. To read the input integer from the user, we need to define a Scanner object.", "We can create a Scanner object using the operator new, as shown in this statement. The System.in object represents the standard input stream, which by default is the keyboard. It tells the java compiler that the input will be provided through keyboard." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "fad3c047-a4c3-4ea9-972b-7da92b80af4e",
+      "number" : 8,
+      "content" : "\t\tSystem.out.println(\"Enter the number of rows in the inverted right triangle star pattern: \");",
+      "commentList" : [ "We prompt the user to enter the number of rows in the inverted triangle star pattern." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ffe7a586-f08e-4049-91d1-1e88e572ca1b",
+      "number" : 9,
+      "content" : "\t\tint N = scan.nextInt();",
+      "commentList" : [ "We need to read the number of rows that the user enters and store it in a variable. We read the input integer by calling the nextInt() method because this input is an integer.", "Note that if the user provides a non-integer number, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., int." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "88120f10-b582-4de1-8deb-9086716f6806",
+      "number" : 10,
+      "content" : "\t\tscan.close();",
+      "commentList" : [ "We close the scanner as we do not want to process any input from the user in the rest of the program." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0f285310-60a0-4698-b04a-5bb6fab29f51",
+      "number" : 11,
+      "content" : "\t\t//Step 2: Print the rows in the star pattern, one by one",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e8aba1c4-8ed2-4d7f-a8d6-6f08a947d1b6",
+      "number" : 12,
+      "content" : "\t\tfor (int i = 1; i <= N; i++)",
+      "commentList" : [ "The 1st row contains N-1+1 star, 2nd row contains N-2+1 stars. In general, the i-th row contains N-i+1 stars. We can print this star pattern by using two for loops. The outer for loop will print one row in every iteration whereas the inner for loop will print N-i+1 asterisks for the i-th row.<br><br>This statement is the outer for loop. For the outer loop, we initialize variable i to 1, loop until reaching N (inclusive), and increment i by 1 after each iteration of the loop.", "In the first part of the loop header, we define a control variable i and initialize it to 1. In the second part of the loop header, we test whether the control variable has reached the termination threshold. The loop is repeated if the control variable is less than or equal to N and terminates when the control variable reaches N+1. In the third part of the loop header, we increment the control variable by 1 after each iteration of the loop.", "Note that the first part is executed once before the loop starts, the second part is executed before each iteration, and the third part is executed after each iteration of the loop.<br><br>Also note that the increment operator (++) adds 1 to the value of variable i and the result is stored back into the variable i. Therefore, it is functionally equivalent to the statement i = i + 1. " ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e56d3b36-2b69-4b9f-836d-68bfcce30b9e",
+      "number" : 13,
+      "content" : "\t\t{",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "acd24e1f-b61d-4cd5-b58c-0d6019aa7b33",
+      "number" : 14,
+      "content" : "\t\t\t//Step 2.1: Print the asterisks in the i-th row",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "5f9fcab6-45b2-45ef-b22a-0ee89589285a",
+      "number" : 15,
+      "content" : "\t\t\tfor (int j = 1; j <= N-i+1; j++) {",
+      "commentList" : [ "This statement is the inner for loop. Each iteration of inner loop will print one asterisk. For the i-th row of the inverted right triangle star pattern, the inner loop will iterate N-i+1 times; thus, printing N-i+1 asterisks in the same line. Note that all of the asterisks appear on the same line because we are using a print instead of a println.<br><br>For the inner loop, we initialize variable j to 1, loop until reaching N-i+1 (inclusive), and increment j by 1 after each iteration of the loop.", "In the first part of the loop header, we define a control variable j and initialize it to 1. In the second part of the loop header, we test whether the control variable has reached the termination threshold. The loop is repeated if the control variable is less than or equal to N-i+1 and terminates when the control variable reaches N-i+2. In the third part of the loop header, we increment the control variable by 1 after each iteration of the loop.", "Note that the first part is executed once before the loop starts, the second part is executed before each iteration, and the third part is executed after each iteration of the loop.<br><br>Also note that the increment operator (++) adds 1 to the value of variable j and the result is stored back into the variable j. Therefore, it is functionally equivalent to the statement j = j + 1. ", "Note that the name that we choose for the control variable in the inner loop should be different from the outer for loop. Here, i is the control variable in the outer loop and j is the control variable in the inner loop." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "af9514bf-c565-4dd3-be1f-d4c2ae4e8d67",
+      "number" : 16,
+      "content" : "\t\t\t\tSystem.out.print (\"*\");",
+      "commentList" : [ "This statement prints one asterisk in the current row." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "38cf8356-6c66-4c32-8932-6aefa377fa16",
+      "number" : 17,
+      "content" : "\t\t\t}",
+      "commentList" : [ "After printing the i-th row of the inverted right triangle star pattern, we need to perform a println to move to the next row. " ],
+      "indentLevel" : 3
+    }, {
+      "id" : "e408009e-9654-4203-9ad9-7fd8f13c3dcc",
+      "number" : 18,
+      "content" : "\t\t\tSystem.out.println();",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "477d71e3-4d22-4637-b4cf-f6cab96b6a51",
+      "number" : 19,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2edea0a2-3eda-4918-81be-9073c37e05a0",
+      "number" : 20,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "dc8a30a2-c651-4fcc-87d8-54c8c9da85c8",
+      "number" : 21,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "6042f6cc-c7c7-4c0e-acd0-a54124fead63",
+      "line" : {
+        "id" : "f693e625-acac-47e2-97de-fe28fe7e8d88",
+        "number" : 0,
+        "content" : "for (int j = N; j > i; j--) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "ad9ce235-a28f-4aa8-8ea7-521158ffe5c9",
+      "line" : {
+        "id" : "5654eb6b-a7b6-44ac-bad3-cf4db3e442f1",
+        "number" : 0,
+        "content" : "for (int j = N-1; j >= i; j--) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "1cedecf8-1c70-4f58-a258-1756b071798f",
+      "line" : {
+        "id" : "71830380-1c09-4855-8e35-1d997b51a82d",
+        "number" : 0,
+        "content" : "for (int j = i; j < N; j++) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "6199ded9-f022-40cc-9577-dabe1fdca6a1",
+      "line" : {
+        "id" : "e96d52aa-413d-441b-9510-15ead5e2b6b2",
+        "number" : 0,
+        "content" : "for (int j = 1; j <= N-i; j++) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "d667493e-fc24-4477-95da-88b46269a490",
+      "line" : {
+        "id" : "5f9fcab6-45b2-45ef-b22a-0ee89589285a",
+        "number" : 15,
+        "content" : "\t\t\tfor (int j = 1; j <= N-i+1; j++) {",
+        "commentList" : [ "This statement is the inner for loop. Each iteration of inner loop will print one asterisk. For the i-th row of the inverted right triangle star pattern, the inner loop will iterate N-i+1 times; thus, printing N-i+1 asterisks in the same line. Note that all of the asterisks appear on the same line because we are using a print instead of a println.<br><br>For the inner loop, we initialize variable j to 1, loop until reaching N-i+1 (inclusive), and increment j by 1 after each iteration of the loop.", "In the first part of the loop header, we define a control variable j and initialize it to 1. In the second part of the loop header, we test whether the control variable has reached the termination threshold. The loop is repeated if the control variable is less than or equal to N-i+1 and terminates when the control variable reaches N-i+2. In the third part of the loop header, we increment the control variable by 1 after each iteration of the loop.", "Note that the first part is executed once before the loop starts, the second part is executed before each iteration, and the third part is executed after each iteration of the loop.<br><br>Also note that the increment operator (++) adds 1 to the value of variable j and the result is stored back into the variable j. Therefore, it is functionally equivalent to the statement j = j + 1. ", "Note that the name that we choose for the control variable in the inner loop should be different from the outer for loop. Here, i is the control variable in the outer loop and j is the control variable in the inner loop." ],
+        "indentLevel" : 3
+      },
+      "helpList" : [ "This statement is the inner for loop. Each iteration of inner loop will print one asterisk. For the i-th row of the inverted right triangle star pattern, the inner loop will iterate N-i+1 times; thus, printing N-i+1 asterisks in the same line. Note that all of the asterisks appear on the same line because we are using a print instead of a println.<br><br>For the inner loop, we initialize variable j to 1, loop until reaching N-i+1 (inclusive), and increment j by 1 after each iteration of the loop.", "In the first part of the loop header, we define a control variable j and initialize it to 1. In the second part of the loop header, we test whether the control variable has reached the termination threshold. The loop is repeated if the control variable is less than or equal to N-i+1 and terminates when the control variable reaches N-i+2. In the third part of the loop header, we increment the control variable by 1 after each iteration of the loop.", "Note that the first part is executed once before the loop starts, the second part is executed before each iteration, and the third part is executed after each iteration of the loop.<br><br>Also note that the increment operator (++) adds 1 to the value of variable j and the result is stored back into the variable j. Therefore, it is functionally equivalent to the statement j = j + 1. ", "Note that the name that we choose for the control variable in the inner loop should be different from the outer for loop. Here, i is the control variable in the outer loop and j is the control variable in the inner loop." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "60fbd264-94a5-4c8a-b891-e13ee19e0a24",
+      "alternativeTileIds" : "5654eb6b-a7b6-44ac-bad3-cf4db3e442f1",
+      "output" : "Enter the number of rows in the inverted right triangle star pattern: \n****\n***\n**\n*\n\n",
+      "userInput" : "5"
+    }, {
+      "id" : "71112d9f-de6b-44da-ad5f-9c2b2edbcef4",
+      "alternativeTileIds" : "71830380-1c09-4855-8e35-1d997b51a82d",
+      "output" : "Enter the number of rows in the inverted right triangle star pattern: \n****\n***\n**\n*\n\n",
+      "userInput" : "5"
+    }, {
+      "id" : "9bc0ac9b-1466-440c-8edc-23697c4eaf6f",
+      "alternativeTileIds" : "e96d52aa-413d-441b-9510-15ead5e2b6b2",
+      "output" : "Enter the number of rows in the inverted right triangle star pattern: \n****\n***\n**\n*\n\n",
+      "userInput" : "5"
+    }, {
+      "id" : "7f187671-d35f-4a16-97e1-4ec650bca128",
+      "alternativeTileIds" : "f693e625-acac-47e2-97de-fe28fe7e8d88",
+      "output" : "Enter the number of rows in the inverted right triangle star pattern: \n****\n***\n**\n*\n\n",
+      "userInput" : "5"
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

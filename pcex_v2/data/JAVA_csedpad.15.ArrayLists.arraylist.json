@@ -1,0 +1,184 @@
+{
+  "id" : "595cd5cb-2ad0-400f-b117-73035195739d",
+  "language" : "JAVA",
+  "activityName" : "csedpad.15.ArrayLists.arraylist",
+  "activityGoals" : [ {
+    "id" : "9e2f00fc-1b68-4f2a-81c5-e3a75a740ee9",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.15.ArrayLists.arraylist",
+    "fileName" : "ArrayListEx4.java",
+    "goalDescription" : "For the online order list, this program determines if Seller adds gifts or alcohol risk notes. If the ordered list contains alcohol, the seller adds alcohol risk notes. Otherwise, every order is shipped with gifts of chocolate and peanuts.",
+    "correctOutput" : "[Thank you note, Go Pro, Umbrella, Alcohol, Alcohol risk note]",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "995df54c-b94f-4a4b-8188-a594d2af5a0a",
+      "number" : 1,
+      "content" : "import java.util.*;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a03f4666-575d-4398-bc51-a4b26d408ff9",
+      "number" : 2,
+      "content" : "import java.util.ArrayList;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b82c0c9b-25a3-4017-922e-fd0ece8e106c",
+      "number" : 3,
+      "content" : "public class ArrayListEx4 {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d7d788ed-3152-4691-8ea0-2774176f6959",
+      "number" : 4,
+      "content" : "    public static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "f34f9596-9007-47ed-a904-b9da588b58ef",
+      "number" : 5,
+      "content" : "//Create and initialize three arrayLists for containing orderList, gifts, and item to ship.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8360ee47-aa02-4a9e-946b-02e655548c80",
+      "number" : 6,
+      "content" : "        ArrayList<String> orderList = new ArrayList<String>(Arrays.asList(\"Go Pro\", \"Umbrella\", \"Alcohol\"));",
+      "commentList" : [ "Initializes values of arrayList orderList for list of order by customer" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b3a5866a-0a0a-4222-8fb0-0202bbfacd57",
+      "number" : 7,
+      "content" : "        ArrayList<String> gifts = new ArrayList<String>() {",
+      "commentList" : [ "Initializes values of arrayList gifts for list of gifts to send" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8f41e01b-6663-4157-97b3-418044cba1c8",
+      "number" : 8,
+      "content" : "            {",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "512426ec-dca5-4105-a1e0-70cec4fd4a92",
+      "number" : 9,
+      "content" : "                add(\"Chocolates\");",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "3b879930-8204-47e3-904c-5bea28ae2d5c",
+      "number" : 10,
+      "content" : "                add(\"Peanuts\");",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "cb93f12f-80f5-4d31-82f4-41283f8ec2cd",
+      "number" : 11,
+      "content" : "            }",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "c6edb68c-fa28-4b4a-b906-236b466541c8",
+      "number" : 12,
+      "content" : "        };",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "55afc305-2019-49e0-8855-424badf4dd1c",
+      "number" : 13,
+      "content" : "        ArrayList<String> itemToShip = new ArrayList<String>();",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a63d49dd-50cf-484f-ad84-5505fc87f4ba",
+      "number" : 14,
+      "content" : "//Add items in arrayList orderList to arrayList itemToship and also add \"Thank you note\" at the top.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0792a087-86d1-4dfd-86b3-0cbcbd9456b6",
+      "number" : 15,
+      "content" : "        for (String item : orderList) {",
+      "commentList" : [ "iterates over each element of arrayList" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7a8ce034-d2cf-4b78-9c5c-5e9987a9cd81",
+      "number" : 16,
+      "content" : "            itemToShip.add(item);",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "1cd85c62-98a2-47c8-be8f-c0a69f992787",
+      "number" : 17,
+      "content" : "        }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "20a61887-c685-497f-8e58-c4d702bcf4d1",
+      "number" : 18,
+      "content" : "        itemToShip.add(0, \"Thank you note\");",
+      "commentList" : [ "Adds items at index postion 0 of arrayList itemToShip" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "bac3993d-21f9-49a4-9c25-3ce0c4971683",
+      "number" : 19,
+      "content" : "//Check itemToShip, add gift, and print the final values.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6f290992-8754-4758-a2ac-816cc679e064",
+      "number" : 20,
+      "content" : "        if (itemToShip.contains(\"Alcohol\")) {",
+      "commentList" : [ "Checks if arrayList itemToShip contains element with value Alcohol" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "642a2f0c-f1c6-47c9-9faa-1e5151ec1a95",
+      "number" : 21,
+      "content" : "            gifts.clear();",
+      "commentList" : [ "Clear all element of arrayList gifts" ],
+      "indentLevel" : 3
+    }, {
+      "id" : "e703890f-646c-4667-ae49-15aa3cb054af",
+      "number" : 22,
+      "content" : "            gifts.add(\"Alcohol risk note\");",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "f0384d36-e86a-4d8e-b6e7-8b8dce3c0556",
+      "number" : 23,
+      "content" : "        }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e43351e0-1560-4ec0-b13c-da43ed6951ab",
+      "number" : 24,
+      "content" : "        itemToShip.addAll(gifts);",
+      "commentList" : [ "Add all element of gifts to arrayList itemToShip" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "83449bfc-c5d7-4ce7-8434-62f2a9c3db13",
+      "number" : 25,
+      "content" : "        System.out.print(itemToShip);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5894437c-d29a-43c8-90fc-32467ce9692b",
+      "number" : 26,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "f84a7b0a-6693-49da-b075-ded8df104ed8",
+      "number" : 27,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

@@ -1,0 +1,645 @@
+{
+  "id" : "117b4fc5-85fc-41ca-b3c5-45b588050b57",
+  "language" : "PYTHON",
+  "activityName" : "py_linkedlist_searching",
+  "activityGoals" : [ {
+    "id" : "6d99ff73-8c06-409e-91b2-0223c8287807",
+    "name" : "Search in the linked list.",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_linkedlist_searching",
+    "fileName" : "linklist_search_ex.py",
+    "goalDescription" : "When using a LinkedList, it is possible that you may want to search through the list to see if a specific value is in it. To do so, each node must be checked individually. Construct a search function within the LinkedList class that traverses through all nodes in the list and returns True if a given target value is within the list.",
+    "correctOutput" : "Found 11 in list",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "bb354d12-baac-49e7-83be-9d1fea617bfa",
+      "number" : 1,
+      "content" : "# Define a Node class",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "37066cae-b777-43eb-957d-04f8cbcff002",
+      "number" : 2,
+      "content" : "class Node:",
+      "commentList" : [ "In order to make a LinkedList, we need to define a Node class first." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e81719b3-2b69-4ddf-99bc-60ec64bfc240",
+      "number" : 3,
+      "content" : "    def __init__(self, data):",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c9ebe8d7-c0e8-42ed-89c9-747673fc2c65",
+      "number" : 4,
+      "content" : "        self.data = data",
+      "commentList" : [ "We set the data of the Node equal to the data we passed in." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9fbdcadf-bcbc-4e54-a58f-40680d49533f",
+      "number" : 5,
+      "content" : "        self.next = None",
+      "commentList" : [ "We set the reference to the node adjacent to the current one to None (since it doesn’t exist yet)" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "85027619-11b5-4c41-87dd-eb51582e5473",
+      "number" : 6,
+      "content" : "# Define a LinkedList class",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "5af5636d-4fae-41b2-b762-6c3cae7b092b",
+      "number" : 7,
+      "content" : "class LinkedList:",
+      "commentList" : [ "We now define the linkind list class." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ce540578-5068-4087-bce2-b5b478316d6d",
+      "number" : 8,
+      "content" : "    def __init__(self):",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c311c5e2-d4da-4854-b841-56f12c3238be",
+      "number" : 9,
+      "content" : "        self.head = None",
+      "commentList" : [ "We initialize the head of the list to be None, since it doesn’t exist yet." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e030f04d-eabe-4ece-a28e-8ab382c6dc6f",
+      "number" : 10,
+      "content" : "    def push(self, new):",
+      "commentList" : [ "We want to be able to add things to the list, so we define a push method to do so." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d710e109-82c6-48b6-afe9-d188ff92be28",
+      "number" : 11,
+      "content" : "        new_node = Node(new)",
+      "commentList" : [ "To add data to the list, we create a new Node object and pass it the data we want to add to the list." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "cefc2a37-5734-4044-bd52-fab383d8df02",
+      "number" : 12,
+      "content" : "        new_node.next = self.head",
+      "commentList" : [ "Since the new node is added at the beginning, its 'next node' is set to the current head." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "cd83cad5-9309-4270-81b4-225d8722ad40",
+      "number" : 13,
+      "content" : "        self.head = new_node",
+      "commentList" : [ "New node to be inserted becomes the new head, because it is at the beginning of the linked list." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "38b31b72-e4ad-4f43-8cd5-4752f2423e78",
+      "number" : 14,
+      "content" : "    # Define the search function",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "26ac2543-b3d9-48ed-88e0-3623fd2b3097",
+      "number" : 15,
+      "content" : "    def search(self, target):",
+      "commentList" : [ "We want to be able to search for values in the LinkedList, so we define a search method to do so that takes in a specific target value." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "9f5a637e-8af3-4ec2-963d-fe1594452a32",
+      "number" : 16,
+      "content" : "        current = self.head",
+      "commentList" : [ "We set the current node equal to the head of the list to begin traversal." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ff45883c-355a-4e70-8f3c-1ed6061c4193",
+      "number" : 17,
+      "content" : "        while current is not None:",
+      "commentList" : [ "We go through the whole linked list by using while loop. 'current' is not none unless it has reached the end of the linked list. " ],
+      "indentLevel" : 2
+    }, {
+      "id" : "272ade21-02fb-4675-9398-368940fcd3e8",
+      "number" : 18,
+      "content" : "            if current.data == target:",
+      "commentList" : [ "We check if the current data is the target. If it is, return true, if not, we set the current to the next one until the current is none." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "4c409f58-42e1-4b0b-9d59-54bd0f3f49bc",
+      "number" : 19,
+      "content" : "                return True",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "7f3371ee-ebe8-473c-afc0-a9a3048a11fc",
+      "number" : 20,
+      "content" : "            current = current.next",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "59b87cef-9072-47c7-8634-aa1984e15e0e",
+      "number" : 21,
+      "content" : "        return False",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "abcd1cfa-3b0c-4033-8798-91d85953252d",
+      "number" : 22,
+      "content" : "linked_list = LinkedList()",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "73af1d8b-7ffb-4fc6-82f5-dce4d138b814",
+      "number" : 23,
+      "content" : "linked_list.push(1)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d6ced31c-e4db-4a39-92f1-fceac06b5532",
+      "number" : 24,
+      "content" : "linked_list.push(3)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ff09ad49-12da-4271-ab58-b9dee903755b",
+      "number" : 25,
+      "content" : "linked_list.push(3)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "5c04bad4-47e1-4b40-a565-f71c00395ac7",
+      "number" : 26,
+      "content" : "linked_list.push(7)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2fae03e9-39a6-4726-8222-41cc2ae33f0f",
+      "number" : 27,
+      "content" : "linked_list.push(9)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ce58af1b-852b-421f-a1c6-7ff08b71bb1f",
+      "number" : 28,
+      "content" : "linked_list.push(11)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0a0169d6-405b-4bc4-929d-05e16ef27f36",
+      "number" : 29,
+      "content" : "linked_list.push(11)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "079112b8-b8d9-4732-8555-40db6a145456",
+      "number" : 30,
+      "content" : "target = 11",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0b578cda-efeb-472f-b1a9-8cffd669e5f4",
+      "number" : 31,
+      "content" : "# Calling the search function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c8f21d1c-f710-4fdc-a330-dc1a4afb09c5",
+      "number" : 32,
+      "content" : "if (linked_list.search(target)):",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "35d09223-133e-46c9-87c7-52c3075962ee",
+      "number" : 33,
+      "content" : "    print(\"Found\", target, \"in list\")",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "5c045276-b4e0-4e03-8c5f-125a318e0aa6",
+      "number" : 34,
+      "content" : "else:",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a1b29ad7-a9ef-4a48-9ee2-87d2cb6a4556",
+      "number" : 35,
+      "content" : "    print(\"Did not find\", target, \"in list\")",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "7b49c498-2cfa-43a0-8046-fde70df9ff2d",
+    "name" : "Search in the linked list.",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_linkedlist_searching",
+    "fileName" : "linklist_search_ch.py",
+    "goalDescription" : "When using a LinkedList, it is possible that you may want to search through the list to see if a specific value is in it. To do so, each node must be checked individually. Construct a search function within the LinkedList class that traverses through all nodes in the list and keeps track of all instances of the target value (if any) are in the LinkedList, returning the final count at the end of the search.",
+    "correctOutput" : "There are 2 instances of 11 in the list",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "43bc3973-6bd8-44b4-8ef3-532207000e95",
+      "number" : 1,
+      "content" : "# Define a Node class",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c7e02d9e-9201-4e13-9137-55aa9cdf6ae6",
+      "number" : 2,
+      "content" : "class Node:",
+      "commentList" : [ "In order to make a LinkedList, we need to define a Node class first." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "92b96f35-84f0-4cb3-aa66-af377bf55958",
+      "number" : 3,
+      "content" : "    def __init__(self, data):",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "59973950-df22-4e33-8439-2e4f090d9051",
+      "number" : 4,
+      "content" : "        self.data = data",
+      "commentList" : [ "We set the data of the Node equal to the data we passed in." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "dacb24ec-1937-4dea-91f7-3376b0d033ad",
+      "number" : 5,
+      "content" : "        self.next = None",
+      "commentList" : [ "We set the reference to the node adjacent to the current one to None (since it doesn’t exist yet)" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b828c01b-a25b-481a-bcf2-54b949138bc4",
+      "number" : 6,
+      "content" : "# Define a LinkedList class",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b3af4d9e-a87b-4f5a-84ab-206b6b3484e8",
+      "number" : 7,
+      "content" : "class LinkedList:",
+      "commentList" : [ "We now define the linkind list class." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e05fdb2b-6365-4d38-8428-73c07972c62b",
+      "number" : 8,
+      "content" : "    def __init__(self):",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e46d2890-b326-449e-8e2c-dccac22a3d09",
+      "number" : 9,
+      "content" : "        self.head = None",
+      "commentList" : [ "We initialize the head of the list to be None, since it doesn’t exist yet." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d20a1d80-fc7c-4236-82ce-e7d0de307a7d",
+      "number" : 10,
+      "content" : "    def push(self, new):",
+      "commentList" : [ "We want to be able to add things to the list, so we define a push method to do so." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "6e3685da-b52b-4b3c-a46b-ec5f09a2489c",
+      "number" : 11,
+      "content" : "        new_node = Node(new)",
+      "commentList" : [ "To add data to the list, we create a new Node object and pass it the data we want to add to the list." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1e8227d9-f1f5-4570-85ba-cae2e216e79c",
+      "number" : 12,
+      "content" : "        new_node.next = self.head",
+      "commentList" : [ "Since the new node is added at the beginning, its 'next node' is set to the current head." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c6055235-793f-47d8-8f5a-fe034b4bd4bb",
+      "number" : 13,
+      "content" : "        self.head = new_node",
+      "commentList" : [ "New node to be inserted becomes the new head, because it is at the beginning of the linked list." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2f80c26a-3449-43b3-bb1e-4950708f97e4",
+      "number" : 14,
+      "content" : "    # Define the search function that count how many times the target appears.",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "82ef3d7d-e720-483b-a0b2-57b3fd60d7db",
+      "number" : 15,
+      "content" : "    def search(self, target):",
+      "commentList" : [ "We want to be able to search for values in the LinkedList, so we define a search method to do so that takes in a specific target value." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a136ae03-7454-492e-bfc7-175ea9493447",
+      "number" : 16,
+      "content" : "        current = self.head",
+      "commentList" : [ "We set the current node equal to the head of the list to begin traversal." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8ba00368-ca64-4618-9395-5034976667aa",
+      "number" : 17,
+      "content" : "        count = 0",
+      "commentList" : [ "We want to count how many instances of the target value are in the list, so we initialize a variable count at 0." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e9595ac1-622b-4796-acfb-a38f3a522914",
+      "number" : 18,
+      "content" : "        while current is not None:",
+      "commentList" : [ "We go through the whole linked list by using while loop. 'current' is not none unless it has reached the end of the linked list. " ],
+      "indentLevel" : 2
+    }, {
+      "id" : "621079ed-9fba-40de-bb66-ad03e13c2506",
+      "number" : 19,
+      "content" : "            if current.data == target:",
+      "commentList" : [ "We need to check if the current data is the target. If it is, we increase the count by 1." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "6fc4fe45-c725-4924-935d-53d1148299a8",
+      "number" : 20,
+      "content" : "                count += 1",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "06b419f0-75ac-43cc-8136-f0dc9e5c2498",
+      "number" : 21,
+      "content" : "            current = current.next",
+      "commentList" : [ "Move to the next node." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "6aab71f5-c231-4143-91d4-0d53f90a69a3",
+      "number" : 22,
+      "content" : "        return count",
+      "commentList" : [ "Return the total count." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b86b70b4-49f6-43c6-89ee-7676f8b5e7cf",
+      "number" : 23,
+      "content" : "linked_list = LinkedList()",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "7fa7927c-9fe0-4f14-83f8-873040260452",
+      "number" : 24,
+      "content" : "linked_list.push(1)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6d2458a9-da4e-4d14-819f-16cd7665ac42",
+      "number" : 25,
+      "content" : "linked_list.push(3)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ff9ccb79-eb71-46f1-b610-391195850ed9",
+      "number" : 26,
+      "content" : "linked_list.push(3)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "eadd9623-666d-4ac9-96bc-8971075e5d58",
+      "number" : 27,
+      "content" : "linked_list.push(7)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "50f65d7e-6c1c-4841-81b0-791a56f05784",
+      "number" : 28,
+      "content" : "linked_list.push(9)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e773ee4d-dbcb-43ae-ac49-81267c6fc343",
+      "number" : 29,
+      "content" : "linked_list.push(11)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "7bc873c4-b6e0-4cac-b7e5-b13f57f266ce",
+      "number" : 30,
+      "content" : "linked_list.push(11)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "4fe41644-9130-45c3-9ffe-ed958569ce5e",
+      "number" : 31,
+      "content" : "target = 11",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "5f2f10f8-bb2d-46e7-9915-faec02bd05dd",
+      "number" : 32,
+      "content" : "print(\"There are\", linked_list.search(target), \"instances of\", target, \"in the list\")",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "5a3190cf-b69b-43d4-b76e-e20f545369e8",
+      "line" : {
+        "id" : "63ae999a-f4b7-459b-966d-30e7ef773bae",
+        "number" : 0,
+        "content" : "while current is None",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "3627eb86-8dbf-4625-92ed-deb691bdca30",
+      "line" : {
+        "id" : "29cc4239-7886-4f86-b1e7-d1491e8163bb",
+        "number" : 0,
+        "content" : "if current is not None",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "439c3c9e-13c0-4b5f-9097-ad0698faff34",
+      "line" : {
+        "id" : "5b906bc4-f4b6-4334-bb73-952a861105e6",
+        "number" : 0,
+        "content" : "current = self.head",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "805160ac-ac61-45b5-9ae0-e5cabaf93c75",
+      "line" : {
+        "id" : "df570460-6093-4ce9-9206-e5e2d35f9d69",
+        "number" : 0,
+        "content" : "current = None",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "d0c15eb5-5f65-4e67-8b0b-48c9afc7f326",
+      "line" : {
+        "id" : "e9595ac1-622b-4796-acfb-a38f3a522914",
+        "number" : 18,
+        "content" : "        while current is not None:",
+        "commentList" : [ "We go through the whole linked list by using while loop. 'current' is not none unless it has reached the end of the linked list. " ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We go through the whole linked list by using while loop. 'current' is not none unless it has reached the end of the linked list. " ]
+    }, {
+      "id" : "cc2194b4-ab48-43b8-8dda-09e81bd9ce07",
+      "line" : {
+        "id" : "06b419f0-75ac-43cc-8136-f0dc9e5c2498",
+        "number" : 21,
+        "content" : "            current = current.next",
+        "commentList" : [ "Move to the next node." ],
+        "indentLevel" : 3
+      },
+      "helpList" : [ "Move to the next node." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "3be89838-b6a7-4a33-b9b5-f07589dfd5b8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9bfbdffa-0db3-467f-908e-0256dbb7531f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "cf0a10bf-2f2f-49d3-81d5-fdde58ba3c7f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7d3665ac-aa8a-4422-9dbf-5244fbab73a4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ab2ca1fd-c1d2-4e21-9a9d-a109faa53b07",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7f172a1b-3fc0-46b7-9f2c-49c2d588e651",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fb7a8076-cfb0-4c75-aa15-f611dc5fe3b8",
+      "alternativeTileIds" : "06b419f0-75ac-43cc-8136-f0dc9e5c2498,e9595ac1-622b-4796-acfb-a38f3a522914",
+      "output" : "  File \"<string>\", line 18\n    current = current.next\n    ^\nIndentationError: unexpected indent",
+      "userInput" : ""
+    }, {
+      "id" : "c63263c6-0a25-43fc-8d66-a09f5227d93c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "afb8ad47-9078-4f82-9c9f-bc2c6af6afd3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "893d1d2b-fe95-410a-ad4b-b9a8edffa563",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3a1ee96a-1c4c-48fc-85b4-0742c9296226",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f7800068-d55a-4238-b54b-5514d3a0cdaa",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3eb51a68-b889-4b9f-932e-2652991377cc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3a528f72-85b3-4027-bfda-dcc5512101d0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0c11f4ad-cd5d-4da6-8650-ef194231be4d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ba0531d4-25ab-4d87-bc4c-ada7369a5804",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "784eb33a-66a7-4115-b7aa-fa639ee54413",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "daed319e-c21f-4a77-bb80-de7252d22ce5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "80f84052-8443-4cd5-b537-48e363225b28",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8db8c945-cccd-4825-8f9b-afb7f1215d40",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "86639983-2be2-4085-8ab6-1ea9cd0f1ed5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "97624a01-1548-4196-8277-c8cc95783c90",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "96d85aef-3730-4899-996d-a8514d792cf2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2cd39252-1d11-4de9-9af1-955e69687014",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "55e44745-f84e-401b-8c78-31e1e4cfaaaa",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "73df2a38-29e8-4566-83eb-aaef921276e1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5ac6a712-a278-4f8e-a9e2-0c31f57fa63a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9782c39e-a2ab-43e1-8af4-9c99f0f2d3db",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6c52c4b3-45b0-419b-b095-37588eb22f69",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

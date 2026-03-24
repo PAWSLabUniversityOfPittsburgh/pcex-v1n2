@@ -1,0 +1,619 @@
+{
+  "id" : "31ec8e45-12c9-4140-9a0a-f833ddf00a47",
+  "language" : "PYTHON",
+  "activityName" : "py_str_count",
+  "activityGoals" : [ {
+    "id" : "cc1d4e51-23e8-4616-8f82-5cddf63fba9d",
+    "name" : "Counting the Occurrences of One String in Another (Case 1)",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_str_count",
+    "fileName" : "py_str_count1.py",
+    "goalDescription" : "Construct a program that has a function that receives a string and returns the number of times that the string \"hi\" appears anywhere in the given string, ignoring the case.",
+    "correctOutput" : "3",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "eb53f449-bf4b-4ce0-b59e-407b89be0bf0",
+      "number" : 1,
+      "content" : "#Step 1: Define the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "01e75a52-6aa6-4b22-85f6-6eb5724c0627",
+      "number" : 2,
+      "content" : "def count_hi(s):",
+      "commentList" : [ "We need to first declare the function so that we can call it later. The following lines declare the function count_hi that receives a string and returns the number of times that the string \"hi\" appears anywhere in the given string, ignoring the case. The given string is referred by variable s.<br><br>Note that all statements following the header line are indented." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e072b296-4efe-4e69-a33d-c1da9b3e725a",
+      "number" : 3,
+      "content" : "    #Step 1.1: Assign initial value to the variable that we need for the counts",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d228b7c9-1648-409a-b16e-c61a33e8edb9",
+      "number" : 4,
+      "content" : "    count = 0",
+      "commentList" : [ "We need this variable to count the occurrences of the string \"hi\" in the given string. Of course, it should be initialized with 0 because we have not started counting yet." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "251b94cd-83df-465c-831a-39da0baeb791",
+      "number" : 5,
+      "content" : "    #Step 1.2: Iterate through the characters in the given string ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c7f8e2e6-b70d-4a79-b3c6-bb04e993317b",
+      "number" : 6,
+      "content" : "    for i in range(len(s)-1):",
+      "commentList" : [ "We need to search for a match by checking if each two adjacent characters in the given string are equal to the string \"hi\". We can achieve this by iterating over the indexes of the characters in the given string and then checking the substring that begins at each index and extends to the character at the immediate next index. We need the indexes of the string characters to start at 0 (index of the first character) with every integer number up to but not including the len(s)-1. We get this sequence by calling the range(len(s)-1) function.", "The reason that we do not include the index of the last character in the sequence is that we check the character at the last index when we get to the second last index of the given string.", "Note that len(s) returns the number of the characters in the string. Also note that all statements inside the loop need to be indented with respect to the loop header." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "89b1d52c-4d34-4c59-8ab0-1045bfea57d5",
+      "number" : 7,
+      "content" : "        #Step 1.2.1: Increment the counts by 1 if we find a match",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "358cca30-b3fb-4833-b7ae-aad4eccd7d71",
+      "number" : 8,
+      "content" : "        if s[i:i+2].lower() == \"hi\":",
+      "commentList" : [ "We need to compare the string \"hi\" with the substring that begins at the index i and extends to the character at index i+1. If this substring is equal to string \"hi\" (ignoring the case), then we increment the number of occurrences of the string \"hi\" in the given string by 1.<br><br>s[i:i+2] fetches a range of characters starting from the index i and ending with the character at the index i+1 of the given string.", "Note that we could compare two strings using == operator. Also, the function lower() returns a copy of the string in which all case-based characters have been lowercased. We need to call this function because we want a case-insensitive string comparison.", "If the substring that begins at the index i and extends to the character at index i+1 is equal to the string \"hi\" (ignoring the case), then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4188ecdf-0c8e-4be4-ac24-3170c556fe04",
+      "number" : 9,
+      "content" : "            count += 1",
+      "commentList" : [ "When we find a match starting at the character at the index i of the given string, then we have to increment the number of occurrences of the string \"hi\" in the given string by 1.", "The += operator adds 1 to the value of variable count and the result is stored into the variable count. Therefore, it is functionally equivalent to the statement count = count + 1." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "23a5c2c1-57e6-4d6d-ba28-7f88c0de9dda",
+      "number" : 10,
+      "content" : "    #Step 1.3: Return the counts",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "2064a5a4-f543-4275-9817-8ec312467f5e",
+      "number" : 11,
+      "content" : "    return count",
+      "commentList" : [ "This statement returns the  number of occurrences of the string \"hi\" in the given string.", "The return statement, when reached, ends the function call and sends the result back to the caller." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "5cdb0a2b-1c1f-46ae-a41b-627be297b068",
+      "number" : 12,
+      "content" : "#Step 2: Call the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "fbb69f60-ac80-49ca-ba0d-5ad0555f9fd5",
+      "number" : 13,
+      "content" : "print(count_hi(\"hiabc Hi ho hIx\"))",
+      "commentList" : [ "This statement prints to the default standard output stream the value returned from the function call. Note that we do not necessarily have to store the returned value from the function call in a variable. We could use the value returned from the function call directly in the print function.", "Note that the function call must be done after the function is declared." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "99a67b3e-4a59-4b7f-a8f9-35308c38cb57",
+      "line" : {
+        "id" : "52f68588-7676-4d31-a2a4-b1d97231f506",
+        "number" : 0,
+        "content" : "for i in range(0, len(s), 2):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "ad2d891f-7e0a-45fa-8b69-ccfc4c338758",
+      "line" : {
+        "id" : "c938c7e6-c783-4db7-8380-df3ef7be20de",
+        "number" : 0,
+        "content" : "if s[i:i+1] == \"hi\":",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "97e669be-125d-4470-9694-180adef9c4dc",
+      "line" : {
+        "id" : "5f7e2458-49f1-4870-bdf2-72d9d4ff8ced",
+        "number" : 0,
+        "content" : "if s[i:i+2].lower() = \"hi\":",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "f6dc8126-760f-4d30-a12a-ee82500854ef",
+      "line" : {
+        "id" : "17c3b8bf-a3b9-44de-991c-750c7375cc6b",
+        "number" : 0,
+        "content" : "if s[i:i+1].lower() == \"hi\":",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "4fb5906c-4f70-4f0c-9ef4-14b4d42f97a1",
+      "line" : {
+        "id" : "5425635c-da07-445c-a10d-1cb5c87faa07",
+        "number" : 0,
+        "content" : "for i in range(1, len(s)):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "edf27846-1dc0-4f10-9dd3-65dda60a405c",
+      "line" : {
+        "id" : "c7f8e2e6-b70d-4a79-b3c6-bb04e993317b",
+        "number" : 6,
+        "content" : "    for i in range(len(s)-1):",
+        "commentList" : [ "We need to search for a match by checking if each two adjacent characters in the given string are equal to the string \"hi\". We can achieve this by iterating over the indexes of the characters in the given string and then checking the substring that begins at each index and extends to the character at the immediate next index. We need the indexes of the string characters to start at 0 (index of the first character) with every integer number up to but not including the len(s)-1. We get this sequence by calling the range(len(s)-1) function.", "The reason that we do not include the index of the last character in the sequence is that we check the character at the last index when we get to the second last index of the given string.", "Note that len(s) returns the number of the characters in the string. Also note that all statements inside the loop need to be indented with respect to the loop header." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "We need to search for a match by checking if each two adjacent characters in the given string are equal to the string \"hi\". We can achieve this by iterating over the indexes of the characters in the given string and then checking the substring that begins at each index and extends to the character at the immediate next index. We need the indexes of the string characters to start at 0 (index of the first character) with every integer number up to but not including the len(s)-1. We get this sequence by calling the range(len(s)-1) function.", "The reason that we do not include the index of the last character in the sequence is that we check the character at the last index when we get to the second last index of the given string.", "Note that len(s) returns the number of the characters in the string. Also note that all statements inside the loop need to be indented with respect to the loop header." ]
+    }, {
+      "id" : "8928e780-6609-421d-b0d4-d19f98220991",
+      "line" : {
+        "id" : "358cca30-b3fb-4833-b7ae-aad4eccd7d71",
+        "number" : 8,
+        "content" : "        if s[i:i+2].lower() == \"hi\":",
+        "commentList" : [ "We need to compare the string \"hi\" with the substring that begins at the index i and extends to the character at index i+1. If this substring is equal to string \"hi\" (ignoring the case), then we increment the number of occurrences of the string \"hi\" in the given string by 1.<br><br>s[i:i+2] fetches a range of characters starting from the index i and ending with the character at the index i+1 of the given string.", "Note that we could compare two strings using == operator. Also, the function lower() returns a copy of the string in which all case-based characters have been lowercased. We need to call this function because we want a case-insensitive string comparison.", "If the substring that begins at the index i and extends to the character at index i+1 is equal to the string \"hi\" (ignoring the case), then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need to compare the string \"hi\" with the substring that begins at the index i and extends to the character at index i+1. If this substring is equal to string \"hi\" (ignoring the case), then we increment the number of occurrences of the string \"hi\" in the given string by 1.<br><br>s[i:i+2] fetches a range of characters starting from the index i and ending with the character at the index i+1 of the given string.", "Note that we could compare two strings using == operator. Also, the function lower() returns a copy of the string in which all case-based characters have been lowercased. We need to call this function because we want a case-insensitive string comparison.", "If the substring that begins at the index i and extends to the character at index i+1 is equal to the string \"hi\" (ignoring the case), then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "6ea4217a-3238-4ac3-a304-bdde2ce0a4be",
+    "name" : "Counting the Occurrences of One String in Another (Case 2)",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_str_count",
+    "fileName" : "py_str_count2.py",
+    "goalDescription" : "Construct a program that has a function that receives a string and returns the number of times that the string \"hi?t\" appears anywhere in the given string where '?' could be any letter. For example, \"hint\" and \"hilt\" would count as a match.\\nAll string comparisons should be case-insensitive.",
+    "correctOutput" : "1",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "bb429282-6fa6-475a-93c5-1f07e5c46ee1",
+      "number" : 1,
+      "content" : "#Step 1: Define the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ab6b962b-c9f2-474f-91d2-9683a1299baf",
+      "number" : 2,
+      "content" : "def count_hi(s):",
+      "commentList" : [ "We need to first declare the function so that we can call it later. The following lines declare the function count_hi that receives a string and returns the number of times that the string \"hi?t\" appears anywhere in the given string where '?' could be any letter. The given string is referred by variable s.<br><br>Note that all statements following the header line are indented." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "dccc109a-1a9a-462a-a9f2-abaa75fc6147",
+      "number" : 3,
+      "content" : "    #Step 1.1: Assign initial value to the variable that we need for the counts",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "91df0bb1-8013-4dc9-859c-f5e36960d2da",
+      "number" : 4,
+      "content" : "    count = 0",
+      "commentList" : [ "We need this variable to count the occurrences of the string \"hi?t\" in the given string where '?' could be any letter. Of course, it should be initialized with 0 because we have not started counting yet." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "41561c72-467c-42ec-bac0-35925efb1d29",
+      "number" : 5,
+      "content" : "    #Step 1.2: Iterate through the characters in the given string ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "85173dbe-6f7b-489b-916b-4573364d650d",
+      "number" : 6,
+      "content" : "    for i in range(len(s)-3):",
+      "commentList" : [ "We need to search for a match by checking if each four adjacent characters in the given string match the string \"hi?t\" where '?' could be any letter. We can achieve this by iterating over the indexes of the characters in the given string and then checking the substring that begins at each index and extends to the characters at the next three subsequent indices. We need the indexes of the string characters to start at 0 (index of the first character) with every integer number up to but not including the len(s)-3. We get this sequence by calling the range(len(s)-3) function.", "The reason that we do not include the index of the last three characters in the sequence is that we check the characters at the last three indices when we get to the fourth last index of the given string.", "Note that len(s) returns the number of the characters in the string. Also note that all statements inside the loop need to be indented with respect to the loop header." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "23a04ed9-2b62-4117-833d-e3cab90f92d8",
+      "number" : 7,
+      "content" : "        #Step 1.2.1: Increment the counts by 1 if we find a match",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7160e052-bb82-45fd-b90b-286a6921f558",
+      "number" : 8,
+      "content" : "        if s[i:i+2].lower() == \"hi\" and s[i+3].lower() == \"t\":",
+      "commentList" : [ "We need to compare the string \"hi\" with the substring that begins at the index i and extends to the characters at the next three subsequent indices (ignoring the case). We also need to compare the character at index i+3 with the letter \"t\" (ignoring the case). If we find a match in both comparisons, then we increment the number of occurrences of the string \"hi?t\" in the given string by 1 ('?' could be any letter)", "s[i:i+2] fetches a range of characters starting from the index i and ending with the character at the index i+1 of the given string.<br>s[i+3] gives us the character at index i+3 of the given string.", "Note that we could compare two strings using == operator. Also, the function lower() returns a copy of the string in which all case-based characters have been lowercased. We need to call this function because we want case-insensitive string comparisons.", "If the substring that begins at the index i and extends to the character at index i+1 is equal to the string \"hi\" (ignoring the case) and the character at index i+3 of the given string is equal to \"t\" (ignoring the case), then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "db41285c-9c85-4a51-8c70-3df2612b44fc",
+      "number" : 9,
+      "content" : "            count += 1",
+      "commentList" : [ "When we find a match starting at the character at the index i of the given string, then we have to increment the number of occurrences of the string \"hi?t\" in the given string by 1 ('?' could be any letter).", "The += operator adds 1 to the value of variable count and the result is stored into the variable count. Therefore, it is functionally equivalent to the statement count = count + 1." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "fced837e-0b9e-4aab-8ac2-11f167d5cdf7",
+      "number" : 10,
+      "content" : "    #Step 1.3: Return the counts",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "134c5b65-9363-4816-ab47-265b460fe19d",
+      "number" : 11,
+      "content" : "    return count",
+      "commentList" : [ "This statement returns the  number of occurrences of the string \"hi?t\" in the given string where '?' could be any letter.", "The return statement, when reached, ends the function call and sends the result back to the caller." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e736d9ab-1fdd-4258-97df-cd8a85dd986c",
+      "number" : 12,
+      "content" : "#Step 2: Call the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b4d84394-94e7-4baa-8fa9-2b6e383026a3",
+      "number" : 13,
+      "content" : "print(count_hi(\"hiatc?Hi ho hIx\"))",
+      "commentList" : [ "This statement prints to the default standard output stream the value returned from the function call. Note that we do not necessarily have to store the returned value from the function call in a variable. We could use the value returned from the function call directly in the print function.", "Note that the function call must be done after the function is declared." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "dfbdebfa-a956-43db-80f0-eb9becf4badd",
+      "line" : {
+        "id" : "f6cc3ef1-42b8-4774-8a0b-f20f386142fb",
+        "number" : 0,
+        "content" : "for i in range(0, len(s), 4):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "e2e11b37-ab92-4297-9eb3-a4aaff1a9645",
+      "line" : {
+        "id" : "f7d5a2ca-c8e7-41dd-851c-66b3f61dfd19",
+        "number" : 0,
+        "content" : "if s[i:i+1] == \"hi\" and s[i+4].lower() == \"t\":",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "de69f62d-be81-4c01-af48-7fda725a08be",
+      "line" : {
+        "id" : "35f3a8a2-21e6-41cc-af17-85ee68a66d70",
+        "number" : 0,
+        "content" : "if s[i:i+2].lower() == \"hi\" and s[i+2:i+3].lower() == \"?t\":",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "e76f437b-a753-4572-8c37-521142115084",
+      "line" : {
+        "id" : "4678dd06-cbe0-4450-8e51-a82deeeb001e",
+        "number" : 0,
+        "content" : "if s[i:i+1].lower() == \"hi\" and s[i+3:i+4].lower() == \"?t\":",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "be90aeac-f558-4e5e-b9b5-c537ce5ce0f0",
+      "line" : {
+        "id" : "30f10add-1403-4957-b3aa-ef6bc139c8e0",
+        "number" : 0,
+        "content" : "if s[i:i+1].lower() == \"hi\" and s[i+3].lower() == \"t\":",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "347d6c33-18b9-4370-99cf-527943145d7f",
+      "line" : {
+        "id" : "db7fe7c4-ac68-4363-92fa-ce946387f938",
+        "number" : 0,
+        "content" : "for i in range(1, len(s)-3):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "a7ba12b3-63cb-465a-845a-c3f483e45146",
+      "line" : {
+        "id" : "85173dbe-6f7b-489b-916b-4573364d650d",
+        "number" : 6,
+        "content" : "    for i in range(len(s)-3):",
+        "commentList" : [ "We need to search for a match by checking if each four adjacent characters in the given string match the string \"hi?t\" where '?' could be any letter. We can achieve this by iterating over the indexes of the characters in the given string and then checking the substring that begins at each index and extends to the characters at the next three subsequent indices. We need the indexes of the string characters to start at 0 (index of the first character) with every integer number up to but not including the len(s)-3. We get this sequence by calling the range(len(s)-3) function.", "The reason that we do not include the index of the last three characters in the sequence is that we check the characters at the last three indices when we get to the fourth last index of the given string.", "Note that len(s) returns the number of the characters in the string. Also note that all statements inside the loop need to be indented with respect to the loop header." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "We need to search for a match by checking if each four adjacent characters in the given string match the string \"hi?t\" where '?' could be any letter. We can achieve this by iterating over the indexes of the characters in the given string and then checking the substring that begins at each index and extends to the characters at the next three subsequent indices. We need the indexes of the string characters to start at 0 (index of the first character) with every integer number up to but not including the len(s)-3. We get this sequence by calling the range(len(s)-3) function.", "The reason that we do not include the index of the last three characters in the sequence is that we check the characters at the last three indices when we get to the fourth last index of the given string.", "Note that len(s) returns the number of the characters in the string. Also note that all statements inside the loop need to be indented with respect to the loop header." ]
+    }, {
+      "id" : "2d7a9d52-ae03-40cc-84a7-bba02ffee11c",
+      "line" : {
+        "id" : "7160e052-bb82-45fd-b90b-286a6921f558",
+        "number" : 8,
+        "content" : "        if s[i:i+2].lower() == \"hi\" and s[i+3].lower() == \"t\":",
+        "commentList" : [ "We need to compare the string \"hi\" with the substring that begins at the index i and extends to the characters at the next three subsequent indices (ignoring the case). We also need to compare the character at index i+3 with the letter \"t\" (ignoring the case). If we find a match in both comparisons, then we increment the number of occurrences of the string \"hi?t\" in the given string by 1 ('?' could be any letter)", "s[i:i+2] fetches a range of characters starting from the index i and ending with the character at the index i+1 of the given string.<br>s[i+3] gives us the character at index i+3 of the given string.", "Note that we could compare two strings using == operator. Also, the function lower() returns a copy of the string in which all case-based characters have been lowercased. We need to call this function because we want case-insensitive string comparisons.", "If the substring that begins at the index i and extends to the character at index i+1 is equal to the string \"hi\" (ignoring the case) and the character at index i+3 of the given string is equal to \"t\" (ignoring the case), then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need to compare the string \"hi\" with the substring that begins at the index i and extends to the characters at the next three subsequent indices (ignoring the case). We also need to compare the character at index i+3 with the letter \"t\" (ignoring the case). If we find a match in both comparisons, then we increment the number of occurrences of the string \"hi?t\" in the given string by 1 ('?' could be any letter)", "s[i:i+2] fetches a range of characters starting from the index i and ending with the character at the index i+1 of the given string.<br>s[i+3] gives us the character at index i+3 of the given string.", "Note that we could compare two strings using == operator. Also, the function lower() returns a copy of the string in which all case-based characters have been lowercased. We need to call this function because we want case-insensitive string comparisons.", "If the substring that begins at the index i and extends to the character at index i+1 is equal to the string \"hi\" (ignoring the case) and the character at index i+3 of the given string is equal to \"t\" (ignoring the case), then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "91eab197-4dc5-4dea-88aa-78b8fa4bf90a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "43e9d55f-78c4-432a-8cef-46781cfdb6d2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "307eeedd-1006-4feb-87ca-250dee684857",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c47bde7e-dc1a-4ef0-b247-fed736ccaf32",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "37c22798-5618-433c-a950-4269858acf34",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5afddac7-94e8-4e15-9b1e-852a08ad839e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2545a0c7-c7bb-4893-8e48-7dcb68e354e8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "eb8fc339-828c-4148-8afa-e82e53f1418d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "16fa82a3-1f6d-4b7c-a7be-9f792f098feb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b67c49fb-c963-43d2-869d-965bd174b8da",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "81e8c1d2-b0f6-4ee1-8d94-f02811bb5208",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8839581e-69cb-4fb6-97f2-0f59d91126c4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "489cc1ac-07e9-4017-9004-49d48d797679",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4291f2ef-ae8f-468a-8758-9de60929b917",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9097e001-f428-453a-b6ea-b9642ebe3da1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9543e653-4898-420a-bc6d-6ecd18d98256",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b6d31519-3207-4651-903d-92d777e6fa62",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3bd13a1b-aa4e-4ce3-be3a-462926fde93d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "55836f90-993f-4657-b069-a6fea32f8400",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "cb070d42-d4cb-4dd5-a036-8bc638f0f8c5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8ef6cd21-01bc-49bf-8183-326095e3f02d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "743495fe-fa0e-4c06-afea-29a0c696c4c2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d6cbe7fa-40b3-40d1-90dc-80254a89f00a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "efc5b14e-c49d-4fa2-bb0c-391f99d5239c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "af671dcc-fd27-4ec3-85f7-38cf37c1d6d7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ddc93bd2-32a9-45cf-8399-5a5302598713",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "34ac96d1-1686-4d19-8643-37f549b56949",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b3035271-44c7-4465-b14f-6b704ff1ed08",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "46b58f70-3a87-48a4-9e11-5ce0c1079da0",
+      "alternativeTileIds" : "7160e052-bb82-45fd-b90b-286a6921f558,85173dbe-6f7b-489b-916b-4573364d650d",
+      "output" : "  File \"<string>\", line 6\n    if s[i:i+2].lower() == 'hi' and s[i+3].lower() == 't':\n    ^\nIndentationError: unexpected indent",
+      "userInput" : ""
+    }, {
+      "id" : "264c6894-46fd-495b-a00d-213802a416a1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "16f6b0f8-583a-4805-b28f-692eaf34fb61",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "855e0896-25ac-405d-8dbd-0f1d01909df8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "190d8ece-d0fb-438f-b569-939233e38b81",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d55d90d8-e275-48bb-bd1d-56674d11153d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b314de32-087b-4333-a479-ab80622e7f12",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "259d0f6c-7959-4221-9a0b-19cc3b3b6448",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d4cc1393-ee35-4ec6-8eb2-fe2eb2fb8f05",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "afe2b22d-c25a-4bfe-80a1-58c8918a740e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "95000a24-e113-417d-b351-b09fbf1b5904",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a731adbe-8d36-47c0-84c1-d753249032aa",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4c230468-5ca4-49ea-92ac-dbfbe08afa3b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "57bd4776-af5f-4f9f-bfa6-923cced88410",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a65c5c3b-3514-4527-9acc-05e4504d6138",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "57e0bf67-f476-4ae9-8e87-07aec81fe5e6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "15cacc5f-6159-499b-be51-2abecaa32b09",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c1c7e4eb-a9ec-47fd-8850-c3d8c44b187c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "42103855-3ac0-48e9-9c43-6b4292dd6fc0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fcc22941-c66c-4621-af52-1072c9800b18",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5551f1d4-f83e-4a77-a79e-96e5c1bd8cec",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "dbf96b9a-3602-48cb-a4f3-0a6f560e4eda",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "96fe837f-9019-40fb-a5c5-60769829b7ac",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "99222206-ddd0-4139-9451-68a4edfe5111",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "bcab02a7-f469-4c04-a6cc-2d4bdd54e184",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c3672721-2bc6-4cd5-baf8-2e2449f5f133",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ffe21955-2466-4cd7-aef4-3a83bd10c1da",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

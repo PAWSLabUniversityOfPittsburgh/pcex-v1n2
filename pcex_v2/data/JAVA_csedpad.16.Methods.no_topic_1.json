@@ -1,0 +1,206 @@
+{
+  "id" : "6460910c-0d86-42ea-b57f-6b745b22bf76",
+  "language" : "JAVA",
+  "activityName" : "csedpad.16.Methods.no_topic_1",
+  "activityGoals" : [ {
+    "id" : "d16c94b2-a9cf-4dac-985f-d43110e9d6d4",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.16.Methods.no_topic_1",
+    "fileName" : "CircleArea.java",
+    "goalDescription" : "Calculate the area of a circle given its radius.",
+    "correctOutput" : "31.400000000000002\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "0cd51e41-7c49-43af-b82e-47bcff4b9985",
+      "number" : 1,
+      "content" : "    public class CircleArea{",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "099e46fb-1afe-4de3-ac83-a4ff30832837",
+      "number" : 2,
+      "content" : "//Define a method that will take the radius of a circle as parameter, and calculate its area.",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "eb4ac54e-3c5a-400b-a9e2-71e718a0e3c5",
+      "number" : 3,
+      "content" : "            public static double circleArea(int r){",
+      "commentList" : [ "Create a method called circleArea that returns a double and takes an integer r as a parameter." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "5c8a2a08-5f8f-4cea-80d1-f4c918cedc87",
+      "number" : 4,
+      "content" : "            double area = 2 * 3.14 * r; ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e3d66617-d161-43b8-9810-1a581fb6cb62",
+      "number" : 5,
+      "content" : "            return area;  ",
+      "commentList" : [ "Return the value held in the variable 'area'." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "047c6b2d-a6b1-4cc8-8de3-7165d3fb570e",
+      "number" : 6,
+      "content" : "        }  ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "639d84d0-5dc7-445b-9682-f0485dc4d9a4",
+      "number" : 7,
+      "content" : "//Call the method circleArea to calculate the area of a circle from its given radius. Print the result in the console.",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "5f03157b-cdf8-4a57-9be8-e18a4384b27e",
+      "number" : 8,
+      "content" : "            public static void main(String args[]){  ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "bff04c26-c4d6-4613-b472-d8f76e7a174c",
+      "number" : 9,
+      "content" : "                double result = CircleArea.circleArea(5);  ",
+      "commentList" : [ "Call the method circleArea with the parameter r = 5. Store the returned value in the variable 'result'." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e16d921a-3555-4bf1-85d6-d202b3f385fd",
+      "number" : 10,
+      "content" : "                System.out.println(result);  ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f7e97111-d5df-48f4-be9f-24ccf624cfc5",
+      "number" : 11,
+      "content" : "            } ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "7b653a63-889a-46ab-876f-2101e7d678dc",
+      "number" : 12,
+      "content" : "        }  ",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "8579f043-3b45-4a43-9dd8-6271851c8514",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.16.Methods.no_topic_1",
+    "fileName" : "Faculty.java",
+    "goalDescription" : "The program will create a method that will show some information about a faculty on a campus. The program will declare a method that will print those information when invoked by a class object.The program will create object of the class, use that object to store data in the class variables declared, and call the method to show the faculty information by printing it.",
+    "correctOutput" : "Faculty name: anisur rahman\nGender: male\nPhone Number: 901245698\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "98690cee-dada-43ab-b71f-af494603f71c",
+      "number" : 1,
+      "content" : "public class Faculty {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d232181d-14b9-4bef-b40a-9a99ec2a2534",
+      "number" : 2,
+      "content" : "//Declare a method which displays faculty information of a university.",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "9e185110-7975-46e5-b956-792b9da4353f",
+      "number" : 3,
+      "content" : "    String name, gender;",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "26fc77d7-2faa-45df-8f2c-3d2d5708f4a7",
+      "number" : 4,
+      "content" : "    int number;",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "4fbfef1a-f1d3-4d00-bcb3-66e8b0daa1c0",
+      "number" : 5,
+      "content" : "    void displayInformation() {",
+      "commentList" : [ "Define a method 'displayInformation' that takes no parameters and returns no value. When it is run, it will print a string that contains the information of the faculty object it was called with." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "38b5f953-e454-4894-a236-772bab721882",
+      "number" : 6,
+      "content" : "        System.out.println(\"Faculty name: \" + name + '\\n' + \"Gender: \" + gender + '\\n' + \"Phone Number: \" + number);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "cf09cdfd-534a-443b-aac8-73b00f543f56",
+      "number" : 7,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e75b45e9-a20e-4308-8cc6-9b91c918f4bf",
+      "number" : 8,
+      "content" : "    public static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "4bce0c7b-c6a6-4e40-add1-367bc7810c20",
+      "number" : 9,
+      "content" : "//Declare an object of class Faculty, store faculty information in the variables using the class object.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "92a61b58-cb51-4ced-ba39-c7223bd7637f",
+      "number" : 10,
+      "content" : "        Faculty anis = new Faculty();",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b971b3d3-64f3-4c4b-add9-31a98af4f579",
+      "number" : 11,
+      "content" : "        anis.name = \"anisur rahman\";",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c9b4b2b8-32ee-4423-82e2-c70d503b7c33",
+      "number" : 12,
+      "content" : "        anis.gender = \"male\";",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8efb7b3f-1f35-4e37-a366-20dc3dcb7692",
+      "number" : 13,
+      "content" : "        anis.number = 901245698;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d60b89c4-9a60-42d8-8477-431a7cd6c40a",
+      "number" : 14,
+      "content" : "        anis.displayInformation();",
+      "commentList" : [ "Call the method displayInformation on the Faculty object 'anis'." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "05644881-b8c7-470f-b4d2-bfc3d1266dd6",
+      "number" : 15,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "01a07053-572b-4b3a-bca4-93035417dc16",
+      "number" : 16,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

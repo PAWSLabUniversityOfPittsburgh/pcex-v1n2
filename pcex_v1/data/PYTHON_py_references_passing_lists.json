@@ -1,0 +1,271 @@
+{
+  "id" : "f65245c7-c433-4856-8918-0bbd47913887",
+  "language" : "PYTHON",
+  "activityName" : "py_references_passing_lists",
+  "activityGoals" : [ {
+    "id" : "d36009f5-bc0e-4087-adb7-2b1b97d5e882",
+    "name" : "Passing Lists",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_references_passing_lists",
+    "fileName" : "passing_lists.py",
+    "goalDescription" : "Construct a function that calculate square values of the list’s elements.",
+    "correctOutput" : "[4, 9, 16, 25]\n[4, 9, 16, 25]",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "b61b453b-b08c-492d-bb63-99742c0d5d8a",
+      "number" : 1,
+      "content" : "# Step 1: Define the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "606f4ada-8bf0-4f14-bbf0-70816ca0e396",
+      "number" : 2,
+      "content" : "def square(list):",
+      "commentList" : [ "We need to first declare the function so that we can call it later. The following lines declare the function square that takes a list and square each element.", "Note that all statements following the header line are indented." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e1afd4fa-f328-4658-841d-e81e04e601b4",
+      "number" : 3,
+      "content" : "#Step 1.1 :Iterate through the list and compute each value’s square value",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "be303036-d85b-4e42-b129-0b86fe30ca60",
+      "number" : 4,
+      "content" : "    for i in range(len(list)):",
+      "commentList" : [ " We want to iterate over the list and access each element by using index." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e7160fc9-3f70-4bc1-9c81-d02072b1e976",
+      "number" : 5,
+      "content" : "        list[i] *= list[i]",
+      "commentList" : [ "This statement converts each element to its squared value." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7c29f773-3ffa-4962-a090-cca4fc206857",
+      "number" : 6,
+      "content" : "    print(list)",
+      "commentList" : [ "This statement prints the list after converting all the original values to squared values." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "738b3bbf-c894-4ddc-9422-2a2293c7e2c2",
+      "number" : 7,
+      "content" : "#Step 2: Initiate the list",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "50f74075-92d5-4468-bb25-ebe49f6b7c4b",
+      "number" : 8,
+      "content" : "num_list = [2,3,4,5]",
+      "commentList" : [ "This statement initiates the original list" ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0cde20ff-14f0-4a08-b0cd-597ab89a13be",
+      "number" : 9,
+      "content" : "#Step 3: Call the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "4cdca0ec-a271-4904-9aa3-2d916766e38f",
+      "number" : 10,
+      "content" : "square(num_list)",
+      "commentList" : [ "This statement calls the square function and pass the list num_list as its argument. ", " Note that the function call must be done after the function is declared." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "5643e0db-c904-4bda-b819-341948d469d8",
+      "number" : 11,
+      "content" : "#Step 4: Print the list",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6aa6e31b-264f-458d-aa4d-028f839af995",
+      "number" : 12,
+      "content" : "print(num_list)",
+      "commentList" : [ "This statement prints the list num_list.", "The list has two characteristics: subscriptability and mutability. Subscriptability indicates that a list can be accessed by index positions; mutability indicates that a list structure can be changed in place rather than requiring reassignment. When passing a list and access it by its index, we are also changing its original values" ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "bfbadeba-b9e8-4c91-ae96-2b0e78dc3634",
+    "name" : "Passing Lists",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_references_passing_lists",
+    "fileName" : "passing_lists_ch.py",
+    "goalDescription" : "Construct a program that convert Celsius temperature values in a list to Fahrenheit temperature values",
+    "correctOutput" : "The converted Fahrenheit temperature is: [77.0, 37.4, 104.0, 23.0]",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "17368e2e-dc36-4a28-8e2c-ea0f617f6db3",
+      "number" : 1,
+      "content" : "# Step 1: Define the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f90ba046-7e18-4b43-afa1-3da0d323cd0e",
+      "number" : 2,
+      "content" : "def Fahrenheit(c_list):",
+      "commentList" : [ "We need to first declare the function so that we can call it later. The following lines declare the function Fahrenheit that takes a list and convert each element from Celsius to Fahrenheit.", "Note that all statements following the header line are indented." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "76622e63-bc5b-40ca-bcdc-4c6cf39c2cf2",
+      "number" : 3,
+      "content" : "#Step 1.1 :Iterate through the list and compute each value’s Fahrenheit value",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d0f651b1-c721-49af-8209-7770d5f761ee",
+      "number" : 4,
+      "content" : "    for i in range(len(c_list)):",
+      "commentList" : [ "We want to iterate over the list and access each element by using index." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e4384c92-766c-41ed-9e4e-36db8a7fb9bd",
+      "number" : 5,
+      "content" : "        c_list[i] = (c_list[i]*1.8)+32",
+      "commentList" : [ "This statement converts each element to its Fahrenheit value." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0286e05a-19f9-423a-9255-71ca9ced6a0b",
+      "number" : 6,
+      "content" : "# Step 2: Initiate the list",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b0ac0f81-f2c2-4434-9d06-134d86a7f829",
+      "number" : 7,
+      "content" : "celsius_list = [25, 3, 40, -5]",
+      "commentList" : [ "This statement initiates the original list." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "629449bc-288b-43a3-9676-c22c8f9547ae",
+      "number" : 8,
+      "content" : "# Step 3: Call the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9ff1b7f0-3f07-4a83-a4ef-3c9708d73037",
+      "number" : 9,
+      "content" : "Fahrenheit(celsius_list)",
+      "commentList" : [ "This statement calls the Fahrenheit function and pass the celsius_list as its argument.", "Note that the function call must be done after the function is declared." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c615d09a-a7d6-41f8-a50b-fbcfb4c5e15e",
+      "number" : 10,
+      "content" : "# Step4: Print the Fahrenheit values",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0a510cd9-59c4-4c17-b80c-da5f5c9d4eed",
+      "number" : 11,
+      "content" : "print('The converted Fahrenheit temperature is:',celsius_list)",
+      "commentList" : [ "This statement prints the current list celsius_list whose values have been converted to Fahrenheit.", "The list has two characteristics: subscriptability and mutability. Subscriptability indicates that a list can be accessed by index positions; mutability indicates that a list structure can be changed in place rather than requiring reassignment. When passing a list and access it by its index, we are also changing its original values." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "cdcee04e-009d-4ac6-bbcc-f27bedf00d94",
+      "line" : {
+        "id" : "237010e4-6d65-4a6e-a5c9-1561334fc9b8",
+        "number" : 0,
+        "content" : "for i in c_list:",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "5d55fdf8-fafa-461c-ae3d-96c392060863",
+      "line" : {
+        "id" : "f2c1c500-f47d-4eac-b2c6-1e526a75a465",
+        "number" : 0,
+        "content" : "i=(i*1.8)+32",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "a579b30e-f3f7-40b8-a5f5-d5a64024dcfe",
+      "line" : {
+        "id" : "d0f651b1-c721-49af-8209-7770d5f761ee",
+        "number" : 4,
+        "content" : "    for i in range(len(c_list)):",
+        "commentList" : [ "We want to iterate over the list and access each element by using index." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "We want to iterate over the list and access each element by using index." ]
+    }, {
+      "id" : "14bf6f49-91be-4d76-94a6-dcb2dfd7515e",
+      "line" : {
+        "id" : "e4384c92-766c-41ed-9e4e-36db8a7fb9bd",
+        "number" : 5,
+        "content" : "        c_list[i] = (c_list[i]*1.8)+32",
+        "commentList" : [ "This statement converts each element to its Fahrenheit value." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "This statement converts each element to its Fahrenheit value." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "65c1e13c-a05f-4cb3-af8d-afc4dad55120",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f60f702c-5f61-4dc5-a7ab-bd314472655f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "07a6cf33-533c-4ec4-9074-83e53dbdcd1f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d028eaf9-513e-4009-96fe-bdddd73e769f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a2915c24-919d-4623-acc0-29b60d91286f",
+      "alternativeTileIds" : "e4384c92-766c-41ed-9e4e-36db8a7fb9bd,d0f651b1-c721-49af-8209-7770d5f761ee",
+      "output" : "  File \"<string>\", line 5\n    for i in range(len(c_list)):\n                               ^\nIndentationError: unindent does not match any outer indentation level",
+      "userInput" : ""
+    }, {
+      "id" : "67368f18-026f-40d9-b424-e976200c6942",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7f1b08fd-1a0b-4e8d-b8e2-f88249d7a142",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "35cca17b-f30c-4d4c-bbf1-e60c6052eeb6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c9ae1339-4362-430d-a0c2-3fb3508d4ee1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9f45785f-9b06-407b-8af5-13cdc09b5950",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "54ce0953-f626-4d06-b5f2-c1dad8ffabe6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

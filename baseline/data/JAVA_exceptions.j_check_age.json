@@ -1,0 +1,1155 @@
+{
+  "id" : "e818fa0e-b903-43ac-82ea-65abc7cb3caa",
+  "language" : "JAVA",
+  "activityName" : "exceptions.j_check_age",
+  "activityGoals" : [ {
+    "id" : "c34dcfa6-d135-42d6-b4a1-2dea0204d54e",
+    "name" : "Determining Whether One is a Teenager (Case 1) ",
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "exceptions.j_check_age",
+    "fileName" : "JCheckAge1.java",
+    "goalDescription" : "Construct a program that receives a string that has the user name and age separated by a colon, and prints whether the user is a teenager. Make sure that the program handles all possible exceptions.",
+    "correctOutput" : "Enter the name and age, separated by a colon:\nError! Separate the name and age by a colon.\n",
+    "userInputList" : [ "Johnny15" ],
+    "userInput" : "Johnny15",
+    "lineList" : [ {
+      "id" : "69f7ab69-e580-468f-b4dd-f034647754d2",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ae6643ef-dcb3-4a2f-9c7c-9912b83f7ef1",
+      "number" : 2,
+      "content" : "public class JCheckAge1 {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "55d87a77-c6e6-44bd-83ba-46effa3ba656",
+      "number" : 3,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a16dc9d3-02f0-42c0-9277-30ba4c38faa4",
+      "number" : 4,
+      "content" : "\t\tScanner scan = new Scanner(System.in);",
+      "commentList" : [ "We need to read and process the string that the user enters. To read the input string from the user, we need to define a Scanner object.", "We can create a Scanner object using the operator new, as shown in this statement. The System.in object represents the standard input stream, which by default is the keyboard. It tells the java compiler that the input will be provided through keyboard." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "216c6fdc-d92d-4524-b810-fc93fe362257",
+      "number" : 5,
+      "content" : "\t\tSystem.out.println(\"Enter the name and age, separated by a colon:\");",
+      "commentList" : [ "We prompt the user to enter the name and age, separated by a colon." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a99fbc48-ecdb-4bc9-97a4-0e1f8e610c2e",
+      "number" : 6,
+      "content" : "\t\tString name = scan.next();",
+      "commentList" : [ "We need to read the string that the user enters and store it in a variable. We read the string by calling the next() method." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f0f8451d-e032-4693-bf2e-b55b1ac54b9f",
+      "number" : 7,
+      "content" : "\t\tJCheckAge1 jca = new JCheckAge1();",
+      "commentList" : [ "This statement creates a JCheckAge1 object using the new keyword and empty parentheses. The variable jca holds a reference to a JCheckAge1 object." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "84cdb1cc-7733-4944-b982-db00dff6060d",
+      "number" : 8,
+      "content" : "\t\tjca.checkAge(name);",
+      "commentList" : [ "This statement invokes the method checkAge of the jca and passes the string received from the user as its argument." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6bc8a804-4948-4383-b7d7-fdb217d45d88",
+      "number" : 9,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "9e7b08ae-7446-4572-a5a7-62b716bc10cf",
+      "number" : 10,
+      "content" : "\t// Step 1: Define the method that processes the input string",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b2fbd56b-f931-4f75-b31c-48695811b457",
+      "number" : 11,
+      "content" : "\tpublic void checkAge(String s) {",
+      "commentList" : [ "This method checks the string that is specified as the method's parameter and determines whether the user is a teenager. We define this method as public to provide access to this method from outside of the class. Also, we define its return type as void, as it does not return any value." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "09f5e2f2-cc6c-4942-baed-249167b57240",
+      "number" : 12,
+      "content" : "\t\t//Step 1.1: Split the given string into the name and age ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1e5d5526-3e63-4ba9-8a07-c1c503f4fd04",
+      "number" : 13,
+      "content" : "\t\tString[] lst = s.split(\":\");",
+      "commentList" : [ "We need to split the given string into the name and age and store them in a string array.", "We use split() method with \":\" as its argument because we want the split method to separate strings using the colon character." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5088e4b1-f6b2-426b-934e-8baf7b06c5eb",
+      "number" : 14,
+      "content" : "\t\t//Step 1.2: Enclose the code that might throw an exception within the try block",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "780fc9c4-78c1-4a45-8f03-b1b6329d6015",
+      "number" : 15,
+      "content" : "\t\ttry {",
+      "commentList" : [ "The try blocks tries to execute the code within it. The statements in the try block may throw several types of exception.", "If an error is encountered, the try block code execution is stopped and transferred down to the catch block(s)." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "acb1d0bb-7fa9-43a9-a51a-294eb7d5736b",
+      "number" : 16,
+      "content" : "\t\t\tString name = lst[0];",
+      "commentList" : [ "lst[0] gives us the element at index 0 of the array that represents the user name in the given string." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "dfa25891-d139-4319-b9d7-682c55f6334b",
+      "number" : 17,
+      "content" : "\t\t\tint age = Integer.parseInt(lst[1]);",
+      "commentList" : [ "lst[1] gives us the element at index 1 of the array that represents the user age in the given string. We convert this value to an integer by using the Integer.parseInt() method.", "Note that the conversion to integer can only be done if the string actually presents an integer." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "8cdd2c44-2abb-4978-b544-7bd538e121db",
+      "number" : 18,
+      "content" : "\t\t\tif ( age >= 13 && age <= 19 ) {           ",
+      "commentList" : [ "To determine whether the user is a teenager, we need to check whether the user's age falls within the range from 13 to 19 (both inclusive). If it is, then we could conclude that the user is a teenager.", "If the integer is in the range from 13 to 19 (both inclusive), then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "b0013c8c-7d3f-4f77-a90c-e792e164e2ec",
+      "number" : 19,
+      "content" : "\t\t\t\tSystem.out.println(name + \" is a teenager.\");",
+      "commentList" : [ "This statement concatenates the name and the given text and prints the result of concatenation. The printed text is followed by the end-of-line character at the end.", "Note that we concatenate the content of two strings using the + operator. Also, note that the concatenating and printing are done in the same line. That is, we don't have to store the concatenated string to a new variable at first and then print it in the next line." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "44ccaca7-3a23-4558-97d7-892dc1b6a708",
+      "number" : 20,
+      "content" : "\t\t\t} else {          ",
+      "commentList" : [ "If the above if test fails, we conclude that the user is not a teenager." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "51b8f7a4-31a9-4218-8b77-259ef75ee7d6",
+      "number" : 21,
+      "content" : "\t\t\t\tSystem.out.println(name + \" is not a teenager.\");",
+      "commentList" : [ "This statement concatenates the name and the given text and prints the result of concatenation. The printed text is followed by the end-of-line character at the end.", "Note that we concatenate the content of two strings using the + operator. Also, note that the concatenating and printing are done in the same line. That is, we don't have to store the concatenated string to a new variable at first and then print it in the next line." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "d99a76ff-d8dd-48be-b99c-90fe82a6c8f7",
+      "number" : 22,
+      "content" : "\t\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "28d4b2c6-1214-4b78-9433-c0fcf2f56a00",
+      "number" : 23,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d6bd69f9-8088-4439-8243-35430f6a7c5e",
+      "number" : 24,
+      "content" : "\t\t//Step 1.3: Handle all possible exceptions that may be thrown in the try block ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "490e2789-2253-4e41-a353-cdeb6a90a518",
+      "number" : 25,
+      "content" : "\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {",
+      "commentList" : [ "We need to handle the ArrayIndexOutOfBoundsException. This error occurs when the try block accesses the element at the index that does not exist in the array. This happens when the name and age are not separated by the colon. In that case, the array will have one value and an exception occurs when we try to access the element at index 1 of the array.", "The body of this catch block gets executed only if the index 1 could not be found in the array. Otherwise, the body of this catch statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1cafb5d8-4e9b-4987-93cc-ff0cbc482220",
+      "number" : 26,
+      "content" : "\t\t\tSystem.out.println(\"Error! Separate the name and age by a colon.\");",
+      "commentList" : [ "This statement prints to the default standard output stream the error that caused the ArrayIndexOutOfBoundsException. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "2d107f9b-cca6-4071-a8fb-e5378428d3a2",
+      "number" : 27,
+      "content" : "\t\t} catch ( NumberFormatException ex) {",
+      "commentList" : [ "We need to handle the NumberFormatException. This error occurs when the second value in the array is not an integer and we call the method Integer.ParseInt() to convert that value to an integer.", "The body of this catch block gets executed only if the age in the given string is not an integer. Otherwise, the body of this catch statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a97421b4-eab0-4b60-8644-6abf19657fcf",
+      "number" : 28,
+      "content" : "\t\t\tSystem.out.println(\"Error! Age must be an integer.\");",
+      "commentList" : [ "This statement prints to the default standard output stream the error that caused the NumberFormatException. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "389969aa-4384-4cdd-9285-8fe630fe1777",
+      "number" : 29,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1f098230-d079-4c0f-a35d-0bcaca724ed1",
+      "number" : 30,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "eb38d67d-761b-4e5d-8c01-b71ae428299d",
+      "number" : 31,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "d69a78c3-2c23-4b39-a0a4-768898bce565",
+      "line" : {
+        "id" : "1f8d9719-64e1-4cf0-8e46-2e435565a79b",
+        "number" : 0,
+        "content" : "catch ( NullPointerException ex) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "a9e7fa7b-e146-4a5c-ada0-98c6140d188d",
+      "line" : {
+        "id" : "8fc28d75-db78-4ec4-9d0d-177101a2bd95",
+        "number" : 0,
+        "content" : "catch ( IOException ex) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "0d6472ff-0b04-46a1-8e7d-98c84f9811f0",
+      "line" : {
+        "id" : "490e2789-2253-4e41-a353-cdeb6a90a518",
+        "number" : 25,
+        "content" : "\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {",
+        "commentList" : [ "We need to handle the ArrayIndexOutOfBoundsException. This error occurs when the try block accesses the element at the index that does not exist in the array. This happens when the name and age are not separated by the colon. In that case, the array will have one value and an exception occurs when we try to access the element at index 1 of the array.", "The body of this catch block gets executed only if the index 1 could not be found in the array. Otherwise, the body of this catch statement is skipped." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need to handle the ArrayIndexOutOfBoundsException. This error occurs when the try block accesses the element at the index that does not exist in the array. This happens when the name and age are not separated by the colon. In that case, the array will have one value and an exception occurs when we try to access the element at index 1 of the array.", "The body of this catch block gets executed only if the index 1 could not be found in the array. Otherwise, the body of this catch statement is skipped." ]
+    }, {
+      "id" : "245b746e-4a84-4f6a-886d-38ee405ef7a5",
+      "line" : {
+        "id" : "1cafb5d8-4e9b-4987-93cc-ff0cbc482220",
+        "number" : 26,
+        "content" : "\t\t\tSystem.out.println(\"Error! Separate the name and age by a colon.\");",
+        "commentList" : [ "This statement prints to the default standard output stream the error that caused the ArrayIndexOutOfBoundsException. The printed text is followed by the end-of-line character at the end." ],
+        "indentLevel" : 3
+      },
+      "helpList" : [ "This statement prints to the default standard output stream the error that caused the ArrayIndexOutOfBoundsException. The printed text is followed by the end-of-line character at the end." ]
+    }, {
+      "id" : "6e70e1dc-859d-4d13-94a4-374ea22c1d2b",
+      "line" : {
+        "id" : "2d107f9b-cca6-4071-a8fb-e5378428d3a2",
+        "number" : 27,
+        "content" : "\t\t} catch ( NumberFormatException ex) {",
+        "commentList" : [ "We need to handle the NumberFormatException. This error occurs when the second value in the array is not an integer and we call the method Integer.ParseInt() to convert that value to an integer.", "The body of this catch block gets executed only if the age in the given string is not an integer. Otherwise, the body of this catch statement is skipped." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need to handle the NumberFormatException. This error occurs when the second value in the array is not an integer and we call the method Integer.ParseInt() to convert that value to an integer.", "The body of this catch block gets executed only if the age in the given string is not an integer. Otherwise, the body of this catch statement is skipped." ]
+    }, {
+      "id" : "0d64ed7d-49dd-440f-aafe-770fae2d674c",
+      "line" : {
+        "id" : "a97421b4-eab0-4b60-8644-6abf19657fcf",
+        "number" : 28,
+        "content" : "\t\t\tSystem.out.println(\"Error! Age must be an integer.\");",
+        "commentList" : [ "This statement prints to the default standard output stream the error that caused the NumberFormatException. The printed text is followed by the end-of-line character at the end." ],
+        "indentLevel" : 3
+      },
+      "helpList" : [ "This statement prints to the default standard output stream the error that caused the NumberFormatException. The printed text is followed by the end-of-line character at the end." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "98431c92-6b38-4276-9e12-fd8eed29228d",
+    "name" : "Determining Whether One is a Teenager (Case 2) ",
+    "order" : 1,
+    "language" : "JAVA",
+    "activityName" : "exceptions.j_check_age",
+    "fileName" : "JCheckAge2.java",
+    "goalDescription" : "Construct a program that asks the user to enter a string that has the user name and age separated by a colon, and prints whether the user is a teenager. Make sure that the program handles all possible exceptions. The program must ask the user for an input until the user enters a string that could be processed without any exception.",
+    "correctOutput" : "Enter the name and age, separated by a colon:\nError! Separate the name and age by a colon.\nEnter the name and age, separated by a colon:\nError! Age must be an integer.\nEnter the name and age, separated by a colon:\nJohnny is a teenager.\n",
+    "userInputList" : [ "Johnny15", "Johnny:fiftheen", "Johnny:15" ],
+    "userInput" : "Johnny15 Johnny:fiftheen Johnny:15",
+    "lineList" : [ {
+      "id" : "4697728f-8dfb-4062-99bd-198fdf461cf8",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c02814d0-1fb4-4e3a-aa84-7202ea2418a1",
+      "number" : 2,
+      "content" : "public class JCheckAge2 {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b8cefc06-ad02-49f7-a327-375e6bfbbb30",
+      "number" : 3,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "4bd5f335-71db-456c-9716-929693129044",
+      "number" : 4,
+      "content" : "\t\tJCheckAge2 jca = new JCheckAge2();",
+      "commentList" : [ "This statement creates a JCheckAge2 object using the new keyword and empty parentheses. The variable jca holds a reference to a JCheckAge2 object." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4bb59e91-5ef0-4fa0-b72f-0df2b99c7862",
+      "number" : 5,
+      "content" : "\t\tjca.checkAge();",
+      "commentList" : [ "This statement invokes the method checkAge of the jca." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6caa6b4d-6249-45b6-a4f7-3551fcf59b8c",
+      "number" : 6,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "0e667741-642d-4e8a-9a49-cbaffd63b07c",
+      "number" : 7,
+      "content" : "\t// Step 1: Define the method that processes the input string",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "51bed4a5-55fd-40d2-9b77-2b2c8ec21b25",
+      "number" : 8,
+      "content" : "\tpublic void checkAge() {",
+      "commentList" : [ "We need to declare the method that asks the user to enter a string that has the user name and age separated by a colon, and prints whether the user is a teenager. This method asks the user for an input until the user enters a string that could be processed without any exception. We define this method as public to provide access to this method from outside of the class. Also, we define its return type as void, as it does not return any value." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "cfb7054c-ae78-4d58-9ec8-5beac251bf69",
+      "number" : 9,
+      "content" : "\t\t//Step 1.1: Ask for a valid input as long as the input could not be processed; otherwise stop",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6721c793-1785-4298-903b-41817c3d68e8",
+      "number" : 10,
+      "content" : "\t\tScanner scan = new Scanner(System.in);",
+      "commentList" : [ "We need to read and process the string that the user enters. To read the input string from the user, we need to define a Scanner object.", "We can create a Scanner object using the operator new, as shown in this statement. The System.in object represents the standard input stream, which by default is the keyboard. It tells the java compiler that the input will be provided through keyboard." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "402b9678-fe86-4f66-adc1-737fe6a97318",
+      "number" : 11,
+      "content" : "\t\tboolean processed = false;",
+      "commentList" : [ "We need this variable to control when we should stop asking for the user input. This variable is true when the input is processed, and false otherwise. We initialize it to false because we have not processed the input yet." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d3ac5c35-4ff3-4a2d-b83b-39aa36432e18",
+      "number" : 12,
+      "content" : "\t\twhile ( ! processed ) {",
+      "commentList" : [ "We need to repeat asking the user for an input as long as the user enters a string that could not be processed. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input string has not been processed.", "We check whether the input has not been processed by inverting the condition that checks whether the input has been processed. We invert the condition by using the ! (not) operator. Note that the following statement is also correct:<br>while ( processed == false ) { ", "Note that the ! operator takes a single condition and evaluates to true if that condition is false and to false if the condition is true. ", "The body of the while loop is repeated as long as the user enters a string that could not be processed. The loop terminates when the loop condition evaluates to false, that is when the user enters a string that gets processed without any exception." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "bd17daca-7d4b-4dda-8f83-1287e91fbdd7",
+      "number" : 13,
+      "content" : "\t\t\tSystem.out.println(\"Enter the name and age, separated by a colon:\");",
+      "commentList" : [ "We prompt the user to enter the name and age, separated by a colon." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "8eb105b2-5f2c-43bb-bc03-93c2ef1e660e",
+      "number" : 14,
+      "content" : "\t\t\tString s = scan.next();",
+      "commentList" : [ "We need to read the string that the user enters and store it in a variable. We read the string by calling the next() method." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "2f2c4ae8-3e55-4d94-ab10-960fd87ff2fa",
+      "number" : 15,
+      "content" : "\t\t\t//Step 1.1.1: Split the given string into the name and age ",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "44b88f7a-2704-4d51-8a02-7695508a0c79",
+      "number" : 16,
+      "content" : "\t\t\tString[] lst = s.split(\":\");",
+      "commentList" : [ "We need to split the given string into the name and age and store them in a string array.", "We use split() method with \":\" as its argument because we want the split method to separate strings using the colon character." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "779f9bd6-f791-4584-b7e9-9ef855f4fd3c",
+      "number" : 17,
+      "content" : "\t\t\t//Step 1.1.2: Enclose the code that might throw an exception within the try block",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "fda3f883-2c68-4a68-81f0-8f961fab7526",
+      "number" : 18,
+      "content" : "\t\t\ttry {",
+      "commentList" : [ "The try blocks tries to execute the code within it. The statements in the try block may throw several types of exception.", "If an error is encountered, the try block code execution is stopped and transferred down to the catch block(s)." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "2f1ce52e-fa87-41e9-8f09-fbc0b4b70bfd",
+      "number" : 19,
+      "content" : "\t\t\t\tString name = lst[0];",
+      "commentList" : [ "lst[0] gives us the element at index 0 of the array that represents the user name in the given string." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "177085f4-ce1f-4f3f-a4e3-8981f78b561f",
+      "number" : 20,
+      "content" : "\t\t\t\tint age = Integer.parseInt(lst[1]);",
+      "commentList" : [ "lst[1] gives us the element at index 1 of the array that represents the user age in the given string. We convert this value to an integer by using the Integer.parseInt() method.", "Note that the conversion to integer can only be done if the string actually presents an integer." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "2ccadf75-903a-4569-abd9-4235c495ca27",
+      "number" : 21,
+      "content" : "\t\t\t\tif ( age >= 13 && age <= 19 ) {           ",
+      "commentList" : [ "To determine whether the user is a teenager, we need to check whether the user's age falls within the range from 13 to 19 (both inclusive). If it is, then we could conclude that the user is a teenager.", "If the integer is in the range from 13 to 19 (both inclusive), then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "051b1610-ad2a-4db3-a4b3-f5af7a63f274",
+      "number" : 22,
+      "content" : "\t\t\t\t\tSystem.out.println(name + \" is a teenager.\");",
+      "commentList" : [ "This statement concatenates the name and the given text and prints the result of concatenation. The printed text is followed by the end-of-line character at the end.", "Note that we concatenate the content of two strings using the + operator. Also, note that the concatenating and printing are done in the same line. That is, we don't have to store the concatenated string to a new variable at first and then print it in the next line." ],
+      "indentLevel" : 5
+    }, {
+      "id" : "1fb22be2-fb34-445f-9cf6-1516f139a422",
+      "number" : 23,
+      "content" : "\t\t\t\t} else {          ",
+      "commentList" : [ "If the above if test fails, we conclude that the user is not a teenager." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "212556f7-0c7d-4ac8-9456-7a389130c76f",
+      "number" : 24,
+      "content" : "\t\t\t\t\tSystem.out.println(name + \" is not a teenager.\");",
+      "commentList" : [ "This statement concatenates the name and the given text and prints the result of concatenation. The printed text is followed by the end-of-line character at the end.", "Note that we concatenate the content of two strings using the + operator. Also, note that the concatenating and printing are done in the same line. That is, we don't have to store the concatenated string to a new variable at first and then print it in the next line." ],
+      "indentLevel" : 5
+    }, {
+      "id" : "0db64cac-cf70-47f1-aa6d-25583a97be9e",
+      "number" : 25,
+      "content" : "\t\t\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "099902cd-c8c4-4a0a-a554-8bc4e22f41ce",
+      "number" : 26,
+      "content" : "\t            processed = true;",
+      "commentList" : [ "The statement is executed when none of the previous statements in the try block throw an exception. In this case, the input string is processed and we need to set variable processed to true." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "10d28ec0-2ef6-430c-ad55-b4c83db3b4e9",
+      "number" : 27,
+      "content" : "\t\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "64fbbd69-5d5c-4b7a-9eb8-25576206fe35",
+      "number" : 28,
+      "content" : "\t\t\t//Step 1.1.3: Handle all possible exceptions that may be thrown in the try block ",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "631a595b-e1a5-4a21-9da3-fa2724239b83",
+      "number" : 29,
+      "content" : "\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {",
+      "commentList" : [ "We need to handle the ArrayIndexOutOfBoundsException. This error occurs when the try block accesses the element at the index that does not exist in the array. This happens when the name and age are not separated by the colon. In that case, the array will have one value and an exception occurs when we try to access the element at index 1 of the array.", "The body of this catch block gets executed only if the index 1 could not be found in the array. Otherwise, the body of this catch statement is skipped." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "17d521b6-7336-45fd-99f2-cf87ce82e510",
+      "number" : 30,
+      "content" : "\t\t\t\tSystem.out.println(\"Error! Separate the name and age by a colon.\");",
+      "commentList" : [ "This statement prints to the default standard output stream the error that caused the ArrayIndexOutOfBoundsException. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "cd12cec8-4823-4f63-b116-18e6708ec5e7",
+      "number" : 31,
+      "content" : "\t\t\t} catch ( NumberFormatException ex) {",
+      "commentList" : [ "We need to handle the NumberFormatException. This error occurs when the second value in the array is not an integer and we call the method Integer.ParseInt() to convert that value to an integer.", "The body of this catch block gets executed only if the age in the given string is not an integer. Otherwise, the body of this catch statement is skipped." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "5dc0e7c5-d2f2-4ffa-af93-53322fd381ed",
+      "number" : 32,
+      "content" : "\t\t\t\tSystem.out.println(\"Error! Age must be an integer.\");",
+      "commentList" : [ "This statement prints to the default standard output stream the error that caused the NumberFormatException. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "0c23501b-3c00-458d-92f5-fa2b8773fa0a",
+      "number" : 33,
+      "content" : "\t\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "b23fef44-3bfd-4f84-abf0-d1c0b52b5f1c",
+      "number" : 34,
+      "content" : "\t\t}\t",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "783a0a75-31ec-4460-a9b3-db5feb349930",
+      "number" : 35,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "343e01fa-9834-40cc-81f3-5ed7dd5a0d73",
+      "number" : 36,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "82bdd01a-0e86-4c88-aa61-1b197e8fe8e7",
+      "line" : {
+        "id" : "db876841-916e-470d-ad9c-01f2117c4065",
+        "number" : 0,
+        "content" : "while ( lst.length > 1 ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "b7e687b4-c9c7-4a2a-9550-fa8e136a5455",
+      "line" : {
+        "id" : "e4d64fc3-815f-4100-af51-d1f49e56e440",
+        "number" : 0,
+        "content" : "if ( ! processed ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "b63a38d7-a948-44fc-acb9-cf63589c490a",
+      "line" : {
+        "id" : "d06e3289-6cc9-441c-bdf6-ec90a95bedfe",
+        "number" : 0,
+        "content" : "if ( lst.length  > 1 ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "f9f59b02-812c-4515-a042-7114a2a3cced",
+      "line" : {
+        "id" : "402b9678-fe86-4f66-adc1-737fe6a97318",
+        "number" : 11,
+        "content" : "\t\tboolean processed = false;",
+        "commentList" : [ "We need this variable to control when we should stop asking for the user input. This variable is true when the input is processed, and false otherwise. We initialize it to false because we have not processed the input yet." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need this variable to control when we should stop asking for the user input. This variable is true when the input is processed, and false otherwise. We initialize it to false because we have not processed the input yet." ]
+    }, {
+      "id" : "4a5479da-298a-4569-b04f-e37d4d94c6fb",
+      "line" : {
+        "id" : "d3ac5c35-4ff3-4a2d-b83b-39aa36432e18",
+        "number" : 12,
+        "content" : "\t\twhile ( ! processed ) {",
+        "commentList" : [ "We need to repeat asking the user for an input as long as the user enters a string that could not be processed. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input string has not been processed.", "We check whether the input has not been processed by inverting the condition that checks whether the input has been processed. We invert the condition by using the ! (not) operator. Note that the following statement is also correct:<br>while ( processed == false ) { ", "Note that the ! operator takes a single condition and evaluates to true if that condition is false and to false if the condition is true. ", "The body of the while loop is repeated as long as the user enters a string that could not be processed. The loop terminates when the loop condition evaluates to false, that is when the user enters a string that gets processed without any exception." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need to repeat asking the user for an input as long as the user enters a string that could not be processed. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the input string has not been processed.", "We check whether the input has not been processed by inverting the condition that checks whether the input has been processed. We invert the condition by using the ! (not) operator. Note that the following statement is also correct:<br>while ( processed == false ) { ", "Note that the ! operator takes a single condition and evaluates to true if that condition is false and to false if the condition is true. ", "The body of the while loop is repeated as long as the user enters a string that could not be processed. The loop terminates when the loop condition evaluates to false, that is when the user enters a string that gets processed without any exception." ]
+    }, {
+      "id" : "091bb4a5-a567-48f5-8cee-62f1da6a558d",
+      "line" : {
+        "id" : "099902cd-c8c4-4a0a-a554-8bc4e22f41ce",
+        "number" : 26,
+        "content" : "\t            processed = true;",
+        "commentList" : [ "The statement is executed when none of the previous statements in the try block throw an exception. In this case, the input string is processed and we need to set variable processed to true." ],
+        "indentLevel" : 4
+      },
+      "helpList" : [ "The statement is executed when none of the previous statements in the try block throw an exception. In this case, the input string is processed and we need to set variable processed to true." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "40369920-58ab-46f4-aec1-a3e190c1edcf",
+      "alternativeTileIds" : "db876841-916e-470d-ad9c-01f2117c4065,d3ac5c35-4ff3-4a2d-b83b-39aa36432e18,099902cd-c8c4-4a0a-a554-8bc4e22f41ce",
+      "output" : "/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n1 error\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "24fc17cc-d7ec-468c-b1b1-87e6bd0894c4",
+      "alternativeTileIds" : "db876841-916e-470d-ad9c-01f2117c4065,099902cd-c8c4-4a0a-a554-8bc4e22f41ce,d3ac5c35-4ff3-4a2d-b83b-39aa36432e18",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "0d62b63e-614e-4970-8be1-437143477500",
+      "alternativeTileIds" : "099902cd-c8c4-4a0a-a554-8bc4e22f41ce,db876841-916e-470d-ad9c-01f2117c4065,d3ac5c35-4ff3-4a2d-b83b-39aa36432e18",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "e2de68f7-26de-44bb-a885-d6042b1544b9",
+      "alternativeTileIds" : "099902cd-c8c4-4a0a-a554-8bc4e22f41ce,d3ac5c35-4ff3-4a2d-b83b-39aa36432e18,db876841-916e-470d-ad9c-01f2117c4065",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "e5816829-5626-4171-b4a7-09061ae39d39",
+      "alternativeTileIds" : "d3ac5c35-4ff3-4a2d-b83b-39aa36432e18,099902cd-c8c4-4a0a-a554-8bc4e22f41ce,db876841-916e-470d-ad9c-01f2117c4065",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "fa660432-831b-43dc-911a-63634faee813",
+      "alternativeTileIds" : "d3ac5c35-4ff3-4a2d-b83b-39aa36432e18,db876841-916e-470d-ad9c-01f2117c4065,099902cd-c8c4-4a0a-a554-8bc4e22f41ce",
+      "output" : "/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n1 error\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "9eea08cc-cea0-4bb0-8497-b81725c165c1",
+      "alternativeTileIds" : "db876841-916e-470d-ad9c-01f2117c4065,d3ac5c35-4ff3-4a2d-b83b-39aa36432e18,d06e3289-6cc9-441c-bdf6-ec90a95bedfe",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "33bcf7ed-5df0-420e-b371-0e2f74a52d11",
+      "alternativeTileIds" : "db876841-916e-470d-ad9c-01f2117c4065,d06e3289-6cc9-441c-bdf6-ec90a95bedfe,d3ac5c35-4ff3-4a2d-b83b-39aa36432e18",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "b23eef7d-0ab0-4689-869f-ee37c6c82c49",
+      "alternativeTileIds" : "d06e3289-6cc9-441c-bdf6-ec90a95bedfe,db876841-916e-470d-ad9c-01f2117c4065,d3ac5c35-4ff3-4a2d-b83b-39aa36432e18",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "800c5616-571c-4d77-a23e-dbba2f08cceb",
+      "alternativeTileIds" : "d06e3289-6cc9-441c-bdf6-ec90a95bedfe,d3ac5c35-4ff3-4a2d-b83b-39aa36432e18,db876841-916e-470d-ad9c-01f2117c4065",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "6fdb5906-8256-4fc8-8887-7e8572f3b088",
+      "alternativeTileIds" : "d3ac5c35-4ff3-4a2d-b83b-39aa36432e18,d06e3289-6cc9-441c-bdf6-ec90a95bedfe,db876841-916e-470d-ad9c-01f2117c4065",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "871ce7c2-0cd6-4df7-8d1b-26c8754241f3",
+      "alternativeTileIds" : "d3ac5c35-4ff3-4a2d-b83b-39aa36432e18,db876841-916e-470d-ad9c-01f2117c4065,d06e3289-6cc9-441c-bdf6-ec90a95bedfe",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "d4a1150f-bbed-4831-bf77-938040757c3d",
+      "alternativeTileIds" : "db876841-916e-470d-ad9c-01f2117c4065,099902cd-c8c4-4a0a-a554-8bc4e22f41ce,d06e3289-6cc9-441c-bdf6-ec90a95bedfe",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "f71d532e-fdf6-4ed5-8a7c-07a91502c6ed",
+      "alternativeTileIds" : "db876841-916e-470d-ad9c-01f2117c4065,d06e3289-6cc9-441c-bdf6-ec90a95bedfe,099902cd-c8c4-4a0a-a554-8bc4e22f41ce",
+      "output" : "/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n1 error\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "c8d41ab8-c021-432b-9306-f81b290bbdf7",
+      "alternativeTileIds" : "d06e3289-6cc9-441c-bdf6-ec90a95bedfe,db876841-916e-470d-ad9c-01f2117c4065,099902cd-c8c4-4a0a-a554-8bc4e22f41ce",
+      "output" : "/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n1 error\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "106b4875-3162-4aea-8be1-7344b47f00f7",
+      "alternativeTileIds" : "d06e3289-6cc9-441c-bdf6-ec90a95bedfe,099902cd-c8c4-4a0a-a554-8bc4e22f41ce,db876841-916e-470d-ad9c-01f2117c4065",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "3325e4b5-b62a-4ed5-b350-973a674a191d",
+      "alternativeTileIds" : "099902cd-c8c4-4a0a-a554-8bc4e22f41ce,d06e3289-6cc9-441c-bdf6-ec90a95bedfe,db876841-916e-470d-ad9c-01f2117c4065",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "40169d59-ca99-4d22-a9a4-56e57c644656",
+      "alternativeTileIds" : "099902cd-c8c4-4a0a-a554-8bc4e22f41ce,db876841-916e-470d-ad9c-01f2117c4065,d06e3289-6cc9-441c-bdf6-ec90a95bedfe",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "35606521-72d4-4a0d-94ba-a3132e8e5230",
+      "alternativeTileIds" : "d3ac5c35-4ff3-4a2d-b83b-39aa36432e18,099902cd-c8c4-4a0a-a554-8bc4e22f41ce,d06e3289-6cc9-441c-bdf6-ec90a95bedfe",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "c5b5457e-146b-4e5d-9c9f-af931184c76e",
+      "alternativeTileIds" : "d3ac5c35-4ff3-4a2d-b83b-39aa36432e18,d06e3289-6cc9-441c-bdf6-ec90a95bedfe,099902cd-c8c4-4a0a-a554-8bc4e22f41ce",
+      "output" : "/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n1 error\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "234c8957-c8ce-45db-a771-67f427edf6b2",
+      "alternativeTileIds" : "d06e3289-6cc9-441c-bdf6-ec90a95bedfe,d3ac5c35-4ff3-4a2d-b83b-39aa36432e18,099902cd-c8c4-4a0a-a554-8bc4e22f41ce",
+      "output" : "/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n1 error\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "7e6e6522-a6da-4721-89f9-129b52653ff3",
+      "alternativeTileIds" : "d06e3289-6cc9-441c-bdf6-ec90a95bedfe,099902cd-c8c4-4a0a-a554-8bc4e22f41ce,d3ac5c35-4ff3-4a2d-b83b-39aa36432e18",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "f453c6e7-b88e-4da7-a231-4432364de34d",
+      "alternativeTileIds" : "099902cd-c8c4-4a0a-a554-8bc4e22f41ce,d06e3289-6cc9-441c-bdf6-ec90a95bedfe,d3ac5c35-4ff3-4a2d-b83b-39aa36432e18",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "10dcb6da-ff00-4008-ba1d-9b914e50d337",
+      "alternativeTileIds" : "099902cd-c8c4-4a0a-a554-8bc4e22f41ce,d3ac5c35-4ff3-4a2d-b83b-39aa36432e18,d06e3289-6cc9-441c-bdf6-ec90a95bedfe",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "6f3ffd5b-2e40-4383-b936-3be9a3d352c7",
+      "alternativeTileIds" : "db876841-916e-470d-ad9c-01f2117c4065,d3ac5c35-4ff3-4a2d-b83b-39aa36432e18,e4d64fc3-815f-4100-af51-d1f49e56e440",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "ff47563d-6827-4beb-ba43-1e5c251ef0d2",
+      "alternativeTileIds" : "db876841-916e-470d-ad9c-01f2117c4065,e4d64fc3-815f-4100-af51-d1f49e56e440,d3ac5c35-4ff3-4a2d-b83b-39aa36432e18",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "4ef78258-579d-4948-86a4-6c250f8e1e40",
+      "alternativeTileIds" : "e4d64fc3-815f-4100-af51-d1f49e56e440,db876841-916e-470d-ad9c-01f2117c4065,d3ac5c35-4ff3-4a2d-b83b-39aa36432e18",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "6d907100-dd6b-4c99-a979-f8c27f2a62e5",
+      "alternativeTileIds" : "e4d64fc3-815f-4100-af51-d1f49e56e440,d3ac5c35-4ff3-4a2d-b83b-39aa36432e18,db876841-916e-470d-ad9c-01f2117c4065",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "408956c4-cbf0-4ec5-91a5-766de5273748",
+      "alternativeTileIds" : "d3ac5c35-4ff3-4a2d-b83b-39aa36432e18,e4d64fc3-815f-4100-af51-d1f49e56e440,db876841-916e-470d-ad9c-01f2117c4065",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "254f8886-ab30-46b5-ae82-30e4c1de3a94",
+      "alternativeTileIds" : "d3ac5c35-4ff3-4a2d-b83b-39aa36432e18,db876841-916e-470d-ad9c-01f2117c4065,e4d64fc3-815f-4100-af51-d1f49e56e440",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "319ceed1-bed9-4a11-9b34-5cbdb2d39a8a",
+      "alternativeTileIds" : "db876841-916e-470d-ad9c-01f2117c4065,099902cd-c8c4-4a0a-a554-8bc4e22f41ce,e4d64fc3-815f-4100-af51-d1f49e56e440",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "2cb0ac5a-e7e3-4c87-b46f-c230f3e5aad9",
+      "alternativeTileIds" : "db876841-916e-470d-ad9c-01f2117c4065,e4d64fc3-815f-4100-af51-d1f49e56e440,099902cd-c8c4-4a0a-a554-8bc4e22f41ce",
+      "output" : "/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n1 error\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "6df7e238-2d47-460e-9e12-41c8bd675fa0",
+      "alternativeTileIds" : "e4d64fc3-815f-4100-af51-d1f49e56e440,db876841-916e-470d-ad9c-01f2117c4065,099902cd-c8c4-4a0a-a554-8bc4e22f41ce",
+      "output" : "/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n1 error\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "96163815-608e-4930-b02d-41b635b323c9",
+      "alternativeTileIds" : "e4d64fc3-815f-4100-af51-d1f49e56e440,099902cd-c8c4-4a0a-a554-8bc4e22f41ce,db876841-916e-470d-ad9c-01f2117c4065",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "703d3cf7-4931-4657-ae03-c62b85687794",
+      "alternativeTileIds" : "099902cd-c8c4-4a0a-a554-8bc4e22f41ce,e4d64fc3-815f-4100-af51-d1f49e56e440,db876841-916e-470d-ad9c-01f2117c4065",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "c301268b-42ab-4727-b731-ab02dc1d5dde",
+      "alternativeTileIds" : "099902cd-c8c4-4a0a-a554-8bc4e22f41ce,db876841-916e-470d-ad9c-01f2117c4065,e4d64fc3-815f-4100-af51-d1f49e56e440",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "943ab8f7-e420-45d9-9709-f53a2bfcbaa7",
+      "alternativeTileIds" : "d3ac5c35-4ff3-4a2d-b83b-39aa36432e18,099902cd-c8c4-4a0a-a554-8bc4e22f41ce,e4d64fc3-815f-4100-af51-d1f49e56e440",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "e4461296-a67e-4411-b783-51801556a162",
+      "alternativeTileIds" : "d3ac5c35-4ff3-4a2d-b83b-39aa36432e18,e4d64fc3-815f-4100-af51-d1f49e56e440,099902cd-c8c4-4a0a-a554-8bc4e22f41ce",
+      "output" : "/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n1 error\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "ad010898-94fa-4e43-b050-225a7543802a",
+      "alternativeTileIds" : "e4d64fc3-815f-4100-af51-d1f49e56e440,d3ac5c35-4ff3-4a2d-b83b-39aa36432e18,099902cd-c8c4-4a0a-a554-8bc4e22f41ce",
+      "output" : "/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n1 error\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "6fdaaa23-f990-4e54-928d-9d0e6f883ccd",
+      "alternativeTileIds" : "e4d64fc3-815f-4100-af51-d1f49e56e440,099902cd-c8c4-4a0a-a554-8bc4e22f41ce,d3ac5c35-4ff3-4a2d-b83b-39aa36432e18",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "66b82f20-da48-45e8-819a-96a308dcf8c8",
+      "alternativeTileIds" : "099902cd-c8c4-4a0a-a554-8bc4e22f41ce,e4d64fc3-815f-4100-af51-d1f49e56e440,d3ac5c35-4ff3-4a2d-b83b-39aa36432e18",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "c844025d-bc9f-496f-ab2f-1d78ce27cb72",
+      "alternativeTileIds" : "099902cd-c8c4-4a0a-a554-8bc4e22f41ce,d3ac5c35-4ff3-4a2d-b83b-39aa36432e18,e4d64fc3-815f-4100-af51-d1f49e56e440",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "3fc43e1e-a857-4c3c-aa4f-13c41de7b132",
+      "alternativeTileIds" : "db876841-916e-470d-ad9c-01f2117c4065,d06e3289-6cc9-441c-bdf6-ec90a95bedfe,e4d64fc3-815f-4100-af51-d1f49e56e440",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "1fea13b2-65cb-4925-bf5a-041b48fe660a",
+      "alternativeTileIds" : "db876841-916e-470d-ad9c-01f2117c4065,e4d64fc3-815f-4100-af51-d1f49e56e440,d06e3289-6cc9-441c-bdf6-ec90a95bedfe",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "48ab8a85-205f-407d-9764-d486bcafb8d8",
+      "alternativeTileIds" : "e4d64fc3-815f-4100-af51-d1f49e56e440,db876841-916e-470d-ad9c-01f2117c4065,d06e3289-6cc9-441c-bdf6-ec90a95bedfe",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "73d16e89-2a85-471c-a689-967da6fd2e4b",
+      "alternativeTileIds" : "e4d64fc3-815f-4100-af51-d1f49e56e440,d06e3289-6cc9-441c-bdf6-ec90a95bedfe,db876841-916e-470d-ad9c-01f2117c4065",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "625c9d2b-9835-4b74-ae21-0c0d4cb148db",
+      "alternativeTileIds" : "d06e3289-6cc9-441c-bdf6-ec90a95bedfe,e4d64fc3-815f-4100-af51-d1f49e56e440,db876841-916e-470d-ad9c-01f2117c4065",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "51635bf7-6de6-4c2b-974d-603cf6ed37ed",
+      "alternativeTileIds" : "d06e3289-6cc9-441c-bdf6-ec90a95bedfe,db876841-916e-470d-ad9c-01f2117c4065,e4d64fc3-815f-4100-af51-d1f49e56e440",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "4646eb98-594c-42a6-b3fb-7f8cb114a7f6",
+      "alternativeTileIds" : "d3ac5c35-4ff3-4a2d-b83b-39aa36432e18,d06e3289-6cc9-441c-bdf6-ec90a95bedfe,e4d64fc3-815f-4100-af51-d1f49e56e440",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "a177e701-4636-4ff1-8f17-1aabda750518",
+      "alternativeTileIds" : "d3ac5c35-4ff3-4a2d-b83b-39aa36432e18,e4d64fc3-815f-4100-af51-d1f49e56e440,d06e3289-6cc9-441c-bdf6-ec90a95bedfe",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "ff1db1bb-7ba3-4c53-95f5-11dd9f603ace",
+      "alternativeTileIds" : "e4d64fc3-815f-4100-af51-d1f49e56e440,d3ac5c35-4ff3-4a2d-b83b-39aa36432e18,d06e3289-6cc9-441c-bdf6-ec90a95bedfe",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "715ac0b9-1ac9-4baf-bd59-ab1a52e9c982",
+      "alternativeTileIds" : "e4d64fc3-815f-4100-af51-d1f49e56e440,d06e3289-6cc9-441c-bdf6-ec90a95bedfe,d3ac5c35-4ff3-4a2d-b83b-39aa36432e18",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "c33c9871-4fad-4d0f-9dfa-d8425e27715c",
+      "alternativeTileIds" : "d06e3289-6cc9-441c-bdf6-ec90a95bedfe,e4d64fc3-815f-4100-af51-d1f49e56e440,d3ac5c35-4ff3-4a2d-b83b-39aa36432e18",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "5fbb986f-c6c2-4195-85c5-5ac2d689e156",
+      "alternativeTileIds" : "d06e3289-6cc9-441c-bdf6-ec90a95bedfe,d3ac5c35-4ff3-4a2d-b83b-39aa36432e18,e4d64fc3-815f-4100-af51-d1f49e56e440",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "c0716d53-0166-4e60-a9d4-bffdbd64848c",
+      "alternativeTileIds" : "099902cd-c8c4-4a0a-a554-8bc4e22f41ce,d06e3289-6cc9-441c-bdf6-ec90a95bedfe,e4d64fc3-815f-4100-af51-d1f49e56e440",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "cf676d98-e61f-4fe2-8c60-68d7c54b3466",
+      "alternativeTileIds" : "099902cd-c8c4-4a0a-a554-8bc4e22f41ce,e4d64fc3-815f-4100-af51-d1f49e56e440,d06e3289-6cc9-441c-bdf6-ec90a95bedfe",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "8cdbf515-d12e-4fe1-b4db-ddf5b49d1973",
+      "alternativeTileIds" : "e4d64fc3-815f-4100-af51-d1f49e56e440,099902cd-c8c4-4a0a-a554-8bc4e22f41ce,d06e3289-6cc9-441c-bdf6-ec90a95bedfe",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "1327fcdd-2857-43f0-aa8d-a55ba6b08879",
+      "alternativeTileIds" : "e4d64fc3-815f-4100-af51-d1f49e56e440,d06e3289-6cc9-441c-bdf6-ec90a95bedfe,099902cd-c8c4-4a0a-a554-8bc4e22f41ce",
+      "output" : "/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n1 error\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "901ff065-c4a7-46e3-9a40-e8e7d0b5129a",
+      "alternativeTileIds" : "d06e3289-6cc9-441c-bdf6-ec90a95bedfe,e4d64fc3-815f-4100-af51-d1f49e56e440,099902cd-c8c4-4a0a-a554-8bc4e22f41ce",
+      "output" : "/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n1 error\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "56633b82-0768-4d2a-9301-1bc80c81241f",
+      "alternativeTileIds" : "d06e3289-6cc9-441c-bdf6-ec90a95bedfe,099902cd-c8c4-4a0a-a554-8bc4e22f41ce,e4d64fc3-815f-4100-af51-d1f49e56e440",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "a01efae5-b520-4138-a659-492985388288",
+      "alternativeTileIds" : "db876841-916e-470d-ad9c-01f2117c4065,d3ac5c35-4ff3-4a2d-b83b-39aa36432e18,402b9678-fe86-4f66-adc1-737fe6a97318",
+      "output" : "/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n1 error\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "3d93a356-f55a-4555-9e81-bed5fdf6b9ef",
+      "alternativeTileIds" : "db876841-916e-470d-ad9c-01f2117c4065,402b9678-fe86-4f66-adc1-737fe6a97318,d3ac5c35-4ff3-4a2d-b83b-39aa36432e18",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "63e2003b-acb8-4097-b920-7b50535caea7",
+      "alternativeTileIds" : "402b9678-fe86-4f66-adc1-737fe6a97318,db876841-916e-470d-ad9c-01f2117c4065,d3ac5c35-4ff3-4a2d-b83b-39aa36432e18",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "57877f8f-96ee-4fa1-ba68-f3b235c48beb",
+      "alternativeTileIds" : "402b9678-fe86-4f66-adc1-737fe6a97318,d3ac5c35-4ff3-4a2d-b83b-39aa36432e18,db876841-916e-470d-ad9c-01f2117c4065",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "5d44b515-3d09-4e22-881e-f4baa2edd64b",
+      "alternativeTileIds" : "d3ac5c35-4ff3-4a2d-b83b-39aa36432e18,402b9678-fe86-4f66-adc1-737fe6a97318,db876841-916e-470d-ad9c-01f2117c4065",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "b25e0d7d-6426-4ef1-a11b-296d739c650b",
+      "alternativeTileIds" : "d3ac5c35-4ff3-4a2d-b83b-39aa36432e18,db876841-916e-470d-ad9c-01f2117c4065,402b9678-fe86-4f66-adc1-737fe6a97318",
+      "output" : "/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n1 error\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "aafff2da-4a19-414d-b3ad-c45a617eacd6",
+      "alternativeTileIds" : "db876841-916e-470d-ad9c-01f2117c4065,099902cd-c8c4-4a0a-a554-8bc4e22f41ce,402b9678-fe86-4f66-adc1-737fe6a97318",
+      "output" : "/JCheckAge2.java:11: error: cannot find symbol\nwhile ( lst.length > 1 ) {\n        ^\n  symbol:   variable lst\n  location: class JCheckAge2\n/JCheckAge2.java:12: error: cannot find symbol\n\t            processed = true;\n\t            ^\n  symbol:   variable processed\n  location: class JCheckAge2\n2 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "7df6745d-605b-4985-aa5d-d58cd5d0339f",
+      "alternativeTileIds" : "db876841-916e-470d-ad9c-01f2117c4065,402b9678-fe86-4f66-adc1-737fe6a97318,099902cd-c8c4-4a0a-a554-8bc4e22f41ce",
+      "output" : "/JCheckAge2.java:11: error: cannot find symbol\nwhile ( lst.length > 1 ) {\n        ^\n  symbol:   variable lst\n  location: class JCheckAge2\n1 error\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "fc1a0c3c-0250-4e34-af86-50ced39d441f",
+      "alternativeTileIds" : "402b9678-fe86-4f66-adc1-737fe6a97318,db876841-916e-470d-ad9c-01f2117c4065,099902cd-c8c4-4a0a-a554-8bc4e22f41ce",
+      "output" : "/JCheckAge2.java:12: error: cannot find symbol\nwhile ( lst.length > 1 ) {\n        ^\n  symbol:   variable lst\n  location: class JCheckAge2\n1 error\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "e069e548-1b64-423e-918b-500ca83f3d95",
+      "alternativeTileIds" : "402b9678-fe86-4f66-adc1-737fe6a97318,099902cd-c8c4-4a0a-a554-8bc4e22f41ce,db876841-916e-470d-ad9c-01f2117c4065",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n3 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "f373126a-4bb8-40dc-9849-195da10cce16",
+      "alternativeTileIds" : "099902cd-c8c4-4a0a-a554-8bc4e22f41ce,402b9678-fe86-4f66-adc1-737fe6a97318,db876841-916e-470d-ad9c-01f2117c4065",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n3 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "88807e98-d106-43a7-b29c-d21ebd7bfe6c",
+      "alternativeTileIds" : "099902cd-c8c4-4a0a-a554-8bc4e22f41ce,db876841-916e-470d-ad9c-01f2117c4065,402b9678-fe86-4f66-adc1-737fe6a97318",
+      "output" : "/JCheckAge2.java:11: error: cannot find symbol\n\t            processed = true;\n\t            ^\n  symbol:   variable processed\n  location: class JCheckAge2\n/JCheckAge2.java:12: error: cannot find symbol\nwhile ( lst.length > 1 ) {\n        ^\n  symbol:   variable lst\n  location: class JCheckAge2\n2 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "c89ca4b4-24a1-481a-a666-50fedaa07231",
+      "alternativeTileIds" : "d3ac5c35-4ff3-4a2d-b83b-39aa36432e18,099902cd-c8c4-4a0a-a554-8bc4e22f41ce,402b9678-fe86-4f66-adc1-737fe6a97318",
+      "output" : "/JCheckAge2.java:11: error: cannot find symbol\n\t\twhile ( ! processed ) {\n\t\t          ^\n  symbol:   variable processed\n  location: class JCheckAge2\n/JCheckAge2.java:12: error: cannot find symbol\n\t            processed = true;\n\t            ^\n  symbol:   variable processed\n  location: class JCheckAge2\n2 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "c733e249-fc65-4d46-b64a-fe5ed5d674d7",
+      "alternativeTileIds" : "d3ac5c35-4ff3-4a2d-b83b-39aa36432e18,402b9678-fe86-4f66-adc1-737fe6a97318,099902cd-c8c4-4a0a-a554-8bc4e22f41ce",
+      "output" : "/JCheckAge2.java:11: error: cannot find symbol\n\t\twhile ( ! processed ) {\n\t\t          ^\n  symbol:   variable processed\n  location: class JCheckAge2\n1 error\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "7c445c20-2ea2-40c3-975f-ae2b3aa3031f",
+      "alternativeTileIds" : "402b9678-fe86-4f66-adc1-737fe6a97318,099902cd-c8c4-4a0a-a554-8bc4e22f41ce,d3ac5c35-4ff3-4a2d-b83b-39aa36432e18",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n3 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "0a79959c-26d2-4add-ba1d-5d897498ad98",
+      "alternativeTileIds" : "099902cd-c8c4-4a0a-a554-8bc4e22f41ce,402b9678-fe86-4f66-adc1-737fe6a97318,d3ac5c35-4ff3-4a2d-b83b-39aa36432e18",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n3 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "5b9392de-991c-4634-8d86-208fa2a70b3d",
+      "alternativeTileIds" : "099902cd-c8c4-4a0a-a554-8bc4e22f41ce,d3ac5c35-4ff3-4a2d-b83b-39aa36432e18,402b9678-fe86-4f66-adc1-737fe6a97318",
+      "output" : "/JCheckAge2.java:11: error: cannot find symbol\n\t            processed = true;\n\t            ^\n  symbol:   variable processed\n  location: class JCheckAge2\n/JCheckAge2.java:12: error: cannot find symbol\n\t\twhile ( ! processed ) {\n\t\t          ^\n  symbol:   variable processed\n  location: class JCheckAge2\n2 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "cc556428-7bb6-471e-981a-4eadeb00f3dd",
+      "alternativeTileIds" : "db876841-916e-470d-ad9c-01f2117c4065,d06e3289-6cc9-441c-bdf6-ec90a95bedfe,402b9678-fe86-4f66-adc1-737fe6a97318",
+      "output" : "/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n1 error\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "62389811-503b-413a-b2e2-ae1dc7f701c4",
+      "alternativeTileIds" : "db876841-916e-470d-ad9c-01f2117c4065,402b9678-fe86-4f66-adc1-737fe6a97318,d06e3289-6cc9-441c-bdf6-ec90a95bedfe",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "8466cca3-718e-4210-9323-0f5b87925a22",
+      "alternativeTileIds" : "402b9678-fe86-4f66-adc1-737fe6a97318,db876841-916e-470d-ad9c-01f2117c4065,d06e3289-6cc9-441c-bdf6-ec90a95bedfe",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "58be6533-b461-4c1e-8e4b-09ac9826fdcd",
+      "alternativeTileIds" : "402b9678-fe86-4f66-adc1-737fe6a97318,d06e3289-6cc9-441c-bdf6-ec90a95bedfe,db876841-916e-470d-ad9c-01f2117c4065",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "5ee614e9-6c8d-48c7-a718-5753e66af5dc",
+      "alternativeTileIds" : "d06e3289-6cc9-441c-bdf6-ec90a95bedfe,402b9678-fe86-4f66-adc1-737fe6a97318,db876841-916e-470d-ad9c-01f2117c4065",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "4b693ede-15f3-4648-b836-d0d624fb522d",
+      "alternativeTileIds" : "d06e3289-6cc9-441c-bdf6-ec90a95bedfe,db876841-916e-470d-ad9c-01f2117c4065,402b9678-fe86-4f66-adc1-737fe6a97318",
+      "output" : "/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n1 error\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "2a012a84-3709-4ad2-898a-892194976614",
+      "alternativeTileIds" : "d3ac5c35-4ff3-4a2d-b83b-39aa36432e18,d06e3289-6cc9-441c-bdf6-ec90a95bedfe,402b9678-fe86-4f66-adc1-737fe6a97318",
+      "output" : "/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n1 error\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "6437a791-3eb8-4d87-8a95-a12771b75b2e",
+      "alternativeTileIds" : "d3ac5c35-4ff3-4a2d-b83b-39aa36432e18,402b9678-fe86-4f66-adc1-737fe6a97318,d06e3289-6cc9-441c-bdf6-ec90a95bedfe",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "695557d1-892c-4bfc-88a0-c786af8b7098",
+      "alternativeTileIds" : "402b9678-fe86-4f66-adc1-737fe6a97318,d3ac5c35-4ff3-4a2d-b83b-39aa36432e18,d06e3289-6cc9-441c-bdf6-ec90a95bedfe",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "7625ee4c-0baf-4930-b18a-5653056708b1",
+      "alternativeTileIds" : "402b9678-fe86-4f66-adc1-737fe6a97318,d06e3289-6cc9-441c-bdf6-ec90a95bedfe,d3ac5c35-4ff3-4a2d-b83b-39aa36432e18",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "e4c2d154-fc20-473b-b6ec-efd425a36bce",
+      "alternativeTileIds" : "d06e3289-6cc9-441c-bdf6-ec90a95bedfe,402b9678-fe86-4f66-adc1-737fe6a97318,d3ac5c35-4ff3-4a2d-b83b-39aa36432e18",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "a4217053-d98e-43b2-91d4-8a8561a41f5c",
+      "alternativeTileIds" : "d06e3289-6cc9-441c-bdf6-ec90a95bedfe,d3ac5c35-4ff3-4a2d-b83b-39aa36432e18,402b9678-fe86-4f66-adc1-737fe6a97318",
+      "output" : "/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n1 error\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "3f995b79-453c-44fa-a693-7e00f9d33b7e",
+      "alternativeTileIds" : "099902cd-c8c4-4a0a-a554-8bc4e22f41ce,d06e3289-6cc9-441c-bdf6-ec90a95bedfe,402b9678-fe86-4f66-adc1-737fe6a97318",
+      "output" : "/JCheckAge2.java:11: error: cannot find symbol\n\t            processed = true;\n\t            ^\n  symbol:   variable processed\n  location: class JCheckAge2\n/JCheckAge2.java:12: error: cannot find symbol\nif ( lst.length  > 1 ) {\n     ^\n  symbol:   variable lst\n  location: class JCheckAge2\n2 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "eaba3ed8-5d4f-4f24-94b5-6213229db70c",
+      "alternativeTileIds" : "099902cd-c8c4-4a0a-a554-8bc4e22f41ce,402b9678-fe86-4f66-adc1-737fe6a97318,d06e3289-6cc9-441c-bdf6-ec90a95bedfe",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n3 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "10a04e37-2b70-4dda-911e-6227839dc9a9",
+      "alternativeTileIds" : "402b9678-fe86-4f66-adc1-737fe6a97318,099902cd-c8c4-4a0a-a554-8bc4e22f41ce,d06e3289-6cc9-441c-bdf6-ec90a95bedfe",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n3 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "7ab37292-3439-4a85-a7f3-b6f82fce8b5c",
+      "alternativeTileIds" : "402b9678-fe86-4f66-adc1-737fe6a97318,d06e3289-6cc9-441c-bdf6-ec90a95bedfe,099902cd-c8c4-4a0a-a554-8bc4e22f41ce",
+      "output" : "/JCheckAge2.java:12: error: cannot find symbol\nif ( lst.length  > 1 ) {\n     ^\n  symbol:   variable lst\n  location: class JCheckAge2\n1 error\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "05019c73-e03c-4b97-8b3d-98c2b8cceb7b",
+      "alternativeTileIds" : "d06e3289-6cc9-441c-bdf6-ec90a95bedfe,402b9678-fe86-4f66-adc1-737fe6a97318,099902cd-c8c4-4a0a-a554-8bc4e22f41ce",
+      "output" : "/JCheckAge2.java:11: error: cannot find symbol\nif ( lst.length  > 1 ) {\n     ^\n  symbol:   variable lst\n  location: class JCheckAge2\n1 error\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "c919fca5-6551-4970-ab6a-3e93d22a35cd",
+      "alternativeTileIds" : "d06e3289-6cc9-441c-bdf6-ec90a95bedfe,099902cd-c8c4-4a0a-a554-8bc4e22f41ce,402b9678-fe86-4f66-adc1-737fe6a97318",
+      "output" : "/JCheckAge2.java:11: error: cannot find symbol\nif ( lst.length  > 1 ) {\n     ^\n  symbol:   variable lst\n  location: class JCheckAge2\n/JCheckAge2.java:12: error: cannot find symbol\n\t            processed = true;\n\t            ^\n  symbol:   variable processed\n  location: class JCheckAge2\n2 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "1712cf70-66b3-4f25-b80c-78e6f4bb7b88",
+      "alternativeTileIds" : "db876841-916e-470d-ad9c-01f2117c4065,e4d64fc3-815f-4100-af51-d1f49e56e440,402b9678-fe86-4f66-adc1-737fe6a97318",
+      "output" : "/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n1 error\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "35da0002-a2ad-4944-b96c-3b1ff639eaa1",
+      "alternativeTileIds" : "db876841-916e-470d-ad9c-01f2117c4065,402b9678-fe86-4f66-adc1-737fe6a97318,e4d64fc3-815f-4100-af51-d1f49e56e440",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "e861b4b1-019f-4088-957c-e46ba39faedb",
+      "alternativeTileIds" : "402b9678-fe86-4f66-adc1-737fe6a97318,db876841-916e-470d-ad9c-01f2117c4065,e4d64fc3-815f-4100-af51-d1f49e56e440",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "4705183b-b40f-4cc3-9654-d409e286a6b4",
+      "alternativeTileIds" : "402b9678-fe86-4f66-adc1-737fe6a97318,e4d64fc3-815f-4100-af51-d1f49e56e440,db876841-916e-470d-ad9c-01f2117c4065",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "a1de617d-30d5-4b03-a126-2abcb8983c82",
+      "alternativeTileIds" : "e4d64fc3-815f-4100-af51-d1f49e56e440,402b9678-fe86-4f66-adc1-737fe6a97318,db876841-916e-470d-ad9c-01f2117c4065",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "08944444-b357-495a-9421-16cf19caf9ec",
+      "alternativeTileIds" : "e4d64fc3-815f-4100-af51-d1f49e56e440,db876841-916e-470d-ad9c-01f2117c4065,402b9678-fe86-4f66-adc1-737fe6a97318",
+      "output" : "/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n1 error\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "78a23c83-e00f-43bd-b66b-46a72d1d2f0d",
+      "alternativeTileIds" : "d3ac5c35-4ff3-4a2d-b83b-39aa36432e18,e4d64fc3-815f-4100-af51-d1f49e56e440,402b9678-fe86-4f66-adc1-737fe6a97318",
+      "output" : "/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n1 error\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "17486d1b-bf09-4599-a74c-93e2e69bbd45",
+      "alternativeTileIds" : "d3ac5c35-4ff3-4a2d-b83b-39aa36432e18,402b9678-fe86-4f66-adc1-737fe6a97318,e4d64fc3-815f-4100-af51-d1f49e56e440",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "c62adfc6-0a97-40b9-9d2c-49471c967358",
+      "alternativeTileIds" : "402b9678-fe86-4f66-adc1-737fe6a97318,d3ac5c35-4ff3-4a2d-b83b-39aa36432e18,e4d64fc3-815f-4100-af51-d1f49e56e440",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "13f09046-3a01-4808-8c65-b296e47d54c8",
+      "alternativeTileIds" : "402b9678-fe86-4f66-adc1-737fe6a97318,e4d64fc3-815f-4100-af51-d1f49e56e440,d3ac5c35-4ff3-4a2d-b83b-39aa36432e18",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "5eefd82f-b299-47f1-8c4f-028b7fc5ff5a",
+      "alternativeTileIds" : "e4d64fc3-815f-4100-af51-d1f49e56e440,402b9678-fe86-4f66-adc1-737fe6a97318,d3ac5c35-4ff3-4a2d-b83b-39aa36432e18",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "1a35fc0b-3fa3-4265-bf1e-2f07246349f5",
+      "alternativeTileIds" : "e4d64fc3-815f-4100-af51-d1f49e56e440,d3ac5c35-4ff3-4a2d-b83b-39aa36432e18,402b9678-fe86-4f66-adc1-737fe6a97318",
+      "output" : "/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n1 error\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "dd64e31f-819a-4037-bebb-18cc016e896e",
+      "alternativeTileIds" : "099902cd-c8c4-4a0a-a554-8bc4e22f41ce,e4d64fc3-815f-4100-af51-d1f49e56e440,402b9678-fe86-4f66-adc1-737fe6a97318",
+      "output" : "/JCheckAge2.java:11: error: cannot find symbol\n\t            processed = true;\n\t            ^\n  symbol:   variable processed\n  location: class JCheckAge2\n/JCheckAge2.java:12: error: cannot find symbol\nif ( ! processed ) {\n       ^\n  symbol:   variable processed\n  location: class JCheckAge2\n2 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "b271eb2c-b7cd-4077-8574-bd44a884f9bb",
+      "alternativeTileIds" : "099902cd-c8c4-4a0a-a554-8bc4e22f41ce,402b9678-fe86-4f66-adc1-737fe6a97318,e4d64fc3-815f-4100-af51-d1f49e56e440",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n3 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "51284533-707e-4bc3-89bc-a778d5af2dc2",
+      "alternativeTileIds" : "402b9678-fe86-4f66-adc1-737fe6a97318,099902cd-c8c4-4a0a-a554-8bc4e22f41ce,e4d64fc3-815f-4100-af51-d1f49e56e440",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n3 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "53b0c56f-a161-4a39-b2e4-a243c5340159",
+      "alternativeTileIds" : "402b9678-fe86-4f66-adc1-737fe6a97318,e4d64fc3-815f-4100-af51-d1f49e56e440,099902cd-c8c4-4a0a-a554-8bc4e22f41ce",
+      "output" : "Enter the name and age, separated by a colon:\nError! Separate the name and age by a colon.\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "2e3920df-b24a-4b6f-872e-4f1fbe654bf6",
+      "alternativeTileIds" : "e4d64fc3-815f-4100-af51-d1f49e56e440,402b9678-fe86-4f66-adc1-737fe6a97318,099902cd-c8c4-4a0a-a554-8bc4e22f41ce",
+      "output" : "/JCheckAge2.java:11: error: cannot find symbol\nif ( ! processed ) {\n       ^\n  symbol:   variable processed\n  location: class JCheckAge2\n1 error\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "0b7aecd3-a431-40e6-b431-0c521adc475f",
+      "alternativeTileIds" : "e4d64fc3-815f-4100-af51-d1f49e56e440,099902cd-c8c4-4a0a-a554-8bc4e22f41ce,402b9678-fe86-4f66-adc1-737fe6a97318",
+      "output" : "/JCheckAge2.java:11: error: cannot find symbol\nif ( ! processed ) {\n       ^\n  symbol:   variable processed\n  location: class JCheckAge2\n/JCheckAge2.java:12: error: cannot find symbol\n\t            processed = true;\n\t            ^\n  symbol:   variable processed\n  location: class JCheckAge2\n2 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "bf999d64-d617-41cf-8809-1f6df13801c8",
+      "alternativeTileIds" : "d06e3289-6cc9-441c-bdf6-ec90a95bedfe,e4d64fc3-815f-4100-af51-d1f49e56e440,402b9678-fe86-4f66-adc1-737fe6a97318",
+      "output" : "/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n1 error\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "e27c9805-3cfb-48d5-b90b-f8372a9f5d5d",
+      "alternativeTileIds" : "d06e3289-6cc9-441c-bdf6-ec90a95bedfe,402b9678-fe86-4f66-adc1-737fe6a97318,e4d64fc3-815f-4100-af51-d1f49e56e440",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "c30eea33-452f-4469-a44e-e82ac54e94db",
+      "alternativeTileIds" : "402b9678-fe86-4f66-adc1-737fe6a97318,d06e3289-6cc9-441c-bdf6-ec90a95bedfe,e4d64fc3-815f-4100-af51-d1f49e56e440",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "3f7e36fc-403a-4fe1-a6c1-2ae8b56ac13d",
+      "alternativeTileIds" : "402b9678-fe86-4f66-adc1-737fe6a97318,e4d64fc3-815f-4100-af51-d1f49e56e440,d06e3289-6cc9-441c-bdf6-ec90a95bedfe",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "e468e456-363d-411f-9ffd-5fb9f5fcae58",
+      "alternativeTileIds" : "e4d64fc3-815f-4100-af51-d1f49e56e440,402b9678-fe86-4f66-adc1-737fe6a97318,d06e3289-6cc9-441c-bdf6-ec90a95bedfe",
+      "output" : "/JCheckAge2.java:29: error: 'catch' without 'try'\n\t\t\tcatch ( ArrayIndexOutOfBoundsException ex ) {\n\t\t\t^\n/JCheckAge2.java:31: error: 'catch' without 'try'\n\t\t\t} catch ( NumberFormatException ex) {\n\t\t\t  ^\n/JCheckAge2.java:18: error: 'try' without 'catch', 'finally' or resource declarations\n\t\t\ttry {\n\t\t\t^\n/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n4 errors\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    }, {
+      "id" : "3a3923b4-61b9-4b5e-9b75-f43675adf304",
+      "alternativeTileIds" : "e4d64fc3-815f-4100-af51-d1f49e56e440,d06e3289-6cc9-441c-bdf6-ec90a95bedfe,402b9678-fe86-4f66-adc1-737fe6a97318",
+      "output" : "/JCheckAge2.java:36: error: reached end of file while parsing\n}\n ^\n1 error\n",
+      "userInput" : "Johnny15 Johnny:fiftheen Johnny:15"
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

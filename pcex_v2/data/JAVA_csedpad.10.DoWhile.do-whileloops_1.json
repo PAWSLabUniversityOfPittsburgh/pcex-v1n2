@@ -1,0 +1,594 @@
+{
+  "id" : "a2516aec-f071-4350-a577-e3b4710d9f68",
+  "language" : "JAVA",
+  "activityName" : "csedpad.10.DoWhile.do-whileloops_1",
+  "activityGoals" : [ {
+    "id" : "a9024220-387f-475d-bf98-b1cd6f32b013",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.10.DoWhile.do-whileloops_1",
+    "fileName" : "TotalNumbers.java",
+    "goalDescription" : "Repeatedly prompt the user for a number between 0 and 9 until the user enters -1. Each time the user enters a number (other than -1) display the subtotal of the numbers entered so far. When the user enters -1, display the grand total of all the numbers entered.",
+    "correctOutput" : "java.util.NoSuchElementException\njava.base/java.util.Scanner.throwFor(Scanner.java:937)\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "96b55211-e17f-4f3b-858c-ccaf2ab91b33",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "33c3db59-7229-4728-9773-73cd6aba458f",
+      "number" : 2,
+      "content" : "public class TotalNumbers {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "4d934fb8-9991-40e0-a052-5291f0c360ca",
+      "number" : 3,
+      "content" : "    public static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e57d6623-d2fc-4076-8f03-4ac735b20d4c",
+      "number" : 4,
+      "content" : "//Declare and initialize a variable for storing user input (number) and a variable for storing a running total (total), and instantiate a Scanner object for accepting user input (scan).",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "579e4a58-bc42-4bf2-bd10-f541c13c373c",
+      "number" : 5,
+      "content" : "        int number = 0;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "51e574fe-9f05-404c-8812-de0fc9183e9b",
+      "number" : 6,
+      "content" : "        int total = 0;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "234756b0-849a-40b4-b1c4-6ac1e9623495",
+      "number" : 7,
+      "content" : "        Scanner scan = new Scanner(System.in);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5b8e8775-b370-4e7b-969d-bcd8f4c20fa2",
+      "number" : 8,
+      "content" : "//Repeatedly prompt the user to input a number from 0 to 9 (or -1 to quit), and add the number to the running total.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6f007d9c-eff0-403b-a57f-232abf197209",
+      "number" : 9,
+      "content" : "        do {",
+      "commentList" : [ "Unlike while and for loops, the body of a do-while loop executes first, before a conditional is checked." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a2d6f004-7665-470f-94dd-dc8a7469c3a3",
+      "number" : 10,
+      "content" : "            System.out.print(\"\\nEnter an integer value between 0 and 9 (or -1 to quit): \");",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "fc375803-ce4e-4877-b6bd-02c2d38e93ac",
+      "number" : 11,
+      "content" : "            number = scan.nextInt();",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "d6b1dc07-f171-4a1d-b062-39c687cf3d57",
+      "number" : 12,
+      "content" : "            if (number >= 0 && number <= 9) {",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "e7b32335-ed72-4193-a84b-2b1deb1a30e0",
+      "number" : 13,
+      "content" : "                total += number;",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "20dac30b-5ce1-4754-a65e-680e4ff181ca",
+      "number" : 14,
+      "content" : "                System.out.println(\"\\nSubtotal: \" + total);",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "7531d940-248e-4ddf-aeb0-2da650646505",
+      "number" : 15,
+      "content" : "            } else if (number < -1 || number > 9) {",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "198fa4c9-efd4-44c7-b9a9-ed1bb8157df5",
+      "number" : 16,
+      "content" : "                System.out.println(\"\\nError: Invalid input, try again\");",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "4d9714a0-a8f9-47f7-8991-cdd32046bc0e",
+      "number" : 17,
+      "content" : "            }",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "7026c9e4-8312-4545-ab78-9ab1560a4bb0",
+      "number" : 18,
+      "content" : "        } while (number != -1);",
+      "commentList" : [ "Check the conditional (number != -1), and if it evaluates to true, repeat the loop body; otherwise, if it evaluates to false, drop out of the loop. Note that a semicolon (;) must be placed on the end of a do-while loop -- it is easy to forget!" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "95e36efa-a583-4e06-b943-0e7b1ad06afe",
+      "number" : 19,
+      "content" : "        scan.close();",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "047fb758-7778-4247-bc75-c1a54bc86e60",
+      "number" : 20,
+      "content" : "//Display the grand total of the numbers entered by the user.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f79ddb8a-baf9-4e70-8d84-291cd789564e",
+      "number" : 21,
+      "content" : "        System.out.println(\"\\nGrand Total: \" + total);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "40354dd8-a0e0-4c71-886d-9637a9b74bd0",
+      "number" : 22,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "9f84f476-54e8-42d6-9400-6ef800738f17",
+      "number" : 23,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "bbecc482-df38-46a4-b7ac-ff123a244de5",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.10.DoWhile.do-whileloops_1",
+    "fileName" : "TiniestCommandLineCalculator.java",
+    "goalDescription" : "The world's tiniest command-line calculator. Repeatedly prompt the user for a command (add, sub, or exit). The add command increments an accumulator by 1. The sub command decrements the accumulator by 1. The exit command terminates the program. The state of the accumulator is printed whenever its value is updated.",
+    "correctOutput" : "java.util.NoSuchElementException\njava.base/java.util.Scanner.throwFor(Scanner.java:937)\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "b6dc8dff-c42f-4003-9e9a-b1b7f4348053",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c5600a64-2a6d-4b88-a0e3-642657230426",
+      "number" : 2,
+      "content" : "public class TiniestCommandLineCalculator {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "65533d1e-d605-46c2-83ea-260c96d3be6a",
+      "number" : 3,
+      "content" : "    public static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "2b1a0459-67f5-43aa-bbe7-b2dfd204d193",
+      "number" : 4,
+      "content" : "//Declare and initialize constant variables that hold the various commands accepted by the program.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d614a7db-3924-41b7-b83d-60e9f5ad6530",
+      "number" : 5,
+      "content" : "        final String ADD_CMD = \"add\";",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "77a10ee6-dcf7-4810-b94d-3dcc277f7790",
+      "number" : 6,
+      "content" : "        final String SUB_CMD = \"sub\";",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9c0b7525-eacf-4f93-aaf4-5b8b06dcb813",
+      "number" : 7,
+      "content" : "        final String EXIT_CMD = \"exit\";",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "150a3be7-5c31-487d-bf5f-45f4b4ddfc1d",
+      "number" : 8,
+      "content" : "//Declare and initialize a variable to store the state of the accumulator and a scanner object to retrieve user input.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "df598a88-31ac-4583-acf2-ea01a6d1612f",
+      "number" : 9,
+      "content" : "        int accumulator = 0;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "33d4abb4-f073-4c11-b59a-76d1d17ae023",
+      "number" : 10,
+      "content" : "        Scanner scan = new Scanner(System.in);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "89fdd34d-b8df-4c68-9b7f-1d5edb3fc2df",
+      "number" : 11,
+      "content" : "//Print a welcome message.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7f747262-37e3-44b7-9057-963670dd297b",
+      "number" : 12,
+      "content" : "        System.out.println(\"\");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ac409c52-3a43-42c3-9c3a-3e2c92a8b6b0",
+      "number" : 13,
+      "content" : "        System.out.println(\"Welcome to the world's tiniest command-line calculator!\");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "dd05ce6c-c10a-4584-afa3-4d8465458f5e",
+      "number" : 14,
+      "content" : "        System.out.println(\"\");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9d5ff03c-d74d-48b7-8fbe-31faae0f343b",
+      "number" : 15,
+      "content" : "        System.out.println(\"This program understands three commands:\");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "dcef6c8f-74e3-451a-be40-300bbf6a6fb3",
+      "number" : 16,
+      "content" : "        System.out.println(\"\");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "aaaeeb4d-b52a-43a4-b2f3-5a8a6d3f8ef6",
+      "number" : 17,
+      "content" : "        System.out.println(\"- add (to add 1 to the accumulator),\");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5a3d1aef-35f9-4b0b-a989-aed6936619b1",
+      "number" : 18,
+      "content" : "        System.out.println(\"- sub (to subtract 1 from the accumulator), and\");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ff9400d6-0eac-428f-855f-53770ee83f24",
+      "number" : 19,
+      "content" : "        System.out.println(\"- exit (to quit the program).\");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5ca67d10-17c6-4ef1-9727-cdc801612542",
+      "number" : 20,
+      "content" : "        System.out.println(\"\");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3064eb4c-832c-4a9d-93a5-0f771088c7f9",
+      "number" : 21,
+      "content" : "        System.out.println(\"Time to start calculating!\");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f2091080-733d-4807-b13e-07905fc4c774",
+      "number" : 22,
+      "content" : "//Repeatedly print the state of accumulator, prompt the user for a command (add, sub, or exit), and process the command.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e42a1167-f85c-44a9-bcc5-eee3a1e27d89",
+      "number" : 23,
+      "content" : "        do {",
+      "commentList" : [ "Unlike while and for loops, the body of a do-while loop executes first, before a conditional is checked." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "93b77be7-0599-48cd-b579-1bfba2421806",
+      "number" : 24,
+      "content" : "            System.out.println(\"\");",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "43f969d5-c0c9-4d32-a47a-7581b2116107",
+      "number" : 25,
+      "content" : "            System.out.println(accumulator);",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "feeac61b-033e-4a7e-81cd-5a23e24aa672",
+      "number" : 26,
+      "content" : "            System.out.println(\"\");",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "eb4a4190-ee1c-4dc6-bea3-aeaf04fb6edc",
+      "number" : 27,
+      "content" : "            System.out.print(\"~> \");",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "54ede994-ea8b-4073-96c7-d7ac4ac83754",
+      "number" : 28,
+      "content" : "            String command = scan.next();",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "d202babd-e395-4b23-b8bc-a29902e45a9e",
+      "number" : 29,
+      "content" : "            if (command.equals(ADD_CMD)) {",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "c0a76a93-db40-4c0a-a582-74d48b3ca99a",
+      "number" : 30,
+      "content" : "                accumulator++;",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "92f65d9a-4328-42a9-ab22-7156d80ea4db",
+      "number" : 31,
+      "content" : "            } else if (command.equals(SUB_CMD)) {",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "53c48617-f424-4c59-a5f9-6ca46a47bc07",
+      "number" : 32,
+      "content" : "                accumulator--;",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "6f838533-8d83-4f35-bbf4-4cac8a106aa2",
+      "number" : 33,
+      "content" : "            } else if (command.equals(EXIT_CMD)) {",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "845da902-5ae3-478e-8335-dd9a6de1df4c",
+      "number" : 34,
+      "content" : "                break;",
+      "commentList" : [ "When a break statement in a loop body is executed, it causes execution to drop out of the loop." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "da8e2f38-ca92-440a-93d5-d2870ceeadac",
+      "number" : 35,
+      "content" : "            } else {",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "7fdec20e-d5c7-4ed4-8624-0106e873e848",
+      "number" : 36,
+      "content" : "                System.out.println(\"Error: \\'\" + command + \"\\' is not a valid command\");",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "9ec7fb33-8794-4e3b-a34c-e5e377db8689",
+      "number" : 37,
+      "content" : "            }",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "43b3179b-4200-407a-985c-3f71914d8f81",
+      "number" : 38,
+      "content" : "        } while (true);",
+      "commentList" : [ "The conditional expression for this do-while loop is true, and that means that the condition will always be true and the execution will always jump back to the top of the loop body. What prevents this code from always executing in an infinite loop is the break statement in the loop body. Note that a semicolon (;) must be placed on the end of a do-while loop -- it is easy to forget!" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2d958f51-f904-4520-856b-0757db131ea7",
+      "number" : 39,
+      "content" : "        scan.close();",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "947a89f9-6a3a-42f6-9237-01de7132d7d1",
+      "number" : 40,
+      "content" : "//Display a goodbye message.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "db9130be-ed71-448a-a073-0baae4c71eb5",
+      "number" : 41,
+      "content" : "        System.out.println(\"\\nThank you for using the world's tiniest command-line calculator.\\nGoodbye!\");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0f1ac57f-fcc8-443d-b01c-af55ef0a9d82",
+      "number" : 42,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "1e95e95b-a2b1-42e1-8c66-3e5882a1341a",
+      "number" : 43,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "60bce1f1-7438-48d5-b9f0-281443b4f575",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.10.DoWhile.do-whileloops_1",
+    "fileName" : "FindHighAndLowScores.java",
+    "goalDescription" : "Given a collection of test scores with values between 0 and 100, find and display the low and high scores on the test.",
+    "correctOutput" : "\nLow Score: 25\nHigh Score: 95\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "64a8076b-3cfe-4d0e-b523-ed849b6d5059",
+      "number" : 1,
+      "content" : "public class FindHighAndLowScores {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "640012cb-c364-4d40-8e69-71f773c464ed",
+      "number" : 2,
+      "content" : "    public static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e2957e33-70ba-4c1d-a6be-77dd7e815978",
+      "number" : 3,
+      "content" : "//Declare and initialize a constant array of integers (SCORES) that contains the student scores on the test.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "060abbbd-699e-437e-acb1-287e1e7af06f",
+      "number" : 4,
+      "content" : "        final int SCORES[] = { 41, 80, 47, 38, 59, 74, 56, 37, 85, 27, 49, 61, 25, 81, 95 };",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "fcbe386a-3674-40db-8be8-946aa1aa8228",
+      "number" : 5,
+      "content" : "//Declare and initialize three variables, one to hold the lowest score found so far (low_score), one to hold the highest score found so far (high_score), and one to hold the current array index (i).",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "51f20c19-3082-4e61-8f22-12d0ad0e415e",
+      "number" : 6,
+      "content" : "        int low_score = 100;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3a2f989d-2761-4187-9699-63d1c270afad",
+      "number" : 7,
+      "content" : "        int high_score = 0;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "bbd4b150-7d56-4df1-aea4-a14421e284e9",
+      "number" : 8,
+      "content" : "        int i = 0;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6958c845-1da0-46a8-b18d-8df456e20fc3",
+      "number" : 9,
+      "content" : "//Iterate through the array of scores and record the lowest score and the highest score found.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a4796e0b-b508-4ed8-8eec-ee324cf3e4b2",
+      "number" : 10,
+      "content" : "        do {",
+      "commentList" : [ "Unlike while and for loops, the body of a do-while loop executes first, before a conditional is checked." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f71e90be-913c-48c9-b02d-ef8006d66674",
+      "number" : 11,
+      "content" : "            if (SCORES[i] < low_score) {",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "df872d67-ee5c-43f9-8c9e-95129842cf93",
+      "number" : 12,
+      "content" : "                low_score = SCORES[i];",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "db6f6792-7cff-4e7b-a5cf-39463f63af04",
+      "number" : 13,
+      "content" : "            }",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "964d7741-9b4f-4bcf-b1a5-7378c50bbb18",
+      "number" : 14,
+      "content" : "            if (SCORES[i] > high_score) {",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "5bcff87a-8b9e-4bf8-81bf-5cf5ab1ab3ea",
+      "number" : 15,
+      "content" : "                high_score = SCORES[i];",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "5ca30c3d-e8d8-4448-a48c-9fe608de04d0",
+      "number" : 16,
+      "content" : "            }",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "ba144227-3154-4957-b935-5a7a6394cc6e",
+      "number" : 17,
+      "content" : "            i++;",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "e3154721-14c2-46c5-9886-f852ca119926",
+      "number" : 18,
+      "content" : "        } while (i < SCORES.length);",
+      "commentList" : [ "Check the conditional (i < SCORES.length), and if it evaluates to true, repeat the loop body; otherwise, if it evaluates to false, drop out of the loop. Note that a semicolon (;) must be placed on the end of a do-while loop -- it is easy to forget!" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c25d8f24-d1b6-405e-b86b-fd0dad142b90",
+      "number" : 19,
+      "content" : "//Print the lowest score and the highest score (now held by low_score and high_score, respectively).",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c257a2f7-3b7e-467e-ae41-a675b69b01ee",
+      "number" : 20,
+      "content" : "        System.out.println(\"\");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "58f56712-5184-4436-94a0-f9238a810893",
+      "number" : 21,
+      "content" : "        System.out.println(\"Low Score: \" + low_score);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f97c7965-a8ad-479c-82a0-f7e50d976aed",
+      "number" : 22,
+      "content" : "        System.out.println(\"High Score: \" + high_score);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c304eb5e-e256-4653-9149-8c09650152f9",
+      "number" : 23,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d16cfc6d-3c68-4697-a6b2-3d900062f394",
+      "number" : 24,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

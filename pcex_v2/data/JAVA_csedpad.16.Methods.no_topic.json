@@ -1,0 +1,88 @@
+{
+  "id" : "44de398a-a463-4532-908f-b6681ded3eed",
+  "language" : "JAVA",
+  "activityName" : "csedpad.16.Methods.no_topic",
+  "activityGoals" : [ {
+    "id" : "10db3fd9-59ca-4921-8e17-0684a14a44e9",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.16.Methods.no_topic",
+    "fileName" : "Calculate.java",
+    "goalDescription" : "You are given a side of a cube. By using methods in Java, you have to calculate the volume of the cube.",
+    "correctOutput" : "125\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "2c72f211-55bd-4024-9976-82aa03f567ce",
+      "number" : 1,
+      "content" : "    public class Calculate{",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0745992d-9eb8-4148-991e-97c19ce8a6bb",
+      "number" : 2,
+      "content" : "//Call the method cube to calculate the volume of a cube from its given side. Then print the result to the console.",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "9f1132e6-77d2-46a0-ae32-a71dd7150840",
+      "number" : 3,
+      "content" : "        public static int cube(int x){",
+      "commentList" : [ "Create a method called Cube that returns an integer and takes an integer x as a parameter." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d65d7672-d379-46dd-8c57-f29d4f993f01",
+      "number" : 4,
+      "content" : "            return x*x*x;  ",
+      "commentList" : [ "Return the value of x^3." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "59dd4a3b-9542-4864-b967-fe13d7974921",
+      "number" : 5,
+      "content" : "        }  ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "7e132327-8e66-448d-a420-9b3ccc5aaf6a",
+      "number" : 6,
+      "content" : "//Call the method cube to calculate the volume of a cube from its given side. Then print the result in the console.",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e7147899-eac7-408d-b9cc-68452f70f218",
+      "number" : 7,
+      "content" : "        public static void main(String args[]){  ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b0f897d8-d085-4a91-a85e-0ce7d8b26bdc",
+      "number" : 8,
+      "content" : "            int result = Calculate.cube(5);  ",
+      "commentList" : [ "Call the method 'cube' with the parameter x = 5. Store the returned value in a variable called 'result'." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "75eb7991-f902-46d7-bb0e-acf683cdf906",
+      "number" : 9,
+      "content" : "            System.out.println(result);  ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d16ef180-b583-4172-8c8d-f3d83d62e7f2",
+      "number" : 10,
+      "content" : "        } ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "94c95dd4-d7ac-4449-b24a-2cc95c76ad1c",
+      "number" : 11,
+      "content" : "    }  ",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

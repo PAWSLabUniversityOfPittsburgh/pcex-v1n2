@@ -1,0 +1,82 @@
+{
+  "id" : "a6a42e15-d9b5-4319-9021-b1389bd73aa4",
+  "language" : "JAVA",
+  "activityName" : "csedpad.04.StringClass.strings_1",
+  "activityGoals" : [ {
+    "id" : "ac0fb3e3-b4b8-41bd-a57b-0b152a86ae37",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.04.StringClass.strings_1",
+    "fileName" : "Concat.java",
+    "goalDescription" : "Given a first name and last name of a person, the program concatenates them to form a full name.",
+    "correctOutput" : "DavidBeckham\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "e9c1bde1-e96e-44b6-b88b-b2c485d092d1",
+      "number" : 1,
+      "content" : "public class Concat {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f683afff-927a-499f-b0d6-949ec2324e74",
+      "number" : 2,
+      "content" : "  public static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "9b72aca5-3297-4094-ba5e-f7ff5f543c7c",
+      "number" : 3,
+      "content" : "//Declare variables called firstName and lastName to hold the first name and last name of a person.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6bb1d2e9-3a92-4288-8171-305702e0cbce",
+      "number" : 4,
+      "content" : "    String firstName = \"David\";",
+      "commentList" : [ "String variable is declared using the keyword String. question_1: How is string variable declared? answer_1: String variable is declared using the keyword String." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "53760f33-c26f-44e7-a52f-45b2af2fb686",
+      "number" : 5,
+      "content" : "    String lastName = \"Beckham\";",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "57a8b16d-60e3-4240-a1ad-780ee4107f67",
+      "number" : 6,
+      "content" : "//Concatenate firstName and lastName to form a full name and prints the full name of a person.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "eb6139f8-a361-4169-ab5c-972243c95e0b",
+      "number" : 7,
+      "content" : "    String fullName = firstName.concat(lastName);",
+      "commentList" : [ "Concatenates  the variable lastName with  variable firstName. question_1: Please explain what the following code block does?. answer_1:  Concatenates  the variable lastName with  variable firstName." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e22833a7-cad7-4eab-affb-0d5f3e45c059",
+      "number" : 8,
+      "content" : "    System.out.println(fullName);",
+      "commentList" : [ "Prints the result of the concatenation. question_1: Please explain what the following code block does?. answer_1: Prints the result of the concatenation." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "bfd45679-f265-463f-a973-06c161432238",
+      "number" : 9,
+      "content" : "  }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "fcdae722-1857-4358-9b73-33efef069148",
+      "number" : 10,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

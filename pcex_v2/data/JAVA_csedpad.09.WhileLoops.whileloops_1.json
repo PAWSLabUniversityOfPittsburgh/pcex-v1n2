@@ -1,0 +1,312 @@
+{
+  "id" : "600b59dc-ba1c-41ad-bf1e-36c7cddfee41",
+  "language" : "JAVA",
+  "activityName" : "csedpad.09.WhileLoops.whileloops_1",
+  "activityGoals" : [ {
+    "id" : "0dd7c6f5-5ae6-485e-9474-e21a4318d7aa",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.09.WhileLoops.whileloops_1",
+    "fileName" : "whileLoopsSmallestDivisor.java",
+    "goalDescription" : "Construct a program that finds the smallest divisor (other than 1) of a positive number. For example, the smallest divisor of 4 is 2.",
+    "correctOutput" : "The smallest divisor of 15 is 3\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "69536de1-bd8a-467f-8952-3689411d3ee1",
+      "number" : 1,
+      "content" : "public class whileLoopsSmallestDivisor {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "3737a809-f30c-4800-8486-64a34e15c889",
+      "number" : 2,
+      "content" : "  public static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "bf87faa5-7fcc-4392-aedb-c151792fbf02",
+      "number" : 3,
+      "content" : "//Define needed variables.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0cc8f85a-696f-4462-8a81-9b07ff7276d4",
+      "number" : 4,
+      "content" : "\tint num = 15;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "76a9f8af-2cdd-412e-9363-7569f2616f87",
+      "number" : 5,
+      "content" : "\tint divisor = 2;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c5e272cc-2dc0-409d-a715-aa344ef96edf",
+      "number" : 6,
+      "content" : "//Find the smallest divisor of the number num. To find the smallest divisor of the number num, all values from 2 to the number itself are considered potential candidates and the first value in this range which proves to be a divisor is the smallest divisor.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0b2c9bdb-4af1-446b-9b65-046e2ddec4a0",
+      "number" : 7,
+      "content" : "\twhile (num % divisor != 0) {",
+      "commentList" : [ "The following loop runs as long as the rest of dividing num by divisor is different from zero. question_1: When does the following while loop end? answer_1: The following loop runs as long as the rest of dividing num by divisor is different from zero." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7c57e067-c95a-40a3-bf15-1fd155bbd169",
+      "number" : 8,
+      "content" : "    divisor += 1;",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "2061e9c5-0712-4919-bae9-a4b65029caec",
+      "number" : 9,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "fee42a4e-5a8c-433e-8183-d9cf17e65f78",
+      "number" : 10,
+      "content" : "//Print to standard output the smallest divisor of the number num.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ce94c6a6-8448-48f7-bfa4-7dc024f7c8ec",
+      "number" : 11,
+      "content" : "\tSystem.out.println(\"The smallest divisor of \" + num + \" is \" + divisor);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5d9dcc9d-c7da-4b90-9ec7-494d33b05281",
+      "number" : 12,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c19986c8-d448-46d8-a33a-7a644dfd8a36",
+      "number" : 13,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "3a8c1f02-58c7-4883-9550-2852fbbe1f66",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.09.WhileLoops.whileloops_1",
+    "fileName" : "whileLoopsBankOverdraft.java",
+    "goalDescription" : "Bank overdraft warning. We implement a computer program that monitors a bank account with an initial balance of $1,000 and from which a number of withdrawals are done each in the amount of $100. When balance drops below $150 a warning is displayed. When balance drops to 0 an bank overdraft message is displayed.",
+    "correctOutput" : "100 witdrawn from your account. New balance is 900.0.\n100 witdrawn from your account. New balance is 800.0.\n100 witdrawn from your account. New balance is 700.0.\n100 witdrawn from your account. New balance is 600.0.\n100 witdrawn from your account. New balance is 500.0.\n100 witdrawn from your account. New balance is 400.0.\n100 witdrawn from your account. New balance is 300.0.\n100 witdrawn from your account. New balance is 200.0.\n100 witdrawn from your account. New balance is 100.0.\nWarning: Low Balance of 100.0\n100 witdrawn from your account. New balance is 0.0.\nWarning: Low Balance of 0.0\n100 witdrawn from your account. New balance is -100.0.\nWarning: Low Balance of -100.0\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "9127b3de-7723-4a3c-8a10-aff85c21bcfe",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b7326eee-bf91-4b7e-a3fd-40085332fd61",
+      "number" : 2,
+      "content" : "public class whileLoopsBankOverdraft {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "35680afd-9dcf-469f-a17c-33997894e10f",
+      "number" : 3,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "da993f63-1e22-47bd-9937-030fb3ba8541",
+      "number" : 4,
+      "content" : "//Declare the initial bank account balance and overdraft threshold.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6f3b53b5-bef0-4b7c-ac85-2cabb1049bfd",
+      "number" : 5,
+      "content" : "\t\tfloat balance = 1000, lowBalanceThreshold = 150;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f77e1ee5-2cee-4584-a0cc-49db904057ee",
+      "number" : 6,
+      "content" : "\t\tint withdrawalAmount = 100;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "76adfaca-12c1-429a-9d59-c0cce46ad8bd",
+      "number" : 7,
+      "content" : "//While money are withdrawn from the account, the balance is checked and if the balance drops below the lowBalanceThreshold value a low balance message is being generated or an overdraft message is displayed if the balance is less than zero.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6c2946a0-1c52-407c-9de6-0c8f360c1bc0",
+      "number" : 8,
+      "content" : "\t\twhile (balance >= 0) {",
+      "commentList" : [ "The following loop withdraws money from the account as long as the balance is greater than or equal to zero. question_1: When does the following while loop end? answer_1: The following loop withdraws money from the account as long as the balance is greater than or equal to zero." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2d8a208e-35ca-4702-b6bb-33817dbb71dc",
+      "number" : 9,
+      "content" : "\t\t\tbalance = balance - withdrawalAmount;",
+      "commentList" : [ "The value of the balance variable is changed, which is critical to modifying the conditional expression of the while loop and eventually end the loop. question_1: Why is the following statement critical for the while loop to end? answer_1: The value of the balance variable is changed, which is critical to modifying the conditional expression of the while loop and eventually end the loop." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "7a7f5bf3-ed7a-49fd-a5f3-920682dae337",
+      "number" : 10,
+      "content" : "\t\t\tSystem.out.println(withdrawalAmount + \" witdrawn from your account. New balance is \" + balance + \".\");",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "4f10b228-9501-4395-86f2-5d4568f5ddc2",
+      "number" : 11,
+      "content" : "\t\t\tif (balance < lowBalanceThreshold)",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "f6a32871-89dd-478d-8ce7-e24881a51b45",
+      "number" : 12,
+      "content" : "\t\t\t\tSystem.out.println(\"Warning: Low Balance of \" + balance);",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "62b44512-7148-43a9-9973-354493fb915b",
+      "number" : 13,
+      "content" : "\t\t\telse if (balance < 0)",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "d5f97515-6268-44d8-8da8-65d8633795e8",
+      "number" : 14,
+      "content" : "\t\t\t\tSystem.out.println(\"Bank overdraft: Your balance is negative \" + balance);",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "164ddfe2-516e-41db-9b6b-6b5585454d85",
+      "number" : 15,
+      "content" : "\t\t}\t\t\t\t",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "03928b5f-eeb5-4fcf-95e5-a974543f8cea",
+      "number" : 16,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "ca825375-28f9-4e70-882c-3bb6f89899ce",
+      "number" : 17,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "94e12ed8-0ef2-4825-af78-e4dcdc00ef56",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.09.WhileLoops.whileloops_1",
+    "fileName" : "whileLoopsSum1to1000.java",
+    "goalDescription" : "Assume you have a list of 1,000 people in alphabetical order and you are assigned to collect from the first person on the list $1, from the second person $2, and so on fomr the 1,000th person you collect $1,000. How much money will you collect in total. This is equivalent to finding the sum of natural numbers from 1 to 1,000.",
+    "correctOutput" : "Sum = 500500\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "c0f4a554-5754-46bb-89cf-9b4c1786e884",
+      "number" : 1,
+      "content" : "public class whileLoopsSum1to1000 {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "95d678cc-3288-4161-a6d3-239133254599",
+      "number" : 2,
+      "content" : "  public static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "8128b189-d3c3-4358-bcc6-649b35cd15b3",
+      "number" : 3,
+      "content" : "//Declare and initialize variables needed.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8e683e11-f89b-467e-a67c-fd6676d8b37d",
+      "number" : 4,
+      "content" : "    int sum = 0, i = 1;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4ee8326b-edd3-416e-8ec2-d8c3295dc764",
+      "number" : 5,
+      "content" : "//Add all the values from $1 to $1,000 using a loop.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "979c409d-38c8-488e-9d7e-ce201a0ba8e8",
+      "number" : 6,
+      "content" : "    while (i <= 1000) {",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e8a3eb03-3094-4307-b077-8cf38927eb1f",
+      "number" : 7,
+      "content" : "\t\tsum += i;",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "3bd512d7-51c6-4dc1-af1d-1a66a8ca328e",
+      "number" : 8,
+      "content" : "\t\ti++;",
+      "commentList" : [ "The loop variable i is being incremented which is important in order for the loop condition to change. question_1: Why is the following statement important for the loop? answer_1: The loop variable i is being incremented which is important in order for the loop condition to change and eventually for the loop to end." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "b9576f58-99a0-410c-8454-c7532ef4dd83",
+      "number" : 9,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1b47a7e7-0a3c-4d30-8391-95a0db11f848",
+      "number" : 10,
+      "content" : "//print the total amount collected.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8e5ab785-f560-40ee-b05b-a4783fac0904",
+      "number" : 11,
+      "content" : "    System.out.println(\"Sum = \" + sum);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "90665d41-2be9-43a3-918f-d8bda3877e7e",
+      "number" : 12,
+      "content" : "  }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d34f0885-4991-41d6-aeeb-189039448795",
+      "number" : 13,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

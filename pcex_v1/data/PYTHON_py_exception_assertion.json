@@ -1,0 +1,288 @@
+{
+  "id" : "69984d0c-94f7-4894-aa54-44a8917a6c9e",
+  "language" : "PYTHON",
+  "activityName" : "py_exception_assertion",
+  "activityGoals" : [ {
+    "id" : "b62cc493-740a-46c9-aea5-ecce4e249ba1",
+    "name" : "Raising Exceptions With Assertions",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_exception_assertion",
+    "fileName" : "exception_assertion.py",
+    "goalDescription" : "Construct a program that takes in an integer larger than 10, and prints whether it is even or odd. There should be try-except blocks and assertion statements to handle the situation where the entry is not an integer or not greater than 10.",
+    "correctOutput" : "  File \"<string>\", line 2\n    entry = input(\\'Please enter an integer larger than 10: \\')\n                                                              ^\nSyntaxError: unexpected character after line continuation character",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "a94407da-7e33-4f46-aa03-021f3a9e0618",
+      "number" : 1,
+      "content" : "# Step 1: Define the entry used by the program",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "4f6e073b-a29f-44ef-9a42-f6ad31c8676a",
+      "number" : 2,
+      "content" : "entry = input('Please enter an integer larger than 10: ')",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "57de2d3e-69f1-474b-a0c4-001f88964eeb",
+      "number" : 3,
+      "content" : "# Step 2: Define the program",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e6400f29-ef07-4a7c-a693-ee78e19b1978",
+      "number" : 4,
+      "content" : "try:",
+      "commentList" : [ "The try blocks tries to execute the code within it. The statements in the try block may throw several types of exceptions." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a5613842-4fa7-4bc9-8e93-6d0b48f04a78",
+      "number" : 5,
+      "content" : "    assert '.' not in entry, 'Incorrect entry. Please enter an INTEGER'",
+      "commentList" : [ "\"assert\" statement assumes that the condition is True. If it is not, an AssertionError is thrown with the customizable error statement that follow the comma. If the AssertionError is not handled, it is automatically raised to the outer loop to be handled.", "In this statement, we assume that a decimal point \".\" is not in the entry. If it is, An AssertionError is thrown that displays the error \"Incorrect entry. Please enter an INTEGER\"." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "acf66b1b-8aac-4f47-b1af-7cd9ddeeb631",
+      "number" : 6,
+      "content" : "    assert int(entry) > 10, 'Incorrect entry. Number is not larger than 10'",
+      "commentList" : [ "We assume the entry is an integer that is greater than 10. If it is not greater than 10, an AssertionError with the line \"Incorrect entry. Number is not larger than 10\" is thrown." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "bff6cd46-67bd-4319-82f4-1bed10944fab",
+      "number" : 7,
+      "content" : "except ValueError:",
+      "commentList" : [ "If the entry is not an integer resulting in a ValueError being thrown, this \"except\" block will catch it." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ebe6b976-ea52-4c1c-94d0-747fc1c8e96b",
+      "number" : 8,
+      "content" : "    print('Incorrect entry. Please enter a valid number')",
+      "commentList" : [ "If a ValueError is thrown, this line is printed." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "755325d1-c556-4e20-85b4-0dd81607975c",
+      "number" : 9,
+      "content" : "except AssertionError as e:",
+      "commentList" : [ "If an AssertionError is thrown by an assertion statement in the \"try\" block, it will be intercepted here. The custom AssertionError will be saved as the user-defined variable \"e\"." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "74b9e56f-52ee-445b-875e-8a6e0a2eaf93",
+      "number" : 10,
+      "content" : "    print(e)",
+      "commentList" : [ "The AssertionError saved as variable \"e\" will be printed here." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "07f2cba0-a9ed-4aad-90cb-e6e99b2efe68",
+      "number" : 11,
+      "content" : "else:",
+      "commentList" : [ "\"Else\" block executes if there are no errors. In this case, the entry must be an integer greater than 10." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "35652569-1f5e-4822-9a95-b5af3af99fef",
+      "number" : 12,
+      "content" : "    if int(entry) % 2 == 0:",
+      "commentList" : [ "If the entry is valid, the if-else block checks if the entry is odd or even. If entry modulo 2 equals to 0, the number is even." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "0d947c39-336b-4be8-84c3-45870f213210",
+      "number" : 13,
+      "content" : "        print('Correct entry. The number is even')",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "fe32aa90-0500-47cc-8f5a-88b849af83ef",
+      "number" : 14,
+      "content" : "    else:",
+      "commentList" : [ "If the entry is valid and the result of entry modulo 2 is not 0, then the number must be odd." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c3eae255-267a-4964-99ae-a7b0f50a1881",
+      "number" : 15,
+      "content" : "        print('Correct entry. The number is odd')",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    } ],
+    "distractorList" : [ {
+      "id" : "469981d7-982b-4fb8-a486-91d49c638693",
+      "line" : {
+        "id" : "cf541c95-b9e3-436e-b8a2-922f2da56f14",
+        "number" : 0,
+        "content" : "",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "f9d61dd6-42ae-49d6-9f52-03e7bdff27e8",
+      "line" : {
+        "id" : "c5775eac-c469-4077-9702-47b9742c859b",
+        "number" : 0,
+        "content" : "",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "d1bce38e-00a3-44d0-b973-ec7ab892aaf4",
+      "line" : {
+        "id" : "2dce358d-c567-48d7-8795-5c6fa0622bc5",
+        "number" : 0,
+        "content" : "",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "fbd121f2-525b-4244-be18-6422ee7154c5",
+    "name" : "Raising Exceptions With Assertions",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_exception_assertion",
+    "fileName" : "exception_assertion_challenge.py",
+    "goalDescription" : "Construct a program that takes in a decimal larger than 1.0, and prints whether it is divisible by 0.5. There should be try-except blocks and assertion statements to handle the situation where the entry is not a valid decimal, or it is not greater than 1.0.",
+    "correctOutput" : "  File \"<string>\", line 2\n    entry = input(\\'Please enter a decimal larger than 1.0: \\')\n                                                              ^\nSyntaxError: unexpected character after line continuation character",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "2edf5632-5876-4950-8a1c-e81300db085b",
+      "number" : 1,
+      "content" : "# Step 1: Define the entry used by the program",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "bfc923a5-8908-42a5-94fb-17575bf5efb2",
+      "number" : 2,
+      "content" : "entry = input('Please enter a decimal larger than 1.0: ')",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "fea0fe68-bada-4760-8913-d03551f5dd7d",
+      "number" : 3,
+      "content" : "# Step 2: Define the program",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2b5a333b-2cca-4faf-b252-f9b7803ac8ae",
+      "number" : 4,
+      "content" : "try:",
+      "commentList" : [ "The try blocks tries to execute the code within it. The statements in the try block may throw several types of exceptions." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "02cf0a3a-7f04-4292-ae5d-c6083f12d496",
+      "number" : 5,
+      "content" : "    assert '.' in entry, 'Incorrect entry. Please enter a decimal.'",
+      "commentList" : [ "\"assert\" statement assumes that the condition is True. If it is not, an AssertionError is thrown with the customizable error statement that follow the comma. If the AssertionError is not handled, it is automatically raised to the outer loop to be handled.", "In this statement, we assume that a decimal point \".\" is in the entry. If it is, An AssertionError is thrown that displays the error \"Incorrect entry. Please enter a decimal.\"" ],
+      "indentLevel" : 1
+    }, {
+      "id" : "574d9903-0de9-4f95-b9c3-8b55cfa3d913",
+      "number" : 6,
+      "content" : "    assert float(entry) > 1, 'Incorrect entry. Entry is not greater than 1.0.'",
+      "commentList" : [ "We assume the entry is a float that is greater than 1.0. If it is not, an AssertionError with the line \"Incorrect entry. Number is not larger than 1.0\" is thrown." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "15233422-8177-44a2-b854-7a8c92a14b2c",
+      "number" : 7,
+      "content" : "except ValueError:",
+      "commentList" : [ "If the entry is not a valid number resulting in a ValueError being thrown, this \"except\" block will catch it." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "47b6c595-9357-4953-a524-585ec72c0148",
+      "number" : 8,
+      "content" : "    print('Incorrect entry. Please enter a valid decimal number.')",
+      "commentList" : [ "If a ValueError is thrown, this line is printed." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "bbfdfdf2-799f-4139-bd60-b5ec64b59b05",
+      "number" : 9,
+      "content" : "except AssertionError as error:",
+      "commentList" : [ "If an AssertionError is thrown by an assertion statement in the \"try\" block, it will be intercepted here. The custom AssertionError will be saved as the user-defined variable \"e\"." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "1dd192da-5948-4b9b-9e5d-a124664986f0",
+      "number" : 10,
+      "content" : "    print(error)",
+      "commentList" : [ "The AssertionError saved as variable \"error\" will be printed here." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "27f5990c-930b-44e6-94cb-a85ad5536a5d",
+      "number" : 11,
+      "content" : "else:",
+      "commentList" : [ "\"Else\" block executes if there are no errors. In this case, the entry must be a decimal greater than 1.0." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "30d6c792-830a-4a52-b7a4-11e6465ca5a6",
+      "number" : 12,
+      "content" : "    if float(entry) % 0.5 == 0:",
+      "commentList" : [ "If the entry is valid, the if-else block checks if the entry is divisible by 0.5. If entry modulo 0.5 equals to 0, the number is divisible by 0.5." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "16fc788f-ce4e-4814-94ff-dc5fa59f1b23",
+      "number" : 13,
+      "content" : "        print('Correct entry. The number is divisible by 0.5.')",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7cb64092-fb2c-40bb-a65b-c3c10910ca6a",
+      "number" : 14,
+      "content" : "    else:",
+      "commentList" : [ "If the entry is valid and the entry modulo 0.5 is not 0, then the number is not divisible by 0.5." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "7cea2e04-53bf-438a-ab75-71e95ab6a318",
+      "number" : 15,
+      "content" : "        print('Correct entry. The number is not divisible by 0.5.')",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    } ],
+    "distractorList" : [ {
+      "id" : "13d7e70c-d195-4d47-b9c0-88597107db18",
+      "line" : {
+        "id" : "847a3b65-3ada-4c2f-81f2-b23535f2c0cc",
+        "number" : 0,
+        "content" : "assert int(entry) > 1, 'Incorrect entry. Entry is not greater than 1.0.'",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "aaace453-ecdd-4ac0-8f2f-04f7e269fd3c",
+      "line" : {
+        "id" : "b8e8fda3-6374-4e72-952e-47a8223ff1a4",
+        "number" : 0,
+        "content" : "assert int(entry) >= 1, 'Incorrect entry. Entry is not greater than 1.0.'",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "c39478f6-dfbd-4b98-bda7-1c35531f5e7d",
+      "line" : {
+        "id" : "574d9903-0de9-4f95-b9c3-8b55cfa3d913",
+        "number" : 6,
+        "content" : "    assert float(entry) > 1, 'Incorrect entry. Entry is not greater than 1.0.'",
+        "commentList" : [ "We assume the entry is a float that is greater than 1.0. If it is not, an AssertionError with the line \"Incorrect entry. Number is not larger than 1.0\" is thrown." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "We assume the entry is a float that is greater than 1.0. If it is not, an AssertionError with the line \"Incorrect entry. Number is not larger than 1.0\" is thrown." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "6528c09b-2ebd-4a5d-992a-0f177c9f26de",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0fdf003b-8f84-464f-8148-e294ad990d81",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

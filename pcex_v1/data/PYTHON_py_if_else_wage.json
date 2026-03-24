@@ -1,0 +1,503 @@
+{
+  "id" : "01f7a2f1-2bca-40ac-90e3-0d1a35117e12",
+  "language" : "PYTHON",
+  "activityName" : "py_if_else_wage",
+  "activityGoals" : [ {
+    "id" : "4951be81-3ca6-479d-9ec2-8b8590b6ec1f",
+    "name" : "Calculating the Employee's Wage Based on the Hours That the Employee Has Worked and an Hourly Pay Rate",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_if_else_wage",
+    "fileName" : "py_if_else_wage1.py",
+    "goalDescription" : "Construct a program for the payment department of a company to calculate the wage of an employee based on the number of hours that the employee has worked. If an employee works over 40 hours in a week, the payment amount should take into account the overtime hours. The overtime hours are paid at a rate one and a half times the regular pay rate.",
+    "correctOutput" : "Enter the number of hours that the employee has worked: \nWage: 342.375",
+    "userInputList" : [ "41" ],
+    "userInput" : "41",
+    "lineList" : [ {
+      "id" : "426869fe-788b-4d14-9839-b6c211b4d76d",
+      "number" : 1,
+      "content" : "#Step 1: Assign initial values to the variables which we need for this program",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "bc103495-f9fe-4723-b8fd-cdc9ff0cc30e",
+      "number" : 2,
+      "content" : "rate = 8.25 ",
+      "commentList" : [ "We need variable rate to store the regular hourly pay rate. We set it to 8.25, assuming that the employee receives $8.25 for each hour of work." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e12bb3fa-64e9-4357-81ba-242a2b19c8e6",
+      "number" : 3,
+      "content" : "standard = 40 ",
+      "commentList" : [ "We need variable standard to store the standard hours in a work week. We set it to 40." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "86269916-3e8a-4c51-ab77-c2c9664af14b",
+      "number" : 4,
+      "content" : "#Step 2: Read the number of hours that the employee has worked",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "011df90a-78fd-4c85-aec2-f7bc26ab8502",
+      "number" : 5,
+      "content" : "text = input(\"Enter the number of hours that the employee has worked: \")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the number of hours that the employee has worked, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a1a912a1-31c1-4fcc-b9aa-d9a8ed8fc25f",
+      "number" : 6,
+      "content" : "hours = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "88d26c20-9ec8-4958-9255-5c5104d5702a",
+      "number" : 7,
+      "content" : "#Step 3: Pay overtime at \"time and a half\" of the regular rate of pay",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "97365d9d-d700-40b5-b413-0b43998647b8",
+      "number" : 8,
+      "content" : "if hours > standard : ",
+      "commentList" : [ "To determine whether we should pay overtime to the employee, we need to test whether the employee has worked more than the standard hours in a work week. If the employee has worked more than the standard hours in a work week, then the payment should take into account the overtime hours and we need to pay overtime at \"time and a half\" of the regular rate of pay. Otherwise, we pay the employee based on the number of hours that the employee has worked and the regular pay rate.", "The if statement tests whether the number of hours entered by the user is greater than the standard hours in a work week. If the number of hours is greater than the standard hours in a work week, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "20cb03de-5677-4809-a320-fc195fd6f0e2",
+      "number" : 9,
+      "content" : "    wage = standard * rate + ( hours - standard ) * ( rate * 1.5 )",
+      "commentList" : [ "When the number of hours is greater than the standard hours in a work week, we need to pay the employee for the standard hours in a work week plus the overtime hours that the employee has worked.<br><br>The standard hours in a work week are paid at a regular pay rate. The overtime hours are paid at a rate one and a half times the regular pay rate. Therefore, the employee’s overtime rate of pay is the regular pay rate multiplied by 1.5." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "6ef8eb05-83a4-4f3b-8912-2c4d7755132f",
+      "number" : 10,
+      "content" : "else :",
+      "commentList" : [ "If the above if test fails (i.e., when the employee has worked less than or equal to the standard hours in a work week), we should calculate the wage based on the number of hours that the employee has worked and the regular pay rate.", "The statement inside the body of this else statement is executed when the if condition is false, i.e., the number of hours is less than or equal to the standard hours in a work week. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a24b0710-66be-470a-ad83-89badd60f07c",
+      "number" : 11,
+      "content" : "    wage = hours * rate",
+      "commentList" : [ "When there are no overtime hours, the wage is calculated based on the number of hours that the employee has worked and the regular pay rate." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b4e8dd56-8fd9-4dc2-97f4-5fce2e1b078d",
+      "number" : 12,
+      "content" : "#Step 4: Print the calculated wage",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b7b9dba8-5e23-438d-b539-bd6b378946a1",
+      "number" : 13,
+      "content" : "print(\"Wage:\", wage)",
+      "commentList" : [ "This statement prints to the default standard output stream the text \"Wage:\" and the value of variable wage.<br>The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "3a9e4ca9-67f1-45a6-be7a-f9ae3232727b",
+      "line" : {
+        "id" : "c30f9cc2-68d9-4a68-9715-25d17643047e",
+        "number" : 0,
+        "content" : "if hours < standard :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "807121bf-ced8-4421-97bc-41d6aa74e3c5",
+      "line" : {
+        "id" : "78304e45-5259-46a5-86b1-fc56952ed847",
+        "number" : 0,
+        "content" : "if hours <= standard :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "a6c31d31-7aae-42ef-903c-62be3fbe3c33",
+      "line" : {
+        "id" : "a1d55446-57f4-4265-8867-1e5033a72466",
+        "number" : 0,
+        "content" : "if not ( hours > standard ) :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "827f375b-96dc-412f-b6c4-57d0566b53fc",
+      "line" : {
+        "id" : "a815ba6c-52ad-4179-aa8b-9cabe5092bc6",
+        "number" : 0,
+        "content" : "if hours-standard < 0 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "3bc46998-8be9-4353-88d7-b0e8af9966a2",
+      "line" : {
+        "id" : "97365d9d-d700-40b5-b413-0b43998647b8",
+        "number" : 8,
+        "content" : "if hours > standard : ",
+        "commentList" : [ "To determine whether we should pay overtime to the employee, we need to test whether the employee has worked more than the standard hours in a work week. If the employee has worked more than the standard hours in a work week, then the payment should take into account the overtime hours and we need to pay overtime at \"time and a half\" of the regular rate of pay. Otherwise, we pay the employee based on the number of hours that the employee has worked and the regular pay rate.", "The if statement tests whether the number of hours entered by the user is greater than the standard hours in a work week. If the number of hours is greater than the standard hours in a work week, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "To determine whether we should pay overtime to the employee, we need to test whether the employee has worked more than the standard hours in a work week. If the employee has worked more than the standard hours in a work week, then the payment should take into account the overtime hours and we need to pay overtime at \"time and a half\" of the regular rate of pay. Otherwise, we pay the employee based on the number of hours that the employee has worked and the regular pay rate.", "The if statement tests whether the number of hours entered by the user is greater than the standard hours in a work week. If the number of hours is greater than the standard hours in a work week, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "55b1832d-9195-4555-94b2-9fe7e54bc768",
+    "name" : "Calculating the Wage of an Employee at the Customer Service Call Center",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_if_else_wage",
+    "fileName" : "py_if_else_wage2.py",
+    "goalDescription" : "Construct a program for the payment department of a company to calculate the wage of an employee who works at the customer service call center. Like other employees in the company, the employees at the customer service call center are paid based on the hours that they work. If they work over 40 hours in a week, the payment amount should take into account the overtime hours. The overtime hours are paid at a rate one and a half times the regular pay rate.\\nThe company's policy is to pay more to those employees at the customer service call center who work during weekends. Therefore, the minimum extra pay that the employees could receive for each day of work during weekends is $30. The extra pay increases to the maximum of $50 for the employees who have at least 5 days of work during weekends.",
+    "correctOutput" : "Enter the number of hours that the employee has worked: \nEnter the number of days that the employee has worked during weekends: \nWage: 580.0",
+    "userInputList" : [ "40", "5" ],
+    "userInput" : "40 5",
+    "lineList" : [ {
+      "id" : "23d785b8-a975-49a7-b0a0-780495f7b75c",
+      "number" : 1,
+      "content" : "#Step 1: Assign initial values to the variables which we need for this program",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e93aaa15-8432-4940-a2e9-f69c18577d2e",
+      "number" : 2,
+      "content" : "rate = 8.25 ",
+      "commentList" : [ "We need variable rate to store the regular hourly pay rate. We set it to 8.25, assuming that the employee receives $8.25 for each hour of work." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "793c85f8-86d3-45bb-adc2-da92f9a5a266",
+      "number" : 3,
+      "content" : "standard = 40 ",
+      "commentList" : [ "We need variable standard to store the standard hours in a work week. We set it to 40." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "56d914d4-1d88-4a3f-bc75-37385c8b766d",
+      "number" : 4,
+      "content" : "weekend_pay_min = 30 ",
+      "commentList" : [ "We need variable weekend_pay_min to store the minimum extra pay for the work during the weekend days. We set it 30." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a35ab652-e3c6-4c7e-a89b-be7fa02b9155",
+      "number" : 5,
+      "content" : "weekend_pay_max = 50 ",
+      "commentList" : [ "We need variable weekend_pay_max to store the maximum extra pay for the work during the weekend days. We set it 50." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "4a999d4c-fca0-4b91-aaa4-a113eb3d0f78",
+      "number" : 6,
+      "content" : "#Step 2: Read the input data",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "5402c583-5841-4786-9d5f-17cd03dfd9ea",
+      "number" : 7,
+      "content" : "text = input(\"Enter the number of hours that the employee has worked: \")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the number of hours that the employee has worked, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f087c40c-a256-43ed-9088-1ab47f4f7755",
+      "number" : 8,
+      "content" : "hours = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "817d5860-b046-43af-8bc8-b97131203d9a",
+      "number" : 9,
+      "content" : "text = input(\"Enter the number of days that the employee has worked during weekends: \")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the number of days that the employee has worked during weekends, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "54fb55c4-60a3-4d8d-bac3-6f10887c10e9",
+      "number" : 10,
+      "content" : "no_weekend_days = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "cb822d52-b993-4d45-ae5a-919e10e3011b",
+      "number" : 11,
+      "content" : "#Step 3: Pay overtime at \"time and a half\" of the regular rate of pay",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "64f7c9de-83ee-4ee1-8b6e-13b4cb1c6269",
+      "number" : 12,
+      "content" : "if hours > standard :",
+      "commentList" : [ "To determine whether we should pay overtime to the employee, we need to test whether the employee has worked more than the standard hours in a work week. If the employee has worked more than the standard hours in a work week, then the payment should take into account the overtime hours and we need to pay overtime at \"time and a half\" of the regular rate of pay. Otherwise, we pay the employee based on the number of hours that the employee has worked and the regular pay rate.", "The if statement tests whether the number of hours entered by the user is greater than the standard hours in a work week. If the number of hours is greater than the standard hours in a work week, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "cd9709d0-5316-4c82-900e-d392e80e8698",
+      "number" : 13,
+      "content" : "    wage = standard * rate + ( hours-standard ) * ( rate * 1.5 )",
+      "commentList" : [ "When the number of hours is greater than the standard hours in a work week, we need to pay the employee for the standard hours in a work week plus the overtime hours that the employee has worked.<br><br>The standard hours in a work week are paid at a regular pay rate. The overtime hours are paid at a rate one and a half times the regular pay rate. Therefore, the employee’s overtime rate of pay is the regular pay rate multiplied by 1.5." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "54525582-c978-4d94-9243-ce400ccaaa05",
+      "number" : 14,
+      "content" : "else :",
+      "commentList" : [ "If the above if test fails (i.e., when the employee has worked less than or equal to the standard hours in a work week), we should calculate the wage based on the number of hours that the employee has worked and the regular pay rate.", "The statement inside the body of this else statement is executed when the if condition is false, i.e., the number of hours is less than or equal to the standard hours in a work week. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f7e48bb6-055c-41f8-9cd9-c7409b420d89",
+      "number" : 15,
+      "content" : "    wage = hours * rate",
+      "commentList" : [ "When there are no overtime hours, the wage is calculated based on the number of hours that the employee has worked and the regular pay rate." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "30d85942-4e05-4a92-9cab-416f8a37cf9e",
+      "number" : 16,
+      "content" : "#Step 4: Take into account the extra pay for the work during weekends days",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "7def6f14-ffe6-4b20-b410-c87320ef9eac",
+      "number" : 17,
+      "content" : "if no_weekend_days < 5 :",
+      "commentList" : [ "The if statement tests whether the payment should take into account the minimum extra pay for working during weekend days. The payment should take into account the minimum extra pay when the employee has worked less than 5 days during weekend days.", "If the number of days that the employee has worked during weekends is less than 5, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a001e1a6-580e-4f2b-b444-ecbedf26878e",
+      "number" : 18,
+      "content" : "    wage += (no_weekend_days * weekend_pay_min)",
+      "commentList" : [ "When the number of days that the employee has worked during weekends is less than five, the minimum extra pay (i.e., $30) will be added to the employee's wage for each day that the employee has worked during the weekend.", "The += operator adds the value on the right-hand side of the assignment operator to the current value of the variable on the left-hand side (i.e., value of variable wage) and the result is stored in the variable wage. Thus, this statement is equivalent to the statement wage = wage + (no_weekend_days * weekend_pay_min)." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "7f7bad2a-7c14-486e-9f6d-2e076a52d063",
+      "number" : 19,
+      "content" : "else :",
+      "commentList" : [ "If the above if test fails (i.e., when the employee has worked at least 5 days during weekend days), the payment should take into account the maximum extra pay for work during weekend days.", "The statement inside the body of this else statement is executed when the if condition is false, i.e., when the employee has worked at least 5 days during weekend days. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "3cbc3bb0-d526-4a05-941f-700075b974d6",
+      "number" : 20,
+      "content" : "    wage += (no_weekend_days * weekend_pay_max)",
+      "commentList" : [ "When the number of days that the employee has worked during weekends is at least five, the maximum extra pay (i.e., $50) will be added to the employee's wage for each day that the employee has worked during the weekend.", "The += operator adds the value on the right-hand side of the assignment operator to the current value of the variable on the left-hand side (i.e., value of variable wage) and the result is stored in the variable wage. Thus, this statement is equivalent to the statement wage = wage + (no_weekend_days * weekend_pay_max)." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b0dd3375-ccf9-4f96-8e5e-e93605293b27",
+      "number" : 21,
+      "content" : "#Step 5: Print the calculated wage",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "17523574-774d-4328-89af-888b9e31aaa3",
+      "number" : 22,
+      "content" : "print(\"Wage:\", wage)",
+      "commentList" : [ "This statement prints to the default standard output stream the text \"Wage:\" and the value of variable wage.<br>The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "06ff9e6e-1e13-4001-994e-93e8746e860a",
+      "line" : {
+        "id" : "849f42d6-0bf5-4886-b901-b27c874b6634",
+        "number" : 0,
+        "content" : "if no_weekend_days >= 5 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "e29611ad-d15e-4d47-83e9-506fd6b06f5f",
+      "line" : {
+        "id" : "f1e6a62a-93ec-43b5-a7be-08a2652818c7",
+        "number" : 0,
+        "content" : "if (no_weekend_days == 5) :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "6cd3251a-269e-42b6-8330-a95ea7320482",
+      "line" : {
+        "id" : "a8128545-a93e-4954-ab07-0436a5f6004f",
+        "number" : 0,
+        "content" : "wage = ( no_weekend_days * weekend_pay_max )",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "0feee4c3-7e85-4428-aa42-d3d80c240950",
+      "line" : {
+        "id" : "425a8226-cd6b-47f6-9181-046ec80ef047",
+        "number" : 0,
+        "content" : "wage += weekend_pay_max",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "5a30d23e-f2ae-4dc8-8820-21ee4c0a500b",
+      "line" : {
+        "id" : "7def6f14-ffe6-4b20-b410-c87320ef9eac",
+        "number" : 17,
+        "content" : "if no_weekend_days < 5 :",
+        "commentList" : [ "The if statement tests whether the payment should take into account the minimum extra pay for working during weekend days. The payment should take into account the minimum extra pay when the employee has worked less than 5 days during weekend days.", "If the number of days that the employee has worked during weekends is less than 5, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "The if statement tests whether the payment should take into account the minimum extra pay for working during weekend days. The payment should take into account the minimum extra pay when the employee has worked less than 5 days during weekend days.", "If the number of days that the employee has worked during weekends is less than 5, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ]
+    }, {
+      "id" : "5a0b3bd9-4009-4728-8eeb-d8adc715ea20",
+      "line" : {
+        "id" : "3cbc3bb0-d526-4a05-941f-700075b974d6",
+        "number" : 20,
+        "content" : "    wage += (no_weekend_days * weekend_pay_max)",
+        "commentList" : [ "When the number of days that the employee has worked during weekends is at least five, the maximum extra pay (i.e., $50) will be added to the employee's wage for each day that the employee has worked during the weekend.", "The += operator adds the value on the right-hand side of the assignment operator to the current value of the variable on the left-hand side (i.e., value of variable wage) and the result is stored in the variable wage. Thus, this statement is equivalent to the statement wage = wage + (no_weekend_days * weekend_pay_max)." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "When the number of days that the employee has worked during weekends is at least five, the maximum extra pay (i.e., $50) will be added to the employee's wage for each day that the employee has worked during the weekend.", "The += operator adds the value on the right-hand side of the assignment operator to the current value of the variable on the left-hand side (i.e., value of variable wage) and the result is stored in the variable wage. Thus, this statement is equivalent to the statement wage = wage + (no_weekend_days * weekend_pay_max)." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "b7c8a225-3c3e-41a3-b6a0-d45e9ed8a0ff",
+      "alternativeTileIds" : "7def6f14-ffe6-4b20-b410-c87320ef9eac,849f42d6-0bf5-4886-b901-b27c874b6634",
+      "output" : null,
+      "userInput" : "40 5"
+    }, {
+      "id" : "8d690680-49b7-4d34-919e-59f0a9d54d8e",
+      "alternativeTileIds" : "849f42d6-0bf5-4886-b901-b27c874b6634,7def6f14-ffe6-4b20-b410-c87320ef9eac",
+      "output" : null,
+      "userInput" : "40 5"
+    }, {
+      "id" : "2ac7be13-53cc-4195-b278-981af5b3bc77",
+      "alternativeTileIds" : "7def6f14-ffe6-4b20-b410-c87320ef9eac,425a8226-cd6b-47f6-9181-046ec80ef047",
+      "output" : null,
+      "userInput" : "40 5"
+    }, {
+      "id" : "6cc19e9d-f2c0-4cc5-8f5c-cae7c8601026",
+      "alternativeTileIds" : "425a8226-cd6b-47f6-9181-046ec80ef047,7def6f14-ffe6-4b20-b410-c87320ef9eac",
+      "output" : null,
+      "userInput" : "40 5"
+    }, {
+      "id" : "a569402e-7c6b-4979-be31-56b97d4d87de",
+      "alternativeTileIds" : "849f42d6-0bf5-4886-b901-b27c874b6634,425a8226-cd6b-47f6-9181-046ec80ef047",
+      "output" : null,
+      "userInput" : "40 5"
+    }, {
+      "id" : "3bf16d04-df78-44d1-abca-4cd8f701ea56",
+      "alternativeTileIds" : "425a8226-cd6b-47f6-9181-046ec80ef047,849f42d6-0bf5-4886-b901-b27c874b6634",
+      "output" : null,
+      "userInput" : "40 5"
+    }, {
+      "id" : "0c1c0e33-523e-4b7b-b175-2142162affc6",
+      "alternativeTileIds" : "7def6f14-ffe6-4b20-b410-c87320ef9eac,a8128545-a93e-4954-ab07-0436a5f6004f",
+      "output" : null,
+      "userInput" : "40 5"
+    }, {
+      "id" : "8f6bb410-68db-4b0d-9568-5134d14b54aa",
+      "alternativeTileIds" : "a8128545-a93e-4954-ab07-0436a5f6004f,7def6f14-ffe6-4b20-b410-c87320ef9eac",
+      "output" : null,
+      "userInput" : "40 5"
+    }, {
+      "id" : "a5c6d3b1-5e0f-443b-b27e-3b4f0a9f15b3",
+      "alternativeTileIds" : "849f42d6-0bf5-4886-b901-b27c874b6634,a8128545-a93e-4954-ab07-0436a5f6004f",
+      "output" : null,
+      "userInput" : "40 5"
+    }, {
+      "id" : "5cd0c72a-2a10-49fe-ac5e-a53fdea6c320",
+      "alternativeTileIds" : "a8128545-a93e-4954-ab07-0436a5f6004f,849f42d6-0bf5-4886-b901-b27c874b6634",
+      "output" : null,
+      "userInput" : "40 5"
+    }, {
+      "id" : "e7c1bc7a-23e8-477b-8a96-7b28b3f073fa",
+      "alternativeTileIds" : "425a8226-cd6b-47f6-9181-046ec80ef047,a8128545-a93e-4954-ab07-0436a5f6004f",
+      "output" : null,
+      "userInput" : "40 5"
+    }, {
+      "id" : "6a9fe82c-e544-4062-91c0-f84ccbab8ca9",
+      "alternativeTileIds" : "a8128545-a93e-4954-ab07-0436a5f6004f,425a8226-cd6b-47f6-9181-046ec80ef047",
+      "output" : null,
+      "userInput" : "40 5"
+    }, {
+      "id" : "8d5b6c67-a3bd-4d01-871f-647d9130b9c0",
+      "alternativeTileIds" : "7def6f14-ffe6-4b20-b410-c87320ef9eac,f1e6a62a-93ec-43b5-a7be-08a2652818c7",
+      "output" : null,
+      "userInput" : "40 5"
+    }, {
+      "id" : "112af984-11e3-4856-be7c-09247c7b99c5",
+      "alternativeTileIds" : "f1e6a62a-93ec-43b5-a7be-08a2652818c7,7def6f14-ffe6-4b20-b410-c87320ef9eac",
+      "output" : null,
+      "userInput" : "40 5"
+    }, {
+      "id" : "6c0a7341-b17d-4b71-9217-2465926af1b3",
+      "alternativeTileIds" : "849f42d6-0bf5-4886-b901-b27c874b6634,f1e6a62a-93ec-43b5-a7be-08a2652818c7",
+      "output" : null,
+      "userInput" : "40 5"
+    }, {
+      "id" : "838b1b0a-16f1-4338-aee6-ba3d67257f4c",
+      "alternativeTileIds" : "f1e6a62a-93ec-43b5-a7be-08a2652818c7,849f42d6-0bf5-4886-b901-b27c874b6634",
+      "output" : null,
+      "userInput" : "40 5"
+    }, {
+      "id" : "f7c793bf-951d-4c69-a6c1-b72ac8b4cf62",
+      "alternativeTileIds" : "425a8226-cd6b-47f6-9181-046ec80ef047,f1e6a62a-93ec-43b5-a7be-08a2652818c7",
+      "output" : null,
+      "userInput" : "40 5"
+    }, {
+      "id" : "cac00bf0-6c8b-4229-a12b-3e63d95c83b6",
+      "alternativeTileIds" : "f1e6a62a-93ec-43b5-a7be-08a2652818c7,425a8226-cd6b-47f6-9181-046ec80ef047",
+      "output" : null,
+      "userInput" : "40 5"
+    }, {
+      "id" : "cc40faed-1103-4bce-a663-2e2adf3f11e9",
+      "alternativeTileIds" : "a8128545-a93e-4954-ab07-0436a5f6004f,f1e6a62a-93ec-43b5-a7be-08a2652818c7",
+      "output" : null,
+      "userInput" : "40 5"
+    }, {
+      "id" : "8ab9baa1-f971-4b7b-b4eb-08a9bdc6392c",
+      "alternativeTileIds" : "f1e6a62a-93ec-43b5-a7be-08a2652818c7,a8128545-a93e-4954-ab07-0436a5f6004f",
+      "output" : null,
+      "userInput" : "40 5"
+    }, {
+      "id" : "827921e1-40dc-4212-ad25-f105739842c2",
+      "alternativeTileIds" : "3cbc3bb0-d526-4a05-941f-700075b974d6,7def6f14-ffe6-4b20-b410-c87320ef9eac",
+      "output" : "  File \"<string>\", line 19\n    else :\n       ^\nSyntaxError: invalid syntax",
+      "userInput" : "40 5"
+    }, {
+      "id" : "1a4616af-cffb-42ff-aebe-96128c35f9d3",
+      "alternativeTileIds" : "849f42d6-0bf5-4886-b901-b27c874b6634,3cbc3bb0-d526-4a05-941f-700075b974d6",
+      "output" : null,
+      "userInput" : "40 5"
+    }, {
+      "id" : "e7005766-bc04-4e64-9eb3-c8f3a920b358",
+      "alternativeTileIds" : "3cbc3bb0-d526-4a05-941f-700075b974d6,849f42d6-0bf5-4886-b901-b27c874b6634",
+      "output" : null,
+      "userInput" : "40 5"
+    }, {
+      "id" : "47894828-2cf6-4cb7-adc8-496f830924e4",
+      "alternativeTileIds" : "425a8226-cd6b-47f6-9181-046ec80ef047,3cbc3bb0-d526-4a05-941f-700075b974d6",
+      "output" : null,
+      "userInput" : "40 5"
+    }, {
+      "id" : "149ca038-0143-4874-8293-17f93e0c4842",
+      "alternativeTileIds" : "3cbc3bb0-d526-4a05-941f-700075b974d6,425a8226-cd6b-47f6-9181-046ec80ef047",
+      "output" : null,
+      "userInput" : "40 5"
+    }, {
+      "id" : "69422141-5f36-46c4-b2c1-041158279017",
+      "alternativeTileIds" : "a8128545-a93e-4954-ab07-0436a5f6004f,3cbc3bb0-d526-4a05-941f-700075b974d6",
+      "output" : null,
+      "userInput" : "40 5"
+    }, {
+      "id" : "7f46b2ea-2c75-4d89-aeeb-5d43ad74e252",
+      "alternativeTileIds" : "3cbc3bb0-d526-4a05-941f-700075b974d6,a8128545-a93e-4954-ab07-0436a5f6004f",
+      "output" : null,
+      "userInput" : "40 5"
+    }, {
+      "id" : "cc4e80e5-10f0-4ed8-939a-2ad2ed56e0c6",
+      "alternativeTileIds" : "f1e6a62a-93ec-43b5-a7be-08a2652818c7,3cbc3bb0-d526-4a05-941f-700075b974d6",
+      "output" : null,
+      "userInput" : "40 5"
+    }, {
+      "id" : "f65d7657-aac4-4052-b5f4-a3d142d18ed0",
+      "alternativeTileIds" : "3cbc3bb0-d526-4a05-941f-700075b974d6,f1e6a62a-93ec-43b5-a7be-08a2652818c7",
+      "output" : null,
+      "userInput" : "40 5"
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

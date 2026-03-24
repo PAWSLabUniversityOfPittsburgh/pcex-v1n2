@@ -1,0 +1,100 @@
+{
+  "id" : "132fc2f5-085e-4968-b5d0-91cd725d5ec2",
+  "language" : "JAVA",
+  "activityName" : "csedpad.07.IfElse.no_topic",
+  "activityGoals" : [ {
+    "id" : "ee2e8c6f-288e-41bd-b45a-aea6db0f4d07",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.07.IfElse.no_topic",
+    "fileName" : "TallestPerson.java",
+    "goalDescription" : "Find the tallest among three individuals whose heights are given.",
+    "correctOutput" : "Lisa is the tallest\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "2d88f7e2-2ec7-4ac1-8478-ca1e2d9b7103",
+      "number" : 1,
+      "content" : "public class TallestPerson{",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "5052e106-b6b2-41d6-a790-a92331a9673d",
+      "number" : 2,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "090969ea-6e72-406f-b628-bfebe0a16d37",
+      "number" : 3,
+      "content" : "//Specify the height of the three individual.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d6bc1782-061a-479e-934e-9871c2cf0b65",
+      "number" : 4,
+      "content" : "\t\tint Mary = 140, Lisa = 150, Rose = 140;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "77e6c65c-195c-4e59-8495-ae94329671b2",
+      "number" : 5,
+      "content" : "//Find out the tallest among the three numbers by comparing the height against each other.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "bc9454a8-8f7a-42eb-8398-557f63992ed4",
+      "number" : 6,
+      "content" : "\t\tif( Mary >= Lisa && Mary >= Rose)",
+      "commentList" : [ "the if-else check for each condition to be true or false and executes the block which evaluates to true Because Lisa's height is greater than Rose and Mary's. Lisa is the tallest will be displayed. question_1: Please explain what does the else if block do answer_1: the if-else check for each condition to be true or false and executes the block which evaluates to true Because Lisa's height is greater than Rose and Mary's. Lisa is the tallest will be displayed." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7f900816-0111-43a1-882e-4fc6c11f3f80",
+      "number" : 7,
+      "content" : "\t\t\tSystem.out.println(\" Mary is the tallest\");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "fea0b2c9-d446-459c-9772-c2bc1679a828",
+      "number" : 8,
+      "content" : "\t\telse if (Lisa >= Mary && Lisa >= Rose)",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "acae6335-182e-4219-91af-6225265aff43",
+      "number" : 9,
+      "content" : "\t\t\tSystem.out.println(\"Lisa is the tallest\");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "315fa830-b846-4343-998f-f1f390f6dc54",
+      "number" : 10,
+      "content" : "\t\telse",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "23a44a64-93d7-4b5f-b966-300eb951debe",
+      "number" : 11,
+      "content" : "\t\t\tSystem.out.println(\"Rose is the tallest\");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7bc40815-3d39-49d7-848b-9321bd6d31fa",
+      "number" : 12,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "561e6d8f-6aae-4b9a-9ce9-3c53ae76babf",
+      "number" : 13,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

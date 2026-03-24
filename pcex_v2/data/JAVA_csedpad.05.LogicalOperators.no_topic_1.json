@@ -1,0 +1,152 @@
+{
+  "id" : "9464313e-d0ba-4977-be20-e3b43790b7b6",
+  "language" : "JAVA",
+  "activityName" : "csedpad.05.LogicalOperators.no_topic_1",
+  "activityGoals" : [ {
+    "id" : "6a429421-5cf1-4e9e-baaf-5f01d512bb0b",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.05.LogicalOperators.no_topic_1",
+    "fileName" : "Discounts.java",
+    "goalDescription" : "Given the price of item this program says if item is qualified for discount or not. An item is qualified for discount if the price of item is greater than 200 but less than 500.",
+    "correctOutput" : "The item is qualified for discount: true\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "9889584a-da75-421b-b06f-02526caf8ffa",
+      "number" : 1,
+      "content" : "public class Discounts {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "8ac78547-ce1f-4b75-b9df-ca846c105a99",
+      "number" : 2,
+      "content" : "    public static void main(String args[]) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b6a7c83d-9967-4c1f-81cc-ff433c48ff12",
+      "number" : 3,
+      "content" : "//Specify the price of an item",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "01096860-38c3-4557-801f-e5775fd9abca",
+      "number" : 4,
+      "content" : "        double price = 256.50;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "bef1885d-8390-4802-b35a-c5afa0817e5f",
+      "number" : 5,
+      "content" : "//Check if the price of item is greater than 200 and less than 500.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5395dc5a-3543-42b6-9b27-f7b60f6d46b7",
+      "number" : 6,
+      "content" : "        boolean discount = (price>200) && (price<500);;",
+      "commentList" : [ "Greater than(>) operator checks if value in left is greater than value in right. Less than(<) checks is the value in left is less than the value in right. Logial AND ('&&') operator checks if the value on both sides are true. question_1: Please explain what does the following Logical operator ('&&') do? answer: Logical('&&') opearator returns 'true' if both conditions on left and right are true." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "44e4db39-fd61-48eb-8f93-93d2fd0fe9b0",
+      "number" : 7,
+      "content" : "        System.out.println(\"The item is qualified for discount: \"+discount);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "10928aa9-28b3-4072-9ea5-b90b50dc3f48",
+      "number" : 8,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "99630ede-fa8d-4cb9-b2f6-9f307f0e8224",
+      "number" : 9,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "11e46215-825d-4a03-9c1c-39514be5597f",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.05.LogicalOperators.no_topic_1",
+    "fileName" : "CompareAge.java",
+    "goalDescription" : "Given the age of 3 individuals, this program compares their ages in order to check whether any two individuals are of the same age.",
+    "correctOutput" : "Tom is tha same age as  Nick:false\nNick is tha same age as  Harry:false\nTom is tha same age as  Harry:false\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "2ee0882b-1181-4935-9e2f-f07129847241",
+      "number" : 1,
+      "content" : "public class CompareAge {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "76c06278-89f4-4710-810b-6a54c096b42d",
+      "number" : 2,
+      "content" : "    public static void main (String[] args){",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "cbd91b73-4d47-446b-aef0-f8530ec4a451",
+      "number" : 3,
+      "content" : "//Specify the age of 3 people",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f0800c0f-a583-453b-a6c2-ba5b5b0dd270",
+      "number" : 4,
+      "content" : "        int Tom = 40, Nick=50, Harry=40;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a06c015c-d168-4a63-aaca-4029aacf70ac",
+      "number" : 5,
+      "content" : "//compare the age of Tom Nick and Harry to see if any of them are of same age.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "87c37ccc-bde7-4d63-beb6-be1103664076",
+      "number" : 6,
+      "content" : "        System.out.println(\"Tom is tha same age as  Nick:\"+(Tom==Nick ));",
+      "commentList" : [ "The '==' operator is used to compare the value of two variables. if the value of the two variables are equal, the expression evaluates to True else False question1: Please explain what does the '==' operator do. answer_1: The '==' operator in the code block below compares the two values on two sides of the operand" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5d9e82dc-390f-4072-ad24-978fe3f46d5b",
+      "number" : 7,
+      "content" : "        System.out.println(\"Nick is tha same age as  Harry:\"+(Nick==Harry ));",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5fa63fcf-c94c-41e2-8e60-d7f121961141",
+      "number" : 8,
+      "content" : "        System.out.println(\"Tom is tha same age as  Harry:\"+(Tom==Nick ));",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1c2c5e2a-086c-4274-9bef-74d973263a95",
+      "number" : 9,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "2a417f81-97a7-4f9b-879d-cb3aadde5cdf",
+      "number" : 10,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

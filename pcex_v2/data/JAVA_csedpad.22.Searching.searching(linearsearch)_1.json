@@ -1,0 +1,118 @@
+{
+  "id" : "468856d6-a537-41e9-8cec-fa0c62b8ea21",
+  "language" : "JAVA",
+  "activityName" : "csedpad.22.Searching.searching(linearsearch)_1",
+  "activityGoals" : [ {
+    "id" : "ae578868-729e-4d45-b7a4-1ff5cce671b3",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.22.Searching.searching(linearsearch)_1",
+    "fileName" : "LinearSearch.java",
+    "goalDescription" : "This program linearly searches the array for the index or rank of the rollNumber entered by the user or student and prints out their rank, where \"index will be the rank if the number is present in the array\". If the index is \"0\", then the rank is \"0 + 1 = 1\", so being 1st.",
+    "correctOutput" : "Your rank is: 4\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "e53d22e3-db47-4398-9e61-8641b94f22de",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "3e6e0d25-ee40-4bcc-9933-c199a27c3bc9",
+      "number" : 2,
+      "content" : "public class LinearSearch {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c8a361c5-6aa0-480a-bcd7-e79a04dc4348",
+      "number" : 3,
+      "content" : "   public static void main(String args[]){",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "de90419a-51ba-4532-8e92-562904494705",
+      "number" : 4,
+      "content" : "//Create an array of elements",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "57be5a7e-59a8-428f-a9ea-012e6508bbf9",
+      "number" : 5,
+      "content" : "      int rollNumber = 21;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f18fa9c1-54be-4bcd-bd47-e1ef00c0ed19",
+      "number" : 6,
+      "content" : "      int array[] = {10, 20, 25, 21, 16, 17, 22};",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "bd9821db-7d0c-43e4-9da9-22c5df2e8cad",
+      "number" : 7,
+      "content" : "      int size = array.length;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "00a6e623-dc1b-4b9a-9560-cec0e1e8c69d",
+      "number" : 8,
+      "content" : "//Use a for-loop to compare each element of array with the variable rollNumber.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a5686d54-230d-4ec4-a0d2-2305edb1605f",
+      "number" : 9,
+      "content" : "      for (int i=0 ;i< size; i++){",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "285ed27d-2da4-41fc-bd04-66fc1b430565",
+      "number" : 10,
+      "content" : "         if(array[i]==rollNumber){",
+      "commentList" : [ "if statement to check if the value of variable rollNumber is equal to the element present in the array question_1: Why if statement is used here? answer_1: Here if statement is used to compare array variable is equal to the rollNumber, so if it the condition is true then it goes inside if statement. question_2: Why the value of variable 'i' is increased by 1? answer_2: The value of variable 'i' is increased by 1 because the index of array starts from 0 and here we are considering the rank is 1 for the array element present in the 0 index, so instead of creating another integer variable we can increase the value of variable 'i' and use it as for displaying rank of the student according to their rollNumber placement in the array." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "20e4e328-a687-486a-9381-c2b1a8f7a674",
+      "number" : 11,
+      "content" : "            i = i + 1;",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "2ac53f70-67c2-4164-b0cd-2beed872c090",
+      "number" : 12,
+      "content" : "            System.out.println(\"Your rank is: \"+ i);",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "f78a89b9-291d-4c1f-b088-c436e05bfa87",
+      "number" : 13,
+      "content" : "         }",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "8d673cf8-4bfe-465a-953a-a1df0be9746a",
+      "number" : 14,
+      "content" : "      }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4c3189dd-3687-412a-bafe-2e0dedac96c4",
+      "number" : 15,
+      "content" : "   }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "81a5cddc-bf89-46c5-90b3-db6ce207432c",
+      "number" : 16,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

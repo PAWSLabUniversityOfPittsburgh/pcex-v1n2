@@ -1,0 +1,88 @@
+{
+  "id" : "2d01e07c-064e-49d7-9b85-1551701cc595",
+  "language" : "JAVA",
+  "activityName" : "csedpad.06.If.if",
+  "activityGoals" : [ {
+    "id" : "89efc2a5-d409-4975-b443-ddecc12e3f96",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.06.If.if",
+    "fileName" : "HeightChecker.java",
+    "goalDescription" : "Given height of two players, this program finds if one player is taller than other or not.",
+    "correctOutput" : "Player1 is taller than Player2.\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "5b8dfa84-9d6a-433a-a97e-2d89c4ca09ba",
+      "number" : 1,
+      "content" : "public class HeightChecker{",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9f2c905a-3d47-47f6-b596-7cec4498bb28",
+      "number" : 2,
+      "content" : "\tpublic static void main(String[] args){",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b06b0792-6239-4281-bc01-7f6d2a29e8be",
+      "number" : 3,
+      "content" : "//Declare two variables called player1 and player2 to indicate the height of the players.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b314f339-10ce-48a1-9f5c-cab849e46cae",
+      "number" : 4,
+      "content" : "\t\tint player1 = 6;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f2e7a243-859f-4fc9-bfae-07ff8a9c84a4",
+      "number" : 5,
+      "content" : "\t\tint player2 = 5;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "dd51c436-9e43-4c10-aaf1-86ad5ce49503",
+      "number" : 6,
+      "content" : "//Checks if height of the player1 is greater than player2.If so, print a message stating Player1 is taller than Player2.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6ca4d5aa-1d4c-4de5-8eec-4db609056c61",
+      "number" : 7,
+      "content" : "\t\tif ( player1 > player2){",
+      "commentList" : [ "The condition of the if-statement checks whether the value of the player1 is greater than the value of player2. question_1: Please explain what the following if statement does? * answer_1: The condition of the if-statement checks whether the value of the player1 is greater than the value of player2." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "df1d83f9-805b-40d3-a807-2c25ccb4222d",
+      "number" : 8,
+      "content" : "\t\t\tSystem.out.println(\"Player1 is taller than Player2.\");",
+      "commentList" : [ "The value of player1 is greater than the value of player2, the message \"Player1 is taller than Player2.\" is printed. question_1: Please explain when and how the following statement runs? answer_1: The value of player1 is greater than the value of player2, the message \"Player1 is taller than Player2.\" is printed." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "73838458-cb9a-43a0-9ccd-a0715d2e3306",
+      "number" : 9,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "82bdd363-3102-427c-89dd-5fa90866fcff",
+      "number" : 10,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "82024de8-e35d-4953-975b-7493fcacdfb9",
+      "number" : 11,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

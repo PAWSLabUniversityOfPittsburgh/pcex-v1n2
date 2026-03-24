@@ -1,0 +1,517 @@
+{
+  "id" : "f98b75b0-01e4-4c89-8b39-b4bb394497b1",
+  "language" : "PYTHON",
+  "activityName" : "py_str_repeat_chars",
+  "activityGoals" : [ {
+    "id" : "b433c5d9-9d70-445e-b8e6-4ccc2304d6b8",
+    "name" : "Repeating Characters of a String (Case 1)",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_str_repeat_chars",
+    "fileName" : "py_str_repeat1.py",
+    "goalDescription" : "Construct a program that has a function that receives a string and creates a new string that has each character of the given string repeated two times.\\nFor example, the new string that will be formed from the string 'abc' is 'aabbcc'.",
+    "correctOutput" : "HHii  TThheerree",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "89541586-995b-40d6-87f9-861be2687a4f",
+      "number" : 1,
+      "content" : "#Step 1: Define the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "10992232-22f9-4e64-a32e-e14077458185",
+      "number" : 2,
+      "content" : "def double_char(s):",
+      "commentList" : [ "We need to first declare the function that receives a string and creates a new string that has each character of the given string repeated two times. The given string is referred by variable s.<br><br>Note that all statements following the header line are indented." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c23ee3ca-cebe-4b27-ab17-857872160173",
+      "number" : 3,
+      "content" : "    #Step 1.1: Assign initial value to the variable that we need for the new string",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "af7663de-ef86-4f9c-a66a-8728ac97e97c",
+      "number" : 4,
+      "content" : "    new_s = \"\"",
+      "commentList" : [ "This statement sets variable new_s to the empty string. Later, we will update the content of this variable as we iterate through the characters in the given string." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "ab25bc47-1eea-4d65-bdf0-db4796f2f501",
+      "number" : 5,
+      "content" : "    #Step 1.2: Iterate through the characters in the given string",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b0ef5233-cae2-4ffc-9b6f-7a85b5a9230e",
+      "number" : 6,
+      "content" : "    for char in s:",
+      "commentList" : [ "We want to iterate over the characters in the given string and add each character repeated two times to the new string. We can use a for loop to iterate through the characters in the given string.", "This for loop assigns the name char to each of the characters in the given string in turn, from left to right, and then the statement in the loop body will be executed for each character.", "Note that all statements inside the loop need to be indented with respect to the loop header." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "19743f34-d0f8-4f46-ac05-9b43e4497b52",
+      "number" : 7,
+      "content" : "        #Step 1.2.1: Add the repeated character to the the new string",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c3b4b2ad-b907-44e6-b4b8-48a68a58739b",
+      "number" : 8,
+      "content" : "        new_s += char * 2",
+      "commentList" : [ "This statement concatenates the string value stored in variable new_s with the character of the given string repeated two times. The result of the concatenation is stored in variable new_s.", "The repetition operator * repeats the character stored in variable char for the specified number of times. Also, note that the + operator creates a new string from the contents of its operands joined. ", "The += operator concatenates the string value stored in variable new_s with the character stored in variable char repeated two times and the result is stored in the variable new_s. Thus, this statement is equivalent to the statement new_s = new_s + char * 2." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "10b3d4f6-ded1-47ea-85d8-d50b3fea72d0",
+      "number" : 9,
+      "content" : "    #String 1.3: Print the new string",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "addbf05f-c480-434c-b16b-411f467d23d4",
+      "number" : 10,
+      "content" : "    print(new_s)",
+      "commentList" : [ "This statement prints to the default standard output stream the new string that is stored in variable new_s. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "ae304e7b-3f9b-4128-a476-b931ee42db2d",
+      "number" : 11,
+      "content" : "#Step 2: Call the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "4f087657-de47-4584-95b5-8697a8f9b465",
+      "number" : 12,
+      "content" : "double_char(\"Hi There\")",
+      "commentList" : [ "This statement calls the double_char function and passes the string \"Hi There\" as its argument. Note that the function call must be done after the function is declared." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "fc262f6c-bba1-4e27-bddd-64d673d8534c",
+      "line" : {
+        "id" : "e576d126-3a4c-457f-970d-017f59c1c20c",
+        "number" : 0,
+        "content" : "new_s += char",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "9db170c2-51de-44fc-a906-029479980ff1",
+      "line" : {
+        "id" : "9a4ad96a-a922-4d44-9fa6-e0e316bc5a8e",
+        "number" : 0,
+        "content" : "new_s = char * 2",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "4307a54f-d03c-4845-832f-fc06806ab599",
+      "line" : {
+        "id" : "0e3e16f7-0409-492a-bd22-eb68f91b0598",
+        "number" : 0,
+        "content" : "for char in new_s:",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "ba90e933-623b-4ed1-b376-a625d039c34d",
+      "line" : {
+        "id" : "0d56dcb4-e890-4f7e-9118-3eb1bdc5b92e",
+        "number" : 0,
+        "content" : "for char in s.split(\" \") :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "99ffbd89-6bcd-4547-9f68-3448cd4ec03e",
+      "line" : {
+        "id" : "b0ef5233-cae2-4ffc-9b6f-7a85b5a9230e",
+        "number" : 6,
+        "content" : "    for char in s:",
+        "commentList" : [ "We want to iterate over the characters in the given string and add each character repeated two times to the new string. We can use a for loop to iterate through the characters in the given string.", "This for loop assigns the name char to each of the characters in the given string (stored in variable s) in turn, from left to right, and then the statement in the loop body will be executed for each character.", "Note that all statements inside the loop need to be indented with respect to the loop header." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "We want to iterate over the characters in the given string and add each character repeated two times to the new string. We can use a for loop to iterate through the characters in the given string.", "This for loop assigns the name char to each of the characters in the given string (stored in variable s) in turn, from left to right, and then the statement in the loop body will be executed for each character.", "Note that all statements inside the loop need to be indented with respect to the loop header." ]
+    }, {
+      "id" : "df77dd87-2363-44b9-a299-719fad4ff4dc",
+      "line" : {
+        "id" : "c3b4b2ad-b907-44e6-b4b8-48a68a58739b",
+        "number" : 8,
+        "content" : "        new_s += char * 2",
+        "commentList" : [ "This statement concatenates the string value stored in variable new_s with the character of the given string repeated two times. The result of the concatenation is stored in variable new_s.", "The repetition operator * repeats the character stored in variable char for the specified number of times. Also, note that the + operator creates a new string from the contents of its operands joined. ", "The += operator concatenates the string value stored in variable new_s with the character stored in variable char repeated two times and the result is stored in the variable new_s. Thus, this statement is equivalent to the statement new_s = new_s + char * 2." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "This statement concatenates the string value stored in variable new_s with the character of the given string repeated two times. The result of the concatenation is stored in variable new_s.", "The repetition operator * repeats the character stored in variable char for the specified number of times. Also, note that the + operator creates a new string from the contents of its operands joined. ", "The += operator concatenates the string value stored in variable new_s with the character stored in variable char repeated two times and the result is stored in the variable new_s. Thus, this statement is equivalent to the statement new_s = new_s + char * 2." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "fc64f5fd-f465-4c64-b8e7-88b2c85b5eb3",
+    "name" : "Repeating Characters of a String (Case 2)",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_str_repeat_chars",
+    "fileName" : "py_str_repeat2.py",
+    "goalDescription" : "Construct a program that has a function that receives a string and creates a new string that has every other character of the given string, starting with the first character, repeated two times.\\nFor example, the new string that will be formed from the string 'abcde' is 'aaccee'.",
+    "correctOutput" : "HH  hhrr",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "ce332742-98d5-4a3a-a8a0-33e04af0aa87",
+      "number" : 1,
+      "content" : "#Step 1: Define the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "065ec241-af48-44f4-83a7-56da408e93d1",
+      "number" : 2,
+      "content" : "def double_char(s):",
+      "commentList" : [ "We need to first declare the function so that we can call it later. The following lines declare the function double_char that receives a string and creates a new string that has every other character of the given string, starting with the first character, repeated two times. The given string is referred by variable s.<br><br>Note that all statements following the header line are indented." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "78a17cc8-0441-48f0-a570-45cde31e2767",
+      "number" : 3,
+      "content" : "    #Step 1.1: Assign initial value to the variable that we need for the new string",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c02f773f-d3a7-4e34-b44b-c45fb389fb5f",
+      "number" : 4,
+      "content" : "    new_s = \"\"",
+      "commentList" : [ "This statement sets variable new_s to the empty string. Later, we will update the content of this variable as we iterate through the characters in the given string." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "cd93cfb1-d587-4eb5-bd5a-3c89f751e4ee",
+      "number" : 5,
+      "content" : "    #Step 1.2: Iterate through every other characters in the given string",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "fdff7b82-2af0-4afc-8efc-e2a215af39f5",
+      "number" : 6,
+      "content" : "    for i in range(0, len(s), 2) :",
+      "commentList" : [ "We want to iterate over every other characters in the given string, starting from the first character, and add each character repeated two times to the new string. We can achieve this by iterating over the index of the characters in the given string and then access the character at each index. We need the indexes to start at 0 (index of the first character) with every second integer number up to but not including the string length. We get this sequence by calling the range(0,len(s),2) function. ", "The last number in the range function specifies how much to increase each successive integer in the sequence, if this is omitted then step defaults to 1. Since we want to access every other character in the string, we set the step to 2.", "Note that len(s) returns the number of the characters in the string. Also note that all statements inside the loop need to be indented with respect to the loop header." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "4e471115-8072-4727-8008-9f3ea9970da9",
+      "number" : 7,
+      "content" : "        #Step 1.2.1: Add the repeated character to the the new string",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "cd5bbb26-184c-4369-96f4-a5f97625236f",
+      "number" : 8,
+      "content" : "        new_s += s[i] * 2",
+      "commentList" : [ "This statement concatenates the string value stored in variable new_s with the character at the index i of the given string repeated two times. The result of the concatenation is stored in variable new_s.", "The repetition operator * repeats the character at index i of the given string for the specified number of times. Also, note that the + operator creates a new string from the contents of its operands joined. ", "The += operator concatenates the string value stored in variable new_s with the character at the index i of the string repeated two times and the result is stored in the variable new_s. Thus, this statement is equivalent to the statement new_s = new_s + s[i] * 2." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f1b069c6-8203-435b-b608-334305b744be",
+      "number" : 9,
+      "content" : "    #String 1.3: Print the new string",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b4fe2871-a09c-4070-97d2-bd521c59d673",
+      "number" : 10,
+      "content" : "    print(new_s)",
+      "commentList" : [ "This statement prints to the default standard output stream the new string that is stored in variable new_s. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "cfaf6e77-61df-451b-aa38-762426885d89",
+      "number" : 11,
+      "content" : "#Step 2: Call the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2a91481a-7a78-46a2-9e68-ff85d73f4776",
+      "number" : 12,
+      "content" : "double_char(\"Hi There\")",
+      "commentList" : [ "This statement calls the double_char function and passes the string \"Hi There\" as its argument. Note that the function call must be done after the function is declared." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "51d01f46-ebab-4b8a-a55b-15cf63f291f9",
+      "line" : {
+        "id" : "b8669109-2269-44bc-abc2-f0440d0494c0",
+        "number" : 0,
+        "content" : "for i in range(1, len(s), 2) :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "5c10fbb3-20aa-4720-9b30-ebbcef37df64",
+      "line" : {
+        "id" : "b1840463-9f04-4f86-bcd6-4dc073a29012",
+        "number" : 0,
+        "content" : "for i in range(len(s)) :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "2c3afc81-2919-464c-a857-486cd4eea85d",
+      "line" : {
+        "id" : "ef2dfe12-36b6-4f1e-97d5-cac7a9b1f201",
+        "number" : 0,
+        "content" : "new_s = s[i] * 2",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "73490ae2-356c-4e10-84e0-5156fce0ec08",
+      "line" : {
+        "id" : "56d4d799-4227-403b-9753-0f67bdd35f57",
+        "number" : 0,
+        "content" : "new_s = i * 2",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "31f3a855-c5cd-4da3-b8f2-d21b296b3ef3",
+      "line" : {
+        "id" : "1ae95ab8-6c69-4411-a7c0-b8111059302a",
+        "number" : 0,
+        "content" : "new_s = new_s * 2 + s[i]",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "2fcd6782-ab43-4b40-899c-34a68d6c5963",
+      "line" : {
+        "id" : "fdff7b82-2af0-4afc-8efc-e2a215af39f5",
+        "number" : 6,
+        "content" : "    for i in range(0, len(s), 2) :",
+        "commentList" : [ "We want to iterate over every other characters in the given string, starting from the first character, and add each character repeated two times to the new string. We can achieve this by iterating over the index of the characters in the given string and then access the character at each index. We need the indexes to start at 0 (index of the first character) with every second integer number up to but not including the string length. We get this sequence by calling the range(0,len(s),2) function. ", "The last number in the range function specifies how much to increase each successive integer in the sequence, if this is omitted then step defaults to 1. Since we want to access every other character in the string, we set the step to 2.", "Note that len(s) returns the number of the characters in the string. Also note that all statements inside the loop need to be indented with respect to the loop header." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "We want to iterate over every other characters in the given string, starting from the first character, and add each character repeated two times to the new string. We can achieve this by iterating over the index of the characters in the given string and then access the character at each index. We need the indexes to start at 0 (index of the first character) with every second integer number up to but not including the string length. We get this sequence by calling the range(0,len(s),2) function. ", "The last number in the range function specifies how much to increase each successive integer in the sequence, if this is omitted then step defaults to 1. Since we want to access every other character in the string, we set the step to 2.", "Note that len(s) returns the number of the characters in the string. Also note that all statements inside the loop need to be indented with respect to the loop header." ]
+    }, {
+      "id" : "ffa31820-e407-4808-960d-da9ff122809e",
+      "line" : {
+        "id" : "cd5bbb26-184c-4369-96f4-a5f97625236f",
+        "number" : 8,
+        "content" : "        new_s += s[i] * 2",
+        "commentList" : [ "This statement concatenates the string value stored in variable new_s with the character at the index i of the given string repeated two times. The result of the concatenation is stored in variable new_s.", "The repetition operator * repeats the character at index i of the given string for the specified number of times. Also, note that the + operator creates a new string from the contents of its operands joined. ", "The += operator concatenates the string value stored in variable new_s with the character at the index i of the string repeated two times and the result is stored in the variable new_s. Thus, this statement is equivalent to the statement new_s = new_s + s[i] * 2." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "This statement concatenates the string value stored in variable new_s with the character at the index i of the given string repeated two times. The result of the concatenation is stored in variable new_s.", "The repetition operator * repeats the character at index i of the given string for the specified number of times. Also, note that the + operator creates a new string from the contents of its operands joined. ", "The += operator concatenates the string value stored in variable new_s with the character at the index i of the string repeated two times and the result is stored in the variable new_s. Thus, this statement is equivalent to the statement new_s = new_s + s[i] * 2." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "c597e23f-8e76-437c-a9b6-79e35ffd9f91",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "605fb373-b97f-4c8b-8c7b-176daf5f1b49",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7fda1cf9-5094-4168-9952-d19b9744d987",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4270147b-f527-405f-befe-ccd64b78454c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a80913de-afa8-4b81-b1f8-c80ea97f1608",
+      "alternativeTileIds" : "cd5bbb26-184c-4369-96f4-a5f97625236f,fdff7b82-2af0-4afc-8efc-e2a215af39f5",
+      "output" : "  File \"<string>\", line 6\n    new_s += s[i] * 2\n    ^\nIndentationError: unexpected indent",
+      "userInput" : ""
+    }, {
+      "id" : "c30d38df-27bb-4608-901e-e58f77e041d9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6e8d412e-a0f1-40fd-bbe6-1cd26d6ed67e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b72770dc-6dce-4cef-82dd-276117f19d4c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ce1dfab6-9af4-411f-b664-cd6b5acfe0e0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9e38fdd3-efdf-4078-a2f1-0009f577d3a4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fa1a4749-bad9-49a1-b592-372e92470f6a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "13c20553-bbd9-41ca-b011-f708c3ed49c4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0f295683-1879-44e2-a07c-926f4c264e03",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7fb7862e-a180-493b-85d5-f829f712ee23",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "54b922f8-913f-412e-809f-31bf34fc6ebc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "cbc62f4c-8d1c-4570-9711-2417135ce058",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "85d017a0-b395-4631-b930-a13eac7d64d1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "dba7f27b-4b48-48cf-92cb-debf2f73f627",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2b18a23a-b5c8-4b53-b6ed-0d8a93c4c896",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5ca0e968-38b7-4c6d-af00-2c973e762e05",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "276ed35d-37c9-4b6c-b7e0-6ad5ace4984a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9b2043ab-e858-4659-961c-657745db2d57",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6fd389dd-9eac-4786-b28e-f50f84267c67",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "03063913-cafe-4a67-827a-dc4d37a75517",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "add11192-2266-4723-b1e2-7d27a1cdc1e3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1cfbebd5-afb3-4b48-98f8-f4a66133403d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ae756197-0065-4390-a643-41bd0878ebdd",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ad555464-b002-4321-9bb8-87b53aece331",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1c20e714-be39-4faa-9ae5-3f2834079339",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3fc6fdb0-aa16-4718-a4c1-0744d17e282c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f75a59dc-e8d9-4424-8dbb-5505d31faa69",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4a07f774-98fa-4e0e-8775-7cf44a933b72",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e86dc06d-b78a-42ce-ba12-a8f69608d0e6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "680142cb-abc9-4656-929b-de20f486db52",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a58e2f80-7865-492b-8beb-0588fe94aba6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "925171ae-34a3-455b-9270-c837dee66aa7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3cb48672-9ff9-4315-985d-4d59e42b7ac3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "57fbcedb-4971-4a8b-8f7c-46df6ea7087e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e13af3f8-b117-4ad0-b416-3c5a9d635901",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fd54c8cf-1678-4130-89e5-aa8c35e05e77",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "be966909-8e4c-4b1c-b230-928cc290910c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

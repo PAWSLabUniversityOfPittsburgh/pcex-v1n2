@@ -1,0 +1,550 @@
+{
+  "id" : "92777363-04d0-4d06-9ea5-e90890904a9c",
+  "language" : "JAVA",
+  "activityName" : "booleans.three_booleans",
+  "activityGoals" : [ {
+    "id" : "85b0aa58-f3b1-4665-b628-60a86726d030",
+    "name" : "Determining When at Least One of the Three Boolean Variables is True",
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "booleans.three_booleans",
+    "fileName" : "JThreeBoolean1.java",
+    "goalDescription" : "Construct a program that determines whether at least one of the three boolean variables is true based on the inputs that it receives from the user.",
+    "correctOutput" : "Enter the value of the 1st boolean variable (true or false):\nEnter the value of the 2nd boolean variable (true or false):\nEnter the value of the 3rd boolean variable (true or false):\ntrue\n",
+    "userInputList" : [ "false", "false", "true" ],
+    "userInput" : "false false true",
+    "lineList" : [ {
+      "id" : "023dcf33-1f53-415b-9a64-5ad0749b4145",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "08119547-525b-4330-86b8-0de40c549fb0",
+      "number" : 2,
+      "content" : "public class JThreeBoolean1 {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "832b66f1-5904-4103-a0f3-96b592db59a6",
+      "number" : 3,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "0b5a760b-2968-42f4-9c05-e0620b2f8a63",
+      "number" : 4,
+      "content" : "\t\t//Step 1: Read the user inputs",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6b3bf649-9c6d-4a07-953c-9a96b272285e",
+      "number" : 5,
+      "content" : "\t\tScanner scan = new Scanner(System.in);",
+      "commentList" : [ "We need to read and process the values that the user enters. To read the input values from the user, we need to define a Scanner object.", "We can create a Scanner object using the operator new, as shown in this statement. The System.in object represents the standard input stream, which by default is the keyboard. It tells the java compiler that the input will be provided through keyboard." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c3c99566-ef81-43cf-aa58-974a31659c08",
+      "number" : 6,
+      "content" : "\t\tSystem.out.println(\"Enter the value of the 1st boolean variable (true or false):\");",
+      "commentList" : [ "We prompt the user to enter the value of 1st boolean variable." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5f85c3ac-7339-4ac8-a2de-873d925a1bda",
+      "number" : 7,
+      "content" : "\t\tboolean a = scan.nextBoolean();\t\t",
+      "commentList" : [ "We need to read the value of the 1st boolean variable and store it in a variable. We read the value of the 1st boolean variable by calling the nextBoolean() method because this input is a boolean.", "Note that if the user provides a non-boolean value, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., boolean." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "721cf9b0-6017-4633-81de-a5b5e9be2d2b",
+      "number" : 8,
+      "content" : "\t\tSystem.out.println(\"Enter the value of the 2nd boolean variable (true or false):\");",
+      "commentList" : [ "We prompt the user to enter the value of the 2nd boolean variable." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c4aed38b-f3d2-4a4d-b25c-67c7a974a46f",
+      "number" : 9,
+      "content" : "\t\tboolean b = scan.nextBoolean();\t",
+      "commentList" : [ "We need to read the value of the 2nd boolean variable and store it in a variable. We read the value of the 2nd boolean variable by calling the nextBoolean() method because this input is a boolean.", "Note that if the user provides a non-boolean value, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., boolean." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2e75f708-23a6-4449-9d25-804d1a81b6b5",
+      "number" : 10,
+      "content" : "\t\tSystem.out.println(\"Enter the value of the 3rd boolean variable (true or false):\");",
+      "commentList" : [ "We prompt the user to enter the value of the 3rd boolean variable." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "cc675e58-4b83-494e-a8e6-bb484346c016",
+      "number" : 11,
+      "content" : "\t\tboolean c = scan.nextBoolean();\t\t",
+      "commentList" : [ "We need to read the value of the 3rd boolean variable and store it in a variable. We read the value of the 3rd boolean variable by calling the nextBoolean() method because this input is a boolean.", "Note that if the user provides a non-boolean value, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., boolean." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "965cacd5-285e-4159-9e62-16f48d571c97",
+      "number" : 12,
+      "content" : "\t\tscan.close();",
+      "commentList" : [ "We close the scanner as we do not want to process any input from the user in the rest of the program." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "88f4201a-4d66-4872-9b4a-596c3a94f7d1",
+      "number" : 13,
+      "content" : "\t\t//Step 2: Write the boolean expression to determine whether at least one of the three boolean variables is true",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ca1eb175-4421-4744-91a1-2480352ed1aa",
+      "number" : 14,
+      "content" : "\t\tboolean value = a || b || c;",
+      "commentList" : [ "We combine the three conditions sequentially using the || (called or) operator to check if one of the conditions is true.", "Note that the || operator yields the result true if at least one of the conditions is true." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f9b19005-051c-4b02-bfa0-dbae16340185",
+      "number" : 15,
+      "content" : "\t\tSystem.out.println(value);",
+      "commentList" : [ "This statement prints true/false depending on whether at least one of the three boolean variables is true. The printed value is followed by an end-of-line character in the end." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "dae4a089-8b26-44fd-a793-e9d5a1421ae0",
+      "number" : 16,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c38420f7-1f7a-4b00-83a4-f0f4e1ca3cb2",
+      "number" : 17,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "34c8085e-a249-45dc-bb9d-9a2ea2ce225b",
+      "line" : {
+        "id" : "a599757b-f1ca-4701-b0a6-d8a4be4b0a83",
+        "number" : 0,
+        "content" : "boolean value = a || b && c;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "e21ef82d-aad9-4db4-9608-c24487b2a149",
+      "line" : {
+        "id" : "0a7eb7f1-b8b2-41d2-be1e-ec03f61e49dd",
+        "number" : 0,
+        "content" : "boolean value = a && b && c;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "bf6be39e-2317-4a9b-a8bd-741959473266",
+      "line" : {
+        "id" : "c157e2d7-f24b-4956-8b14-131f60caf6cb",
+        "number" : 0,
+        "content" : "boolean value = a || b && c;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "1d9bcc45-cb62-4618-b409-46837796545b",
+      "line" : {
+        "id" : "f2bb4ea7-da8b-4c4a-aed9-fe80e7ed1b06",
+        "number" : 0,
+        "content" : "boolean value = !(a || b || c);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "c38a85bd-3f4d-4f71-bba9-e36170eb543b",
+      "line" : {
+        "id" : "ca1eb175-4421-4744-91a1-2480352ed1aa",
+        "number" : 14,
+        "content" : "\t\tboolean value = a || b || c;",
+        "commentList" : [ "We combine the three conditions sequentially using the || (called or) operator to check if one of the conditions is true.", "Note that the || operator yields the result true if at least one of the conditions is true." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We combine the three conditions sequentially using the || (called or) operator to check if one of the conditions is true.", "Note that the || operator yields the result true if at least one of the conditions is true." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "d50e524c-75ec-49de-8be0-42bc2c649196",
+    "name" : "Determining When at Least One of the Three Boolean Variables is False",
+    "order" : 1,
+    "language" : "JAVA",
+    "activityName" : "booleans.three_booleans",
+    "fileName" : "JThreeBoolean2.java",
+    "goalDescription" : "Construct a program that determines whether at least one of the three boolean variables is false based on the inputs that it receives from the user.",
+    "correctOutput" : "Enter the value of the 1st boolean variable (true or false):\nEnter the value of the 2nd boolean variable (true or false):\nEnter the value of the 3rd boolean variable (true or false):\ntrue\n",
+    "userInputList" : [ "false", "false", "true" ],
+    "userInput" : "false false true",
+    "lineList" : [ {
+      "id" : "5d6f427b-0189-49f6-ac77-439212c8a737",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "aa83757b-1529-4a70-92fe-8d88424b0bfd",
+      "number" : 2,
+      "content" : "public class JThreeBoolean2 {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a9c4c32b-e6bc-4aaf-9a19-992d14e853ea",
+      "number" : 3,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "78d3ffd0-3de8-4425-a485-9d6deec53692",
+      "number" : 4,
+      "content" : "\t\t//Step 1: Read the user inputs",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7439a763-b194-473c-96a3-e3e15f10d1de",
+      "number" : 5,
+      "content" : "\t\tScanner scan = new Scanner(System.in);",
+      "commentList" : [ "We need to read and process the values that the user enters. To read the input values from the user, we need to define a Scanner object.", "We can create a Scanner object using the operator new, as shown in this statement. The System.in object represents the standard input stream, which by default is the keyboard. It tells the java compiler that the input will be provided through keyboard." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d54d3725-0142-45ac-b9df-a758f8dc1e49",
+      "number" : 6,
+      "content" : "\t\tSystem.out.println(\"Enter the value of the 1st boolean variable (true or false):\");",
+      "commentList" : [ "We prompt the user to enter the value of 1st boolean variable." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2eb24fcc-abbf-45db-bac2-c8ad8f96f84c",
+      "number" : 7,
+      "content" : "\t\tboolean a = scan.nextBoolean();\t\t",
+      "commentList" : [ "We need to read the value of the 1st boolean variable and store it in a variable. We read the value of the 1st boolean variable by calling the nextBoolean() method because this input is a boolean.", "Note that if the user provides a non-boolean value, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., boolean." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e3038078-00ee-4cbb-acb1-02e104bcc2cc",
+      "number" : 8,
+      "content" : "\t\tSystem.out.println(\"Enter the value of the 2nd boolean variable (true or false):\");",
+      "commentList" : [ "We prompt the user to enter the value of the 2nd boolean variable." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ef42bee4-1e15-475b-abb5-83a5c9fc7f22",
+      "number" : 9,
+      "content" : "\t\tboolean b = scan.nextBoolean();\t",
+      "commentList" : [ "We need to read the value of the 2nd boolean variable and store it in a variable. We read the value of the 2nd boolean variable by calling the nextBoolean() method because this input is a boolean.", "Note that if the user provides a non-boolean value, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., boolean." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ebbbb990-8e42-4e81-aec7-3f4a6e644b4a",
+      "number" : 10,
+      "content" : "\t\tSystem.out.println(\"Enter the value of the 3rd boolean variable (true or false):\");",
+      "commentList" : [ "We prompt the user to enter the value of the 3rd boolean variable." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4aa1f605-40f3-457a-8c09-39948c322d43",
+      "number" : 11,
+      "content" : "\t\tboolean c = scan.nextBoolean();\t\t",
+      "commentList" : [ "We need to read the value of the 3rd boolean variable and store it in a variable. We read the value of the 3rd boolean variable by calling the nextBoolean() method because this input is a boolean.", "Note that if the user provides a non-boolean value, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., boolean." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c7b9bd6a-b1c8-4f6c-a7f2-f714c21a6d24",
+      "number" : 12,
+      "content" : "\t\tscan.close();",
+      "commentList" : [ "We close the scanner as we do not want to process any input from the user in the rest of the program." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ee7fe8fa-3aa1-4156-bb1b-b6a37ca21b74",
+      "number" : 13,
+      "content" : "\t\t//Step 2: Write the boolean expression to determine whether at least one of the three boolean variables is false",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7e860072-2379-48a4-832b-dc0a6e7e2785",
+      "number" : 14,
+      "content" : "\t\tboolean value = !(a && b && c);",
+      "commentList" : [ "We check whether at least one of the three boolean variables is false by inverting the condition that checks if all variables are true. We invert the condition by using ! (not) operator.", "Note that the && operator yields the result true if both conditions are true. Also note that the ! operator takes a single condition and evaluates to true if that condition is false and to false if the condition is true. " ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1a5d0743-ea96-4c30-a32f-21413b60997e",
+      "number" : 15,
+      "content" : "\t\tSystem.out.println(value);",
+      "commentList" : [ "This statement prints true/false depending on whether at least one of the three boolean variables is false. The printed value is followed by an end-of-line character in the end." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5e57768b-d556-42fa-972b-7f1b0115ae86",
+      "number" : 16,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "89fce6fb-6070-42fc-b8a5-ecf6824e77ca",
+      "number" : 17,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "4d43d01b-5563-42b9-8f61-37f0319b5867",
+      "line" : {
+        "id" : "d4cf7393-d95d-401c-8591-0dbd47fa1ccc",
+        "number" : 0,
+        "content" : "boolean value = a && b && c;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "251ac2ed-d702-4720-bdd2-b7fe337d4905",
+      "line" : {
+        "id" : "af817db1-5df1-44b3-95c5-92d4b3775b1e",
+        "number" : 0,
+        "content" : "boolean value = a || b || !c;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "e1885afb-baaf-4084-b2b4-0febe89c9d9d",
+      "line" : {
+        "id" : "90a4ab11-d951-4994-98c0-89dc9b7c76af",
+        "number" : 0,
+        "content" : "boolean value = a && b && !c;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "d1214f35-9cd8-446d-927c-f08c08f0d92a",
+      "line" : {
+        "id" : "362e48ad-becc-47e8-b9d7-adf711f2a5ee",
+        "number" : 0,
+        "content" : "boolean value = !(a || b || c);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "293b0238-a19a-47db-ba65-ae7061652881",
+      "line" : {
+        "id" : "7e860072-2379-48a4-832b-dc0a6e7e2785",
+        "number" : 14,
+        "content" : "\t\tboolean value = !(a && b && c);",
+        "commentList" : [ "We check whether at least one of the three boolean variables is false by inverting the condition that checks if all variables are true. We invert the condition by using ! (not) operator.", "Note that the && operator yields the result true if both conditions are true. Also note that the ! operator takes a single condition and evaluates to true if that condition is false and to false if the condition is true. " ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We check whether at least one of the three boolean variables is false by inverting the condition that checks if all variables are true. We invert the condition by using ! (not) operator.", "Note that the && operator yields the result true if both conditions are true. Also note that the ! operator takes a single condition and evaluates to true if that condition is false and to false if the condition is true. " ]
+    } ],
+    "alternatives" : [ {
+      "id" : "14c15802-0744-4e31-9df8-6a73c6e042ec",
+      "alternativeTileIds" : "90a4ab11-d951-4994-98c0-89dc9b7c76af",
+      "output" : "Enter the value of the 1st boolean variable (true or false):\nEnter the value of the 2nd boolean variable (true or false):\nEnter the value of the 3rd boolean variable (true or false):\nfalse\n",
+      "userInput" : "false false true"
+    }, {
+      "id" : "4d1fc5f1-5866-488f-a3a8-6e20fd9e7a52",
+      "alternativeTileIds" : "d4cf7393-d95d-401c-8591-0dbd47fa1ccc",
+      "output" : "Enter the value of the 1st boolean variable (true or false):\nEnter the value of the 2nd boolean variable (true or false):\nEnter the value of the 3rd boolean variable (true or false):\nfalse\n",
+      "userInput" : "false false true"
+    }, {
+      "id" : "51077ca9-3bd0-4f76-a589-e90e16787c6c",
+      "alternativeTileIds" : "362e48ad-becc-47e8-b9d7-adf711f2a5ee",
+      "output" : "Enter the value of the 1st boolean variable (true or false):\nEnter the value of the 2nd boolean variable (true or false):\nEnter the value of the 3rd boolean variable (true or false):\nfalse\n",
+      "userInput" : "false false true"
+    }, {
+      "id" : "fa1c201f-7efb-4516-88c2-552d0a2d2184",
+      "alternativeTileIds" : "af817db1-5df1-44b3-95c5-92d4b3775b1e",
+      "output" : "Enter the value of the 1st boolean variable (true or false):\nEnter the value of the 2nd boolean variable (true or false):\nEnter the value of the 3rd boolean variable (true or false):\nfalse\n",
+      "userInput" : "false false true"
+    } ],
+    "fullyWorkedOut" : false
+  }, {
+    "id" : "e84d66a6-e3ac-489e-9ffe-0c73385d3cfd",
+    "name" : "Determining When All Three Boolean Variables Are Equal",
+    "order" : 2,
+    "language" : "JAVA",
+    "activityName" : "booleans.three_booleans",
+    "fileName" : "JThreeBoolean3.java",
+    "goalDescription" : "Construct a program that receives the value of three boolean variables from the user and determines whether all variables have the same value — either all three true or all three false.",
+    "correctOutput" : "Enter the value of the 1st boolean variable (true or false):\nEnter the value of the 2nd boolean variable (true or false):\nEnter the value of the 3rd boolean variable (true or false):\ntrue\n",
+    "userInputList" : [ "false", "false", "false" ],
+    "userInput" : "false false false",
+    "lineList" : [ {
+      "id" : "2f6a44df-b762-4241-932c-0af75131fa01",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "50aba732-0149-4bc3-ae9a-9c273a05b107",
+      "number" : 2,
+      "content" : "public class JThreeBoolean3 {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "359835b0-b153-4b26-879e-f704fa03791c",
+      "number" : 3,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "176f4e87-e968-4025-b6ef-8ad86c0debee",
+      "number" : 4,
+      "content" : "\t\t//Step 1: Read the user inputs",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b60e33ac-538b-4624-b59a-1ed467ca719d",
+      "number" : 5,
+      "content" : "\t\tScanner scan = new Scanner(System.in);",
+      "commentList" : [ "We need to read and process the values that the user enters. To read the input values from the user, we need to define a Scanner object.", "We can create a Scanner object using the operator new, as shown in this statement. The System.in object represents the standard input stream, which by default is the keyboard. It tells the java compiler that the input will be provided through keyboard." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ab17d7c8-dbc6-4b65-97e4-4d84afe751d6",
+      "number" : 6,
+      "content" : "\t\tSystem.out.println(\"Enter the value of the 1st boolean variable (true or false):\");",
+      "commentList" : [ "We prompt the user to enter the value of 1st boolean variable." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2890bb5c-c501-4cd4-8ae3-753ebf10f1c0",
+      "number" : 7,
+      "content" : "\t\tboolean a = scan.nextBoolean();\t\t",
+      "commentList" : [ "We need to read the value of the 1st boolean variable and store it in a variable. We read the value of the 1st boolean variable by calling the nextBoolean() method because this input is a boolean.", "Note that if the user provides a non-boolean value, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., boolean." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "175d284b-5bef-4a9f-a1bc-9d7632619bc3",
+      "number" : 8,
+      "content" : "\t\tSystem.out.println(\"Enter the value of the 2nd boolean variable (true or false):\");",
+      "commentList" : [ "We prompt the user to enter the value of the 2nd boolean variable." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2bbfba7b-f8cf-4d50-b37d-0a9afa265093",
+      "number" : 9,
+      "content" : "\t\tboolean b = scan.nextBoolean();\t",
+      "commentList" : [ "We need to read the value of the 2nd boolean variable and store it in a variable. We read the value of the 2nd boolean variable by calling the nextBoolean() method because this input is a boolean.", "Note that if the user provides a non-boolean value, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., boolean." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "efbab08b-76c7-4eee-91b3-1c4808cf1a84",
+      "number" : 10,
+      "content" : "\t\tSystem.out.println(\"Enter the value of the 3rd boolean variable (true or false):\");",
+      "commentList" : [ "We prompt the user to enter the value of the 3rd boolean variable." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "793269c9-595b-4644-aec9-7dce10442bba",
+      "number" : 11,
+      "content" : "\t\tboolean c = scan.nextBoolean();\t\t",
+      "commentList" : [ "We need to read the value of the 3rd boolean variable and store it in a variable. We read the value of the 3rd boolean variable by calling the nextBoolean() method because this input is a boolean.", "Note that if the user provides a non-boolean value, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., boolean." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "dc27e919-94e2-4a56-930b-a083fc5a7ecb",
+      "number" : 12,
+      "content" : "\t\tscan.close();",
+      "commentList" : [ "We close the scanner as we do not want to process any input from the user in the rest of the program." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b68d3b8e-4bdd-499f-8601-770c3d154620",
+      "number" : 13,
+      "content" : "\t\t//Step 2: Write the boolean expression to determine whether all the three boolean variables have the same value",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0f907281-8f0c-4c2d-8a28-08697f414c54",
+      "number" : 14,
+      "content" : "\t\tboolean value = (a == b && b == c);",
+      "commentList" : [ "We need to check if all three boolean variables have the same value. To do this, we perform two pairwise comparisons, one comparing the first variable to the second variable, and one comparing the second (or first) variable to the third. We need to combine these conditions using the && (called and) operator to make sure that both of them are true.", "Note that we could not achieve the same result using the expression a==b==c. Because this comparison chain will be evaluated from the left side to the right and is interpreted as (a == b) == c. One example to show that this is wrong is: false == false == false. In this example, all values are the same but we get the final result of false because the expression is being evaluated from left to right. Therefore, the correct way to do this check is to perform two explicit comparisons.", "Note that the && operator yields the result true if both conditions are true." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "25ec243c-063a-4f66-9a37-d47ac176bc36",
+      "number" : 15,
+      "content" : "\t\tSystem.out.println(value);",
+      "commentList" : [ "This statement prints true/false depending on whether all the three boolean variables have the same value. The printed value is followed by an end-of-line character in the end." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "95003e7b-4f2a-4e4b-a7e4-135695af089e",
+      "number" : 16,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b92d709a-193d-4667-af31-9abbcc239e08",
+      "number" : 17,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "44393f8e-815d-4161-9fea-1f8959ec6623",
+      "line" : {
+        "id" : "82cf5e8c-9b6e-40c6-9b11-fe60468db506",
+        "number" : 0,
+        "content" : "boolean value = !(a == b || b == c);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "b1c1b309-ed57-4bc5-bef2-e56c02dc82ba",
+      "line" : {
+        "id" : "1b7a0363-7ccd-42a3-bc3a-e90df7cfb5c0",
+        "number" : 0,
+        "content" : "boolean value = (a != b && b != c);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "17c5d6ec-6093-44b8-95f5-c8821aa694fe",
+      "line" : {
+        "id" : "adfca054-9b68-404d-9e8d-089aaa2cf80a",
+        "number" : 0,
+        "content" : "boolean value = (a != b || b != c);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "90306d7e-1a60-4b64-b0a4-f670c9973984",
+      "line" : {
+        "id" : "0ecbc96f-a826-4536-a19f-f80312d34bf2",
+        "number" : 0,
+        "content" : "boolean value = (a == b == c);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "48bf8688-777a-4eb7-b4ff-69d0a7e6729e",
+      "line" : {
+        "id" : "0f907281-8f0c-4c2d-8a28-08697f414c54",
+        "number" : 14,
+        "content" : "\t\tboolean value = (a == b && b == c);",
+        "commentList" : [ "We need to check if all three boolean variables have the same value. To do this, we perform two pairwise comparisons, one comparing the first variable to the second variable, and one comparing the second (or first) variable to the third. We need to combine these conditions using the && (called and) operator to make sure that both of them are true.", "Note that we could not achieve the same result using the expression a==b==c. Because this comparison chain will be evaluated from the left side to the right and is interpreted as (a == b) == c. One example to show that this is wrong is: false == false == false. In this example, all values are the same but we get the final result of false because the expression is being evaluated from left to right. Therefore, the correct way to do this check is to perform two explicit comparisons.", "Note that the && operator yields the result true if both conditions are true." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need to check if all three boolean variables have the same value. To do this, we perform two pairwise comparisons, one comparing the first variable to the second variable, and one comparing the second (or first) variable to the third. We need to combine these conditions using the && (called and) operator to make sure that both of them are true.", "Note that we could not achieve the same result using the expression a==b==c. Because this comparison chain will be evaluated from the left side to the right and is interpreted as (a == b) == c. One example to show that this is wrong is: false == false == false. In this example, all values are the same but we get the final result of false because the expression is being evaluated from left to right. Therefore, the correct way to do this check is to perform two explicit comparisons.", "Note that the && operator yields the result true if both conditions are true." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "22542968-7e9b-42c1-8585-6df9270ef325",
+      "alternativeTileIds" : "82cf5e8c-9b6e-40c6-9b11-fe60468db506",
+      "output" : "Enter the value of the 1st boolean variable (true or false):\nEnter the value of the 2nd boolean variable (true or false):\nEnter the value of the 3rd boolean variable (true or false):\nfalse\n",
+      "userInput" : "false false false"
+    }, {
+      "id" : "be6668d1-9f26-4adc-8357-ea801846c4b2",
+      "alternativeTileIds" : "1b7a0363-7ccd-42a3-bc3a-e90df7cfb5c0",
+      "output" : "Enter the value of the 1st boolean variable (true or false):\nEnter the value of the 2nd boolean variable (true or false):\nEnter the value of the 3rd boolean variable (true or false):\nfalse\n",
+      "userInput" : "false false false"
+    }, {
+      "id" : "6e27fa34-fdf6-4159-8ad3-a0c05ca77fec",
+      "alternativeTileIds" : "adfca054-9b68-404d-9e8d-089aaa2cf80a",
+      "output" : "Enter the value of the 1st boolean variable (true or false):\nEnter the value of the 2nd boolean variable (true or false):\nEnter the value of the 3rd boolean variable (true or false):\nfalse\n",
+      "userInput" : "false false false"
+    }, {
+      "id" : "d1019c90-2589-42ac-92ac-f410b06f405d",
+      "alternativeTileIds" : "0ecbc96f-a826-4536-a19f-f80312d34bf2",
+      "output" : "Enter the value of the 1st boolean variable (true or false):\nEnter the value of the 2nd boolean variable (true or false):\nEnter the value of the 3rd boolean variable (true or false):\nfalse\n",
+      "userInput" : "false false false"
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

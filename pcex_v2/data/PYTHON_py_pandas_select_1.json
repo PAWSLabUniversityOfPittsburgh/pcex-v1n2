@@ -1,0 +1,273 @@
+{
+  "id" : "0c297a02-3cf3-4cc6-b435-5c957faf0cbc",
+  "language" : "PYTHON",
+  "activityName" : "py_pandas_select_1",
+  "activityGoals" : [ {
+    "id" : "70559c5a-ae61-4810-a55b-5fbdc5ae402a",
+    "name" : "PANDAS Select 1",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_pandas_select_1",
+    "fileName" : "py_pandas_select_1_ex.py",
+    "goalDescription" : "From a class of 200 students, first select only student ids and their letter grades. Then, select students in 'Section 1'. You're given a dataset as a .csv format, read dataframe using pandas. ",
+    "correctOutput" : "Traceback (most recent call last):\n  File \"<string>\", line 2, in <module>\nModuleNotFoundError: No module named 'pandas'",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "97e03218-d87d-4ece-ad7c-4d94dfbca691",
+      "number" : 1,
+      "content" : "# Source: ChatGPT\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c2da55dd-b336-4326-8692-0c567b6839a4",
+      "number" : 2,
+      "content" : "import pandas as pd\r",
+      "commentList" : [ "This line imports the pandas library, which is essential for data manipulation and analysis in Python. By using 'import pandas as pd', you can refer to pandas functions with the 'pd' prefix, making your code cleaner and easier to read.", "The syntax 'import pandas as pd' consists of the keyword 'import', followed by the library name 'pandas', and an alias 'as pd'. This alias allows you to use 'pd' instead of 'pandas' throughout your code, which is a common practice to save time and space.", "A common misconception is that you need to import every function from a library. However, importing the entire library and using an alias is more efficient and keeps your namespace clean. Remember that if you forget to import pandas, you'll encounter a 'NameError' when trying to use any pandas functions.", "Best practice suggests that you always import libraries at the beginning of your script. This makes it clear which external dependencies your code relies on, improving readability and maintainability." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "8ab080c1-2b25-46ab-9bb4-3509296707d2",
+      "number" : 3,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ce37fb84-412d-44c7-83be-016c84dd57e5",
+      "number" : 4,
+      "content" : "# Load the dataset\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "5b8a1709-2fe2-41b5-a1a6-30c53eafad71",
+      "number" : 5,
+      "content" : "df = pd.read_csv('science_class.csv')  # Replace with your actual CSV file\r",
+      "commentList" : [ "This line reads the CSV file named 'science_class.csv' into a pandas DataFrame called 'df'. The DataFrame is a two-dimensional, size-mutable, potentially heterogeneous tabular data structure with labeled axes (rows and columns).", "The syntax 'pd.read_csv()' is a function from the pandas library that takes the file path as an argument and returns a DataFrame. Ensure that the file path is correct and that the file is accessible in your working directory.", "A common misconception is that the CSV file must be in the same directory as your script. If it's not, you need to provide the full path to the file. Additionally, if the file is not formatted correctly (e.g., missing headers or incorrect delimiters), it may lead to errors or unexpected results.", "Best practice suggests checking if the file exists before attempting to read it, using a try-except block to handle potential errors gracefully. For example, you could use 'os.path.exists()' to verify the file's presence." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "820f20e6-0380-4b8a-a4d5-b781ff0bfc2c",
+      "number" : 6,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "28777a8d-533e-4ce1-8502-75dca03fb3aa",
+      "number" : 7,
+      "content" : "# Select only student IDs and their letter grades\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "933d3481-d925-4f29-a133-8f295102b771",
+      "number" : 8,
+      "content" : "df_selected = df[['student_id', 'letter_grade']]\r",
+      "commentList" : [ "This line creates a new DataFrame called 'df_selected' that contains only the columns 'student_id' and 'letter_grade' from the original DataFrame 'df'. This is essential for focusing on the specific data you need for further analysis.", "The syntax 'df[['student_id', 'letter_grade']]' uses double square brackets to select multiple columns from the DataFrame. The outer brackets indicate that you are creating a new DataFrame, while the inner brackets specify the list of columns you want to include.", "A common misconception is that using single brackets (df['student_id', 'letter_grade']) will work, but this will raise a KeyError because single brackets are used for selecting a single column or a Series, not multiple columns. Always remember to use double brackets for multiple selections.", "Best practice suggests that you should always check if the columns you are trying to select exist in the DataFrame to avoid runtime errors. You can do this by using 'df.columns' to list all available columns before selection." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "430ee42f-ca45-4c60-8c47-f45cd3a44c98",
+      "number" : 9,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "3e97a20a-8179-41e9-9c9f-cb473dcac970",
+      "number" : 10,
+      "content" : "# Filter students in 'Section 1'\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "39d002c6-bd21-429d-8e1c-6228a90c766a",
+      "number" : 11,
+      "content" : "df_section1 = df[df['section'] == 'Section 1']\r",
+      "commentList" : [ "This line filters the DataFrame 'df' to create a new DataFrame 'df_section1' that only includes rows where the 'section' column has the value 'Section 1'. This is crucial for isolating the specific group of students you want to analyze.", "The syntax 'df[df['section'] == 'Section 1']' uses boolean indexing. Here, 'df['section'] == 'Section 1'' creates a boolean Series that is True for rows where the condition is met and False otherwise. The DataFrame 'df' is then indexed with this boolean Series to return only the rows that satisfy the condition.", "A common misconception is that the condition inside the brackets modifies the original DataFrame. Instead, it creates a new DataFrame based on the filtered results. Remember that 'df' remains unchanged unless you explicitly assign the filtered result back to it.", "Best practice suggests using clear and descriptive variable names. Instead of 'df_section1', you might consider a name like 'students_section1' to enhance readability and convey the content of the DataFrame more clearly." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "515065f1-728a-4cba-ab4d-0eb6b270734a",
+      "number" : 12,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0e95c892-a882-4e62-a57a-fccf000d15ac",
+      "number" : 13,
+      "content" : "# Display the result\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "24b76bfa-4f5d-4908-9112-04cf83e63f4f",
+      "number" : 14,
+      "content" : "print(df_section1)\r",
+      "commentList" : [ "This line outputs the contents of the dataframe 'df_section1' to the console, allowing you to see the filtered results of students who are in 'Section 1'.", "The 'print()' function is a built-in Python function that takes an argument (in this case, the dataframe) and displays it as text in the console. This is useful for debugging and verifying that your data manipulation has worked as intended.", "A common misconception is that 'print()' can only display strings. However, it can display various data types, including dataframes, lists, and dictionaries. Just ensure that the object you are trying to print is compatible with the function.", "Best practice suggests that you should format your output for readability, especially when dealing with large dataframes. Consider using 'df_section1.head()' to display only the first few rows, or 'df_section1.to_string()' for a more controlled output format." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0de25afb-cc81-4c71-b2e7-b37e605b1b74",
+      "number" : 15,
+      "content" : "",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "07672a32-50f7-42ff-89c2-fdeb4094b0fb",
+    "name" : "PANDAS Select 1",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_pandas_select_1",
+    "fileName" : "py_pandas_select_1_ch.py",
+    "goalDescription" : "From a class of 200 students, first select only student ids and their letter grades. Then, select students with grades 'A' or 'B' You're given a dataset as a .csv format, read dataframe using pandas. ",
+    "correctOutput" : "Traceback (most recent call last):\n  File \"<string>\", line 2, in <module>\nModuleNotFoundError: No module named 'pandas'",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "574085f6-f60e-4757-9ff6-30a789dbf24a",
+      "number" : 1,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "5c99f840-1790-4885-9009-6ecb11fe5cc2",
+      "number" : 2,
+      "content" : "import pandas as pd\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "1315ecd4-a850-4ba7-9e20-2b5cb120df06",
+      "number" : 3,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "767ae4b9-f5cf-4c42-85b8-939f62d605a1",
+      "number" : 4,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "18719935-005f-4d88-8675-f98d8500e49f",
+      "number" : 5,
+      "content" : "df = pd.read_csv('science_class.csv')  \r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "349cb24a-8e48-43c1-86da-2bc72af5b497",
+      "number" : 6,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "eb3884ab-f020-44dc-ae0d-157cba796307",
+      "number" : 7,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f1726732-adda-4002-9c57-7f06b7868284",
+      "number" : 8,
+      "content" : "df_selected = df[['student_id', 'letter_grade']]\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f41c93ca-ade4-40c5-83df-ba01094c2c37",
+      "number" : 9,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "99c5960d-294d-4a0b-ab3c-9ee529f0eb2c",
+      "number" : 10,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c1a21a3d-3ace-441c-9300-1384a5e6e645",
+      "number" : 11,
+      "content" : "df_section1 = df[(df['section'] == 'A')|(df['section'] == 'B')]\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d6a232b8-d73f-4fe0-b925-97264504b229",
+      "number" : 12,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "bab2ce3e-3610-4234-9af3-520094f83750",
+      "number" : 13,
+      "content" : "\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "186b3e60-4775-4811-8e4a-e529018e223a",
+      "number" : 14,
+      "content" : "print(df_section1)\r",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c26011dd-fd6c-4f2d-aee5-e793f5331753",
+      "number" : 15,
+      "content" : "",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "3f46145f-6668-48e9-80ca-63a79e5e8b08",
+      "line" : {
+        "id" : "218439c1-a535-4924-9f2c-2a800969c24e",
+        "number" : 0,
+        "content" : "df_section1 = df[df['section'] == 'A']",
+        "commentList" : [ "If you choose this line, you are only filtering for students in 'Section A' and completely ignoring those in 'Section B'. This misconception arises from the belief that you can only check for one condition at a time. In reality, when you want to include multiple conditions, you need to use logical operators like 'or' (represented by '|') to combine them. By using this distractor, your program would miss out on all students in 'Section B', leading to incomplete data. The correct line combines both conditions, ensuring that you capture all relevant students from both sections." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "If you choose this line, you are only filtering for students in 'Section A' and completely ignoring those in 'Section B'. This misconception arises from the belief that you can only check for one condition at a time. In reality, when you want to include multiple conditions, you need to use logical operators like 'or' (represented by '|') to combine them. By using this distractor, your program would miss out on all students in 'Section B', leading to incomplete data. The correct line combines both conditions, ensuring that you capture all relevant students from both sections." ]
+    }, {
+      "id" : "cbd6ed56-151b-4cb2-8b61-4c36e791fa24",
+      "line" : {
+        "id" : "b3e39185-6b73-42b2-853e-cde4a3d0f4e8",
+        "number" : 0,
+        "content" : "df_section1 = df[(df['section'] == 'A') & (df['section'] == 'B')]",
+        "commentList" : [ "This line incorrectly uses the 'and' operator, which would require a student to be in both 'Section A' and 'Section B' simultaneously. This is logically impossible, as a student can only belong to one section at a time. This misconception often stems from misunderstanding how to combine conditions. If you were to use this line, your resulting dataframe would be empty, as no student can satisfy both conditions at once. The correct line uses 'or', which allows for students in either section to be included." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "This line incorrectly uses the 'and' operator, which would require a student to be in both 'Section A' and 'Section B' simultaneously. This is logically impossible, as a student can only belong to one section at a time. This misconception often stems from misunderstanding how to combine conditions. If you were to use this line, your resulting dataframe would be empty, as no student can satisfy both conditions at once. The correct line uses 'or', which allows for students in either section to be included." ]
+    }, {
+      "id" : "d1453ec7-7174-447b-b11b-2a8244c7a346",
+      "line" : {
+        "id" : "f911efcf-fa9f-420b-9e9e-16a3cbc0010d",
+        "number" : 0,
+        "content" : "df_section1 = df[df['section'] != 'C']",
+        "commentList" : [ "By using this line, you are filtering out students who are in 'Section C', but this does not specifically select students from 'Section A' or 'Section B'. This misconception arises from the idea that excluding one option automatically includes the others, which is not the case. As a result, you could end up with students from other sections that are not relevant to your query. The correct line explicitly selects students from the desired sections, ensuring that your dataframe contains only the students you want." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "By using this line, you are filtering out students who are in 'Section C', but this does not specifically select students from 'Section A' or 'Section B'. This misconception arises from the idea that excluding one option automatically includes the others, which is not the case. As a result, you could end up with students from other sections that are not relevant to your query. The correct line explicitly selects students from the desired sections, ensuring that your dataframe contains only the students you want." ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "5fc52ee6-6a21-4774-ae50-626a29ebccb0",
+      "line" : {
+        "id" : "c1a21a3d-3ace-441c-9300-1384a5e6e645",
+        "number" : 11,
+        "content" : "df_section1 = df[(df['section'] == 'A')|(df['section'] == 'B')]\r",
+        "commentList" : [ ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ ]
+    } ],
+    "alternatives" : [ {
+      "id" : "cbdfba1f-3ead-4bf9-b3d2-22490e72f2cf",
+      "alternativeTileIds" : "b3e39185-6b73-42b2-853e-cde4a3d0f4e8",
+      "output" : "Traceback (most recent call last):\n  File \"<string>\", line 2, in <module>\nModuleNotFoundError: No module named 'pandas'",
+      "userInput" : ""
+    }, {
+      "id" : "742a9796-334d-4fd6-a293-3ac2f791130b",
+      "alternativeTileIds" : "f911efcf-fa9f-420b-9e9e-16a3cbc0010d",
+      "output" : "Traceback (most recent call last):\n  File \"<string>\", line 2, in <module>\nModuleNotFoundError: No module named 'pandas'",
+      "userInput" : ""
+    }, {
+      "id" : "3beb092c-7909-4d9c-a85d-b94c046a0aa5",
+      "alternativeTileIds" : "218439c1-a535-4924-9f2c-2a800969c24e",
+      "output" : "Traceback (most recent call last):\n  File \"<string>\", line 2, in <module>\nModuleNotFoundError: No module named 'pandas'",
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

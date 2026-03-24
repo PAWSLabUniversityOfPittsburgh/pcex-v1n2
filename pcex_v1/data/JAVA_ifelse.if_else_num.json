@@ -1,0 +1,382 @@
+{
+  "id" : "4b844045-13c7-4e01-b3d8-86c4d948f8ff",
+  "language" : "JAVA",
+  "activityName" : "ifelse.if_else_num",
+  "activityGoals" : [ {
+    "id" : "a90ad5c8-1e15-4b27-b0e7-4a7b69e00b2d",
+    "name" : "Determining the Sign of an Integer",
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "ifelse.if_else_num",
+    "fileName" : "JIfElseNumSign1.java",
+    "goalDescription" : "Construct a program that determines whether an integer is positive, negative, or zero.",
+    "correctOutput" : "Enter an integer: \nThe integer is zero.\n",
+    "userInputList" : [ "0" ],
+    "userInput" : "0",
+    "lineList" : [ {
+      "id" : "fbebbb47-cf36-4311-b2a7-01d3bf42263e",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0de00cd6-113d-4120-bfa6-68433f6adef5",
+      "number" : 2,
+      "content" : "public class JIfElseNumSign1 {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e4f13891-9349-4bfb-b953-3e6caa56325c",
+      "number" : 3,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "aea81c1b-1bd3-45f6-9152-5616f0b83439",
+      "number" : 4,
+      "content" : "\t\t//Step 1: Read the integer ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "39fed93e-55ed-455e-bb3d-06b3c56ccb6e",
+      "number" : 5,
+      "content" : "\t\tScanner scan = new Scanner(System.in);",
+      "commentList" : [ "We need to read and process the integer that the user enters. To read the input value from the user, we need to define a Scanner object.", "We can create a Scanner object using the operator new, as shown in this statement. The System.in object represents the standard input stream, which by default is the keyboard. It tells the java compiler that the input will be provided through keyboard." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3e8bc668-79fe-4dbf-adaa-12bf75a32dff",
+      "number" : 6,
+      "content" : "\t\tSystem.out.println(\"Enter an integer: \");",
+      "commentList" : [ "We prompt the user to enter an integer." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4b736e33-a8a6-43bb-b732-bce3a5b38257",
+      "number" : 7,
+      "content" : "\t\tint num = scan.nextInt();\t\t",
+      "commentList" : [ "We need to read the integer that the user enters and store it in a variable. We read the input integer by calling the nextInt() method because this input is an integer.", "Note that if the user provides a non-integer number, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., int." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "692a4a0a-9c75-43df-87eb-ab12f80904b8",
+      "number" : 8,
+      "content" : "\t\tscan.close();",
+      "commentList" : [ "We close the scanner as we do not want to process any input from the user in the rest of the program." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "19d3d756-a8fd-4e16-9ad9-d129f04be909",
+      "number" : 9,
+      "content" : "\t\t//Step 2: Determine whether the integer is positive, negative, or zero",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "038ad516-d27c-4853-a167-3dea47d4de39",
+      "number" : 10,
+      "content" : "\t\tif (num > 0) {",
+      "commentList" : [ "To determine the sign of the integer, we need to perform two tests: one for determining whether the integer is positive and one for determining whether the integer is negative. If the integer is neither positive nor negative, then we could conclude that the integer is zero.<br><br>The conditions that tests for the integer's sign are mutually exclusive (i.e., one and only one of the conditions can be true); therefore, their order does not matter. Also, it is better to use if-else if statements instead of sequential if statements because an integer has only one sign and once we find the sign, we don't need to perform more tests.<br>In this program, we first test if the integer is positive and then we will check if the integer is negative. If both of these tests fail, then we could conclude that the integer is zero.", "To check if the integer is positive, we need to check whether the integer is greater than zero.", "If the integer is greater than zero, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "82cbc627-a453-441a-88a9-7c27134f3cb9",
+      "number" : 11,
+      "content" : "\t\t\tSystem.out.println(\"The integer is positive.\");",
+      "commentList" : [ "This statement prints that the integer is positive. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "8ed32e22-316e-4d32-8fec-71196175398e",
+      "number" : 12,
+      "content" : "\t\t} else if (num < 0) {",
+      "commentList" : [ "If the first test fails (i.e., when the integer is not positive), we need to test if the integer is negative.", "To check if the integer is negative, we need to check whether the integer is less than zero.", "If the first test fails (i.e., when the integer is not positive), the body of the previous if statement will not be executed, instead the program jumps to this else if statement where we test whether the integer is less than zero.<br><br>If integer is less than zero, then the body of this else if statement gets executed. Otherwise, the body of this else if statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "def43619-c70c-47bb-b89a-99bc63281e4b",
+      "number" : 13,
+      "content" : "\t\t\tSystem.out.println(\"The integer is negative.\");",
+      "commentList" : [ "This statement prints that the integer is negative. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "4fa839c8-63ff-477f-9f66-f8446b49c301",
+      "number" : 14,
+      "content" : "\t\t} else {",
+      "commentList" : [ "We need to end the above if-else if statements with an else statement that its body is executed when none of the above tests are true, that is when the integer is zero.", "Note than when we end series of if-else if statements with an else statement, we make sure to execute the body of exactly one of those statements." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "60b02aa1-6cdb-404d-92d3-261be97d0221",
+      "number" : 15,
+      "content" : "\t\t\tSystem.out.println(\"The integer is zero.\");",
+      "commentList" : [ "This statement prints that the integer is zero. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "17fe4418-7713-4fd4-8145-0216ff9e6796",
+      "number" : 16,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6b53ff04-70c9-4289-84ae-07c90d30dc70",
+      "number" : 17,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "7572014a-0206-43d8-9939-bf62999d4578",
+      "number" : 18,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "5f5fb3ab-9216-4047-9e1a-5e475a81eda9",
+      "line" : {
+        "id" : "69999924-ffbb-4bcf-91d0-11cdea8934f6",
+        "number" : 0,
+        "content" : "if (num >= 0) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "3c874b08-ce3d-4219-831a-5f8464508485",
+      "line" : {
+        "id" : "45127602-7230-49ac-b689-c86bdefb359e",
+        "number" : 0,
+        "content" : "if (num <= 0) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "01b98b3c-ed97-4a71-a66d-e4974dc53319",
+      "line" : {
+        "id" : "e9257e0c-b9e8-4827-a315-3ff712302b26",
+        "number" : 0,
+        "content" : "if (!(num > 0)) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "bec47f58-1363-49c4-b387-1c1afbe48e25",
+      "line" : {
+        "id" : "038ad516-d27c-4853-a167-3dea47d4de39",
+        "number" : 10,
+        "content" : "\t\tif (num > 0) {",
+        "commentList" : [ "To determine the sign of the integer, we need to perform two tests: one for determining whether the integer is positive and one for determining whether the integer is negative. If the integer is neither positive nor negative, then we could conclude that the integer is zero.<br><br>The conditions that tests for the integer's sign are mutually exclusive (i.e., one and only one of the conditions can be true); therefore, their order does not matter. Also, it is better to use if-else if statements instead of sequential if statements because an integer has only one sign and once we find the sign, we don't need to perform more tests.<br>In this program, we first test if the integer is positive and then we will check if the integer is negative. If both of these tests fail, then we could conclude that the integer is zero.", "To check if the integer is positive, we need to check whether the integer is greater than zero.", "If the integer is greater than zero, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "To determine the sign of the integer, we need to perform two tests: one for determining whether the integer is positive and one for determining whether the integer is negative. If the integer is neither positive nor negative, then we could conclude that the integer is zero.<br><br>The conditions that tests for the integer's sign are mutually exclusive (i.e., one and only one of the conditions can be true); therefore, their order does not matter. Also, it is better to use if-else if statements instead of sequential if statements because an integer has only one sign and once we find the sign, we don't need to perform more tests.<br>In this program, we first test if the integer is positive and then we will check if the integer is negative. If both of these tests fail, then we could conclude that the integer is zero.", "To check if the integer is positive, we need to check whether the integer is greater than zero.", "If the integer is greater than zero, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "ce5ab07b-ab42-4db9-a587-b1416e195f2b",
+    "name" : "Determining Whether an Integer is Even or Odd",
+    "order" : 1,
+    "language" : "JAVA",
+    "activityName" : "ifelse.if_else_num",
+    "fileName" : "ifElseOddEven.java",
+    "goalDescription" : "Construct a program that determines whether an integer is even or odd.",
+    "correctOutput" : "Enter an integer: \nThe integer is even.\n",
+    "userInputList" : [ "8" ],
+    "userInput" : "8",
+    "lineList" : [ {
+      "id" : "05999434-920f-4a52-b12f-c84ab6232851",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "953c362c-18a6-4694-adfe-c81c56a3226d",
+      "number" : 2,
+      "content" : "public class ifElseOddEven {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b003ce0d-4b29-4312-ad0e-140556b3ece6",
+      "number" : 3,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a4808fa3-0b62-4538-ba7e-79455e32be65",
+      "number" : 4,
+      "content" : "\t\t//Step 1: Read the integer  ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "47c0e1df-9770-4671-826f-f12109276609",
+      "number" : 5,
+      "content" : "\t\tScanner scan = new Scanner(System.in);",
+      "commentList" : [ "We need to read and process the integer that the user enters. To read the input value from the user, we need to define a Scanner object.", "We can create a Scanner object using the operator new, as shown in this statement. The System.in object represents the standard input stream, which by default is the keyboard. It tells the java compiler that the input will be provided through keyboard." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9b2f43ad-56a4-44a8-8f02-ff03ea6a6daa",
+      "number" : 6,
+      "content" : "\t\tSystem.out.println(\"Enter an integer: \");",
+      "commentList" : [ "We prompt the user to enter an integer." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0056a712-c638-4a72-ada5-70dc4b366005",
+      "number" : 7,
+      "content" : "\t\tint num = scan.nextInt();\t\t",
+      "commentList" : [ "We need to read the integer that the user enters and store it in a variable. We read the input integer by calling the nextInt() method because this input is an integer.", "Note that if the user provides a non-integer number, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., int." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "27364847-91d8-45c1-901a-56e9836f6c6b",
+      "number" : 8,
+      "content" : "\t\tscan.close();",
+      "commentList" : [ "We close the scanner as we do not want to process any input from the user in the rest of the program." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "44ce6a17-dd45-4f5f-9b1d-38b1aef6c84c",
+      "number" : 9,
+      "content" : "\t\t//Step 2: Determine whether the integer is even or odd",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0d618309-19de-4f29-8cbc-ba0634750c52",
+      "number" : 10,
+      "content" : "\t\tif (num % 2 == 0) {",
+      "commentList" : [ "We could determine whether the integer is even or odd by performing one test. This test checks whether the integer is even. If the test fails, then we could conclude that the integer is odd.<br><br>We use if statement with the remainder (%) operator to test whether the integer is even. The even integer must be divisible by 2 i.e. when it is divided by 2, there is a zero remainder.", "The body of this if statement is executed only if the integer is even, that is the remainder when the integer is divided by 2 is zero. Note that the % operator returns the remainder of the division." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "44f5ef9c-e3fb-461c-b52e-dfd7e5aaf643",
+      "number" : 11,
+      "content" : "\t\t\tSystem.out.println(\"The integer is even.\"); ",
+      "commentList" : [ "This statement prints that the integer is even. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "b49d6761-3a14-49cb-bf25-1a1cf093c3f9",
+      "number" : 12,
+      "content" : "\t\t} else { ",
+      "commentList" : [ "The body of the else statement is executed when the if condition evaluates to false, i.e., when the remainder of the integer divided by 2 is not equal to zero. Otherwise, the body of the else statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e1d20f7d-acd4-4cd4-a3b3-3e8e020047ef",
+      "number" : 13,
+      "content" : "\t\t\tSystem.out.println(\"The integer is odd.\"); ",
+      "commentList" : [ "This statement prints that the integer is odd. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "0e93d0f4-0487-4865-8fe7-0ebe6da4553c",
+      "number" : 14,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "083280ee-4efe-44e5-a068-5ef7b9902bbd",
+      "number" : 15,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "81792cb8-01c7-41cb-81e8-aec9de469db4",
+      "number" : 16,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "a013879a-7cd2-4bd5-a62a-a5dd6a1d8c27",
+      "line" : {
+        "id" : "7c9d46c5-37a2-4733-926c-4ff4e5613e31",
+        "number" : 0,
+        "content" : "if (num / 2 == 0) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "841f1867-910e-443b-96a3-e276013b8e00",
+      "line" : {
+        "id" : "ea2b901e-69c4-4fde-9f5f-35b9b00b04ff",
+        "number" : 0,
+        "content" : "if (num % 3 == 0) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "be16754b-8c7d-4e86-ab5b-6d8598c99465",
+      "line" : {
+        "id" : "0e25c8ea-d393-48b0-8a8f-0777ab86299c",
+        "number" : 0,
+        "content" : "if (num / 3 == 0) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "fcda4507-2a3f-4e4c-b958-00ca97a3dfd1",
+      "line" : {
+        "id" : "6b7de0b9-1c65-4917-838e-017cf084b39b",
+        "number" : 0,
+        "content" : "if (num % 2 != 0) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "e3c92a5d-df09-4489-96cc-70474964132a",
+      "line" : {
+        "id" : "1f9ae958-9158-4bbe-8d89-567bc619cfeb",
+        "number" : 0,
+        "content" : "if (num % 2 == 1) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "7bc9aa2f-7354-4d46-a07e-ac44e8a6e0e9",
+      "line" : {
+        "id" : "43abad14-88d6-4d1a-adb7-f75bf4b6a8d2",
+        "number" : 0,
+        "content" : "if (num % 3 == 1) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "338721aa-4c47-4f04-a4e5-69e37a261974",
+      "line" : {
+        "id" : "0d618309-19de-4f29-8cbc-ba0634750c52",
+        "number" : 10,
+        "content" : "\t\tif (num % 2 == 0) {",
+        "commentList" : [ "We could determine whether the integer is even or odd by performing one test. This test checks whether the integer is even. If the test fails, then we could conclude that the integer is odd.<br><br>We use if statement with the remainder (%) operator to test whether the integer is even. The even integer must be divisible by 2 i.e. when it is divided by 2, there is a zero remainder.", "The body of this if statement is executed only if the integer is even, that is the remainder when the integer is divided by 2 is zero. Note that the % operator returns the remainder of the division." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We could determine whether the integer is even or odd by performing one test. This test checks whether the integer is even. If the test fails, then we could conclude that the integer is odd.<br><br>We use if statement with the remainder (%) operator to test whether the integer is even. The even integer must be divisible by 2 i.e. when it is divided by 2, there is a zero remainder.", "The body of this if statement is executed only if the integer is even, that is the remainder when the integer is divided by 2 is zero. Note that the % operator returns the remainder of the division." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "c16a8048-fb83-48d4-8a7b-ae139e8e99ca",
+      "alternativeTileIds" : "7c9d46c5-37a2-4733-926c-4ff4e5613e31",
+      "output" : "Enter an integer: \nThe integer is odd.\n",
+      "userInput" : "8"
+    }, {
+      "id" : "dcf143a1-7215-4ad3-94f7-4de2f4c90ffb",
+      "alternativeTileIds" : "ea2b901e-69c4-4fde-9f5f-35b9b00b04ff",
+      "output" : "Enter an integer: \nThe integer is odd.\n",
+      "userInput" : "8"
+    }, {
+      "id" : "27f5e5ef-59c1-46c6-bb09-59923eb833a0",
+      "alternativeTileIds" : "43abad14-88d6-4d1a-adb7-f75bf4b6a8d2",
+      "output" : "Enter an integer: \nThe integer is odd.\n",
+      "userInput" : "8"
+    }, {
+      "id" : "c1c63032-96d4-4a58-9cd3-6ac029acc95b",
+      "alternativeTileIds" : "1f9ae958-9158-4bbe-8d89-567bc619cfeb",
+      "output" : "Enter an integer: \nThe integer is odd.\n",
+      "userInput" : "8"
+    }, {
+      "id" : "da34028b-97c5-4ac2-ba81-56a9c9cf8470",
+      "alternativeTileIds" : "6b7de0b9-1c65-4917-838e-017cf084b39b",
+      "output" : "Enter an integer: \nThe integer is odd.\n",
+      "userInput" : "8"
+    }, {
+      "id" : "735b3766-20ab-469d-9a90-e2c2951e3386",
+      "alternativeTileIds" : "0e25c8ea-d393-48b0-8a8f-0777ab86299c",
+      "output" : "Enter an integer: \nThe integer is odd.\n",
+      "userInput" : "8"
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

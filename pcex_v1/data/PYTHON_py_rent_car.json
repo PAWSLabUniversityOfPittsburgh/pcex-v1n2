@@ -1,0 +1,628 @@
+{
+  "id" : "9c17075f-1e47-4441-80ea-a4f5465f506e",
+  "language" : "PYTHON",
+  "activityName" : "py_rent_car",
+  "activityGoals" : [ {
+    "id" : "42056a1c-6225-4597-9801-cf5f2091ec5f",
+    "name" : "Determining When a Customer Could Rent a Car (Case 1)",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_rent_car",
+    "fileName" : "py_rent_car1.py",
+    "goalDescription" : "Construct a program that determines whether a customer could rent a car based on the inputs that it receives from the car rental agent. Rental cars are available to licensed drivers of 21 years of age or over.",
+    "correctOutput" : "  File \"<string>\", line 2\n    text = input('Enter the customer's age:\\n')\n                                     ^\nSyntaxError: invalid syntax",
+    "userInputList" : [ "21", "1" ],
+    "userInput" : "21 1",
+    "lineList" : [ {
+      "id" : "4b260051-a553-4ed4-a331-be208ba586d1",
+      "number" : 1,
+      "content" : "#Step 1: Read the inputs from the car rental agent",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "85926a93-7c8e-49a9-b246-340bef3d2be8",
+      "number" : 2,
+      "content" : "text = input(\"Enter the customer's age:\")",
+      "commentList" : [ "We need to read and process the input value that the car rental agent enters. To read the input value from the car rental agent, we need to use the input() function. This statement prompts the car rental agent to enter the customer's age, then reads the text entered by the car rental agent and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "94041e7d-567a-4618-b712-1652c2328ada",
+      "number" : 3,
+      "content" : "age = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "734095df-5b1d-414d-958e-ee0f72947cab",
+      "number" : 4,
+      "content" : "text = input(\"Enter 1 if the customer has driver's license, otherwise enter 0:\")",
+      "commentList" : [ "We need to read and process the input value that the car rental agent enters. To read the input value from the car rental agent, we need to use the input() function. This statement prompts the car rental agent to enter whether the customer has driver's license, then reads the text entered by the car rental agent and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "36d087f3-091e-4ebd-853e-27c6e013db53",
+      "number" : 5,
+      "content" : "input_num = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a03943a9-ebb6-42d1-b455-854b82c0faa3",
+      "number" : 6,
+      "content" : "#Step 2: Determine whether the customer has driver's license",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "499cf51d-bc34-4e4c-81eb-1d89885ef7c6",
+      "number" : 7,
+      "content" : "if input_num == 1 :",
+      "commentList" : [ "To determine whether the customer has driver's license, we need to compare the integer that the car rental agent entered with 1. If the integer is 1, then variable has_license should be initialized to True. Otherwise, variable has_license should be initialized to False.", "To check if the integer that the car rental agent entered is 1, we need to use == operator. ", "If the integer is equal to 1, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d7963ab6-0afe-4d98-bc18-330045b22b4f",
+      "number" : 8,
+      "content" : "    has_license = True",
+      "commentList" : [ "This statement initializes variable has_license to True." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "0e213721-0982-492c-bf0e-100fe09e6d62",
+      "number" : 9,
+      "content" : "else:",
+      "commentList" : [ "If the above if test fails (i.e., when the integer that the car rental agent entered is different from 1), we should initialize variable has_license to False.", "The statement inside the body of this else statement is executed when the if condition is False, i.e., when the integer that the car rental agent entered is different from 1. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "27e0808a-d862-44b1-8ea9-40ab18284155",
+      "number" : 10,
+      "content" : "    has_license = False",
+      "commentList" : [ "This statement initializes variable has_license to False." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a2cfe4b6-271b-42f7-af30-ac58a1d94e1f",
+      "number" : 11,
+      "content" : "#Step 3: Write the boolean expression to determine whether a customer could rent a car",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "edb1b8ad-337c-4e8a-a9c0-ad69fcfce796",
+      "number" : 12,
+      "content" : "can_rent_car = age >= 21 and has_license",
+      "commentList" : [ "We need two conditions to determine whether the customer could rent a car. We use the and operator to combine the two conditions. The first condition is to test if the customer is 21 years of age or older and the second condition is to test if the customer has driver's license.", "Note that the and operator yields the result True if both conditions are True." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c08ce13b-a393-4ed3-940d-2024146c8e1d",
+      "number" : 13,
+      "content" : "#Step 4: Print the result",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "8a11147e-a71a-4cc0-a60d-60c5229def4e",
+      "number" : 14,
+      "content" : "if can_rent_car == True :",
+      "commentList" : [ "To determine whether the customer could rent a car, we need to check the value of variable can_rent_car. If variable can_rent_car is True, we print a message that shows the customer could rent a car. Otherwise, we print a message that shows the customer could not rent a car.", "To check if the variable can_rent_car is True, we need to use == operator. Note that we could also use the following if statement to perform this check:<br>if can_rent_car : ", "If the variable can_rent_car is True, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "50b2d157-8bdd-47d5-8e37-07f059f925c2",
+      "number" : 15,
+      "content" : "    print(\"Yes! The customer could rent a car.\")",
+      "commentList" : [ "This statement prints to the default standard output stream the text in the double quotes. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e41c85f7-abda-45e9-a385-6cfab9f9e60c",
+      "number" : 16,
+      "content" : "else:",
+      "commentList" : [ "If the above if test fails (i.e., when variable can_rent_car is False), we should print a message that shows the customer could not rent a car.", "The statement inside the body of this else statement is executed when the if condition is False, i.e., when variable can_rent_car is False. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2bb7ef1c-3ec1-4829-a278-25cd3c77aa3f",
+      "number" : 17,
+      "content" : "    print(\"No! The customer could not rent a car.\")",
+      "commentList" : [ "This statement prints to the default standard output stream the text in the double quotes. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    } ],
+    "distractorList" : [ {
+      "id" : "50d8a386-9094-4f0f-bfa9-c389f785d37e",
+      "line" : {
+        "id" : "1dd73778-4405-4267-b7d8-3bf4662c47ac",
+        "number" : 0,
+        "content" : "can_rent_car = age > 21 and has_license",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "01794703-0bd3-4f9f-b9d8-48d47b0528ec",
+      "line" : {
+        "id" : "35ac89bb-3348-4f98-81b1-3225d565c218",
+        "number" : 0,
+        "content" : "can_rent_car = age > 21 and not has_license",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "b4a68c77-55f8-4a82-8486-fca5f8d9636e",
+      "line" : {
+        "id" : "dacff936-be6d-47f4-baeb-65c070e3cc51",
+        "number" : 0,
+        "content" : "can_rent_car = ( age > 21 ) or not has_license",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "c41117cb-997a-4494-9722-f1e12c4d0241",
+      "line" : {
+        "id" : "8558676b-4650-41b4-a2dc-2cecc84e58a5",
+        "number" : 0,
+        "content" : "can_rent_car = not ( age >= 21 ) or not has_license",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "8d4b867d-3149-48fc-8716-baa1158364be",
+      "line" : {
+        "id" : "edb1b8ad-337c-4e8a-a9c0-ad69fcfce796",
+        "number" : 12,
+        "content" : "can_rent_car = age >= 21 and has_license",
+        "commentList" : [ "We need two conditions to determine whether the customer could rent a car. We use the and operator to combine the two conditions. The first condition is to test if the customer is 21 years of age or older and the second condition is to test if the customer has driver's license.", "Note that the and operator yields the result True if both conditions are True." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We need two conditions to determine whether the customer could rent a car. We use the and operator to combine the two conditions. The first condition is to test if the customer is 21 years of age or older and the second condition is to test if the customer has driver's license.", "Note that the and operator yields the result True if both conditions are True." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "9cc46be8-bbe8-4d26-8ba1-56f3af91df28",
+    "name" : "Determining When a Customer Could Rent a Car (Case 2)",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_rent_car",
+    "fileName" : "py_rent_car2.py",
+    "goalDescription" : "Construct a program that determines whether a customer could rent a car based on the inputs that it receives from the car rental agent. Rental cars are available to licensed drivers of 21 years of age or over who have not had a car accident.",
+    "correctOutput" : "  File \"<string>\", line 2\n    text = input('Enter the customer's age:\\n')\n                                     ^\nSyntaxError: invalid syntax",
+    "userInputList" : [ "21", "1", "0" ],
+    "userInput" : "21 1 0",
+    "lineList" : [ {
+      "id" : "d0fd3d35-66b1-4b3e-81c3-01d93ad95093",
+      "number" : 1,
+      "content" : "#Step 1: Read the input for the customer's age ",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "fbc9f835-99ed-4222-a771-1c435e87c759",
+      "number" : 2,
+      "content" : "text = input(\"Enter the customer's age:\")",
+      "commentList" : [ "We need to read and process the input value that the car rental agent enters. To read the input value from the car rental agent, we need to use the input() function. This statement prompts the car rental agent to enter the customer's age, then reads the text entered by the car rental agent and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ad9792d7-5517-4b70-9d6b-686cb5a42c36",
+      "number" : 3,
+      "content" : "age = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "632b99cc-175f-49af-99a6-76a6470e5e27",
+      "number" : 4,
+      "content" : "#Step 2: Read the input for determining whether the customer has driver's license",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9890f2e3-6726-49d1-8838-730d3340fbec",
+      "number" : 5,
+      "content" : "text = input(\"Enter 1 if the customer has driver's license, otherwise enter 0:\")",
+      "commentList" : [ "We need to read and process the input value that the car rental agent enters. To read the input value from the car rental agent, we need to use the input() function. This statement prompts the car rental agent to enter whether the customer has driver's license, then reads the text entered by the car rental agent and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b76fe002-986d-4b05-b1ad-d9cb2582701a",
+      "number" : 6,
+      "content" : "input_num = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "192c8e65-2edd-4f44-866e-7c5969baa79d",
+      "number" : 7,
+      "content" : "#Step 3: Determine whether the customer has driver's license",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "dab0e415-5a7e-4029-a27a-448001d07e40",
+      "number" : 8,
+      "content" : "if input_num == 1 :",
+      "commentList" : [ "To determine whether the customer has driver's license, we need to compare the integer that the car rental agent entered with 1. If the integer is 1, then variable has_license should be initialized to True. Otherwise, variable has_license should be initialized to False.", "To check if the integer that the car rental agent entered is 1, we need to use == operator. ", "If the integer is equal to 1, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "1a6b6b8e-d7e4-4345-bef6-86ae5c1a7a49",
+      "number" : 9,
+      "content" : "    has_license = True",
+      "commentList" : [ "This statement initializes variable has_license to True." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "88f575f7-612f-463f-8e80-07adb8b8a73c",
+      "number" : 10,
+      "content" : "else:",
+      "commentList" : [ "If the above if test fails (i.e., when the integer that the car rental agent entered is different from 1), we should initialize variable has_license to False.", "The statement inside the body of this else statement is executed when the if condition is False, i.e., when the integer that the car rental agent entered is different from 1. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "97dda3bd-6182-4a0c-8001-411494acc1fc",
+      "number" : 11,
+      "content" : "    has_license = False",
+      "commentList" : [ "This statement initializes variable has_license to False." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "3b969103-a632-438f-b606-19fcc3515baf",
+      "number" : 12,
+      "content" : "#Step 4: Read the input for determining whether the customer has had an accident",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "927a4f72-fd28-421b-88b1-17fc063426a4",
+      "number" : 13,
+      "content" : "text = input(\"Enter 1 if the customer has had an accident, otherwise enter 0:\")",
+      "commentList" : [ "We need to read and process the input value that the car rental agent enters. To read the input value from the car rental agent, we need to use the input() function. This statement prompts the customer has had an accident, then reads the text entered by the car rental agent and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "1e86d3a1-e268-4629-a6b6-c1f69fb96379",
+      "number" : 14,
+      "content" : "input_num = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ec40ff2c-16da-4bd7-a10e-8e9e5d801f17",
+      "number" : 15,
+      "content" : "#Step 5: Determine whether the customer has had an accident",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "69a91ed7-8c6a-4c42-9e48-74ec07fd3cdf",
+      "number" : 16,
+      "content" : "if input_num == 1 :",
+      "commentList" : [ "To determine whether the customer has had an accident, we need to compare the integer that the car rental agent entered with 1. If the integer is 1, then variable had_accidents should be initialized to True. Otherwise, variable had_accidents should be initialized to False.", "To check if the integer that the car rental agent entered is 1, we need to use == operator. ", "If the integer is equal to 1, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f7ccffa1-50e9-42ef-a39b-7b9c6b7d77e1",
+      "number" : 17,
+      "content" : "    had_accidents = True",
+      "commentList" : [ "This statement initializes variable had_accidents to True." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "33db732e-9039-48e4-acb8-58878996a7f2",
+      "number" : 18,
+      "content" : "else:",
+      "commentList" : [ "If the above if test fails (i.e., when the integer that the car rental agent entered is different from 1), we should initialize variable had_accidents to False.", "The statement inside the body of this else statement is executed when the if condition is False, i.e., when the integer that the car rental agent entered is different from 1. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "711fca92-fb80-455a-86e4-bca1da04b6be",
+      "number" : 19,
+      "content" : "    had_accidents = False",
+      "commentList" : [ "This statement initializes variable had_accidents to False." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "68c8b6d9-210d-480d-a728-bacb1a5bab18",
+      "number" : 20,
+      "content" : "#Step 6: Write the boolean expression to determine whether a customer could rent a car",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "89eb050f-769c-4805-80ae-9cea79d77b4c",
+      "number" : 21,
+      "content" : "can_rent_car = age >= 21 and has_license and not had_accidents",
+      "commentList" : [ "We need three conditions to determine whether the customer could rent a car. We use the and operator to combine these conditions. The first condition is to test if the customer is 21 years of age or older, the second condition is to test if the customer has driver's license, and the third condition is to test if the customer has not had an accident.", "We could check whether the customer has not had an accident by inverting the condition that tests whether the customer has had an accident. We invert the condition by using not operator.", "Note that the and operator yields the result True if both conditions are True. Also note that the not operator takes a single condition and evaluates to True if that condition is False and to False if the condition is True. " ],
+      "indentLevel" : 0
+    }, {
+      "id" : "3f0bc5e5-5673-46a2-81f6-1d7fc9439a07",
+      "number" : 22,
+      "content" : "#Step 7: Print the result",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "7e4a7a1c-6648-476b-b173-03ca7af553f0",
+      "number" : 23,
+      "content" : "if can_rent_car == True :",
+      "commentList" : [ "To determine whether the customer could rent a car, we need to check the value of variable can_rent_car. If variable can_rent_car is True, we print a message that shows the customer could rent a car. Otherwise, we print a message that shows the customer could not rent a car.", "To check if the variable can_rent_car is True, we need to use == operator. Note that we could also use the following if statement to perform this check:<br>if can_rent_car : ", "If the variable can_rent_car is True, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9ca46b80-fb60-4c42-8e9d-e1dce642a051",
+      "number" : 24,
+      "content" : "    print(\"Yes! The customer could rent a car.\")",
+      "commentList" : [ "This statement prints to the default standard output stream the text in the double quotes. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d19cabcd-c381-4cf3-8865-a3c63ddfdc5f",
+      "number" : 25,
+      "content" : "else:",
+      "commentList" : [ "If the above if test fails (i.e., when variable can_rent_car is False), we should print a message that shows the customer could not rent a car.", "The statement inside the body of this else statement is executed when the if condition is False, i.e., when variable can_rent_car is False. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b85e5cba-053c-4062-8f9c-2dba2b52b29c",
+      "number" : 26,
+      "content" : "    print(\"No! The customer could not rent a car.\")",
+      "commentList" : [ "This statement prints to the default standard output stream the text in the double quotes. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    } ],
+    "distractorList" : [ {
+      "id" : "9653deb0-86d6-4cbf-8563-e0760b661c10",
+      "line" : {
+        "id" : "0eaa90fe-3e0e-4f93-ab51-1063535d532c",
+        "number" : 0,
+        "content" : "can_rent_car = age > 21 and has_license and not had_accidents",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "d5c5bd55-87bc-4983-abe2-c78254a4143d",
+      "line" : {
+        "id" : "bcc1c05d-4c21-443f-90e9-38690dd9cd94",
+        "number" : 0,
+        "content" : "can_rent_car = age >= 21 and not has_license and not had_accidents",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "ceb8cdba-3578-48c9-ad3b-1bb9b1afc3d2",
+      "line" : {
+        "id" : "bffe0a0c-c76f-4fe0-8033-351a7079a1cc",
+        "number" : 0,
+        "content" : "can_rent_car = age >= 21 and not has_license and had_accidents",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "98c3b905-83b6-4267-8d76-44f2605536f6",
+      "line" : {
+        "id" : "12dbf3ac-0d11-4ddd-a76d-b0b391e8dec9",
+        "number" : 0,
+        "content" : "can_rent_car = age > 21 or has_license and had_accidents",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "9e69b321-c608-4f90-b198-2a6db41cec58",
+      "line" : {
+        "id" : "89eb050f-769c-4805-80ae-9cea79d77b4c",
+        "number" : 21,
+        "content" : "can_rent_car = age >= 21 and has_license and not had_accidents",
+        "commentList" : [ "We need three conditions to determine whether the customer could rent a car. We use the and operator to combine these conditions. The first condition is to test if the customer is 21 years of age or older, the second condition is to test if the customer has driver's license, and the third condition is to test if the customer has not had an accident.", "We could check whether the customer has not had an accident by inverting the condition that tests whether the customer has had an accident. We invert the condition by using not operator.", "Note that the and operator yields the result True if both conditions are True. Also note that the not operator takes a single condition and evaluates to True if that condition is False and to False if the condition is True. " ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We need three conditions to determine whether the customer could rent a car. We use the and operator to combine these conditions. The first condition is to test if the customer is 21 years of age or older, the second condition is to test if the customer has driver's license, and the third condition is to test if the customer has not had an accident.", "We could check whether the customer has not had an accident by inverting the condition that tests whether the customer has had an accident. We invert the condition by using not operator.", "Note that the and operator yields the result True if both conditions are True. Also note that the not operator takes a single condition and evaluates to True if that condition is False and to False if the condition is True. " ]
+    } ],
+    "alternatives" : [ {
+      "id" : "f4a49625-2258-4b93-9548-c140d4c18825",
+      "alternativeTileIds" : "0eaa90fe-3e0e-4f93-ab51-1063535d532c",
+      "output" : null,
+      "userInput" : "21 1 0"
+    }, {
+      "id" : "6e7d3510-e041-486e-89ef-3a44b334f5b5",
+      "alternativeTileIds" : "12dbf3ac-0d11-4ddd-a76d-b0b391e8dec9",
+      "output" : null,
+      "userInput" : "21 1 0"
+    }, {
+      "id" : "6160b1ea-d0d0-4643-8c99-78f04e7b7cdb",
+      "alternativeTileIds" : "bffe0a0c-c76f-4fe0-8033-351a7079a1cc",
+      "output" : null,
+      "userInput" : "21 1 0"
+    }, {
+      "id" : "fc617ff6-4b84-489c-9c25-f3c7fce2ea5d",
+      "alternativeTileIds" : "bcc1c05d-4c21-443f-90e9-38690dd9cd94",
+      "output" : null,
+      "userInput" : "21 1 0"
+    } ],
+    "fullyWorkedOut" : false
+  }, {
+    "id" : "38e8c3d8-e224-4576-8518-8b2fa991701a",
+    "name" : "Determining When a Customer Could Rent a Car (Case 3)",
+    "order" : 2,
+    "language" : "PYTHON",
+    "activityName" : "py_rent_car",
+    "fileName" : "py_rent_car3.py",
+    "goalDescription" : "Construct a program that determines whether a customer could rent a car based on the inputs that it receives from the car rental agent. Rental cars are available to licensed drivers who are either at least 21 years old or have a credit card with $10,000 or more of credit.",
+    "correctOutput" : "  File \"<string>\", line 2\n    text = input('Enter the customer's age:\\n')\n                                     ^\nSyntaxError: invalid syntax",
+    "userInputList" : [ "20", "1", "10000" ],
+    "userInput" : "20 1 10000",
+    "lineList" : [ {
+      "id" : "ad745524-b773-4ff8-b16a-59d0c0cfcd87",
+      "number" : 1,
+      "content" : "#Step 1: Read the input for the customer's age ",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c1ca82a4-c2c5-49cd-8cc6-3e3628b98126",
+      "number" : 2,
+      "content" : "text = input(\"Enter the customer's age:\")",
+      "commentList" : [ "We need to read and process the input value that the car rental agent enters. To read the input value from the car rental agent, we need to use the input() function. This statement prompts the car rental agent to enter the customer's age, then reads the text entered by the car rental agent and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "62cca5fe-482e-46dd-9a39-16961060f8a5",
+      "number" : 3,
+      "content" : "age = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "18fa8e55-1900-4c97-b4c8-5b223a9cfcaa",
+      "number" : 4,
+      "content" : "#Step 2: Read the input for determining whether the customer has driver's license",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ac0d829c-eba4-4fff-9b0b-379432801d5d",
+      "number" : 5,
+      "content" : "text = input(\"Enter 1 if the customer has driver's license, otherwise enter 0:\")",
+      "commentList" : [ "We need to read and process the input value that the car rental agent enters. To read the input value from the car rental agent, we need to use the input() function. This statement prompts the car rental agent to enter whether the customer has driver's license, then reads the text entered by the car rental agent and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a9e209f5-3cbb-4d8a-95d8-e38c9536ce03",
+      "number" : 6,
+      "content" : "input_num = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b8e5b69c-12ad-4acf-8e4f-424f069e18aa",
+      "number" : 7,
+      "content" : "#Step 3: Determine whether the customer has driver's license",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "075ab43f-3687-4252-ad92-9846efae3636",
+      "number" : 8,
+      "content" : "if input_num == 1 :",
+      "commentList" : [ "To determine whether the customer has driver's license, we need to compare the integer that the car rental agent entered with 1. If the integer is 1, then variable has_license should be initialized to True. Otherwise, variable has_license should be initialized to False.", "To check if the integer that the car rental agent entered is 1, we need to use == operator. ", "If the integer is equal to 1, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "3a57dcab-8b56-49dc-83b8-1646809cb1e2",
+      "number" : 9,
+      "content" : "    has_license = True",
+      "commentList" : [ "This statement initializes variable has_license to True." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "9600855f-952e-4fcb-81ea-237c05f827fc",
+      "number" : 10,
+      "content" : "else:",
+      "commentList" : [ "If the above if test fails (i.e., when the integer that the car rental agent entered is different from 1), we should initialize variable has_license to False.", "The statement inside the body of this else statement is executed when the if condition is False, i.e., when the integer that the car rental agent entered is different from 1. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2e4b66ef-bcaf-488c-b477-ea314a306212",
+      "number" : 11,
+      "content" : "    has_license = False",
+      "commentList" : [ "This statement initializes variable has_license to False." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "5765a48f-682d-4546-b7e0-833b66bd2bfd",
+      "number" : 12,
+      "content" : "#Step 4: Read the input for the customer's credit amount",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9a6713a8-a341-4c4d-bddc-a332f21f70f8",
+      "number" : 13,
+      "content" : "text = input(\"Enter the customer's credit amount:\")",
+      "commentList" : [ "We need to read and process the input value that the car rental agent enters. To read the input value from the car rental agent, we need to use the input() function. This statement prompts the car rental agent to enter the customer's credit amount, then reads the text entered by the car rental agent and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "dcabf53c-f901-47eb-862a-e0c478a46e69",
+      "number" : 14,
+      "content" : "credit = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e05b8e59-0230-47bb-bedf-9de2bdc24920",
+      "number" : 15,
+      "content" : "#Step 5: Write the boolean expression to determine whether a customer could rent a car",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f5c2faaf-98d7-4160-b773-b87ad5979135",
+      "number" : 16,
+      "content" : "can_rent_car = has_license and (age >= 21 or credit >= 10000)",
+      "commentList" : [ "We need two conditions to determine whether the customer could rent a car. We use the and operator to combine these conditions. The first condition is to test if the user has driver's license. The second condition is to test if the user is at least 21 years old or have the minimum credit amount.", "The and operator yields the result True if both conditions are True while the or operator yields the result True if at least one of the conditions is True. " ],
+      "indentLevel" : 0
+    }, {
+      "id" : "058c62fc-1a2a-491e-97da-9d62ac1bab82",
+      "number" : 17,
+      "content" : "#Step 6: Print the result",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "7da441e9-0d93-468a-b99f-7553ea43973c",
+      "number" : 18,
+      "content" : "if can_rent_car == True :",
+      "commentList" : [ "To determine whether the customer could rent a car, we need to check the value of variable can_rent_car. If variable can_rent_car is True, we print a message that shows the customer could rent a car. Otherwise, we print a message that shows the customer could not rent a car.", "To check if the variable can_rent_car is True, we need to use == operator. Note that we could also use the following if statement to perform this check:<br>if can_rent_car : ", "If the variable can_rent_car is True, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "49765edd-9f1b-4382-9a0d-090602a80fe8",
+      "number" : 19,
+      "content" : "    print(\"Yes! The customer could rent a car.\")",
+      "commentList" : [ "This statement prints to the default standard output stream the text in the double quotes. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "62c47a46-73ac-43d1-bb41-4508c515d823",
+      "number" : 20,
+      "content" : "else:",
+      "commentList" : [ "If the above if test fails (i.e., when variable can_rent_car is False), we should print a message that shows the customer could not rent a car.", "The statement inside the body of this else statement is executed when the if condition is False, i.e., when variable can_rent_car is False. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ee525e5a-6040-4b63-819c-8fe276d506da",
+      "number" : 21,
+      "content" : "    print(\"No! The customer could not rent a car.\")",
+      "commentList" : [ "This statement prints to the default standard output stream the text in the double quotes. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    } ],
+    "distractorList" : [ {
+      "id" : "358176d0-8305-45b8-be3f-e7769a626d87",
+      "line" : {
+        "id" : "386d205f-e281-4124-83b9-c28c067521ff",
+        "number" : 0,
+        "content" : "can_rent_car = has_license and not ( age >= 21 or credit >= 10000 )",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "761325b4-6bee-472d-8bf7-42af8606915a",
+      "line" : {
+        "id" : "2d6d59cc-8877-45ed-a9f3-a425435189b5",
+        "number" : 0,
+        "content" : "can_rent_car = has_license and age >= 21 and credit >= 10000",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "e36b2a12-8fc3-46b1-bae9-52f9877531bb",
+      "line" : {
+        "id" : "bb938e8d-22d3-44a0-b172-c35e12e5202f",
+        "number" : 0,
+        "content" : "can_rent_car = has_license and age >= 21 or credit > 10000",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "377bd61f-6216-4455-b027-b885cf5f0312",
+      "line" : {
+        "id" : "a7b3b079-e542-4bfb-aa4e-215ea5803fe1",
+        "number" : 0,
+        "content" : "can_rent_car = not has_license or age >= 21 or credit > 10000",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "ef9aa38f-9f90-4277-b0e1-fcfb8b511d6a",
+      "line" : {
+        "id" : "f5c2faaf-98d7-4160-b773-b87ad5979135",
+        "number" : 16,
+        "content" : "can_rent_car = has_license and (age >= 21 or credit >= 10000)",
+        "commentList" : [ "We need two conditions to determine whether the customer could rent a car. We use the and operator to combine these conditions. The first condition is to test if the user has driver's license. The second condition is to test if the user is at least 21 years old or have the minimum credit amount.", "The and operator yields the result True if both conditions are True while the or operator yields the result True if at least one of the conditions is True. " ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We need two conditions to determine whether the customer could rent a car. We use the and operator to combine these conditions. The first condition is to test if the user has driver's license. The second condition is to test if the user is at least 21 years old or have the minimum credit amount.", "The and operator yields the result True if both conditions are True while the or operator yields the result True if at least one of the conditions is True. " ]
+    } ],
+    "alternatives" : [ {
+      "id" : "21055efa-c9af-4eda-bb1c-f058e3d81b73",
+      "alternativeTileIds" : "2d6d59cc-8877-45ed-a9f3-a425435189b5",
+      "output" : null,
+      "userInput" : "20 1 10000"
+    }, {
+      "id" : "c2416cb0-1b89-40a3-b620-36ef6466ba65",
+      "alternativeTileIds" : "bb938e8d-22d3-44a0-b172-c35e12e5202f",
+      "output" : null,
+      "userInput" : "20 1 10000"
+    }, {
+      "id" : "1130d5e4-534e-44a0-a730-54d815a12978",
+      "alternativeTileIds" : "386d205f-e281-4124-83b9-c28c067521ff",
+      "output" : null,
+      "userInput" : "20 1 10000"
+    }, {
+      "id" : "de87265b-fd78-4bba-a492-2652d69fe80a",
+      "alternativeTileIds" : "a7b3b079-e542-4bfb-aa4e-215ea5803fe1",
+      "output" : null,
+      "userInput" : "20 1 10000"
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

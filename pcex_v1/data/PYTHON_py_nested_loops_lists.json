@@ -1,0 +1,283 @@
+{
+  "id" : "ab73b7fa-565a-46d2-bace-b4c898705e0f",
+  "language" : "PYTHON",
+  "activityName" : "py_nested_loops_lists",
+  "activityGoals" : [ {
+    "id" : "43f49191-2563-4d05-8751-6e9cadd85e35",
+    "name" : "Diagonal of a Square Matrix",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_nested_loops_lists",
+    "fileName" : "nested_loops_lists.py",
+    "goalDescription" : "Construct a program that only prints the diagonal elements of a square matrix, from the top left to the bottom right.",
+    "correctOutput" : "3\n4\n5",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "1374c15b-60c6-4f8f-8a48-c98746ee0f47",
+      "number" : 1,
+      "content" : "# Step 1: Define a square matrix using nested lists",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "fc0b91d9-ab3d-4d98-b664-ab6a190438dc",
+      "number" : 2,
+      "content" : "a = [[1, 2, 3],",
+      "commentList" : [ "We need to create a nested list with 3 lists, and 3 elements within each list." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "00bb6720-24c5-4541-b0d3-8fb9d574a72e",
+      "number" : 3,
+      "content" : "     [3, 4, 5],",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "72c33813-46fa-4904-bd3d-1e8e48240675",
+      "number" : 4,
+      "content" : "     [5, 6, 7]]",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "8d912d53-f500-4e8d-bd73-309505832ba4",
+      "number" : 5,
+      "content" : "# Step 2: Iterate through the lists",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d0a6cf77-a717-47a6-b084-a5092872cb5a",
+      "number" : 6,
+      "content" : "for i in range(len(a)):",
+      "commentList" : [ "Iterate index through the first list" ],
+      "indentLevel" : 0
+    }, {
+      "id" : "bef5845f-a357-4963-b166-81aec81664e4",
+      "number" : 7,
+      "content" : "    for j in range(len(a)):",
+      "commentList" : [ "Iterate index through each element in the nested list, within the first list" ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d04e0cff-7e8d-453e-980b-7c029c48d307",
+      "number" : 8,
+      "content" : "        # Step 3: Print the diagonal elements of the matrix",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "52b12c9f-da3d-4f2b-9275-5854eaeca43c",
+      "number" : 9,
+      "content" : "        if i == len(a)-j-1:",
+      "commentList" : [ "Since it is a square matrix, there are the same number of rows as columns. When the column index equals the length of each row minus the row index, we get the diagonal from top right to bottom left. Finally, we print that element of the matrix." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "406cb4d2-5d57-47a2-ab43-17289d01a6d6",
+      "number" : 10,
+      "content" : "            print(a[i][j])",
+      "commentList" : [ "To print the correct element of the matrix, we index the nested list twice. First, we choose the correct nested list with a[i]. Second, we choose the correct element in the nested list with a[i][j]." ],
+      "indentLevel" : 3
+    } ],
+    "distractorList" : [ {
+      "id" : "2f6f702f-703c-4f96-aa72-618b0ae600c4",
+      "line" : {
+        "id" : "054f1d16-ae70-4daa-bb57-e7f7bf8290b1",
+        "number" : 0,
+        "content" : "",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "247ae64b-cbcb-4f79-800b-d5794ef96e58",
+      "line" : {
+        "id" : "7d9fc69f-1dd8-48d4-bc12-4d0d9917110a",
+        "number" : 0,
+        "content" : "",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "a385a599-ba85-495d-b6f0-f76449945d9b",
+      "line" : {
+        "id" : "1376853d-b5a3-4bb0-81b7-c751cf1b6db9",
+        "number" : 0,
+        "content" : "",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "b1ee606a-a39d-4dae-84c3-450455c08cf8",
+      "line" : {
+        "id" : "bef5845f-a357-4963-b166-81aec81664e4",
+        "number" : 7,
+        "content" : "    for j in range(len(a)):",
+        "commentList" : [ "Iterate index through each element in the nested list, within the first list" ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "Iterate index through each element in the nested list, within the first list" ]
+    }, {
+      "id" : "bc478e40-d3a0-4f9f-b12c-5f4cfa0c694c",
+      "line" : {
+        "id" : "52b12c9f-da3d-4f2b-9275-5854eaeca43c",
+        "number" : 9,
+        "content" : "        if i == len(a)-j-1:",
+        "commentList" : [ "Since it is a square matrix, there are the same number of rows as columns. When the column index equals the length of each row minus the row index, we get the diagonal from top right to bottom left. Finally, we print that element of the matrix." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "Since it is a square matrix, there are the same number of rows as columns. When the column index equals the length of each row minus the row index, we get the diagonal from top right to bottom left. Finally, we print that element of the matrix." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "db032557-47d2-4ab8-80fa-5b5ae8048c38",
+    "name" : "Diagonal of a Square Matrix",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_nested_loops_lists",
+    "fileName" : "nested_loops_lists_challenge.py",
+    "goalDescription" : "Construct a program that only prints the diagonal elements of a square matrix, from the top right to the bottom left.",
+    "correctOutput" : "0\n3\n6",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "bccabdb5-e0ac-46ca-b7b2-88635e59e64a",
+      "number" : 1,
+      "content" : "# Step 1: Define a square matrix using nested lists",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2b41d4bf-ad85-43a4-87ee-a6430f2607d0",
+      "number" : 2,
+      "content" : "a = [[0, 1, 2],",
+      "commentList" : [ "We need to create a nested list with 3 lists, and 3 elements within each list." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "fe708682-4112-4347-b3a9-d6b8d9c4bf0a",
+      "number" : 3,
+      "content" : "     [2, 3, 4],",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "bc620d45-a4c2-4910-a08b-bc3324e29948",
+      "number" : 4,
+      "content" : "     [4, 5, 6]]",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "bf3cc1d6-1a6b-4f5e-ae52-c73b9e2ab54e",
+      "number" : 5,
+      "content" : "# Step 2: Iterate through the lists",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9d4ea3a4-f06a-4076-b337-efda519d9df8",
+      "number" : 6,
+      "content" : "for i in range(len(a)):",
+      "commentList" : [ "Iterate index through the first list" ],
+      "indentLevel" : 0
+    }, {
+      "id" : "59dcba6f-0f1f-4fc2-a0f0-775b7c5e5e4a",
+      "number" : 7,
+      "content" : "    for j in range(len(a)):",
+      "commentList" : [ "Iterate index through each element in the nested list, within the first list" ],
+      "indentLevel" : 1
+    }, {
+      "id" : "710f4635-1a26-4299-889e-1066a9e1eb72",
+      "number" : 8,
+      "content" : "        # Step 3: Print the diagonal elements of the matrix",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8d77aea0-9755-43d1-a425-45262335a9f8",
+      "number" : 9,
+      "content" : "        if i == j:",
+      "commentList" : [ "Since it is a square matrix, there are the same number of rows as columns. If the column index (i) equals the row index (j), we print that element of the matrix." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9e74871c-7727-4c48-8d3f-c7b34e5a9af7",
+      "number" : 10,
+      "content" : "            print(a[i][j])",
+      "commentList" : [ "To print the correct element of the matrix, we index the nested list twice. First, we choose the correct nested list with a[i]. Second, we choose the correct element in the nested list with a[i][j]." ],
+      "indentLevel" : 3
+    } ],
+    "distractorList" : [ {
+      "id" : "fa65fca9-d3df-42ea-a78f-5bbeab87531a",
+      "line" : {
+        "id" : "3a6c3cfe-5f54-4ca3-8ed8-42d71f8876f4",
+        "number" : 0,
+        "content" : "",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "7f04939b-8d9a-4e1b-b55f-9a8ac26e9452",
+      "line" : {
+        "id" : "6d6c40bd-2e1c-4598-a252-ebe21980ab0c",
+        "number" : 0,
+        "content" : "",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "159930d2-0211-417d-8e3d-63cd29be92ed",
+      "line" : {
+        "id" : "1bce24af-deca-4ebe-92ec-9cbd5ad2341c",
+        "number" : 0,
+        "content" : "",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "9c00404c-5cb5-4b1a-a4d0-2c50dd5c7a50",
+      "line" : {
+        "id" : "59dcba6f-0f1f-4fc2-a0f0-775b7c5e5e4a",
+        "number" : 7,
+        "content" : "    for j in range(len(a)):",
+        "commentList" : [ "Iterate index through each element in the nested list, within the first list" ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "Iterate index through each element in the nested list, within the first list" ]
+    }, {
+      "id" : "7d911df1-3692-468d-8ca8-7f0c293fde4d",
+      "line" : {
+        "id" : "8d77aea0-9755-43d1-a425-45262335a9f8",
+        "number" : 9,
+        "content" : "        if i == j:",
+        "commentList" : [ "Since it is a square matrix, there are the same number of rows as columns. If the column index (i) equals the row index (j), we print that element of the matrix." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "Since it is a square matrix, there are the same number of rows as columns. If the column index (i) equals the row index (j), we print that element of the matrix." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "9f9008c0-527c-40cf-9ef7-618bbf92aa4f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "61f77f3a-ebae-4070-86eb-774f16b06a5d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "89ba009f-5847-4f85-be45-8a7b0fae66bf",
+      "alternativeTileIds" : "8d77aea0-9755-43d1-a425-45262335a9f8,59dcba6f-0f1f-4fc2-a0f0-775b7c5e5e4a",
+      "output" : "  File \"<string>\", line 9\n    for j in range(len(a)):\n                          ^\nIndentationError: unindent does not match any outer indentation level",
+      "userInput" : ""
+    }, {
+      "id" : "8a98429b-97dd-4f38-b2c4-edc457417d5e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7959428f-50b4-4ddd-b7c3-4a9c5bf18c9d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

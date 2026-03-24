@@ -1,0 +1,222 @@
+{
+  "id" : "155cd945-7635-4b18-9f8e-3a78d8966c1e",
+  "language" : "PYTHON",
+  "activityName" : "py_sorting_selection_sort",
+  "activityGoals" : [ {
+    "id" : "be2d9898-348c-4801-acbe-b63ccf29262a",
+    "name" : "Selection sort",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_sorting_selection_sort",
+    "fileName" : "selection_sort_ex.py",
+    "goalDescription" : "Ascending-order Selection sort operates by finding the minimum element of an array and moving it to the “beginning” of the array, with the “beginning” of the array incrementing forward after each element is placed in its proper position. Construct a function that performs selection sort on the given list, in ascending order. ",
+    "correctOutput" : "[-3, 0, 10, 20, 25, 300]",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "66054500-3b81-4223-be59-b53e65383511",
+      "number" : 1,
+      "content" : "# Define a function that achieves ascending-order selection sort.",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "1b47b338-9238-44f8-8f72-0bbf6dc45489",
+      "number" : 2,
+      "content" : "def sel_sort(data):",
+      "commentList" : [ " We want to define a function to take in a single value: the array to be sorted" ],
+      "indentLevel" : 0
+    }, {
+      "id" : "89f86dee-d596-43bf-92f7-e8c876fa7b56",
+      "number" : 3,
+      "content" : "    # Reorder the list in an ascending order.",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "117cd48b-2304-4913-9e0b-0165c6f3336c",
+      "number" : 4,
+      "content" : "    for i in range(len(data)):",
+      "commentList" : [ "We want to look over every element in the list, so we use a for-loop that will iterate len(data) times." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "39c94060-5248-4b96-891a-79527fb7f91e",
+      "number" : 5,
+      "content" : "        min_index = i",
+      "commentList" : [ " Selection sort operates on the basic principle of finding the minimum or maximum item of the array (depending on desired sort order) and placing it at the beginning. To extend this concept to sorting an entire array, the “beginning” changes with each iteration of the outer for-loop. During the first iteration of the outer for-loop, the “beginning” of the array is set to i=0, which happens to be the actual beginning of the array. The inner for-loop then searches through all remaining array elements starting at i=1 (since we don’t need to search the element at i=0) and going until the end of the list. Once the smallest or largest value of all those searched has been found, it is placed at the “beginning” -- index i. During subsequent loop iterations, the “beginning” will be index 1 and the inner for-loop will start the search at index 2, and so forth and so on until i is equal to the final index of the array." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2bd038f8-18fd-46d6-b58c-d3d24564ed84",
+      "number" : 6,
+      "content" : "        for j in range(i+1, len(data)):",
+      "commentList" : [ " Because we want to search through a subsection of the array (all elements at indices greater than i), we start the loop at i+1 and continue until the end of the array." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c08b6e7a-a5ad-4b1e-98b8-d9aa6c64607b",
+      "number" : 7,
+      "content" : "            if data[min_index] > data[j]:",
+      "commentList" : [ " We want to sort in ascending order, so we check to see if we’ve found an element smaller than the current element at minIndex." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "f3af7b40-1005-40f2-bc20-9d981c6bc5e0",
+      "number" : 8,
+      "content" : "                    min_index = j",
+      "commentList" : [ "If we’ve found an element smaller than the element at minIndex, we set minIndex equal to the index of the newly-discovered smaller element. " ],
+      "indentLevel" : 5
+    }, {
+      "id" : "bb716977-2433-4314-9453-6045d765998c",
+      "number" : 9,
+      "content" : "        data[i], data[min_index] = data[min_index], data[i]",
+      "commentList" : [ " When the inner for-loop finishes, minIndex will be the index of the smallest element. By swapping the element at index i and minIndex, we move the smallest element into its proper place. Note that the element at minIndex at this step will not necessarily be the smallest element in the entire array, but it will always be the smallest element between index i and the end of the array" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e8624f5a-a534-4ce2-91b5-592d7ae9297d",
+      "number" : 10,
+      "content" : "    return data",
+      "commentList" : [ " Once both for-loops have finished, we return the now-sorted array to the caller." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d8a0204e-3e56-4f1c-b3bd-dbcab3d9f336",
+      "number" : 11,
+      "content" : "num_list = [20, -3, 0, 25, 300, 10]",
+      "commentList" : [ "We initialize a list" ],
+      "indentLevel" : 0
+    }, {
+      "id" : "1c465171-f901-40dd-a78f-77d7113ab552",
+      "number" : 12,
+      "content" : "print(sel_sort(num_list))",
+      "commentList" : [ " To sort the array of numbers initialized, we pass it into sel_sort() as the sole parameter. Because we want to print the sorted array once selSort() has finished, we enclose the function call within a print statement." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "2b6ea338-2fe8-40d8-9812-772c49db6f93",
+    "name" : "Selection sort",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_sorting_selection_sort",
+    "fileName" : "selection_sort_ch.py",
+    "goalDescription" : "Descending-order Selection sort operates by finding the maximum element of an array and moving it to the “beginning” of the array, with the “beginning” of the array incrementing forward after each element is placed in its proper position. Construct a function that performs selection sort on the given list, in descending order.",
+    "correctOutput" : "[300, 25, 20, 10, 0, -3]",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "20319d24-3c45-406a-9505-d16e92ff8104",
+      "number" : 1,
+      "content" : "# Define a function that achieves descending-order selection sort.",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "cb14a82b-666b-4197-b50b-619705a653ea",
+      "number" : 2,
+      "content" : "def sel_sort(data):",
+      "commentList" : [ "We want to define our function to take in a single value: the array to be sorted." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e5c5586a-b9fb-4cff-bcd0-0a65751efc8c",
+      "number" : 3,
+      "content" : "    for i in range(len(data)):",
+      "commentList" : [ "We want to look over every element in the list, so we use a for-loop that will iterate len(data) times." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "435afe4b-d723-436a-8574-c63a0de19b4f",
+      "number" : 4,
+      "content" : "            max_index = i",
+      "commentList" : [ "Selection sort operates on the basic principle of finding the minimum or maximum item of the array (depending on desired sort order) of the array and placing it at the beginning. To extend this concept to sorting an entire array, the “beginning” changes with each iteration of the outer for-loop. During the first iteration of the outer for-loop, the “beginning” of the array is set to i=0, which happens to be the actual beginning of the array. The inner for-loop then searches through all remaining array elements starting at i=1 (since we don’t need to search the element at i=0) and going until the end of the list. Once the smallest or largest value of all those searched has been found, it is placed at the “beginning” -- index i. During subsequent loop iterations, the “beginning” will be index 1 and the inner for-loop will start the search at index 2, and so forth and so on until i is equal to the final index of the array." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "8d361f7e-05ad-4428-bccd-6eb68350c16d",
+      "number" : 5,
+      "content" : "            for j in range(i+1, len(data)):",
+      "commentList" : [ "Because we want to search through a subsection of the array (all elements at indices greater than i), we start the loop at i+1 and continue until the end of the array. " ],
+      "indentLevel" : 3
+    }, {
+      "id" : "a6285502-a2e3-4561-9731-4dd173c81625",
+      "number" : 6,
+      "content" : "            # Check if the current element at maxindex is smaller than the next element",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "01f2164b-5154-40e4-970f-625c648e9d72",
+      "number" : 7,
+      "content" : "                if data[max_index] < data[j]:",
+      "commentList" : [ "We want to sort in descending order, so we check to see if we’ve found an element greater than the current element at maxIndex." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "22337c23-f30c-4124-8e3e-2ae0cdc2ae46",
+      "number" : 8,
+      "content" : "                    max_index = j",
+      "commentList" : [ "If we’ve found an element greater than the element at maxIndex, we set maxIndex equal to the index of the newly-discovered larger element." ],
+      "indentLevel" : 5
+    }, {
+      "id" : "2f369302-71d4-4050-8f96-c0e49786bc7f",
+      "number" : 9,
+      "content" : "            data[i], data[max_index] = data[max_index], data[i]",
+      "commentList" : [ "When the inner for-loop finishes, maxIndex will be the index of the largest element. By swapping the element at index i and maxIndex, we move the largest element into its proper place. Note that the element at maxIndex at this step will not necessarily be the largest element in the entire array, but it will always be the largest element between index i and the end of the array." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "ef84283c-9903-4508-a932-3d289dce1fe1",
+      "number" : 10,
+      "content" : "    return data",
+      "commentList" : [ "Once both for-loops have finished, we return the now-sorted array to the caller." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "9469d537-833c-4cb4-ac6a-08964f8669b5",
+      "number" : 11,
+      "content" : "num_list = [20, -3, 0, 25, 300, 10]",
+      "commentList" : [ "We initialized the num_list" ],
+      "indentLevel" : 0
+    }, {
+      "id" : "8868a8d2-caba-46f6-8a7c-3a96ac200bf1",
+      "number" : 12,
+      "content" : "print(sel_sort(num_list))",
+      "commentList" : [ "To sort the array of numbers initialized, we pass it into sel_sort() as the sole parameter. Because we want to print the sorted array once selSort() has finished, we enclose the function call within a print statement." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "45a87088-4e4f-4223-8e6b-359660d80a5c",
+      "line" : {
+        "id" : "a5b3e172-ddf3-483e-a7a8-b3aa9ccf5526",
+        "number" : 0,
+        "content" : "if max_index < j",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "947b95e2-b1cd-4872-a68a-69635377ad23",
+      "line" : {
+        "id" : "447ffcd8-5b11-40fd-9920-620ff64cc004",
+        "number" : 0,
+        "content" : "if data[max_index] < data[j]",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "6f3abfcf-5665-490c-a037-13091df0372f",
+      "line" : {
+        "id" : "01f2164b-5154-40e4-970f-625c648e9d72",
+        "number" : 7,
+        "content" : "                if data[max_index] < data[j]:",
+        "commentList" : [ "We want to sort in descending order, so we check to see if we’ve found an element greater than the current element at maxIndex." ],
+        "indentLevel" : 4
+      },
+      "helpList" : [ "We want to sort in descending order, so we check to see if we’ve found an element greater than the current element at maxIndex." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "78d75473-aab5-4f26-ada2-c47a91e16136",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4a51def2-a204-458b-ab7f-f64a4d7ee07d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

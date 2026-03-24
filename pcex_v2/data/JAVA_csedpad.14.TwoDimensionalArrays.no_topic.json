@@ -1,0 +1,166 @@
+{
+  "id" : "91bb80f7-4abc-497b-a23e-205e62ab1089",
+  "language" : "JAVA",
+  "activityName" : "csedpad.14.TwoDimensionalArrays.no_topic",
+  "activityGoals" : [ {
+    "id" : "a9ef6566-4ad5-47e6-8dfe-b298ea0124f7",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.14.TwoDimensionalArrays.no_topic",
+    "fileName" : "AveragePerformance.java",
+    "goalDescription" : "This program calculates the average performance of 2 students by combining their performance in quiz, homework and discussion.",
+    "correctOutput" : "36.0    53.0    \n63.0    56.0    \n33.0    43.0    \n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "ea0f2cb2-176b-40c7-a36c-208c8a5b407b",
+      "number" : 1,
+      "content" : "public class AveragePerformance {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f801d005-d4ef-4356-acfb-39f19540102b",
+      "number" : 2,
+      "content" : "    public static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "42af3906-d6d5-4f26-921f-8bd4c0dae36e",
+      "number" : 3,
+      "content" : "//Specify the scores obtained by 2 students in homework, quiz and discussion.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e26b6d72-38be-4838-8da7-4194d9c1a069",
+      "number" : 4,
+      "content" : "        int r1 = 3, c1 = 2;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "385fd5b1-870d-41fd-921c-522ab549909b",
+      "number" : 5,
+      "content" : "        int r2 = 3, c2 = 2;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e7cf0f62-6ac7-4cf3-a4bb-64bc38df3b39",
+      "number" : 6,
+      "content" : "        int[][] homework = { {10,20},{30,40},{40,50} };",
+      "commentList" : [ "A two dimensional array is an array of array. Here, in homework the array of arrays of integer is defined specifying the value the score obtained by 2 different student for each of 3 homeworks. question_1: What does the following statement do? answer_1: A two dimensional array is an array of array. Here, in homework the array of arrays of integer is defined specifying the value the score obtained by 2 different student for each of 3 homeworks." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b2d83bb2-2e7b-467e-90c8-a6573279c0d5",
+      "number" : 7,
+      "content" : "        int[][] quiz = { {60,70} ,{80,90} ,{10,20} };",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8913d716-82ec-40f9-a891-6582a9a68658",
+      "number" : 8,
+      "content" : "        int[][] discussion = { {40,70} ,{80,40} ,{50,60} };",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9e4cd70b-d296-4761-ae74-47ae5ff9d1d1",
+      "number" : 9,
+      "content" : "        float[][] result = new float[r1][c2];",
+      "commentList" : [ "Declare a two dimensional array variable called result of type float and size: 3 row and 2 column and allocate memory for it. question_1: What does the following statement do? answer_1: Declare a two dimensional array variable called result of type float and size 6(3 row, 2 column) and allocates memory for it. question_2: What data type does flota[][] refer to? answer_2: An array of arrays of float." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9cf235d7-2bd7-47d8-a195-a759d836e94b",
+      "number" : 10,
+      "content" : "//compute the average obtained by the two student in homework, quiz and discussion",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5b8550e6-5f58-4d8d-8b66-282bbbac1afe",
+      "number" : 11,
+      "content" : "        for(int i = 0; i < r1; i++) {",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "336e689f-8517-4dfb-80f1-54fa20b1ffe3",
+      "number" : 12,
+      "content" : "            for (int j = 0; j < c1; j++) {",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "f7b8877e-e66b-4a0e-8f74-ece56dc11eff",
+      "number" : 13,
+      "content" : "                result[i][j] = (homework[i][j] + quiz[i][j]+discussion[i][j])/3;",
+      "commentList" : [ "each of i-th row and j-th column element of two dimensional array is access using index operator[]. The first index represents the row and the second index represents the column question_1: Please explain what does the following line of code does? answer_1: Access the element of homework, discussion and quiz at position ith column and jth row , calculate their average and assign it to the variable result" ],
+      "indentLevel" : 4
+    }, {
+      "id" : "048775c2-df65-41d9-91e6-bcfd878529e7",
+      "number" : 14,
+      "content" : "            }",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "9a55b049-b1bc-43cc-b8bc-95a27e22d08a",
+      "number" : 15,
+      "content" : "        }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "23ae6d06-5ddf-4254-880e-10d16a7b05c3",
+      "number" : 16,
+      "content" : "//Dislay the result of the average performance",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5f845f7b-e210-47ad-9917-0396a17f5792",
+      "number" : 17,
+      "content" : "        for(float[] row : result) {",
+      "commentList" : [ "This is another way to access elements of two dimensional array, using nested for loop. Here, The outer loop of the nested for loop accesses the float array which represents each row(arrays) of two dimensional array, result. question_1: Please explain what does the following statement does? answer_1: Here, The outer loop of the nested for loop accesses the float array which represents each row(arrays) of two dimensional array, result." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8833bedd-1f8f-47b5-bcb5-c22d60a9d2a5",
+      "number" : 18,
+      "content" : "            for (float column : row) {",
+      "commentList" : [ "The inner loop of the nested for loop represents each element within the array of arrays of the two dimensional array.Here the loop iterates over each element of the array row question_1: Please explain what does the following statement does? answer_1:The inner loop of the nested for loop represents each element within the array of arrays of the two dimensional array.Here the loop iterates over each element of the array row." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "84d7c461-23aa-4fb9-ba90-d6941b03459f",
+      "number" : 19,
+      "content" : "                System.out.print(column + \"    \");",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "11c3697b-dab9-4a1c-b609-6bd6c0f0bc09",
+      "number" : 20,
+      "content" : "            }",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "881d9deb-47ea-4a4e-b15b-c103fef1986a",
+      "number" : 21,
+      "content" : "            System.out.println();",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "7b7139b9-1619-4d35-b7b8-089164c8e832",
+      "number" : 22,
+      "content" : "        }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "203b1eb8-8ea6-4af5-afce-d29c305f3062",
+      "number" : 23,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "95598264-d314-46ba-956c-78c417824df4",
+      "number" : 24,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

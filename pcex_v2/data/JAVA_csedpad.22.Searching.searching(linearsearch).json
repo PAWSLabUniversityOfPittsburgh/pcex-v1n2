@@ -1,0 +1,286 @@
+{
+  "id" : "5b9ebd2a-4806-4961-af38-07532275c339",
+  "language" : "JAVA",
+  "activityName" : "csedpad.22.Searching.searching(linearsearch)",
+  "activityGoals" : [ {
+    "id" : "1bd5952d-3d21-466e-a057-09f6be615774",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.22.Searching.searching(linearsearch)",
+    "fileName" : "LinearSearchAlgorithm.java",
+    "goalDescription" : "This program implements Linear Search Algorithm to take the size of the array and then if a user inputs lets say \"6\" then ask to input 6 random integers and shuffles the elements of the array and then ask for the number what the user want to search in that array then returns the index of the array (which has been shuffled) if it is found as it must the integer value that the user have entered.",
+    "correctOutput" : "java.util.NoSuchElementException\njava.base/java.util.Scanner.throwFor(Scanner.java:937)\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "885a8fd8-1feb-4eef-ae7f-0cd92b5d256e",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "724a5976-9963-448e-830c-39d655d5d9f0",
+      "number" : 2,
+      "content" : "import java.util.Arrays;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9cf48fd4-3331-4453-8ac9-50eba78d1a1d",
+      "number" : 3,
+      "content" : "import java.util.Random;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ca32abcd-4ba1-4841-87db-56f633401af6",
+      "number" : 4,
+      "content" : "public class LinearSearchAlgorithm {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "80745d20-d2b3-4699-972f-c8c80e0b49a6",
+      "number" : 5,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d94539fa-f55a-47a0-83d2-e6b6e2a2f648",
+      "number" : 6,
+      "content" : "//Create a new Scanner object \"commandReader\" to get the input from the user",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0a4ae304-49b0-46be-afc9-e9dc4cb92d7d",
+      "number" : 7,
+      "content" : "\t\tScanner commandReader = new Scanner(System.in);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "235e051c-0fc2-49f3-b3b3-9d659ef9968a",
+      "number" : 8,
+      "content" : "\t\tSystem.out .println(\"Welcome to Java Program to perform linear search on int array where you will be prompted for some inputs!!!!\"); ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2404393c-8479-439d-bb7b-ec9e9a010045",
+      "number" : 9,
+      "content" : "\t\tSystem.out.println(\"Enter length of array : \");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9bad7ccc-6d42-49d7-9386-55bacec08b07",
+      "number" : 10,
+      "content" : "\t\tint length = commandReader.nextInt(); ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "88d17590-ea4e-4a69-83fd-bcd174c81727",
+      "number" : 11,
+      "content" : "\t\tint[] array = new int[length]; ",
+      "commentList" : [ "Initializing an array that will store number of elements. question_1: What is the size of the array? answer_1: The size of the array depends upon the user input for the length of an array." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4a761475-4995-4395-874e-f5bb5a5f18d2",
+      "number" : 12,
+      "content" : "\t\tSystem.out.printf(\"Enter %d numbers %n\", length); ",
+      "commentList" : [ "print statement that is asking for users to enter the number of integer values where \"%d\" is the \"length\" value and \"%n\" for  new-line symbol, so the user entered \"6\" for \"length\" then it will prompt user to input 6 random integer values question_1: What type of variable is accepted here? answer_1: It only accepts the integer variable." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3aa938a7-5450-449e-a3e6-5b3f125172da",
+      "number" : 13,
+      "content" : "//The for loop is used here to take the input from user as long as the user input is reached as the value of \"length\", so if the user entered \"6\" for \"length\" then it takes \"6\" complete inputs which must be integer",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "521b12ea-dfeb-40dc-aa4e-6bd6295ba0a4",
+      "number" : 14,
+      "content" : "\t\tfor (int i = 0; i < length; i++) { ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "53c0914a-7d9c-4d9d-8527-ce9fc6dd9c88",
+      "number" : 15,
+      "content" : "\t\t\tarray[i] = commandReader.nextInt(); ",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "37fc4980-fa13-44d5-b0f4-fa3c9dec287a",
+      "number" : 16,
+      "content" : "\t\t} ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ffb3fe02-6d03-4318-add5-ed6c9595442a",
+      "number" : 17,
+      "content" : "//Create an object \"rand\" of Random class which will be used to call the methods from the Random class.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "23df3ac6-d681-4263-b98e-8b167ceeb422",
+      "number" : 18,
+      "content" : "\t\tRandom rand = new Random();",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e0824442-1cb1-4709-9bf1-8147f84626ed",
+      "number" : 19,
+      "content" : "\t\tfor (int i = 0; i < array.length; i++) {",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b8af9a0b-dfc4-426e-92c6-8510824ec2d9",
+      "number" : 20,
+      "content" : "\t\t\tint randomIndexToSwap = rand.nextInt(array.length);",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "fe00bb23-f773-4986-b968-a84e5421ea3e",
+      "number" : 21,
+      "content" : "\t\t\tint temp = array[randomIndexToSwap];",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "2c206c13-060d-48e9-aec9-52a6d4ee4348",
+      "number" : 22,
+      "content" : "\t\t\tarray[randomIndexToSwap] = array[i];",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "d3927a12-396f-4161-a98e-a7062603e886",
+      "number" : 23,
+      "content" : "\t\t\tarray[i] = temp;",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "a268378f-a6a6-40f0-ab4a-c43a8b6cdcbb",
+      "number" : 24,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "33be625c-7f89-4f2e-809e-5f7f62234405",
+      "number" : 25,
+      "content" : "\t\tSystem.out.println(\"Please enter target number\"); ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d21d08ed-ca22-42e6-b20a-19804511b7a0",
+      "number" : 26,
+      "content" : "\t\tint target = commandReader.nextInt(); ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f54c9263-1596-4d2b-9f7a-13bac2d2fe53",
+      "number" : 27,
+      "content" : "\t\tint index = linearSearch(array, target); ",
+      "commentList" : [ "Integer variable index is used to call the method linearSearch whcih take the parameter array and target question_1: What happens if correct parameters are not passed to the method linearSearch? answer_1: If the corrext parameteres are not passed then the program will throw error and stop working." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f042b460-b0c2-4c3a-a75c-fdc2ac6845ce",
+      "number" : 28,
+      "content" : "\t\tif (index == -1) { ",
+      "commentList" : [ "if statement to check the value of index if it is equal to -1 question_1: When will the value of the variable index be -1? answer_1: The value of the variable will be -1 when the target number is not found in the given array and this value is returned from the method linearSearch." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "bb71cd20-b026-4482-a696-0b0ef224dc63",
+      "number" : 29,
+      "content" : "\t\t\tSystem.out.printf(\"Sorry, %d is not found in array %n\", target); ",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "b1a3dd46-14ef-436b-9113-003f8cb6b9c3",
+      "number" : 30,
+      "content" : "\t\t} else { ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5b62b0f3-3b3d-4137-a1e9-cb9ab8cda932",
+      "number" : 31,
+      "content" : "\t\t\tSystem.out.printf(\"%d is found in array at index %d %n\", target, index); ",
+      "commentList" : [ "print statement if the target number is found the given array question_1: What value is stored in the variable index when the target number is found in the array? answer_1: The variable index will store the index of target number which was found in the array." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "b27f6875-510d-4bac-a0fd-36af23b08c0e",
+      "number" : 32,
+      "content" : "\t\t} ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "36529f60-d4d1-48f8-8af5-08fbb0002351",
+      "number" : 33,
+      "content" : "\t\tcommandReader.close(); ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "dd3233f8-ea25-4a34-8af7-77edb08df0f6",
+      "number" : 34,
+      "content" : "\t} ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "1c5b3c2e-7e1d-4eb7-8f42-bf3493a0f53f",
+      "number" : 35,
+      "content" : "\tpublic static int linearSearch(int[] array, int target) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "56a89ef9-96de-453a-a47b-2d52d45f53c9",
+      "number" : 36,
+      "content" : "//The for loop is used here to iterate through the elements of the array and it start from \"0\" until it reaches the value which is lesser that the valur of \"array/length\" wher the value increases after each iteration",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "82212e7e-5e8c-4ad5-8c77-f20f43bc3507",
+      "number" : 37,
+      "content" : "\t\tfor (int i = 0; i < array.length; i++) { ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0d7d21f4-cac8-4136-827d-7e335e6eec3e",
+      "number" : 38,
+      "content" : "\t\t\tif (array[i] == target) {",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "e2cf18bc-7c15-401f-b099-6cf4b67914a3",
+      "number" : 39,
+      "content" : "\t\t\t\treturn i; ",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "637339e5-df64-4d99-870d-7f58b3ac98b6",
+      "number" : 40,
+      "content" : "\t\t\t} ",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "469f9d30-dc2d-4382-8439-c7ae10f06892",
+      "number" : 41,
+      "content" : "\t\t} ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "30522b60-de78-4bad-8a49-2915ed27cb4f",
+      "number" : 42,
+      "content" : "\t\treturn -1; ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "53783852-0a10-466b-a425-41ff64f0800a",
+      "number" : 43,
+      "content" : "\t} ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "04008fa8-9a4c-4205-bbc0-84db881f41bf",
+      "number" : 44,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

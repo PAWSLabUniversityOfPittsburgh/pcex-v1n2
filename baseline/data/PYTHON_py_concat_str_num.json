@@ -1,0 +1,702 @@
+{
+  "id" : "b20e27fb-2509-4ef8-bfb9-1c2d517d1f10",
+  "language" : "PYTHON",
+  "activityName" : "py_concat_str_num",
+  "activityGoals" : [ {
+    "id" : "04297d7f-ec27-44a6-a970-d2e744e4b4be",
+    "name" : "Concatenating Strings and Numbers (Case 1)",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_concat_str_num",
+    "fileName" : "py_concat_str_num1.py",
+    "goalDescription" : "Construct a program that uses variables x, y, and z to print \"Python was invented in 1989.\".",
+    "correctOutput" : "Python was invented in 1989.",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "50b2ad4c-0541-4c13-a0e8-c646dcdc71e2",
+      "number" : 1,
+      "content" : "#Step 1: Assign initial values to the variables x, y, and z",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "65a1c85a-285f-4f98-8259-778f7dc6bdd2",
+      "number" : 2,
+      "content" : "x = \"Python was invented in \"",
+      "commentList" : [ "This statement sets variable x to the string \"Python was invented in \"." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d2f08207-4472-4b49-9464-81da26aaef14",
+      "number" : 3,
+      "content" : "y = 1989",
+      "commentList" : [ "This statement sets variable y to the integer 1989." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "117df325-a994-4527-83de-678d2fdb52ff",
+      "number" : 4,
+      "content" : "z = \".\"",
+      "commentList" : [ "This statement sets variable z to the string \".\"." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "3c113d50-ba51-46ae-8e6f-d8c7f2038632",
+      "number" : 5,
+      "content" : "#Step 2: Print the text using the variables initialized above ",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "22b8b670-b59c-4450-b2b0-6b230c050788",
+      "number" : 6,
+      "content" : "print(x + str(y) + z)",
+      "commentList" : [ "This statement concatenates the content of variables x, y, and z to print the requested output. We concatenate the content of these variables using the + operator. Variables x and z have a string value and we can use the + operator to concatenate their content. Variable y, on the other hand, has an integer value and its value can be concatenated with strings only when it is explicitly converted to a string using the str function.", "Note that the concatenating and printing are done in the same line. That is, we don't have to store the concatenated string to a new variable at first and then print it in the next line.", "Note that the + operator creates a new string from the contents of its operands joined. This string will be printed by the print function and followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "0fc4538c-10ed-434f-8011-e16ecdcaa003",
+      "line" : {
+        "id" : "2d17851e-73a1-4eda-b2d2-9d13c76643c7",
+        "number" : 0,
+        "content" : "print(x + y + z)",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "e1f65162-791b-4931-a838-b1721f8aac1c",
+      "line" : {
+        "id" : "93328751-6195-4116-bc8b-196f08c4387f",
+        "number" : 0,
+        "content" : "print(x + z + str(y))",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "2cd1560d-a1dc-457f-a941-11ac33206e10",
+      "line" : {
+        "id" : "9863952e-eae8-4bb6-b220-f929006a90f4",
+        "number" : 0,
+        "content" : "x + str(y) + z",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "18bbd5d7-655b-4d62-b674-4c1cb45d438f",
+      "line" : {
+        "id" : "3315daaf-9a07-47e9-b768-9ff697802128",
+        "number" : 0,
+        "content" : "x + y + z",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "624bd322-f643-41a1-945e-d9db144556e5",
+      "line" : {
+        "id" : "d2f08207-4472-4b49-9464-81da26aaef14",
+        "number" : 3,
+        "content" : "y = 1989",
+        "commentList" : [ "This statement sets variable y to the integer 1989." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "This statement sets variable y to the integer 1989." ]
+    }, {
+      "id" : "fcbd3f64-86c9-4328-b62a-6468bb9c0269",
+      "line" : {
+        "id" : "22b8b670-b59c-4450-b2b0-6b230c050788",
+        "number" : 6,
+        "content" : "print(x + str(y) + z)",
+        "commentList" : [ "This statement concatenates the content of variables x, y, and z to print the requested output. We concatenate the content of these variables using the + operator. Variables x and z have a string value and we can use the + operator to concatenate their content. Variable y, on the other hand, has an integer value and its value can be concatenated with strings only when it is explicitly converted to a string using the str function.", "Note that the concatenating and printing are done in the same line. That is, we don't have to store the concatenated string to a new variable at first and then print it in the next line.", "Note that the + operator creates a new string from the contents of its operands joined. This string will be printed by the print function and followed by the end-of-line character at the end." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "This statement concatenates the content of variables x, y, and z to print the requested output. We concatenate the content of these variables using the + operator. Variables x and z have a string value and we can use the + operator to concatenate their content. Variable y, on the other hand, has an integer value and its value can be concatenated with strings only when it is explicitly converted to a string using the str function.", "Note that the concatenating and printing are done in the same line. That is, we don't have to store the concatenated string to a new variable at first and then print it in the next line.", "Note that the + operator creates a new string from the contents of its operands joined. This string will be printed by the print function and followed by the end-of-line character at the end." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "1aedd5d1-5906-42c8-b219-2398718b976e",
+    "name" : "Concatenating Strings and Numbers (Case 2)",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_concat_str_num",
+    "fileName" : "py_concat_str_num2.py",
+    "goalDescription" : "Construct a program that uses variables x, y, and z to print \"x * 2 = 4\".",
+    "correctOutput" : "x * 2 = 4",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "2ad480dc-a8b6-4885-86ec-786dd9653704",
+      "number" : 1,
+      "content" : "#Step 1: Assign initial values to the variables x, y, and z",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "315655d1-b92c-4beb-8c9d-22391cefef14",
+      "number" : 2,
+      "content" : "x = 2",
+      "commentList" : [ "This statement sets variable x to the integer 2." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "45098ccc-204f-479a-917c-694e2074e2e2",
+      "number" : 3,
+      "content" : "y = \"x * 2 = \"",
+      "commentList" : [ "This statement sets variable y to the string \"x * 2 = \"." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "28141e45-7f91-4bcb-a0b6-7eee470a8e5a",
+      "number" : 4,
+      "content" : "z = x * 2",
+      "commentList" : [ "This statement sets variable z to the integer value that is the result of the multiplication operation.", "The expression on the right-hand side of the assignment operator multiplies the value stored in variable x by 2. The result of the multiplication is an integer value because both operands of the multiplication operator are integers. Note that variable x has an integer value." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b15f7ed3-cc9d-4401-aab6-f674d327955e",
+      "number" : 5,
+      "content" : "#Step 2: Print the text using the variables initialized above ",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "46440b83-c7b2-4d6b-9e1d-23e63a8415a5",
+      "number" : 6,
+      "content" : "print(y + str(z))",
+      "commentList" : [ "This statement concatenates the content of variables y, z to print the requested output. We concatenate the content of these variables using the + operator. Variable y has a string value and we can use the + operator to concatenate its content with any other string. Variable z, on the other hand, has an integer value and its value can be concatenated with a string only when we it is explicitly converted to a string using the str function.", "Note that the concatenating and printing are done in the same line. That is, we don't have to store the concatenated string to a new variable at first and then print it in the next line.", "Note that the + operator creates a new string from the contents of its operands joined. This string will be printed by the print function and followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "bf190cb3-4755-41d0-ab5d-e7dfc0ecaa2f",
+      "line" : {
+        "id" : "f7638d09-d94f-4fda-b35d-c5411bf59fd7",
+        "number" : 0,
+        "content" : "y + str(z)",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "21a4e48c-119f-45cb-8594-8e673937d123",
+      "line" : {
+        "id" : "b4ec643e-8b06-4f85-9a75-97a394cb533b",
+        "number" : 0,
+        "content" : "y + z",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "a736a066-29ed-49d5-81b5-d8ea2f0ffa82",
+      "line" : {
+        "id" : "d17df7d3-60f2-4c63-a6aa-008a8dde4e19",
+        "number" : 0,
+        "content" : "print(y + z)",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "fc23ffe5-341d-40de-b2f2-79b617811880",
+      "line" : {
+        "id" : "9a484b17-45ca-4d78-877c-b9862a598607",
+        "number" : 0,
+        "content" : "print(x + str(z))",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "85eeed11-99f4-4c78-8d48-c2ce0cbef6a3",
+      "line" : {
+        "id" : "7bccc54f-768e-4e57-93f2-e8205bafa49a",
+        "number" : 0,
+        "content" : "print(x + y)",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "357d6a66-6e07-4af1-a493-fd93ca623ddf",
+      "line" : {
+        "id" : "28141e45-7f91-4bcb-a0b6-7eee470a8e5a",
+        "number" : 4,
+        "content" : "z = x * 2",
+        "commentList" : [ "This statement sets variable z to the integer value that is the result of the multiplication operation.", "The expression on the right-hand side of the assignment operator multiplies the value stored in variable x by 2. The result of the multiplication is an integer value because both operands of the multiplication operator are integers. Note that variable x has an integer value." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "This statement sets variable z to the integer value that is the result of the multiplication operation.", "The expression on the right-hand side of the assignment operator multiplies the value stored in variable x by 2. The result of the multiplication is an integer value because both operands of the multiplication operator are integers. Note that variable x has an integer value." ]
+    }, {
+      "id" : "56632f02-6a7d-48bf-8fd4-9886ba772e21",
+      "line" : {
+        "id" : "46440b83-c7b2-4d6b-9e1d-23e63a8415a5",
+        "number" : 6,
+        "content" : "print(y + str(z))",
+        "commentList" : [ "This statement concatenates the content of variables y, z to print the requested output. We concatenate the content of these variables using the + operator. Variable y has a string value and we can use the + operator to concatenate its content with any other string. Variable z, on the other hand, has an integer value and its value can be concatenated with a string only when we it is explicitly converted to a string using the str function.", "Note that the concatenating and printing are done in the same line. That is, we don't have to store the concatenated string to a new variable at first and then print it in the next line.", "Note that the + operator creates a new string from the contents of its operands joined. This string will be printed by the print function and followed by the end-of-line character at the end." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "This statement concatenates the content of variables y, z to print the requested output. We concatenate the content of these variables using the + operator. Variable y has a string value and we can use the + operator to concatenate its content with any other string. Variable z, on the other hand, has an integer value and its value can be concatenated with a string only when we it is explicitly converted to a string using the str function.", "Note that the concatenating and printing are done in the same line. That is, we don't have to store the concatenated string to a new variable at first and then print it in the next line.", "Note that the + operator creates a new string from the contents of its operands joined. This string will be printed by the print function and followed by the end-of-line character at the end." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "78db6e56-cdcf-435f-89ed-adb914e59d61",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6cf8aa49-54f3-41d8-baf7-aab4ef1d3d19",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "32adb767-1ef5-4519-8d96-55f4eae61578",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "398dd9ce-f7da-4952-a2ef-e33a70d85b97",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b3d7e2ce-10cf-4b3b-a39d-f8e189011f5b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b4f316db-0614-4f35-ab59-d58bc61a51a4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3a280417-652e-4aa1-9988-28d607e743b3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3b60b90f-82b7-495a-a2ca-cdd7b578dc49",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0909796a-55b3-41e8-9dea-7e8dcfb5c9f6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "628a567e-1d2a-4600-a4c5-2abaec9b5849",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "90937053-6aee-4e78-834e-1d8dd4a9725c",
+      "alternativeTileIds" : "46440b83-c7b2-4d6b-9e1d-23e63a8415a5,28141e45-7f91-4bcb-a0b6-7eee470a8e5a",
+      "output" : "Traceback (most recent call last):\n  File \"<string>\", line 4, in <module>\nNameError: name 'z' is not defined",
+      "userInput" : ""
+    }, {
+      "id" : "e2f502a4-7d85-4a9c-8aa1-bcd8093f9b18",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4483deea-03ff-4e4c-bb2a-75f687fc238a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a42cfbbd-f463-4b6e-aeac-1dee60ecc050",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "affceffa-259a-42a6-86f6-cdd6dc808f15",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d0fbfae5-fc70-4e17-b459-1f311eee88c1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "367ffa87-48d7-4be9-ac9d-9def46a61742",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "73d9fa15-1f65-4c0e-baaf-a833369a46e9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5f361b2d-441a-41f5-ab5e-fabd48a3e9fb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1303b110-9382-469d-9385-bda9026f99ba",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "82024ce1-cac7-4462-b012-75d3bd35cee1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c8868ae9-ecdb-4c38-b45a-312162f2b7c4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2ec9b0a0-1386-4936-a95e-d90cc9d84b1d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "bb2bb755-68e7-42e0-9710-2c6fb35c94fb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b97f3319-c6c2-4523-b21c-a94460961a55",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b622c361-2dfa-42c3-a572-5403d235429d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d33faf0e-073a-4ee6-a302-f8fb65e093b4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "065b09e8-dff0-45cb-a092-2847758940c7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0fa3761f-7e0c-4f7f-85f9-b1fb9b36adc2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "486168d1-c747-44b6-87f7-1bc0556a2054",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "940db70d-3f0e-4b84-867f-894856dcfa74",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1e97e449-09bf-427f-a21e-da05afcccc99",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b75b5b9b-a897-498b-880a-9574ca58ea00",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5c6ef367-7d35-4443-99af-73f4421bcdbd",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5b82a4b4-47ef-4ad7-a3e2-eaf8bf17a829",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f7ed2eba-f247-41a0-983f-a1b6c601c4ba",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fb071647-086e-412e-8dc2-d6b23c8f841b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6bafa779-bb8c-4546-9bcb-5a8bf5e15118",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8b77cb5d-9d2d-41d4-89c2-a68e79eafb0e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "20663192-a962-4f75-839d-3654a14253d2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "212142b8-2116-4d4b-9421-18dce8d316ac",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  }, {
+    "id" : "7a4e19ae-87cf-43de-852b-aa17245ae487",
+    "name" : "Concatenating Strings and Numbers (Case 3)",
+    "order" : 2,
+    "language" : "PYTHON",
+    "activityName" : "py_concat_str_num",
+    "fileName" : "py_concat_string_num3.py",
+    "goalDescription" : "Construct a program that uses variables x, y, and z to print \"10 + 20 = 30\".",
+    "correctOutput" : "10 + 20 = 30",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "d34df6ad-b898-4b6c-a3de-d78e46aad71a",
+      "number" : 1,
+      "content" : "#Step 1: Assign initial values to the variables x, y, and z",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c9b77d6a-c2a7-42a6-bf2e-4f77f4db677e",
+      "number" : 2,
+      "content" : "x = 10",
+      "commentList" : [ "This statement sets variable x to the integer 10." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a3834f78-67f9-4573-8562-d0b51aa13815",
+      "number" : 3,
+      "content" : "y = 20",
+      "commentList" : [ "This statement sets variable y to the integer 20." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ded19fca-7093-42f1-a3fc-c4f4b5135968",
+      "number" : 4,
+      "content" : "z = x + y",
+      "commentList" : [ "This statement sets variable z to the integer value that is the result of the addition operation.", "The expression on the right-hand side of the assignment operator adds the values stored in variable x and y. The result of the addition is an integer value because both operands of the addition operator are integers. Note that variables x and y have an integer value." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c7acb40c-2a4c-47e8-951f-cd67c8f8a8a9",
+      "number" : 5,
+      "content" : "#Step 2: Print the text using the variables initialized above ",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "7e16fb5d-468f-42d7-b5dc-d9a3b436c6f1",
+      "number" : 6,
+      "content" : "print(str(x) + \" + \" + str(y) + \" = \" + str(z))",
+      "commentList" : [ "This statement concatenates the content of variables x, y, and z to print the requested output. We concatenate the content of these variables using the + operator. All three variables have integer values and their values could be concatenated with strings only when they are explicitly converted to a string using the str function.", "Note that the concatenating and printing are done in the same line. That is, we don't necessarily have to store the concatenated string to a new variable at first and then print it in the next line.", "Note that the + operator creates a new string from the contents of its operands joined. This string will be printed by the print function and followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "78251573-a2a3-49bd-8f54-84d386edf4a2",
+      "line" : {
+        "id" : "9bb61a92-7c5a-4da4-a3e2-9c38375cac57",
+        "number" : 0,
+        "content" : "print(x + \" + \" + y + \" = \" + z)",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "384545d3-690b-4be0-8e43-0da3a64c463d",
+      "line" : {
+        "id" : "8c07f38f-5c10-4e33-aaee-cd762e7a629e",
+        "number" : 0,
+        "content" : "str(x) + \" + \" + str(y) + \" = \" + str(z)",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "071790b9-50b5-4e25-be10-7d287bddcacb",
+      "line" : {
+        "id" : "c0e70236-d6a6-493c-acfd-b07477946ec0",
+        "number" : 0,
+        "content" : "z = str(x) + str(y)",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "ced80cc1-42da-4c57-9f00-ba44b36d60c9",
+      "line" : {
+        "id" : "271ab5b3-230f-43d0-8adc-a647700862a2",
+        "number" : 0,
+        "content" : "z = str(x) + y",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "62eecbdd-1bce-4de4-9b41-a36998005793",
+      "line" : {
+        "id" : "ded19fca-7093-42f1-a3fc-c4f4b5135968",
+        "number" : 4,
+        "content" : "z = x + y",
+        "commentList" : [ "This statement sets variable z to the integer value that is the result of the addition operation.", "The expression on the right-hand side of the assignment operator adds the values stored in variable x and y. The result of the addition is an integer value because both operands of the addition operator are integers. Note that variables x and y have an integer value." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "This statement sets variable z to the integer value that is the result of the addition operation.", "The expression on the right-hand side of the assignment operator adds the values stored in variable x and y. The result of the addition is an integer value because both operands of the addition operator are integers. Note that variables x and y have an integer value." ]
+    }, {
+      "id" : "1225a4ee-023e-4c7c-981d-b30d2e99ad86",
+      "line" : {
+        "id" : "7e16fb5d-468f-42d7-b5dc-d9a3b436c6f1",
+        "number" : 6,
+        "content" : "print(str(x) + \" + \" + str(y) + \" = \" + str(z))",
+        "commentList" : [ "This statement concatenates the content of variables x, y, and z to print the requested output. We concatenate the content of these variables using the + operator. All three variables have integer values and their values could be concatenated with strings only when they are explicitly converted to a string using the str function.", "Note that the concatenating and printing are done in the same line. That is, we don't necessarily have to store the concatenated string to a new variable at first and then print it in the next line.", "Note that the + operator creates a new string from the contents of its operands joined. This string will be printed by the print function and followed by the end-of-line character at the end." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "This statement concatenates the content of variables x, y, and z to print the requested output. We concatenate the content of these variables using the + operator. All three variables have integer values and their values could be concatenated with strings only when they are explicitly converted to a string using the str function.", "Note that the concatenating and printing are done in the same line. That is, we don't necessarily have to store the concatenated string to a new variable at first and then print it in the next line.", "Note that the + operator creates a new string from the contents of its operands joined. This string will be printed by the print function and followed by the end-of-line character at the end." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "f9342d42-08d2-4718-869a-b0d758069e46",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "baea882f-1b00-4438-8a4d-25a0a60c4f4d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b1a9f221-23d1-4463-9754-95a384009d70",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2a1c7f56-84c4-485e-a48f-0a180353f15f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c1b65e11-925e-4345-93b7-5e9109f23a9c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "23139fc6-a7b7-43d6-86c2-01c74946c9cb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "16cc6e25-5dbd-468d-af36-c7835c1ea64e",
+      "alternativeTileIds" : "7e16fb5d-468f-42d7-b5dc-d9a3b436c6f1,ded19fca-7093-42f1-a3fc-c4f4b5135968",
+      "output" : "Traceback (most recent call last):\n  File \"<string>\", line 4, in <module>\nNameError: name 'z' is not defined",
+      "userInput" : ""
+    }, {
+      "id" : "cd775362-b48d-47cf-a78b-2a17170a9881",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f5881bfe-03e1-428e-b2b9-a7970091032e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a48181f3-965a-46bc-81ce-5b6acbc0aee9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0d9eadd0-608b-4deb-ab49-fb16e7fa3660",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "960bb7a0-c272-41e7-8dd6-634183db4588",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a7073e7f-19ad-41d7-943e-0dbd8b83ca71",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "09f92e1b-029f-46e0-b408-e35c835e73ce",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a41b5815-6f4f-4aeb-bcbd-a7db8a20d07f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "07e64688-5d9b-4ad2-ac09-2d3b8e9a9f83",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "93f2f2aa-9a3b-4012-8e0f-ad6c036ae73f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1b65215d-5cbc-4b77-8b43-185f75c6865c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9883cdb2-268c-4c0e-9705-9bd68b318850",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1b41bb39-6e35-4795-9845-9663a0861f13",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "06c9b1c5-44d7-4259-98a3-13a996d5c41b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "81e70604-487f-4a4e-9d96-237e46e4aaff",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4b7627bf-a1c8-458f-8805-b6290c77b08c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "503fbfe6-b0ca-4eb8-bd42-4ffed99ebf6d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7ccce0ae-415c-4b33-94a9-53a57e6c8d79",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5e311a01-c407-4d01-967f-a1e713ca0380",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "08835ea0-35fd-410c-843b-21768cca0983",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "13ef5fc5-6502-41ad-954e-0f1b9d166ff2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0a023ab9-970a-4ce4-b4ab-8d8f857633ef",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

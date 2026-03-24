@@ -1,0 +1,399 @@
+{
+  "id" : "b0abbbbd-d1b4-4aae-ad8d-dd7c3fceb4fa",
+  "language" : "PYTHON",
+  "activityName" : "py_nestedloops_print_a_square_star_pattern",
+  "activityGoals" : [ {
+    "id" : "d075e462-976a-4af3-8249-cb5f742acd22",
+    "name" : "Printing a square star pattern",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_nestedloops_print_a_square_star_pattern",
+    "fileName" : "print_a_square_star_pattern.py",
+    "goalDescription" : "Construct a program that takes an input as the size of a solid square  and print the square.\\nFor example, if a user’s input is 4, the printed solid square should look like:\\n****\\n****\\n****\\n****",
+    "correctOutput" : "Enter size of side of square :\n******\n******\n******\n******\n******\n******",
+    "userInputList" : [ "6" ],
+    "userInput" : "6",
+    "lineList" : [ {
+      "id" : "14f9dcac-8e86-4bc6-bfd0-25383aceea7c",
+      "number" : 1,
+      "content" : "# Step 1: Read the size of the square star pattern",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "06329872-d60b-4e81-8697-9d889ba333cc",
+      "number" : 2,
+      "content" : "size = int(input(\"Enter size of side of square :\"))",
+      "commentList" : [ "We need to read and process the size of the square that the user enters. To read the user input from command line, we use the input () function. This statement prints a text on the screen Enter size of side of square: ', then reads the text entered by the user.The value that will be read is a string and we need to convert it to an integer. We convert the input string to its integer representation by using the int() function.", "Input: The conversion of the value from string to int can only be done if the string actually presents an integer. Also note that we do not necessarily have to store the returned value from the input function in a variable. We could use the input function call directly as the int function parameter." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e9d8b2f7-10e9-40a1-9d1c-6f441df4fb3b",
+      "number" : 3,
+      "content" : "# Step 2: Print the rows in the star pattern, one by one",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "376e8065-65c0-4263-bb23-a70c21af0525",
+      "number" : 4,
+      "content" : "for i in range(size):",
+      "commentList" : [ " Since we want to print a solid square, each row contains the same number of asterisks as the given size of the square. We can print this star pattern by using two for loops. The outer for loop will print one row in every iteration whereas the inner for loop will print the given size of asterisks for each row.", "This statement is the outer for loop. We use the range function because it generates a sequence of numbers for the for loop. Here, we want the loop to iterate through 0 to size; therefore, we can simply use the default range function. We get this sequence by calling the function range(size).", "Note that all statements inside the loop need to be indented with respect to the loop header." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d019e0a9-2977-4fe4-8402-e1d69cdc9f46",
+      "number" : 5,
+      "content" : "    # Step 2.1: Generate the asterisks in the corresponding row",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "511ba0e8-7993-4090-bc37-c730f882bd0f",
+      "number" : 6,
+      "content" : "    for j in range(size):",
+      "commentList" : [ "This statement is the inner for loop. Each iteration of inner loop will print the given size of the asterisks. For each row of the solid square star pattern, the inner loop will iterate size times; thus, creating a row with size asterisks.", "For the inner loop, we use the range function because it generates a sequence of numbers for the for loop. Here, we want to repeat the loop size times; therefore, we need a sequence that starts at 0 with every integer number up to size but not include size. We get this sequence by calling the default function range(size).", "Note that the name that we choose for the loop variable in the inner loop should be different from the outer for loop. Here, i is the loop variable in the outer loop and j is the loop variable in the inner loop. Also, note that the inner for loop need to be indented with respect to the outer for loop." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "5c03e964-3879-4170-9952-2a552cdadb4c",
+      "number" : 7,
+      "content" : "        # Step 2.2: Print the asterisks in each row",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "cffa0255-4871-473d-8614-c0f07781606e",
+      "number" : 8,
+      "content" : "        print(\"*\", end = \"\")",
+      "commentList" : [ "The print function prints each asterisk in a row." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "92e12756-ac98-4571-83be-1fd464efc4b0",
+      "number" : 9,
+      "content" : "    # Step 3: Print the next line",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c6d6f2d3-b3e2-4ec8-8da8-028400078940",
+      "number" : 10,
+      "content" : "    print()",
+      "commentList" : [ "This statement prints a new row. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "2f44680c-847c-4be3-9ee1-21c4991fe94b",
+    "name" : "Printing the outline of a square star pattern",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_nestedloops_print_a_square_star_pattern",
+    "fileName" : "print_a_square_star_pattern_ch.py",
+    "goalDescription" : "Construct a program that takes an input as the size of a square and print the outline of the square.\\nFor example, if a user’s input is 4, the printed square should look like:\\n****\\n*  *\\n*  *\\n****",
+    "correctOutput" : "Enter size of side of square :\n******\n*    *\n*    *\n*    *\n*    *\n******",
+    "userInputList" : [ "6", "4" ],
+    "userInput" : "6 4",
+    "lineList" : [ {
+      "id" : "36e38e91-4c59-43f0-94df-9059bcff280d",
+      "number" : 1,
+      "content" : "# Step 1: Read the size of the square star pattern",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "aefd9f2e-7d8a-43d1-9061-9a14b216f246",
+      "number" : 2,
+      "content" : "size = int(input(\"Enter size of side of square :\"))",
+      "commentList" : [ "We need to read and process the size of the square that the user enters. To read the user input from command line, we use the input () function. This statement prints a text on the screen Enter size of side of square: ', then reads the text entered by the user.The value that will be read is a string and we need to convert it to an integer. We convert the input string to its integer representation by using the int() function.", "Input: The conversion of the value from string to int can only be done if the string actually presents an integer. Also note that we do not necessarily have to store the returned value from the input function in a variable. We could use the input function call directly as the int function parameter." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "37c95458-cbf0-4440-9f87-f10b21b61b4c",
+      "number" : 3,
+      "content" : "# Step 2: Print the rows in the star pattern, one by one",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2f6720a2-e25f-41a5-98e5-ca6aa5890a75",
+      "number" : 4,
+      "content" : "for i in range(size):",
+      "commentList" : [ "Since we want to print an empty square, the first and the last row contains size number of asterisks. We can print this star pattern by using three for loops combining with an if-else statement to check if the current row is the first or the last one. The outer for loop will print one row in every iteration whereas the inner for loops will print the certain number of asterisks for each row.", "This statement is the outer for loop. We use the range function because it generates a sequence of numbers for the for loop. Here, we want the loop to iterate through 0 to size; therefore, we can simply use the default range function. We get this sequence by calling the function range(size).", "Note that all statements inside the loop need to be indented with respect to the loop header." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "20fb1194-464d-4102-9d4a-c466c8182ebd",
+      "number" : 5,
+      "content" : "    # Step 2.1: Check if the current row is the first or the last one",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "2fcc694d-c6b1-4af7-8b71-5914309d44a0",
+      "number" : 6,
+      "content" : "    if i == 0 or i == size - 1:",
+      "commentList" : [ "We use if-else statement to check if the current row is the first or the last one. if the current row i is the first or the last row, we print the number of size asterisks.", "We start by checking whether the current row i == 0(the first row) or i==size-1(the last row). If it is, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e0a4d794-075d-49c4-9e02-b8e87eff11d5",
+      "number" : 7,
+      "content" : "        for k in range(size):",
+      "commentList" : [ "This statement is the first inner for loop. Each iteration of inner loop will print the given size of the asterisks. For each row, the inner loop will iterate size times; thus, creating a row with size asterisks.", "For the inner loop, we use the range function because it generates a sequence of numbers for the for loop. Here, we want to repeat the loop size times; therefore, we need a sequence that starts at 0 with every integer number up to size but not include size. We get this sequence by calling the default function range(size)." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6091c22e-ec01-4f21-9fcc-f1492a5985c2",
+      "number" : 8,
+      "content" : "            print(\"*\", end = \"\")",
+      "commentList" : [ "This statement prints each asterisk in each row." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "3e85976e-f888-471a-8492-9e6203706e5b",
+      "number" : 9,
+      "content" : "    else:",
+      "commentList" : [ "If the current row is not the first or the last one, the else statement gets executed. In other rows of the square, only the beginning and the end of the row have stars, so we need to print the beginning and the end stars, and also we need to print the space." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "fba6051f-23d0-4c71-8dc1-577d589e3c05",
+      "number" : 10,
+      "content" : "        print(\"*\", end = \"\")",
+      "commentList" : [ "This statement first print the beginning asterisk." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "73b99e64-7254-450f-b417-fe23f2eb3635",
+      "number" : 11,
+      "content" : "        # Step 2.2: Print other rows pattern.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8fd768b9-df00-4ae9-bfc3-beed0a17feab",
+      "number" : 12,
+      "content" : "        for j in range(size - 2):",
+      "commentList" : [ "This statement is the second inner for loop. Each iteration of the inner loop will print spaces. For each row, the inner loop will iterate size-2 times; thus, creating a row with size-2 spaces.", "For the inner loop, we use the range function because it generates a sequence of numbers for the for loop. Here, we want to repeat the loop size-2 times; therefore, we need a sequence that starts at 0 with every integer number up to size-2 but not include size. We get this sequence by calling the default function range(size-2)." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "68b337a9-d296-4dd6-af0f-4e389a60cd0a",
+      "number" : 13,
+      "content" : "            print(\" \", end = \"\")",
+      "commentList" : [ "This statement prints the spaces in between the beginning and the end asterisks." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "7ac43bc5-9754-4ad9-81b0-9e5d2cdc309d",
+      "number" : 14,
+      "content" : "        print(\"*\", end=\"\")",
+      "commentList" : [ "This statement prints the end asterisk after the printing space for loop finishes iterating." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f86b85aa-ae72-4807-9f62-5517bdb67a8f",
+      "number" : 15,
+      "content" : "    # Step 3: Print the next line",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "7b25cd4b-44ac-4ba4-b4b3-d5cb3e1d47b3",
+      "number" : 16,
+      "content" : "    print()",
+      "commentList" : [ "This statement prints a new row. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    } ],
+    "distractorList" : [ {
+      "id" : "220c130f-9c9b-48be-a019-b5376ca3e9ef",
+      "line" : {
+        "id" : "8b714030-e153-450b-beaf-77a8a2281f4e",
+        "number" : 0,
+        "content" : "if i == 0",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "57e5fae0-4e47-4561-b511-6db7ea0e0085",
+      "line" : {
+        "id" : "9f6aaa7e-4412-4618-9af5-a0d2b72949aa",
+        "number" : 0,
+        "content" : "if i == 0 and i == size",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "e8ce775e-8b0d-47f0-af34-17fdc0ffc855",
+      "line" : {
+        "id" : "3ee05023-6931-4d6a-b16c-f955980ffa2c",
+        "number" : 0,
+        "content" : "for j in range(size)",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "03869cec-5f32-48a8-9fdb-0795bead09e8",
+      "line" : {
+        "id" : "3461d144-2978-47e0-ba74-252d78516a58",
+        "number" : 0,
+        "content" : "for j in range(size - 1)",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "264c18e6-63db-4090-88f9-83576b7384a6",
+      "line" : {
+        "id" : "2fcc694d-c6b1-4af7-8b71-5914309d44a0",
+        "number" : 6,
+        "content" : "    if i == 0 or i == size - 1:",
+        "commentList" : [ "We use if-else statement to check if the current row is the first or the last one. if the current row i is the first or the last row, we print the number of size asterisks.", "We start by checking whether the current row i == 0(the first row) or i==size-1(the last row). If it is, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "We use if-else statement to check if the current row is the first or the last one. if the current row i is the first or the last row, we print the number of size asterisks.", "We start by checking whether the current row i == 0(the first row) or i==size-1(the last row). If it is, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ]
+    }, {
+      "id" : "824fe16b-8c63-427a-899b-1fb40dbd3b41",
+      "line" : {
+        "id" : "8fd768b9-df00-4ae9-bfc3-beed0a17feab",
+        "number" : 12,
+        "content" : "        for j in range(size - 2):",
+        "commentList" : [ "This statement is the second inner for loop. Each iteration of the inner loop will print spaces. For each row, the inner loop will iterate size-2 times; thus, creating a row with size-2 spaces.", "For the inner loop, we use the range function because it generates a sequence of numbers for the for loop. Here, we want to repeat the loop size-2 times; therefore, we need a sequence that starts at 0 with every integer number up to size-2 but not include size. We get this sequence by calling the default function range(size-2)." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "This statement is the second inner for loop. Each iteration of the inner loop will print spaces. For each row, the inner loop will iterate size-2 times; thus, creating a row with size-2 spaces.", "For the inner loop, we use the range function because it generates a sequence of numbers for the for loop. Here, we want to repeat the loop size-2 times; therefore, we need a sequence that starts at 0 with every integer number up to size-2 but not include size. We get this sequence by calling the default function range(size-2)." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "2908c39e-b73c-4f47-888a-dd93761f7cb2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "6 4"
+    }, {
+      "id" : "eb2344a8-06b6-4bfd-9cce-c012b25f7530",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "6 4"
+    }, {
+      "id" : "aa0782e3-90d2-4c4e-b5fd-91b2663e90e1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "6 4"
+    }, {
+      "id" : "5539c323-ff7e-45d4-97da-63d2e74a3560",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "6 4"
+    }, {
+      "id" : "11523f23-ba10-4fec-81df-55a398408009",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "6 4"
+    }, {
+      "id" : "5652b9ea-cc71-46e4-9cd4-b1829a04d067",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "6 4"
+    }, {
+      "id" : "cc5590dc-780e-461d-ad46-83c7d0f7675f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "6 4"
+    }, {
+      "id" : "0d221cd3-b204-4138-8ec4-ab1f30facb0e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "6 4"
+    }, {
+      "id" : "37eec8ef-163d-47ae-b2c1-3f71f7b9bd89",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "6 4"
+    }, {
+      "id" : "48927be1-668a-4c52-bba8-1400e30a6607",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "6 4"
+    }, {
+      "id" : "544b1b00-e091-427b-bf2f-15fde80d703a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "6 4"
+    }, {
+      "id" : "5a8ad4a7-cc31-4438-a220-08e3f1a8a8e2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "6 4"
+    }, {
+      "id" : "c30f4aa2-4cd9-48fd-952c-b3e9de249ee6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "6 4"
+    }, {
+      "id" : "09fb0a84-2d1c-4c41-b9f7-d16d0fdc4480",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "6 4"
+    }, {
+      "id" : "81e39a69-15c8-483c-8ca1-65097b0fc528",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "6 4"
+    }, {
+      "id" : "f3b6db36-2d2f-45bc-b263-8e535c44bd09",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "6 4"
+    }, {
+      "id" : "f8c2cbf0-1513-4fde-a02b-fec0a5f6ba50",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "6 4"
+    }, {
+      "id" : "4247215f-0266-416f-8a0c-e51bdd887386",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "6 4"
+    }, {
+      "id" : "f1013ada-8b70-4acb-80ef-13fc76f02ee8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "6 4"
+    }, {
+      "id" : "56585665-5788-4177-a663-2989ecd69dc5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "6 4"
+    }, {
+      "id" : "43195ca4-3f5c-47e0-b393-a3f87edb1754",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "6 4"
+    }, {
+      "id" : "ee9eb5fc-90ec-46b5-993a-25b2a505e9dd",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "6 4"
+    }, {
+      "id" : "5423bd7c-6220-4033-92c7-f39130eee38e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "6 4"
+    }, {
+      "id" : "cc973e42-3358-4b96-88b1-5936f4bf5bff",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "6 4"
+    }, {
+      "id" : "c027d543-2422-47b0-8192-dbff720fd914",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "6 4"
+    }, {
+      "id" : "94f2832c-19c8-4ac7-aca2-48df7d436c89",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "6 4"
+    }, {
+      "id" : "cd0eb166-a298-4736-9a3f-7595576066d0",
+      "alternativeTileIds" : "8fd768b9-df00-4ae9-bfc3-beed0a17feab,2fcc694d-c6b1-4af7-8b71-5914309d44a0",
+      "output" : "  File \"<string>\", line 7\n    for k in range(size):\n      ^\nIndentationError: expected an indented block",
+      "userInput" : "6 4"
+    }, {
+      "id" : "910cd453-ac5d-4e1d-ba8b-61a64472b007",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "6 4"
+    }, {
+      "id" : "85bdc244-ae33-4646-a5f4-8bd3bad651f3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "6 4"
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

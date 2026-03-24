@@ -1,0 +1,142 @@
+{
+  "id" : "980f6b9b-e0cd-46ec-b8c9-d4cdc808be6e",
+  "language" : "JAVA",
+  "activityName" : "csedpad.12.NestedLoops.nestedloops",
+  "activityGoals" : [ {
+    "id" : "f5e42e5e-8fac-4c02-981e-bae8d8746f87",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.12.NestedLoops.nestedloops",
+    "fileName" : "nestedLoopsTriangleOfStars.java",
+    "goalDescription" : "Print a triangle of stars.",
+    "correctOutput" : " Triangle of Stars\n ****\n  ***\n   **\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "173004b3-c400-4705-a55a-d794a51a139a",
+      "number" : 1,
+      "content" : "public class nestedLoopsTriangleOfStars {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "5824dcf6-987f-423f-899d-097f268cd215",
+      "number" : 2,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "31fcfea1-ad56-4d02-91d1-aad2372e4a42",
+      "number" : 3,
+      "content" : "//Display a heading.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "49a6c8b1-64ed-4691-9f2e-493b9a8b1d92",
+      "number" : 4,
+      "content" : "\t\tSystem.out.println(\" Triangle of Stars\");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7139364a-ab96-428f-8305-746183a06711",
+      "number" : 5,
+      "content" : "//Specify the size of the two edges of the triangle in terms of height and width measured in number of stars. The triangle is imagined as one half of a grid.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f20c3597-d6eb-4d49-aac2-022c2adef1fa",
+      "number" : 6,
+      "content" : "\t\tint height = 3, width = 5;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3cd9df31-0175-4634-a336-4a769cc2c542",
+      "number" : 7,
+      "content" : "//Use two nested loops to scan the grid and print a star in each cell of the grid that is in the upper top-right part.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5e969a43-a3f0-4ffd-b4fc-5d1a79f6b845",
+      "number" : 8,
+      "content" : "\t\tfor ( int row = 0 ; row < height ; row++ )",
+      "commentList" : [ "This is the outer loop with loop variable row and runs for a number of iterations specified by variable height. question_1: How do you call this first loop? answer_1: This is the outer loop. question_2: What is the loop variable for this outer loop? answer_2: The loop variable for the outer loop is variable row. question_3: How many times does outer loop run? answer_3: The outer loop runs for a number of iterations specified by variable height." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e33de3f4-0818-435f-a85f-59e16a1eb81a",
+      "number" : 9,
+      "content" : "\t\t{",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f48d1e73-1dbb-4f3f-8377-0fedabaee957",
+      "number" : 10,
+      "content" : "\t\t\tfor ( int col = 0 ; col < width ; col++ )",
+      "commentList" : [ "This is the nested or inner loop with loop variable col and which in this case displays one row of stars and runs a number of iterations specified by variable width. question_1: How do you call this second loop? answer_1: This is the inner loop. question_2: What is the loop variable for this inner loop? answer_2: The loop variable for the inner loop is variable col. question_3: How many times does inner loop run? answer_3: The inner loop runs for a number of iterations specified by variable width." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "b1e6b644-f376-482a-893a-04c2cc37d5a5",
+      "number" : 11,
+      "content" : "\t\t\t{",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "976bab5d-bba5-4381-b12c-bb22d47eab07",
+      "number" : 12,
+      "content" : "\t\t\t\tif (col > row)",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "c2a072c5-5293-49c4-a7f2-a48b914a81d0",
+      "number" : 13,
+      "content" : "\t\t\t\t\tSystem.out.print( \"*\" ) ;",
+      "commentList" : [ "Only display a star if the cell is above the main diagonal of the grid which is indicated by the column number being greater than the row number. question_1: When is a start displayed? answer_1: Only display a star if the cell is above the main diagonal of the grid which is indicated by the column number being greater than the row number." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "71bed58a-e629-4dd7-9794-184811b5bb92",
+      "number" : 14,
+      "content" : "\t\t\t\telse ",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "42367a1e-2166-4416-9e75-8648557c9152",
+      "number" : 15,
+      "content" : "\t\t\t\t\tSystem.out.print( \" \" ) ;",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "a20be3f6-b0c6-4dab-ba91-754af72c2559",
+      "number" : 16,
+      "content" : "\t\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "29e88019-1f4c-43d5-b1e8-ce9f317eb106",
+      "number" : 17,
+      "content" : "\t\t\tSystem.out.println( \"\" ) ;",
+      "commentList" : [ "The next statement is needed in order to move to the new row by printing a new line character. question_1: Why is the next statement needed for? answer_1: The next statement is needed in order to move to the new row by printing a new line character." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "dc457648-ce44-40dd-9af8-195b248ce6e4",
+      "number" : 18,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1c0dc60f-2c35-4f6d-9cc7-220380c7653e",
+      "number" : 19,
+      "content" : "  }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "7739cc1f-a42d-4a30-84b7-2918992eb6db",
+      "number" : 20,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

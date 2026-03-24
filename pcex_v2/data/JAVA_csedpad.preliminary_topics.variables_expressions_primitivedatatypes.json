@@ -1,0 +1,124 @@
+{
+  "id" : "97a03fa7-e667-4740-a3bd-86c80acafd70",
+  "language" : "JAVA",
+  "activityName" : "csedpad.preliminary_topics.variables_expressions_primitivedatatypes",
+  "activityGoals" : [ {
+    "id" : "c243d0d3-3c27-4da6-b459-bf81e2f43087",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.preliminary_topics.variables_expressions_primitivedatatypes",
+    "fileName" : "Student.java",
+    "goalDescription" : "This program displays students' profiles within a university.",
+    "correctOutput" : "First name is:Sarah\nLast name is:Lee\nAge is :24\nGPA is : 3.5\nAddress: 530 S Highland\nIs he/she a graduate student?true\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "f25b3cb9-9569-4458-bacc-0a3c13e97c4a",
+      "number" : 1,
+      "content" : "public class Student {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "3d05ee46-d76b-4b04-ad5f-80d1ce4a80ca",
+      "number" : 2,
+      "content" : "  public static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "1aa76a1b-9364-4c0e-afdc-f5bb9ed68cd7",
+      "number" : 3,
+      "content" : "//Declare variables needed to store a student profile.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0ae68dc8-329a-41f3-9130-f074b28a3426",
+      "number" : 4,
+      "content" : "    String FirstName = \"Sarah\";",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "88c8fa83-b890-4aa0-89ba-d129b64871f5",
+      "number" : 5,
+      "content" : "    String LastName = \"Lee\";",
+      "commentList" : [ "declare a string variable named FirstName, assign a value to it and allocate memory for it" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "47cb2d18-308f-4eae-b93c-eb16a900d1d3",
+      "number" : 6,
+      "content" : "    int Age = 24;",
+      "commentList" : [ "declare a string variable named LastName, assign a value to it and allocate memory for it" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ff93c246-168f-4613-928b-fb8c1da3f26e",
+      "number" : 7,
+      "content" : "    double GPA = 3.5;",
+      "commentList" : [ "declare an integer variable named Age, assign a value to it and allocate memory for it" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "fbc3a1cc-ee7e-4ad1-8b18-5c81fa17defc",
+      "number" : 8,
+      "content" : "    String Address = \"530 S Highland\";",
+      "commentList" : [ "declare a double variable named GPA, assign a value to it and allocate memory for it" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1c7474e7-22b2-4fbe-9290-5e957eb911b8",
+      "number" : 9,
+      "content" : "    boolean Isgraduate = true;",
+      "commentList" : [ "declare a string variable named Address, assign a value to it and allocate memory for it" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "324295d8-84cf-433e-82db-d98d17ca899e",
+      "number" : 10,
+      "content" : "    System.out.println(\"First name is:\" + FirstName);",
+      "commentList" : [ "declare a boolean variable named Isgraduate, assign a value to it and allocate memory for it" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "514cf332-ac04-4bdc-8e89-c1f596b3e4aa",
+      "number" : 11,
+      "content" : "    System.out.println(\"Last name is:\" + LastName);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ab285e97-dc1d-43c8-a3ed-26def0ee97fe",
+      "number" : 12,
+      "content" : "    System.out.println(\"Age is :\" + Age);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4abe0511-2444-4e62-b458-52c65699fd94",
+      "number" : 13,
+      "content" : "    System.out.println(\"GPA is : \" + GPA);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4591b15a-23e6-44bb-aac4-afb8b803ea37",
+      "number" : 14,
+      "content" : "    System.out.println(\"Address: \" + Address);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "760ad4c4-9bf3-430a-9d4e-398192e551e7",
+      "number" : 15,
+      "content" : "    System.out.println(\"Is he/she a graduate student?\" + Isgraduate);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "bfc7042d-2b64-432f-ac7c-efa06b5d40d7",
+      "number" : 16,
+      "content" : "  }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "ac461a40-9d78-43dd-9022-e0118ee61f31",
+      "number" : 17,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

@@ -1,0 +1,256 @@
+{
+  "id" : "e86df5b7-8971-4943-ad8a-c8a9ce871ab6",
+  "language" : "JAVA",
+  "activityName" : "csedpad.16.Methods.methods",
+  "activityGoals" : [ {
+    "id" : "e1061a69-21d8-43f9-a08d-852c75224200",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.16.Methods.methods",
+    "fileName" : "SunEarthMoonShapeCalculator.java",
+    "goalDescription" : "Calculate and display different measurements regarding the shape of the sun, the earth, and the moon, including the circumference, the surface area, and the volume of each.",
+    "correctOutput" : "=== Sun ===\nRadius: 432690 miles\nCircumference: 2718671 miles\nSurface Area: 2352683899889 square miles\nVolume: 339327598880943100 cubic miles\n\n=== Earth ===\nRadius: 3959 miles\nCircumference: 24874 miles\nSurface Area: 196941385 square miles\nVolume: 259883851297 cubic miles\n\n=== Moon ===\nRadius: 1079 miles\nCircumference: 6782 miles\nSurface Area: 14641133 square miles\nVolume: 5267879723 cubic miles\n\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "48050690-d4b6-4950-aa08-92a494f83878",
+      "number" : 1,
+      "content" : "public class SunEarthMoonShapeCalculator {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "726e3cde-854c-41d3-a380-5981f1cf4f31",
+      "number" : 2,
+      "content" : "//Define a three methods that calculate the circumference of a sphere, the surface area of a sphere, and the volume of a sphere, respectively, based on the radius of the sphere.",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e337ba49-1253-4219-ace6-4ccce7d6b12c",
+      "number" : 3,
+      "content" : "    public static double circumference(double radius) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "bb5f9081-4169-49f8-ae4d-49f6a8af59b0",
+      "number" : 4,
+      "content" : "        return 2.0 * Math.PI * radius;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d0ff5f85-7adb-4eaf-8fe3-36f9dc8c650d",
+      "number" : 5,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a845b44b-59e1-4e5d-90f9-12a0d9affaea",
+      "number" : 6,
+      "content" : "    public static double surfaceArea(double radius) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "53e45499-5be7-4895-8393-f80b06295a19",
+      "number" : 7,
+      "content" : "        return 4.0 * Math.PI * Math.pow(radius, 2.0);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "736e88eb-d01f-48f8-a4cc-ec950cacd4f9",
+      "number" : 8,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "88ba7710-0379-42e8-8fc4-7342624af41a",
+      "number" : 9,
+      "content" : "    public static double volume(double radius) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "73596f73-a46c-4050-bc33-8569ddf0b35a",
+      "number" : 10,
+      "content" : "        return (4.0 / 3.0) * Math.PI * Math.pow(radius, 3.0);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d1cef9be-afd5-4685-a9d0-1e4209f8d8b5",
+      "number" : 11,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "45d5a7f4-731e-4cb2-9974-8de1e13446ec",
+      "number" : 12,
+      "content" : "//Define a method that prints the shape info for a sphere.",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b66c1a1f-da4d-4933-aa5e-7645a3ba9d59",
+      "number" : 13,
+      "content" : "    public static void printShapeInfo(String name, double radius) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "365353e2-4f58-4b47-aace-15352544e0c1",
+      "number" : 14,
+      "content" : "//Compute the circumference, surface area, and volume of the sphere, and store each value in a variable.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "98515157-eeb2-4cdb-9af0-a53d8d962023",
+      "number" : 15,
+      "content" : "        double sphereCircumference = circumference(radius);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0bb954ce-f031-40fd-9dd1-776a1c23926b",
+      "number" : 16,
+      "content" : "        double sphereSurfaceArea = surfaceArea(radius);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "cb0c42f3-d90f-45f9-9340-ed7dd87cd36d",
+      "number" : 17,
+      "content" : "        double sphereVolume = volume(radius);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ddc628be-4bc3-4123-8d2c-1a6d4b56c365",
+      "number" : 18,
+      "content" : "//Print the shape information to the console.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "211eb1a2-4813-46bc-bb77-b4e7cbbef901",
+      "number" : 19,
+      "content" : "        System.out.println(\"=== \" + name + \" ===\");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b4be2076-ce9d-4a2f-b091-3375a41e83f5",
+      "number" : 20,
+      "content" : "        System.out.format(\"Radius: %.0f miles\\n\", radius);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e4aa77e7-d454-4740-bd66-42a2d7823697",
+      "number" : 21,
+      "content" : "        System.out.format(\"Circumference: %.0f miles\\n\", sphereCircumference);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4652624b-3fbe-4d6e-859c-4d3ca331b9cc",
+      "number" : 22,
+      "content" : "        System.out.format(\"Surface Area: %.0f square miles\\n\", sphereSurfaceArea);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "fb502889-a1f5-456c-b25b-ec45940ad10c",
+      "number" : 23,
+      "content" : "        System.out.format(\"Volume: %.0f cubic miles\\n\\n\", sphereVolume);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "10474058-30c0-4a3c-9dae-14aae41e39b0",
+      "number" : 24,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "48d86448-5bb5-41f3-afeb-b0c41e1d0dfb",
+      "number" : 25,
+      "content" : "//Define a `main` method that uses the above methods to perform the program's goal of printing shape information for the sun, earth, and moon.",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "745d2d47-2340-4de4-8bbb-1169a7e60a3c",
+      "number" : 26,
+      "content" : "    public static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "db412e68-4107-4e71-b32b-826c2a601f34",
+      "number" : 27,
+      "content" : "//Declare variables to hold the names and radii of the sun, earth, and moon.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e7a9657c-383b-4e1a-b676-a084063d3989",
+      "number" : 28,
+      "content" : "        String sunName = \"Sun\";",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "393b3837-85c7-4283-a4a0-98a6251c1f92",
+      "number" : 29,
+      "content" : "        double sunRadius = 432690.0;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0fb84636-cdfa-425e-ac55-321b1985180a",
+      "number" : 30,
+      "content" : "        String earthName = \"Earth\";",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "343b8f5b-eae3-48c6-9062-b09e8bfaf79b",
+      "number" : 31,
+      "content" : "        double earthRadius = 3958.8;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9d426ef3-a24d-4e0c-845f-87ea154aaa14",
+      "number" : 32,
+      "content" : "        String moonName = \"Moon\";",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "85fc4128-960f-4638-aa48-c14e5c786d39",
+      "number" : 33,
+      "content" : "        double moonRadius = 1079.4;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "124164f6-1f64-4a2e-ac84-1e0f8c6ad0d9",
+      "number" : 34,
+      "content" : "//Print the shape info for each sphere (sun, earth, and moon).",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3b99b73e-2eb0-436d-86b7-fe0279a64ce4",
+      "number" : 35,
+      "content" : "        printShapeInfo(sunName, sunRadius);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "049f0217-d240-4276-ae33-df1b9dcecc0d",
+      "number" : 36,
+      "content" : "        printShapeInfo(earthName, earthRadius);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5b3064cb-2a94-4132-aa5b-4c8c6310fe5b",
+      "number" : 37,
+      "content" : "        printShapeInfo(moonName, moonRadius);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f150d18f-e03b-4e70-95ff-6dc3ef8dd66b",
+      "number" : 38,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c04f1410-ef40-48fa-9de2-11bb2dc55140",
+      "number" : 39,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

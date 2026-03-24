@@ -1,0 +1,82 @@
+{
+  "id" : "a87b7c6f-0c94-46d1-bfca-2804f015a548",
+  "language" : "JAVA",
+  "activityName" : "csedpad.LogicalOperators.logicaloperator",
+  "activityGoals" : [ {
+    "id" : "48fdd61b-a3e1-40ed-8311-0eacae8da9fd",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.LogicalOperators.logicaloperator",
+    "fileName" : "LeapYear.java",
+    "goalDescription" : "this program checks whether a year is leap year or not source:",
+    "correctOutput" : "It's a leap Year\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "d9d8d9fd-eb1b-4f14-a209-2e79443fe91b",
+      "number" : 1,
+      "content" : "public class LeapYear {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9e5fa44b-8b09-4149-b5cb-b8e162c81747",
+      "number" : 2,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "485a9da5-e632-4aa5-bbbc-d150641a74cb",
+      "number" : 3,
+      "content" : "//initialise a variable to store the value of the year which is to be evaluated as a leap year or not a leap year",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "78ed9774-ac45-4f85-938d-9d7781de0010",
+      "number" : 4,
+      "content" : "\t\tint year = 2020;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a7efb25d-7a21-4d1f-bba4-f680949f3ed3",
+      "number" : 5,
+      "content" : "\t\tString leapYear;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ca755a08-e8b5-4a00-8fef-b21139a7795c",
+      "number" : 6,
+      "content" : "//use logical and conditional operators to check whether a year is leap year or not.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9e26ada9-dc70-4cc7-92ea-2c0b9446204b",
+      "number" : 7,
+      "content" : "\t\tleapYear = (year % 400 == 0) || ((year % 4 == 0) && (year % 100 != 0)) ? \"It's a leap Year\": \"Not a Leap year!\";",
+      "commentList" : [ "the ternary operator '?:' is used to check the whether the year is leap year of not. in a ternary operator all the statement until ? represents a condition . for example '(year % 400 == 0) || ((year % 4 == 0) && (year % 100 != 0))' represents a condition under evaluation if the condition evaluates true then value between '?' and ':' will be assigned to the variable leapYear else the value between ':' and ';' will e assigned to the variable leapYear" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "714eb4fa-e55a-4847-aae1-92845db6eaa9",
+      "number" : 8,
+      "content" : "\t\tSystem.out.println(leapYear);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "76ab7f8c-ca7d-439a-b68e-87dfc1245bc3",
+      "number" : 9,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "9b86f3bc-2393-4cc6-b234-2554837e6fc5",
+      "number" : 10,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

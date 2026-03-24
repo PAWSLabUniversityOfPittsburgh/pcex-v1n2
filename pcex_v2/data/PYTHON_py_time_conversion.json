@@ -1,0 +1,421 @@
+{
+  "id" : "4dc78016-26ac-45c9-9a15-53f1211015e8",
+  "language" : "PYTHON",
+  "activityName" : "py_time_conversion",
+  "activityGoals" : [ {
+    "id" : "70670f78-c845-4549-a974-cb54a29d6767",
+    "name" : "Seconds to Minutes Conversion",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_time_conversion",
+    "fileName" : "py_display_time1.py",
+    "goalDescription" : "Construct a program that obtains minutes and remaining seconds from the input amount of time in seconds. For example, 500 seconds contains 8 minutes and 20 seconds.",
+    "correctOutput" : "Enter an integer for seconds: \n450 seconds is 7 minutes and 30 seconds.",
+    "userInputList" : [ "450" ],
+    "userInput" : "450",
+    "lineList" : [ {
+      "id" : "685b64cd-577b-4b38-b6cc-03ba0ea0223b",
+      "number" : 1,
+      "content" : "#Step 1: Read the seconds",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "4dc08d4b-825f-45eb-a4c4-dda1e5a0e503",
+      "number" : 2,
+      "content" : "text = input(\"Enter an integer for seconds: \")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the seconds, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6b207c8b-b0cf-4e21-aa52-8d83cb835542",
+      "number" : 3,
+      "content" : "seconds = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "1ba82ba4-e0df-465f-9b11-1f8d927636f4",
+      "number" : 4,
+      "content" : "#Step 2: Obtain minutes and remaining seconds from the input seconds",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d171dd5b-02d0-418e-81e9-9a64b9af2593",
+      "number" : 5,
+      "content" : "minutes = seconds // 60 ",
+      "commentList" : [ "To obtain the minutes in seconds, we divide the seconds by 60 because there are 60 seconds in a minute. Note that we want to truncate the fractional part of the result, if there is any. Therefore, we need to use the floor division by using // operator." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "57a13cf6-5a28-44f2-a873-10e5698ba0ff",
+      "number" : 6,
+      "content" : "remaining_seconds = seconds % 60",
+      "commentList" : [ "To obtain the remaining seconds after taking away the minutes, we have to take the remainder of the seconds divided by 60. This is because there are 60 seconds in a minute. Note that the % operator returns the remainder of the division." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "44666222-96bf-40c0-8090-465698f1422b",
+      "number" : 7,
+      "content" : "#Step 3: Display the result",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "225466c1-552c-47cb-8c66-13283ca0ed6c",
+      "number" : 8,
+      "content" : "print(seconds , \"seconds is\" , minutes , \"minutes and\" , remaining_seconds , \"seconds.\")  ",
+      "commentList" : [ "This statement prints to the default standard output stream the minutes and remaining seconds from the input amount of time in seconds.<br>The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "0bb7b638-9fc6-47a1-b158-e1cbb8c65bd2",
+      "line" : {
+        "id" : "7a4b9b28-4c30-4102-8406-dc9b80298bbd",
+        "number" : 0,
+        "content" : "minutes = seconds - 60",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "599ccb53-500e-4323-8632-f0688a169b87",
+      "line" : {
+        "id" : "f378df72-6998-44b8-8b24-b45cddfcb3ac",
+        "number" : 0,
+        "content" : "minutes = seconds / 100",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "bdf6414f-6215-4c5c-a59d-73d55b1c903c",
+      "line" : {
+        "id" : "78c468b9-9672-4071-8a56-1615e08ea493",
+        "number" : 0,
+        "content" : "remaining_seconds = seconds / 60",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "0b0ecd2e-72ee-43be-bb42-c5ca7fe97731",
+      "line" : {
+        "id" : "00c3d6a8-0c52-465d-8aeb-e3fb64e18846",
+        "number" : 0,
+        "content" : "remaining_seconds = minutes / 60",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "0cd7d7ee-fb0c-4ca2-9887-70e9697ad1ff",
+      "line" : {
+        "id" : "ac3f9ddd-ea73-436b-93e9-24422ad31e7e",
+        "number" : 0,
+        "content" : "remaining_seconds = minutes % 60",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "e22d9733-4e14-4b9f-85e9-1d1c2e32ccbe",
+      "line" : {
+        "id" : "d171dd5b-02d0-418e-81e9-9a64b9af2593",
+        "number" : 5,
+        "content" : "minutes = seconds // 60 ",
+        "commentList" : [ "To obtain the minutes in seconds, we divide the seconds by 60 because there are 60 seconds in a minute. Note that we want to truncate the fractional part of the result, if there is any. Therefore, we need to use the floor division by using // operator." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "To obtain the minutes in seconds, we divide the seconds by 60 because there are 60 seconds in a minute. Note that we want to truncate the fractional part of the result, if there is any. Therefore, we need to use the floor division by using // operator." ]
+    }, {
+      "id" : "1d4e6850-ef07-4dc9-997f-11982ecc6d58",
+      "line" : {
+        "id" : "57a13cf6-5a28-44f2-a873-10e5698ba0ff",
+        "number" : 6,
+        "content" : "remaining_seconds = seconds % 60",
+        "commentList" : [ "To obtain the remaining seconds after taking away the minutes, we have to take the remainder of the seconds divided by 60. This is because there are 60 seconds in a minute. Note that the % operator returns the remainder of the division." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "To obtain the remaining seconds after taking away the minutes, we have to take the remainder of the seconds divided by 60. This is because there are 60 seconds in a minute. Note that the % operator returns the remainder of the division." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "61dc049f-5c76-415e-af20-5dade6dd4a62",
+    "name" : "Converting Milliseconds to Hours, Minutes, and Seconds",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_time_conversion",
+    "fileName" : "py_display_time2.py",
+    "goalDescription" : "Construct a program that obtains hours, minutes, and seconds from an amount of time in milliseconds.",
+    "correctOutput" : "Enter the milliseconds: \n16803000 milliseconds is 4 hours and 40 minutes and 3 seconds.",
+    "userInputList" : [ "16803000" ],
+    "userInput" : "16803000",
+    "lineList" : [ {
+      "id" : "65a86a58-405c-4272-a701-ef10b6553158",
+      "number" : 1,
+      "content" : "#Step 1: Read the milliseconds",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "edfbae0a-9f56-4f1b-be60-d8edb0ceae4a",
+      "number" : 2,
+      "content" : "text = input(\"Enter the milliseconds: \")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the milliseconds, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f455c359-95e6-43f6-b059-4e9857ccf438",
+      "number" : 3,
+      "content" : "milliseconds = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "98de534d-5cb8-4d02-9658-02183ed62f26",
+      "number" : 4,
+      "content" : "#Step 2: Obtain hours, minutes, and seconds from the milliseconds",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "716100ec-bbe5-41a8-9809-b255a07d7fc1",
+      "number" : 5,
+      "content" : "total_secs = milliseconds // 1000",
+      "commentList" : [ "To obtain the total seconds in milliseconds, we divide the milliseconds by 1000 because there are 1000 milliseconds in a second. Note that we want to truncate the fractional part of the result, if there is any. Therefore, we need to use the floor division by using // operator." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "85aeaea1-eb82-4473-b3f8-f998b2a6e608",
+      "number" : 6,
+      "content" : "hours = total_secs // 3600",
+      "commentList" : [ "To obtain the hours, we divide the seconds by 3600 because there are 3600 seconds in an hour. Note that we want to truncate the fractional part of the result, if there is any. Therefore, we need to use the floor division by using // operator." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2d4ea04b-f654-45c5-8a20-96583b8cb575",
+      "number" : 7,
+      "content" : "mins = ( total_secs // 60 ) % 60",
+      "commentList" : [ "To obtain the remaining minutes after taking away the hours, we have to take the remainder of the total minutes divided by 60. We get the total minutes by dividing the seconds by 60. Note that we want to truncate the fractional part of the result, if there is any. Therefore, we need to use the floor division by using // operator.<br>Also note that the % operator returns the remainder of the division." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "32b11458-90f4-44f4-9bf2-d6913add348f",
+      "number" : 8,
+      "content" : "secs = total_secs % 60",
+      "commentList" : [ "To obtain the remaining seconds after taking away the minutes, we have to take the remainder of the total seconds divided by 60. Note that the % operator returns the remainder of the division." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d9dddd9d-9786-49cb-9fd9-0840bb1cf68a",
+      "number" : 9,
+      "content" : "#Step 3: Display the result",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "5a6370db-d7f8-47b5-b014-6394b2a59b77",
+      "number" : 10,
+      "content" : "print(milliseconds, \"milliseconds is\", hours, \"hours and\" , mins , \"minutes and\" , secs , \"seconds.\")",
+      "commentList" : [ "This statement prints to the default standard output stream the hours, minutes, and seconds from the input amount of time in milliseconds.<br>The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "013379f0-940b-4c84-a3bb-34dbc2e3c807",
+      "line" : {
+        "id" : "645e33e4-7b44-4683-bb12-8e78226444b3",
+        "number" : 0,
+        "content" : "hours = total_secs / 60",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "e1f6f95a-1f90-4552-a693-a7927da85833",
+      "line" : {
+        "id" : "181c40dc-cce5-4142-9623-d9a6449a28b5",
+        "number" : 0,
+        "content" : "hours = ( total_secs // 60 ) % 60",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "abdccf78-61af-457b-8c66-180cd611e6e1",
+      "line" : {
+        "id" : "6c561049-2c46-4170-8c50-c567e6647450",
+        "number" : 0,
+        "content" : "mins = hours // 60",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "19422493-26f5-49fe-95b5-ce95e9a1088c",
+      "line" : {
+        "id" : "c74a0741-3256-4cde-a813-be65780286c8",
+        "number" : 0,
+        "content" : "mins = total_secs % 60",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "d9958766-c601-4197-886f-b23473ae5ed0",
+      "line" : {
+        "id" : "85aeaea1-eb82-4473-b3f8-f998b2a6e608",
+        "number" : 6,
+        "content" : "hours = total_secs // 3600",
+        "commentList" : [ "To obtain the hours, we divide the seconds by 3600 because there are 3600 seconds in an hour. Note that we want to truncate the fractional part of the result, if there is any. Therefore, we need to use the floor division by using // operator." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "To obtain the hours, we divide the seconds by 3600 because there are 3600 seconds in an hour. Note that we want to truncate the fractional part of the result, if there is any. Therefore, we need to use the floor division by using // operator." ]
+    }, {
+      "id" : "3a3603e3-0d2c-4883-93f6-732f43b102af",
+      "line" : {
+        "id" : "2d4ea04b-f654-45c5-8a20-96583b8cb575",
+        "number" : 7,
+        "content" : "mins = ( total_secs // 60 ) % 60",
+        "commentList" : [ "To obtain the remaining minutes after taking away the hours, we have to take the remainder of the total minutes divided by 60. We get the total minutes by dividing the seconds by 60. Note that we want to truncate the fractional part of the result, if there is any. Therefore, we need to use the floor division by using // operator.<br>Also note that the % operator returns the remainder of the division." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "To obtain the remaining minutes after taking away the hours, we have to take the remainder of the total minutes divided by 60. We get the total minutes by dividing the seconds by 60. Note that we want to truncate the fractional part of the result, if there is any. Therefore, we need to use the floor division by using // operator.<br>Also note that the % operator returns the remainder of the division." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "072c949b-8ff6-4beb-b50e-8a52a3fc295d",
+      "alternativeTileIds" : "2d4ea04b-f654-45c5-8a20-96583b8cb575,181c40dc-cce5-4142-9623-d9a6449a28b5",
+      "output" : null,
+      "userInput" : "16803000"
+    }, {
+      "id" : "056aecfb-27b2-4000-911f-5635f7a6509b",
+      "alternativeTileIds" : "181c40dc-cce5-4142-9623-d9a6449a28b5,2d4ea04b-f654-45c5-8a20-96583b8cb575",
+      "output" : null,
+      "userInput" : "16803000"
+    }, {
+      "id" : "4bb86063-e4b7-40f9-9bd0-302e6c506af3",
+      "alternativeTileIds" : "2d4ea04b-f654-45c5-8a20-96583b8cb575,c74a0741-3256-4cde-a813-be65780286c8",
+      "output" : null,
+      "userInput" : "16803000"
+    }, {
+      "id" : "d00b3f4a-023c-49f9-9dfe-5fea1f4bcaec",
+      "alternativeTileIds" : "c74a0741-3256-4cde-a813-be65780286c8,2d4ea04b-f654-45c5-8a20-96583b8cb575",
+      "output" : null,
+      "userInput" : "16803000"
+    }, {
+      "id" : "8aadd486-1d0e-4477-8878-dce85624e8cb",
+      "alternativeTileIds" : "181c40dc-cce5-4142-9623-d9a6449a28b5,c74a0741-3256-4cde-a813-be65780286c8",
+      "output" : null,
+      "userInput" : "16803000"
+    }, {
+      "id" : "5c06c37d-0d27-4028-a029-c2aeeab80e62",
+      "alternativeTileIds" : "c74a0741-3256-4cde-a813-be65780286c8,181c40dc-cce5-4142-9623-d9a6449a28b5",
+      "output" : null,
+      "userInput" : "16803000"
+    }, {
+      "id" : "0b417255-ef54-40d1-a2a1-f0c61a16278a",
+      "alternativeTileIds" : "2d4ea04b-f654-45c5-8a20-96583b8cb575,645e33e4-7b44-4683-bb12-8e78226444b3",
+      "output" : null,
+      "userInput" : "16803000"
+    }, {
+      "id" : "e85d10de-4fc6-4e10-afd4-e76ed19b900b",
+      "alternativeTileIds" : "645e33e4-7b44-4683-bb12-8e78226444b3,2d4ea04b-f654-45c5-8a20-96583b8cb575",
+      "output" : null,
+      "userInput" : "16803000"
+    }, {
+      "id" : "e305c695-49ea-4e1d-835f-0a52822b3c0b",
+      "alternativeTileIds" : "181c40dc-cce5-4142-9623-d9a6449a28b5,645e33e4-7b44-4683-bb12-8e78226444b3",
+      "output" : null,
+      "userInput" : "16803000"
+    }, {
+      "id" : "2a458c98-49ed-4157-8e54-856a41e98f64",
+      "alternativeTileIds" : "645e33e4-7b44-4683-bb12-8e78226444b3,181c40dc-cce5-4142-9623-d9a6449a28b5",
+      "output" : null,
+      "userInput" : "16803000"
+    }, {
+      "id" : "e1b70310-f88e-43ed-9b9c-8639c8980fcc",
+      "alternativeTileIds" : "c74a0741-3256-4cde-a813-be65780286c8,645e33e4-7b44-4683-bb12-8e78226444b3",
+      "output" : null,
+      "userInput" : "16803000"
+    }, {
+      "id" : "d227d274-5434-481a-9457-e930deeea27d",
+      "alternativeTileIds" : "645e33e4-7b44-4683-bb12-8e78226444b3,c74a0741-3256-4cde-a813-be65780286c8",
+      "output" : null,
+      "userInput" : "16803000"
+    }, {
+      "id" : "5328d9c4-9065-46da-8ad4-af5c37aeabd2",
+      "alternativeTileIds" : "2d4ea04b-f654-45c5-8a20-96583b8cb575,6c561049-2c46-4170-8c50-c567e6647450",
+      "output" : null,
+      "userInput" : "16803000"
+    }, {
+      "id" : "b63b533f-e84e-4516-be4f-a9530ffd43e8",
+      "alternativeTileIds" : "6c561049-2c46-4170-8c50-c567e6647450,2d4ea04b-f654-45c5-8a20-96583b8cb575",
+      "output" : null,
+      "userInput" : "16803000"
+    }, {
+      "id" : "bdc0afb6-b0bd-4080-bc9c-067238aa40c7",
+      "alternativeTileIds" : "181c40dc-cce5-4142-9623-d9a6449a28b5,6c561049-2c46-4170-8c50-c567e6647450",
+      "output" : null,
+      "userInput" : "16803000"
+    }, {
+      "id" : "6fe204de-7483-4008-8cdd-d38e49cf8730",
+      "alternativeTileIds" : "6c561049-2c46-4170-8c50-c567e6647450,181c40dc-cce5-4142-9623-d9a6449a28b5",
+      "output" : null,
+      "userInput" : "16803000"
+    }, {
+      "id" : "5dfb3323-efe4-442a-bc6e-c6b756e2e297",
+      "alternativeTileIds" : "c74a0741-3256-4cde-a813-be65780286c8,6c561049-2c46-4170-8c50-c567e6647450",
+      "output" : null,
+      "userInput" : "16803000"
+    }, {
+      "id" : "55edf4e0-d383-4eef-9ef3-2df909da43f2",
+      "alternativeTileIds" : "6c561049-2c46-4170-8c50-c567e6647450,c74a0741-3256-4cde-a813-be65780286c8",
+      "output" : null,
+      "userInput" : "16803000"
+    }, {
+      "id" : "3ef27283-01c7-415d-ae63-c1ed1fdb6c5e",
+      "alternativeTileIds" : "645e33e4-7b44-4683-bb12-8e78226444b3,6c561049-2c46-4170-8c50-c567e6647450",
+      "output" : null,
+      "userInput" : "16803000"
+    }, {
+      "id" : "c0206e3c-7abc-48dc-8f80-6f5082d24978",
+      "alternativeTileIds" : "6c561049-2c46-4170-8c50-c567e6647450,645e33e4-7b44-4683-bb12-8e78226444b3",
+      "output" : null,
+      "userInput" : "16803000"
+    }, {
+      "id" : "9b3a129e-2822-4240-8435-52d9da4ab9a3",
+      "alternativeTileIds" : "2d4ea04b-f654-45c5-8a20-96583b8cb575,85aeaea1-eb82-4473-b3f8-f998b2a6e608",
+      "output" : "Enter the milliseconds: \n16803000 milliseconds is 4 hours and 40 minutes and 3 seconds.",
+      "userInput" : "16803000"
+    }, {
+      "id" : "902d6952-4326-4f46-8816-c6c898db17bc",
+      "alternativeTileIds" : "181c40dc-cce5-4142-9623-d9a6449a28b5,85aeaea1-eb82-4473-b3f8-f998b2a6e608",
+      "output" : null,
+      "userInput" : "16803000"
+    }, {
+      "id" : "d6f65882-d8b4-4ecc-8a43-ef4d14e115f5",
+      "alternativeTileIds" : "85aeaea1-eb82-4473-b3f8-f998b2a6e608,181c40dc-cce5-4142-9623-d9a6449a28b5",
+      "output" : null,
+      "userInput" : "16803000"
+    }, {
+      "id" : "744442d1-e522-4187-9ee6-4edd6b13cef2",
+      "alternativeTileIds" : "c74a0741-3256-4cde-a813-be65780286c8,85aeaea1-eb82-4473-b3f8-f998b2a6e608",
+      "output" : null,
+      "userInput" : "16803000"
+    }, {
+      "id" : "053c521c-05ab-4acc-93bf-153817c00967",
+      "alternativeTileIds" : "85aeaea1-eb82-4473-b3f8-f998b2a6e608,c74a0741-3256-4cde-a813-be65780286c8",
+      "output" : null,
+      "userInput" : "16803000"
+    }, {
+      "id" : "c39295c8-02b6-43cc-bd35-39fba9f4a716",
+      "alternativeTileIds" : "645e33e4-7b44-4683-bb12-8e78226444b3,85aeaea1-eb82-4473-b3f8-f998b2a6e608",
+      "output" : null,
+      "userInput" : "16803000"
+    }, {
+      "id" : "af54be48-7228-4938-ba10-1dd596230f07",
+      "alternativeTileIds" : "85aeaea1-eb82-4473-b3f8-f998b2a6e608,645e33e4-7b44-4683-bb12-8e78226444b3",
+      "output" : null,
+      "userInput" : "16803000"
+    }, {
+      "id" : "706a8720-0cc6-4a4b-a9b2-28771444c9b2",
+      "alternativeTileIds" : "6c561049-2c46-4170-8c50-c567e6647450,85aeaea1-eb82-4473-b3f8-f998b2a6e608",
+      "output" : null,
+      "userInput" : "16803000"
+    }, {
+      "id" : "44a147ce-b62a-4854-800b-d5b3fbad50cf",
+      "alternativeTileIds" : "85aeaea1-eb82-4473-b3f8-f998b2a6e608,6c561049-2c46-4170-8c50-c567e6647450",
+      "output" : null,
+      "userInput" : "16803000"
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

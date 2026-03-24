@@ -1,0 +1,884 @@
+{
+  "id" : "1287ef2f-6bbe-4d91-bf4f-3c1daa0b6e97",
+  "language" : "JAVA",
+  "activityName" : "while_loops.win_percentage",
+  "activityGoals" : [ {
+    "id" : "8f42eb18-aa9d-4607-827c-e9de7c0bcd28",
+    "name" : "Calculating the Winning Percentage of a Sports Team (Case 1)",
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "while_loops.win_percentage",
+    "fileName" : "JWinPercentage.java",
+    "goalDescription" : "Construct a program that receives from the user the number of games that a sports team won in a tournament of 12 games and calculates the winning percentage of that sports team. The program must ask for the number of the games won until the user enters a valid number.",
+    "correctOutput" : "Enter the number of games that the sports team won in the tournament: \nEnter the number of games that the sports team won in the tournament: \nEnter the number of games that the sports team won in the tournament: \nEnter the number of games that the sports team won in the tournament: \nWinning percentage:0.417\n",
+    "userInputList" : [ "-1", "13", "15", "5" ],
+    "userInput" : "-1 13 15 5",
+    "lineList" : [ {
+      "id" : "9dbac199-2d4d-4213-a091-922256e162aa",
+      "number" : 1,
+      "content" : "import java.text.DecimalFormat;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d423a609-9a88-4592-b37a-197aeba7ad50",
+      "number" : 2,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ed4784ec-6b2d-4d85-9ebb-99efcb64cad9",
+      "number" : 3,
+      "content" : "public class JWinPercentage {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e9c58fb5-12bf-4c6a-8aed-371f62657d4d",
+      "number" : 4,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "7476bc2b-c2e2-46a4-8d0e-3aa747c293ad",
+      "number" : 5,
+      "content" : "\t\t//Step 1: Define and initialize the variable for storing the total number of games in the tournament",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b35edbcf-6082-4f2f-b653-2929344dc133",
+      "number" : 6,
+      "content" : "\t\tint totalGames = 12;",
+      "commentList" : [ "We need variable totalGames to store the total number of games in the tournament. This is required for calculating the percentage of the games that the sports team won. We initialize it to 12 because we have 12 games in the tournament." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e6551972-e165-4055-80e2-dd21d9218cc9",
+      "number" : 7,
+      "content" : "\t\t//Step 2: Read the number that the user enters",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a5ddc145-868c-4aff-8093-36becb79888b",
+      "number" : 8,
+      "content" : "\t\tScanner scan = new Scanner(System.in);",
+      "commentList" : [ "We need to read and process the user input. To read the values that the user enters, we need to define a Scanner object.", "We can create a Scanner object using the operator new, as shown in this statement. The System.in object represents the standard input stream, which by default is the keyboard. It tells the java compiler that the input will be provided through keyboard." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8cd85edd-5b25-4842-8a57-ba17962978cc",
+      "number" : 9,
+      "content" : "\t\tSystem.out.println(\"Enter the number of games that the sports team won in the tournament: \");",
+      "commentList" : [ "We prompt the user to enter the number of games that the sports team won in the tournament." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7c3840ff-0f1d-464a-b606-606c0193c0cf",
+      "number" : 10,
+      "content" : "\t\tint wins = scan.nextInt();\t\t",
+      "commentList" : [ "We need to read the number that the user enters and store it in a variable. We read the integer by calling the nextInt() method because this input is an integer.", "Note that if the user provides a non-integer number, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., int." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "666a7cde-dac9-43dc-a737-707f2f757e2f",
+      "number" : 11,
+      "content" : "\t\t//Step 3: Validate the user input, ask for a valid input as long as the user enters an invalid number; otherwise stop",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5477d3a2-8381-40d6-82be-8537815749a3",
+      "number" : 12,
+      "content" : "\t\twhile ( wins < 0 || wins > totalGames ) {",
+      "commentList" : [ "We need to validate the number that the user has entered and ask for a valid input as long as the user enters an invalid number. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the number that the user entered is an invalid number.<br><br>The input is an invalid number if it is outside the valid range, that is when the number that the user enters is negative or greater than the total number of games in the tournament.", "The body of the while loop is repeated as long as the user enters an integer that is negative (less than zero) or greater than the total number of games in the tournament. The loop terminates when the loop condition evaluates to false, that is when the user enters a non-negative number that is less than or equal to the total number of games in the tournament.<br><br>Note that the logical or operator is true if one or the other or both operands are true." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "db9f2ccd-7ffd-44af-9c88-40f67455cc2a",
+      "number" : 13,
+      "content" : "\t\t\tSystem.out.println(\"Enter the number of games that the sports team won in the tournament: \");",
+      "commentList" : [ "We prompt the user to enter the number of games that the sports team won because the previous number was not a valid number." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "c960cfc7-fc2c-41be-ba26-83c7d21575af",
+      "number" : 14,
+      "content" : "\t\t\twins = scan.nextInt();",
+      "commentList" : [ "The user has to enter another number because the previous number that the user entered was not a valid number. We read the next number that the user enters by calling the nextInt() method because this input is an integer.", "Note that if the user provides a non-integer number, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., int." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "26c68339-3c7d-47f2-81b0-c66f0919d4f7",
+      "number" : 15,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e7e47e25-50a3-4a22-a738-2f16e43f853a",
+      "number" : 16,
+      "content" : "\t\tscan.close();",
+      "commentList" : [ "We close the scanner as we do not want to process any input from the user in the rest of the program." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "471e47e7-de28-45f1-8fce-7b54e9a488ec",
+      "number" : 17,
+      "content" : "\t\t//Step 4: Calculate and print the percentage of games won by a team",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "bf1a7ef6-a7d0-4049-bb70-1fdb709a0c3d",
+      "number" : 18,
+      "content" : "\t\tdouble ratio = (double) wins / totalGames;",
+      "commentList" : [ "We need to calculate the percentage of game that the sports team won by dividing the number of games won by the total number of games in the tournament. We store the result of the division into variable ratio.<br><br>Notice that both variables in the division are int and dividing an int by an int results in an int. Since we want to keep the fractional part, we need to cast one of the operands to a floating-point data type like double. When floating-point value won is divided by an integer value totalGames, the value of totalGames is promoted to a floating-point value automatically, before the division takes place; thus, producing a floating-point result." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "862968f2-cf96-427e-87e6-3b2c8da86179",
+      "number" : 19,
+      "content" : "\t\tDecimalFormat fmt = new DecimalFormat(\"0.###\");",
+      "commentList" : [ "We want to round the ratio to three decimal places. To do this, we need to instantiate a DecimalFormat object with a pattern. In this statement, the pattern defined by the string 0.### indicates that at least one digit should be printed to the left of the decimal point and should be a zero if the integer portion of the value is zero. It also indicates that the fractional portion of the value should be rounded to three digits." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "57336f57-26de-4d35-ba8c-38db76de852a",
+      "number" : 20,
+      "content" : "\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));",
+      "commentList" : [ "This statement prints the calculated ratio to the default standard output stream. Note that the ratio is formatted to have maximum of three decimal places. The printed text is followed by the end-of-line character at the end.", "The expression in the argument of the println method returns a string that is obtained by concatenating the given string and value of the formatted variable." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "97a3ba23-ee32-4ace-8825-60680772bc87",
+      "number" : 21,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e42f139f-5c49-46e9-96d5-4ee4652532a7",
+      "number" : 22,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "9caa7d7e-0129-4a12-9e04-030186f4182e",
+      "line" : {
+        "id" : "8aea7f97-cdbb-4c0d-a147-16978949bcba",
+        "number" : 0,
+        "content" : "while ( wins < 0 && wins > totalGames ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "27a3d27b-48f1-4496-8e3e-00397adf7133",
+      "line" : {
+        "id" : "0ca98f01-f7e8-4d59-acbe-cb7b79275630",
+        "number" : 0,
+        "content" : "while ( wins > 0 &&  wins <= totalGames ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "50f4b653-1bb8-47cc-b2fb-5d3eb0d563f4",
+      "line" : {
+        "id" : "1ee55f2b-a549-4f78-a2f7-8d59fed7840c",
+        "number" : 0,
+        "content" : "while ( wins > 0 ||  wins <= totalGames ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "d73dbb7b-7f90-4556-915f-192261b9c4e3",
+      "line" : {
+        "id" : "dc516764-e757-4acf-bb22-41424b26ab41",
+        "number" : 0,
+        "content" : "double ratio = wins / totalGames;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "5eff0549-0b94-4c0f-b640-209b6eb0f632",
+      "line" : {
+        "id" : "5477d3a2-8381-40d6-82be-8537815749a3",
+        "number" : 12,
+        "content" : "\t\twhile ( wins < 0 || wins > totalGames ) {",
+        "commentList" : [ "We need to validate the number that the user has entered and ask for a valid input as long as the user enters an invalid number. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the number that the user entered is an invalid number.<br><br>The input is an invalid number if it is outside the valid range, that is when the number that the user enters is negative or greater than the total number of games in the tournament.", "The body of the while loop is repeated as long as the user enters an integer that is negative (less than zero) or greater than the total number of games in the tournament. The loop terminates when the loop condition evaluates to false, that is when the user enters a non-negative number that is less than or equal to the total number of games in the tournament.<br><br>Note that the logical or operator is true if one or the other or both operands are true." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need to validate the number that the user has entered and ask for a valid input as long as the user enters an invalid number. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the number that the user entered is an invalid number.<br><br>The input is an invalid number if it is outside the valid range, that is when the number that the user enters is negative or greater than the total number of games in the tournament.", "The body of the while loop is repeated as long as the user enters an integer that is negative (less than zero) or greater than the total number of games in the tournament. The loop terminates when the loop condition evaluates to false, that is when the user enters a non-negative number that is less than or equal to the total number of games in the tournament.<br><br>Note that the logical or operator is true if one or the other or both operands are true." ]
+    }, {
+      "id" : "42786b89-17f5-43dc-93a0-010849fdbcd7",
+      "line" : {
+        "id" : "bf1a7ef6-a7d0-4049-bb70-1fdb709a0c3d",
+        "number" : 18,
+        "content" : "\t\tdouble ratio = (double) wins / totalGames;",
+        "commentList" : [ "We need to calculate the percentage of game that the sports team won by dividing the number of games won by the total number of games in the tournament. We store the result of the division into variable ratio.<br><br>Notice that both variables in the division are int and dividing an int by an int results in an int. Since we want to keep the fractional part, we need to cast one of the operands to a floating-point data type like double. When floating-point value won is divided by an integer value totalGames, the value of totalGames is promoted to a floating-point value automatically, before the division takes place; thus, producing a floating-point result." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need to calculate the percentage of game that the sports team won by dividing the number of games won by the total number of games in the tournament. We store the result of the division into variable ratio.<br><br>Notice that both variables in the division are int and dividing an int by an int results in an int. Since we want to keep the fractional part, we need to cast one of the operands to a floating-point data type like double. When floating-point value won is divided by an integer value totalGames, the value of totalGames is promoted to a floating-point value automatically, before the division takes place; thus, producing a floating-point result." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "bc24247f-f762-4ade-bf60-fb33e982fe19",
+    "name" : "Calculating the Winning Percentage of a Sports Team (Case 2) ",
+    "order" : 1,
+    "language" : "JAVA",
+    "activityName" : "while_loops.win_percentage",
+    "fileName" : "JWinPercentageInput.java",
+    "goalDescription" : "Construct a program that receives from the user the number of games in a tournament and the number of the games that a sports team won in the tournament, and calculates the winning percentage of that sports team. The program must ask the user for each of the two inputs until the user enters a valid number.",
+    "correctOutput" : "Enter the number of games in the tournament: \nEnter the number of games in the tournament: \nEnter the number of games in the tournament: \nEnter the number of games that the sports team won in the tournament: \nEnter the number of games that the sports team won in the tournament: \nEnter the number of games that the sports team won in the tournament: \nWinning percentage:0.7\n",
+    "userInputList" : [ "-1", "0", "10", "-1", "11", "7" ],
+    "userInput" : "-1 0 10 -1 11 7",
+    "lineList" : [ {
+      "id" : "08f177a2-a2dc-4188-bf97-8b4d85d94a39",
+      "number" : 1,
+      "content" : "import java.text.DecimalFormat;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "90d77894-e5c5-48da-8fe6-2f77723814ce",
+      "number" : 2,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c4a63984-4941-4335-accf-bc94331d1c12",
+      "number" : 3,
+      "content" : "public class JWinPercentageInput {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "16461c3c-4c5d-4959-80f0-66d1cd1e4e10",
+      "number" : 4,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "659a9d6e-4292-466d-b970-6ab5a056aaf4",
+      "number" : 5,
+      "content" : "\t\t//Step 1: Read the number of games in the tournament",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a7a7baf2-db4b-4e49-a22d-dcc9519143da",
+      "number" : 6,
+      "content" : "\t\tScanner scan = new Scanner(System.in);",
+      "commentList" : [ "We need to read and process the user input. To read the values that the user enters, we need to define a Scanner object.", "We can create a Scanner object using the operator new, as shown in this statement. The System.in object represents the standard input stream, which by default is the keyboard. It tells the java compiler that the input will be provided through keyboard." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "78a07e36-9338-4c69-ad17-9c16aa378238",
+      "number" : 7,
+      "content" : "\t\tSystem.out.println(\"Enter the number of games in the tournament: \");",
+      "commentList" : [ "We prompt the user to enter the number of games in the tournament." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "86d75121-4420-42d4-8e01-e8f525a85baa",
+      "number" : 8,
+      "content" : "\t\tint totalGames = scan.nextInt();\t\t",
+      "commentList" : [ "We need to read the number that the user enters and store it in a variable. We read the integer by calling the nextInt() method because this input is an integer.", "Note that if the user provides a non-integer number, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., int." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "af784645-a50f-4439-a3b5-8ed6815e270a",
+      "number" : 9,
+      "content" : "\t\t//Step 2: Validate the user input for the number of games in the tournament, ask for a valid input as long as the user enters an invalid number; otherwise stop",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7202a41e-ed0f-45c4-9bcf-64f095a606a8",
+      "number" : 10,
+      "content" : "\t\twhile ( totalGames <= 0 ) {",
+      "commentList" : [ "We need to validate the number that the user has entered and ask for a valid input as long as the user enters an invalid number. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the number that the user entered is an invalid number.<br><br>The input for the number of games in the tournament is an invalid number if it is outside the valid range. The number of games in the tournament must be greater than zero, therefore, the input is invalid if the user enters a number less than or equal to zero.", "The body of the while loop is repeated as long as the user enters a number that is less than or equal to zero. The loop terminates when the loop condition evaluates to false, that is when the user enters a number greater than zero." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e00ebe91-b4e7-4e2d-917d-12359b169dfe",
+      "number" : 11,
+      "content" : "\t\t\tSystem.out.println(\"Enter the number of games in the tournament: \");",
+      "commentList" : [ "We prompt the user to enter the number of games in the tournament because the previous number was not a valid number." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "e5b87d16-ef65-4889-8b5b-99ff093ceb71",
+      "number" : 12,
+      "content" : "\t\t\ttotalGames = scan.nextInt();",
+      "commentList" : [ "The user has to enter another number because the previous number that the user entered was not a valid number. We read the next number that the user enters by calling the nextInt() method because this input is an integer.", "Note that if the user provides a non-integer number, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., int." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "fa95fb9a-0c57-496e-b758-cbf855947d03",
+      "number" : 13,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "be33414a-c250-4d55-b571-6b486e351861",
+      "number" : 14,
+      "content" : "\t\t//Step 3: Read the number of games that the sports team won in the tournament",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "fc5071f9-9fd3-4449-b75a-3f2b8d1a7ea1",
+      "number" : 15,
+      "content" : "\t\tSystem.out.println(\"Enter the number of games that the sports team won in the tournament: \");",
+      "commentList" : [ "We prompt the user to enter the number of games that the sports team won in the tournament." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "64bd7823-e045-4ca1-adda-ef5c7a8df2ac",
+      "number" : 16,
+      "content" : "\t\tint wins = scan.nextInt();\t\t",
+      "commentList" : [ "We need to read the number that the user enters and store it in a variable. We read the integer by calling the nextInt() method because this input is an integer.", "Note that if the user provides a non-integer number, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., int." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "671e1b73-32a5-4d37-b7c0-7ff00dd7f1da",
+      "number" : 17,
+      "content" : "\t\t//Step 4: Validate the user input for the number of games that the sports team won in the tournament, ask for a valid input as long as the user enters an invalid number; otherwise stop",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "855c95fa-0856-4ac5-bc49-04d07bf8a581",
+      "number" : 18,
+      "content" : "\t\twhile ( wins < 0 || wins > totalGames ) {",
+      "commentList" : [ "We need to validate the number that the user has entered and ask for a valid input as long as the user enters an invalid number. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the number that the user entered is an invalid number.<br><br>The input for the number of games that the sports team won is an invalid number if it is outside the valid range, that is when the number that the user enters is negative or greater than the total number of games in the tournament.", "The body of the while loop is repeated as long as the user enters an integer that is negative (less than zero) or greater than the total number of games in the tournament. The loop terminates when the loop condition evaluates to false, that is when the user enters a non-negative number that is less than or equal to the total number of games in the tournament.<br><br>Note that the logical or operator is true if one or the other or both operands are true." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c5335f0e-b59b-4c97-b392-fcbe9e60c9f9",
+      "number" : 19,
+      "content" : "\t\t\tSystem.out.println(\"Enter the number of games that the sports team won in the tournament: \");",
+      "commentList" : [ "We prompt the user to enter the number of games that the sports team won because the previous number was not a valid number." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "bc304f51-3218-4e5e-b9a6-47e38edefe86",
+      "number" : 20,
+      "content" : "\t\t\twins = scan.nextInt();",
+      "commentList" : [ "The user has to enter another number because the previous number that the user entered was not a valid number. We read the next number that the user enters by calling the nextInt() method because this input is an integer.", "Note that if the user provides a non-integer number, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., int." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "c0b815f6-1423-4a3a-9e1d-9f5dd59cea3b",
+      "number" : 21,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "884b32b7-44f4-4316-9b53-d63f383e4047",
+      "number" : 22,
+      "content" : "\t\tscan.close();",
+      "commentList" : [ "We close the scanner as we do not want to process any input from the user in the rest of the program." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e146dd14-fd9a-45dc-9edd-a4cfabf58c2d",
+      "number" : 23,
+      "content" : "\t\t//Step 5: Calculate and print the percentage of games won by a team",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a09b367d-6ef0-4c28-aab1-0a19f0d1fe00",
+      "number" : 24,
+      "content" : "\t\tdouble ratio = (double) wins / totalGames;",
+      "commentList" : [ "We need to calculate the percentage of game that the sports team won by dividing the number of games won by the total number of games in the tournament. We store the result of the division into variable ratio.<br><br>Notice that both variables in the division are int and dividing an int by an int results in an int. Since we want to keep the fractional part, we need to cast one of the operands to a floating-point data type like double. When floating-point value won is divided by an integer value totalGames, the value of totalGames is promoted to a floating-point value automatically, before the division takes place; thus, producing a floating-point result." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4c42ff8c-a2bd-487b-8b71-b14ea4c44963",
+      "number" : 25,
+      "content" : "\t\tDecimalFormat fmt = new DecimalFormat(\"0.###\");",
+      "commentList" : [ "We want to round the ratio to three decimal places. To do this, we need to instantiate a DecimalFormat object with a pattern. In this statement, the pattern defined by the string 0.### indicates that at least one digit should be printed to the left of the decimal point and should be a zero if the integer portion of the value is zero. It also indicates that the fractional portion of the value should be rounded to three digits." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e68b6bc5-a42b-4cbd-9bcd-433d15461efa",
+      "number" : 26,
+      "content" : "\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));",
+      "commentList" : [ "This statement prints the calculated ratio to the default standard output stream. Note that the ratio is formatted to have maximum of three decimal places. The printed text is followed by the end-of-line character at the end.", "The expression in the argument of the println method returns a string that is obtained by concatenating the given string and value of the formatted variable." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "75ef7ec7-c96b-4663-ab6a-18d20a3c670a",
+      "number" : 27,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "baf68271-75e3-44b2-988b-7b8bbcc5feca",
+      "number" : 28,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "d0eac1b3-1842-44f8-b224-bf805ce2f002",
+      "line" : {
+        "id" : "ae3d61e7-c02a-4d16-b344-a343dfc19fb8",
+        "number" : 0,
+        "content" : "while ( totalGames >= 0 ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "76434dd8-18b0-4676-9268-beef8f119e12",
+      "line" : {
+        "id" : "28a0c570-d7fb-4443-ad08-1724ff73b4ca",
+        "number" : 0,
+        "content" : "if ( totalGames < 0 ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "ba532704-05b4-41eb-8d50-e4b433a50e7c",
+      "line" : {
+        "id" : "e3893937-d2fd-4fe0-b8b1-b9fb5b7dc6e3",
+        "number" : 0,
+        "content" : "if ( totalGames > 0 ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "abe42ff4-0ea7-4946-81d3-60e4cee48411",
+      "line" : {
+        "id" : "2d79f4f5-3d59-461e-9213-024fd78500d9",
+        "number" : 0,
+        "content" : "while ( totalGames < wins ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "912157b3-0140-4215-91f8-3e62a3bfa7e1",
+      "line" : {
+        "id" : "1d9b4a96-d06c-4c80-b107-e069e851ed56",
+        "number" : 0,
+        "content" : "if ( totalGames < wins ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "f1cb51a4-ea4d-4f19-8cfd-9bde2e5e4872",
+      "line" : {
+        "id" : "7202a41e-ed0f-45c4-9bcf-64f095a606a8",
+        "number" : 10,
+        "content" : "\t\twhile ( totalGames <= 0 ) {",
+        "commentList" : [ "We need to validate the number that the user has entered and ask for a valid input as long as the user enters an invalid number. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the number that the user entered is an invalid number.<br><br>The input for the number of games in the tournament is an invalid number if it is outside the valid range. The number of games in the tournament must be greater than zero, therefore, the input is invalid if the user enters a number less than or equal to zero.", "The body of the while loop is repeated as long as the user enters a number that is less than or equal to zero. The loop terminates when the loop condition evaluates to false, that is when the user enters a number greater than zero." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need to validate the number that the user has entered and ask for a valid input as long as the user enters an invalid number. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the number that the user entered is an invalid number.<br><br>The input for the number of games in the tournament is an invalid number if it is outside the valid range. The number of games in the tournament must be greater than zero, therefore, the input is invalid if the user enters a number less than or equal to zero.", "The body of the while loop is repeated as long as the user enters a number that is less than or equal to zero. The loop terminates when the loop condition evaluates to false, that is when the user enters a number greater than zero." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "b2dbfa08-6f20-4fa0-8a6a-7129ee8ee0d1",
+      "alternativeTileIds" : "28a0c570-d7fb-4443-ad08-1724ff73b4ca",
+      "output" : "java.util.NoSuchElementException\njava.util.Scanner.throwFor(Scanner.java:862)\n",
+      "userInput" : "-1 0 10 -1 11 7"
+    }, {
+      "id" : "97ed8555-d82b-403a-a76c-f5d9c54ee2f2",
+      "alternativeTileIds" : "1d9b4a96-d06c-4c80-b107-e069e851ed56",
+      "output" : "/JWinPercentageInput.java:10: error: cannot find symbol\nif ( totalGames < wins ) {\n                  ^\n  symbol:   variable wins\n  location: class JWinPercentageInput\n1 error\n",
+      "userInput" : "-1 0 10 -1 11 7"
+    }, {
+      "id" : "f6e8aab2-3fd6-4d71-aab5-104928b8fed1",
+      "alternativeTileIds" : "ae3d61e7-c02a-4d16-b344-a343dfc19fb8",
+      "output" : "java.util.NoSuchElementException\njava.util.Scanner.throwFor(Scanner.java:862)\n",
+      "userInput" : "-1 0 10 -1 11 7"
+    }, {
+      "id" : "733b937c-9645-4816-aab2-f8e125a79afa",
+      "alternativeTileIds" : "2d79f4f5-3d59-461e-9213-024fd78500d9",
+      "output" : "/JWinPercentageInput.java:10: error: cannot find symbol\nwhile ( totalGames < wins ) {\n                     ^\n  symbol:   variable wins\n  location: class JWinPercentageInput\n1 error\n",
+      "userInput" : "-1 0 10 -1 11 7"
+    }, {
+      "id" : "e65319d5-63d1-49b5-8c35-fd9d23db1cda",
+      "alternativeTileIds" : "e3893937-d2fd-4fe0-b8b1-b9fb5b7dc6e3",
+      "output" : "java.util.NoSuchElementException\njava.util.Scanner.throwFor(Scanner.java:862)\n",
+      "userInput" : "-1 0 10 -1 11 7"
+    } ],
+    "fullyWorkedOut" : false
+  }, {
+    "id" : "0c5edd45-8b96-435b-96f8-f020266d18b3",
+    "name" : "Calculating the Winning Percentage of a Sports Team (Case 3)",
+    "order" : 2,
+    "language" : "JAVA",
+    "activityName" : "while_loops.win_percentage",
+    "fileName" : "JWinPercentageWonEqual.java",
+    "goalDescription" : "Construct a program that receives from the user the number of games that a sports team won and tied in a tournament of 12 games and calculates the winning percentage of the sports team, counting ties as half wins. The program must ask the user for each of the two inputs until the user enters a valid number.",
+    "correctOutput" : "Enter the number of games that the sports team won in the tournament: \nEnter the number of games that the sports team won in the tournament: \nEnter the number of games that the sports team won in the tournament: \nEnter the number of games that the sports team won in the tournament: \nEnter the number of games tied: \nEnter the number of games tied: \nWinning percentage:0.667\n",
+    "userInputList" : [ "-1", "13", "15", "5", "8", "6" ],
+    "userInput" : "-1 13 15 5 8 6",
+    "lineList" : [ {
+      "id" : "e627193c-4da3-4f93-9e8d-d33cfb94829e",
+      "number" : 1,
+      "content" : "import java.text.DecimalFormat;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a7c25de2-485f-41c3-98e7-9e2a48c7b3cc",
+      "number" : 2,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ce34cc6b-e0ab-430e-a6e7-530d18c7964c",
+      "number" : 3,
+      "content" : "public class JWinPercentageWonEqual {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "5da735a8-e0b6-4972-8137-c465446555b3",
+      "number" : 4,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "766bc38e-1b52-43ee-8365-481968ea35fe",
+      "number" : 5,
+      "content" : "\t\t//Step 1: Define and initialize the variable for storing the total number of games in the tournament",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "39508cf1-9679-48f5-b5b8-1c0389332c78",
+      "number" : 6,
+      "content" : "\t\tint totalGames = 12;",
+      "commentList" : [ "We need variable totalGames to store the total number of games in the tournament. This is required for calculating the percentage of the games that the sports team won. We initialize it to 12 because we have 12 games in the tournament." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "dd8fe5e9-56f8-4354-9aa5-0016bcb9ee19",
+      "number" : 7,
+      "content" : "\t\t//Step 2: Read the number of games that the sports team won in the tournament",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "aa34cdbd-a64b-4f77-b9a3-37f8bf9c89db",
+      "number" : 8,
+      "content" : "\t\tScanner scan = new Scanner(System.in);",
+      "commentList" : [ "We need to read and process the user input. To read the values that the user enters, we need to define a Scanner object.", "We can create a Scanner object using the operator new, as shown in this statement. The System.in object represents the standard input stream, which by default is the keyboard. It tells the java compiler that the input will be provided through keyboard." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "588c74e3-96a4-44a0-a4d8-2201529b74f6",
+      "number" : 9,
+      "content" : "\t\tSystem.out.println(\"Enter the number of games that the sports team won in the tournament: \");",
+      "commentList" : [ "We prompt the user to enter the number of games that the sports team won in the tournament." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0f075728-d311-4f48-8d27-aa250c2bb3ce",
+      "number" : 10,
+      "content" : "\t\tint wins = scan.nextInt();\t\t",
+      "commentList" : [ "We need to read the number that the user enters and store it in a variable. We read the integer by calling the nextInt() method because this input is an integer.", "Note that if the user provides a non-integer number, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., int." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a8642217-d3f8-4f66-8d3b-951601116243",
+      "number" : 11,
+      "content" : "\t\t//Step 3: Validate the user input for the number of wins, ask for a valid input as long as the user enters an invalid number; otherwise stop",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8cc102d0-4149-49a3-87b9-2cd2870293c8",
+      "number" : 12,
+      "content" : "\t\twhile ( wins < 0 || wins > totalGames ) {",
+      "commentList" : [ "We need to validate the number that the user has entered and ask for a valid input as long as the user enters an invalid number. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the number that the user entered is an invalid number.<br><br>The input is an invalid number if it is outside the valid range, that is when the number that the user enters is negative or greater than the total number of games in the tournament.", "The body of the while loop is repeated as long as the user enters an integer that is negative (less than zero) or greater than the total number of games in the tournament. The loop terminates when the loop condition evaluates to false, that is when the user enters a non-negative number that is less than or equal to the total number of games in the tournament.<br><br>Note that the logical or operator is true if one or the other or both operands are true." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3797431a-3dbc-4b3f-a12c-98e969c005b6",
+      "number" : 13,
+      "content" : "\t\t\tSystem.out.println(\"Enter the number of games that the sports team won in the tournament: \");",
+      "commentList" : [ "We prompt the user to enter the number of games that the sports team won because the previous number was not a valid number." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "eb706018-9213-4d4b-8e33-d4ab55632d51",
+      "number" : 14,
+      "content" : "\t\t\twins = scan.nextInt();",
+      "commentList" : [ "The user has to enter another number because the previous number that the user entered was not a valid number. We read the next number that the user enters by calling the nextInt() method because this input is an integer.", "Note that if the user provides a non-integer number, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., int." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "41d62b70-d924-420a-b5bd-1be098674853",
+      "number" : 15,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "61b5afe3-fccd-4967-b594-9f3c55f4def9",
+      "number" : 16,
+      "content" : "\t\t//Step 4: Read the number of games that the sports team tied in the tournament",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3b593edd-cc2f-4629-a795-2ca2057504db",
+      "number" : 17,
+      "content" : "\t\tSystem.out.println(\"Enter the number of games tied: \");",
+      "commentList" : [ "We prompt the user to enter the number of games that the sports team tied in the tournament." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b62b5a5d-21e4-481f-a76c-c2018743da3b",
+      "number" : 18,
+      "content" : "\t\tint ties = scan.nextInt();\t\t",
+      "commentList" : [ "We need to read the number that the user enters and store it in a variable. We read the integer by calling the nextInt() method because this input is an integer.", "Note that if the user provides a non-integer number, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., int." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d8883148-3341-4758-be8b-c23a6ce63ae5",
+      "number" : 19,
+      "content" : "\t\t//Step 5: Validate the user input for the number of ties, ask for a valid input as long as the user enters an invalid number; otherwise stop",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "99b5c250-8b2e-499c-983b-87cc4759d096",
+      "number" : 20,
+      "content" : "\t\twhile ( ties < 0 || totalGames < (ties + wins) ) {",
+      "commentList" : [ "We need to validate the number that the user has entered and ask for a valid input as long as the user enters an invalid number. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the number that the user entered is an invalid number.<br><br>The input is an invalid number if it is outside the valid range, that is when the number of games tied is negative or the total number of games is less than the number of games won and tied put together.", "The body of the while loop is repeated as long as the user enters an integer that is negative (less than zero) or when the total number of games is less than the number of games won and tied put together. The loop terminates when the loop condition evaluates to false, that is when the user enters a non-negative number such that total number of games is greater than or equal to the ties and wins put together.<br><br>Note that the logical or operator is true if one or the other or both operands are true." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "17f1900f-b372-4bc6-9f22-d9c0fe159791",
+      "number" : 21,
+      "content" : "\t\t\tSystem.out.println(\"Enter the number of games tied: \");",
+      "commentList" : [ "We prompt the user to enter the number of games that the sports team tied in the tournament because the previous number was not a valid number." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "c52b646b-7d9b-48d9-bfed-fbf4e23711b1",
+      "number" : 22,
+      "content" : "\t\t\tties = scan.nextInt();",
+      "commentList" : [ "The user has to enter another number because the previous number that the user entered was not a valid number. We read the next number that the user enters by calling the nextInt() method because this input is an integer.", "Note that if the user provides a non-integer number, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., int." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "dcafe3a1-3177-468b-b891-dabfe44258ee",
+      "number" : 23,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "567a5e35-cca7-43c1-9829-6faf08b279ef",
+      "number" : 24,
+      "content" : "\t\tscan.close();",
+      "commentList" : [ "We close the scanner as we do not want to process any input from the user in the rest of the program." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "87ceab39-7291-420c-983a-12f16b62131f",
+      "number" : 25,
+      "content" : "\t\t//Step 6: Calculate and print the percentage of games won by a team, counting ties as half wins",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "77aaaed1-e3e7-45e2-aa43-1eee05b104e5",
+      "number" : 26,
+      "content" : "\t\tdouble ratio = (double) ( wins + ties / 2) / totalGames;",
+      "commentList" : [ "We need to calculate the winning percentage by taking into account both ties and wins. Ties are counted as half wins. Therefore, we need to divide the sum of the number of games won and ties halved by the total number of games played. We store the result of the division into variable ratio.<br><br>Notice that we need to perform an integer division to obtain the value of ties halved. On the other hand, when we divide the sum of wins and ties halved by total games we need to perform a real division; thus, we need to cast one of the operands of the division to a floating-point data type like double.", "Notice that ties / 2 results in an int because both operands of the division are integer and dividing int by an int results in an int. Also, after casting the sum of the wins and ties halved to double, the value of totalGames will be promoted to a floating-point value automatically, before the division takes place; thus, the division produces a floating-point result for the ratio." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6f544f7a-d080-4247-b2d5-a3409f1d1e6c",
+      "number" : 27,
+      "content" : "\t\tDecimalFormat fmt = new DecimalFormat(\"0.###\");",
+      "commentList" : [ "We want to round the ratio to three decimal places. To do this, we need to instantiate a DecimalFormat object with a pattern. In this statement, the pattern defined by the string 0.### indicates that at least one digit should be printed to the left of the decimal point and should be a zero if the integer portion of the value is zero. It also indicates that the fractional portion of the value should be rounded to three digits." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ee025728-4667-48ed-a0f8-175ef53ab76d",
+      "number" : 28,
+      "content" : "\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));",
+      "commentList" : [ "This statement prints the calculated ratio to the default standard output stream. Note that the ratio is formatted to have maximum of three decimal places. The printed text is followed by the end-of-line character at the end.", "The expression in the argument of the println method returns a string that is obtained by concatenating the given string and value of the formatted variable." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "71af9707-2e09-46ed-b3f9-26bd942ec7e5",
+      "number" : 29,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "ae6885e6-1e9c-43c0-bce9-07f44f647f4a",
+      "number" : 30,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "3b8fad10-e51f-4e23-8b47-5d7308e75f6d",
+      "line" : {
+        "id" : "08804fbd-0be7-44a3-b10c-653110fbbb56",
+        "number" : 0,
+        "content" : "double ratio = ( wins + ties ) / totalGames;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "2a01f309-e7ad-4a79-8c4a-938158c83ae3",
+      "line" : {
+        "id" : "4f15482b-d68e-44de-811b-d561cb904fca",
+        "number" : 0,
+        "content" : "double ratio = ( wins + ties / 2) / totalGames;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "a808e9eb-d4cd-4823-a202-8316ba922a15",
+      "line" : {
+        "id" : "27fab819-ebae-439a-83c6-c3d11cb33749",
+        "number" : 0,
+        "content" : "while ( ties <= 0 || ties >= totalGames ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "79df7caa-7a03-4e9a-91d4-34e8100a49f2",
+      "line" : {
+        "id" : "b4da9cdc-d3c5-4bd3-8798-5ef45b63623d",
+        "number" : 0,
+        "content" : "while ( ties <= 0 || ties >= win || ties >= totalGames ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "42dbf7c6-6c94-42f8-8a69-1368a34ff3b4",
+      "line" : {
+        "id" : "99b5c250-8b2e-499c-983b-87cc4759d096",
+        "number" : 20,
+        "content" : "\t\twhile ( ties < 0 || totalGames < (ties + wins) ) {",
+        "commentList" : [ "We need to validate the number that the user has entered and ask for a valid input as long as the user enters an invalid number. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the number that the user entered is an invalid number.<br><br>The input is an invalid number if it is outside the valid range, that is when the number of games tied is negative or the total number of games is less than the number of games won and tied put together.", "The body of the while loop is repeated as long as the user enters an integer that is negative (less than zero) or when the total number of games is less than the number of games won and tied put together. The loop terminates when the loop condition evaluates to false, that is when the user enters a non-negative number such that total number of games is greater than or equal to the ties and wins put together.<br><br>Note that the logical or operator is true if one or the other or both operands are true." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need to validate the number that the user has entered and ask for a valid input as long as the user enters an invalid number. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the number that the user entered is an invalid number.<br><br>The input is an invalid number if it is outside the valid range, that is when the number of games tied is negative or the total number of games is less than the number of games won and tied put together.", "The body of the while loop is repeated as long as the user enters an integer that is negative (less than zero) or when the total number of games is less than the number of games won and tied put together. The loop terminates when the loop condition evaluates to false, that is when the user enters a non-negative number such that total number of games is greater than or equal to the ties and wins put together.<br><br>Note that the logical or operator is true if one or the other or both operands are true." ]
+    }, {
+      "id" : "eec2c9a5-ece7-467f-952e-68edb6a1423c",
+      "line" : {
+        "id" : "77aaaed1-e3e7-45e2-aa43-1eee05b104e5",
+        "number" : 26,
+        "content" : "\t\tdouble ratio = (double) ( wins + ties / 2) / totalGames;",
+        "commentList" : [ "We need to calculate the winning percentage by taking into account both ties and wins. Ties are counted as half wins. Therefore, we need to divide the sum of the number of games won and ties halved by the total number of games played. We store the result of the division into variable ratio.<br><br>Notice that we need to perform an integer division to obtain the value of ties halved. On the other hand, when we divide the sum of wins and ties halved by total games we need to perform a real division; thus, we need to cast one of the operands of the division to a floating-point data type like double.", "Notice that ties / 2 results in an int because both operands of the division are integer and dividing int by an int results in an int. Also, after casting the sum of the wins and ties halved to double, the value of totalGames will be promoted to a floating-point value automatically, before the division takes place; thus, the division produces a floating-point result for the ratio." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need to calculate the winning percentage by taking into account both ties and wins. Ties are counted as half wins. Therefore, we need to divide the sum of the number of games won and ties halved by the total number of games played. We store the result of the division into variable ratio.<br><br>Notice that we need to perform an integer division to obtain the value of ties halved. On the other hand, when we divide the sum of wins and ties halved by total games we need to perform a real division; thus, we need to cast one of the operands of the division to a floating-point data type like double.", "Notice that ties / 2 results in an int because both operands of the division are integer and dividing int by an int results in an int. Also, after casting the sum of the wins and ties halved to double, the value of totalGames will be promoted to a floating-point value automatically, before the division takes place; thus, the division produces a floating-point result for the ratio." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "e58dacce-e8d1-4bb7-81f7-37b5e9d1008c",
+      "alternativeTileIds" : "77aaaed1-e3e7-45e2-aa43-1eee05b104e5,08804fbd-0be7-44a3-b10c-653110fbbb56",
+      "output" : "/JWinPercentageWonEqual.java:24: error: <identifier> expected\n\t\tscan.close();\n\t\t          ^\n/JWinPercentageWonEqual.java:28: error: <identifier> expected\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                  ^\n/JWinPercentageWonEqual.java:28: error: illegal start of type\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                   ^\n/JWinPercentageWonEqual.java:28: error: ')' expected\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                                        ^\n/JWinPercentageWonEqual.java:28: error: ';' expected\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                                          ^\n/JWinPercentageWonEqual.java:28: error: illegal start of type\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                                              ^\n/JWinPercentageWonEqual.java:28: error: <identifier> expected\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                                                           ^\n/JWinPercentageWonEqual.java:28: error: ';' expected\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                                                            ^\n/JWinPercentageWonEqual.java:30: error: class, interface, or enum expected\n}\n^\n9 errors\n",
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "6dd8e2de-ace2-4983-b73e-c3df4c353aea",
+      "alternativeTileIds" : "08804fbd-0be7-44a3-b10c-653110fbbb56,77aaaed1-e3e7-45e2-aa43-1eee05b104e5",
+      "output" : "/JWinPercentageWonEqual.java:24: error: <identifier> expected\n\t\tscan.close();\n\t\t          ^\n/JWinPercentageWonEqual.java:28: error: <identifier> expected\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                  ^\n/JWinPercentageWonEqual.java:28: error: illegal start of type\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                   ^\n/JWinPercentageWonEqual.java:28: error: ')' expected\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                                        ^\n/JWinPercentageWonEqual.java:28: error: ';' expected\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                                          ^\n/JWinPercentageWonEqual.java:28: error: illegal start of type\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                                              ^\n/JWinPercentageWonEqual.java:28: error: <identifier> expected\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                                                           ^\n/JWinPercentageWonEqual.java:28: error: ';' expected\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                                                            ^\n/JWinPercentageWonEqual.java:30: error: class, interface, or enum expected\n}\n^\n9 errors\n",
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "6339f5ed-a5d8-4653-910f-a0cc1189cc3d",
+      "alternativeTileIds" : "77aaaed1-e3e7-45e2-aa43-1eee05b104e5,4f15482b-d68e-44de-811b-d561cb904fca",
+      "output" : "/JWinPercentageWonEqual.java:24: error: <identifier> expected\n\t\tscan.close();\n\t\t          ^\n/JWinPercentageWonEqual.java:28: error: <identifier> expected\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                  ^\n/JWinPercentageWonEqual.java:28: error: illegal start of type\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                   ^\n/JWinPercentageWonEqual.java:28: error: ')' expected\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                                        ^\n/JWinPercentageWonEqual.java:28: error: ';' expected\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                                          ^\n/JWinPercentageWonEqual.java:28: error: illegal start of type\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                                              ^\n/JWinPercentageWonEqual.java:28: error: <identifier> expected\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                                                           ^\n/JWinPercentageWonEqual.java:28: error: ';' expected\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                                                            ^\n/JWinPercentageWonEqual.java:30: error: class, interface, or enum expected\n}\n^\n9 errors\n",
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "a20c0f8a-73b7-4bed-8085-0e30758e4713",
+      "alternativeTileIds" : "4f15482b-d68e-44de-811b-d561cb904fca,77aaaed1-e3e7-45e2-aa43-1eee05b104e5",
+      "output" : "/JWinPercentageWonEqual.java:24: error: <identifier> expected\n\t\tscan.close();\n\t\t          ^\n/JWinPercentageWonEqual.java:28: error: <identifier> expected\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                  ^\n/JWinPercentageWonEqual.java:28: error: illegal start of type\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                   ^\n/JWinPercentageWonEqual.java:28: error: ')' expected\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                                        ^\n/JWinPercentageWonEqual.java:28: error: ';' expected\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                                          ^\n/JWinPercentageWonEqual.java:28: error: illegal start of type\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                                              ^\n/JWinPercentageWonEqual.java:28: error: <identifier> expected\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                                                           ^\n/JWinPercentageWonEqual.java:28: error: ';' expected\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                                                            ^\n/JWinPercentageWonEqual.java:30: error: class, interface, or enum expected\n}\n^\n9 errors\n",
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "b6642823-b46e-4163-bffd-97574ccae3f0",
+      "alternativeTileIds" : "08804fbd-0be7-44a3-b10c-653110fbbb56,4f15482b-d68e-44de-811b-d561cb904fca",
+      "output" : "/JWinPercentageWonEqual.java:24: error: <identifier> expected\n\t\tscan.close();\n\t\t          ^\n/JWinPercentageWonEqual.java:28: error: <identifier> expected\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                  ^\n/JWinPercentageWonEqual.java:28: error: illegal start of type\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                   ^\n/JWinPercentageWonEqual.java:28: error: ')' expected\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                                        ^\n/JWinPercentageWonEqual.java:28: error: ';' expected\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                                          ^\n/JWinPercentageWonEqual.java:28: error: illegal start of type\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                                              ^\n/JWinPercentageWonEqual.java:28: error: <identifier> expected\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                                                           ^\n/JWinPercentageWonEqual.java:28: error: ';' expected\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                                                            ^\n/JWinPercentageWonEqual.java:30: error: class, interface, or enum expected\n}\n^\n9 errors\n",
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "0907112a-2da7-41c3-9f3d-132d8e80e722",
+      "alternativeTileIds" : "4f15482b-d68e-44de-811b-d561cb904fca,08804fbd-0be7-44a3-b10c-653110fbbb56",
+      "output" : "/JWinPercentageWonEqual.java:24: error: <identifier> expected\n\t\tscan.close();\n\t\t          ^\n/JWinPercentageWonEqual.java:28: error: <identifier> expected\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                  ^\n/JWinPercentageWonEqual.java:28: error: illegal start of type\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                   ^\n/JWinPercentageWonEqual.java:28: error: ')' expected\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                                        ^\n/JWinPercentageWonEqual.java:28: error: ';' expected\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                                          ^\n/JWinPercentageWonEqual.java:28: error: illegal start of type\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                                              ^\n/JWinPercentageWonEqual.java:28: error: <identifier> expected\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                                                           ^\n/JWinPercentageWonEqual.java:28: error: ';' expected\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                                                            ^\n/JWinPercentageWonEqual.java:30: error: class, interface, or enum expected\n}\n^\n9 errors\n",
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "71effd08-1ebd-4809-b752-88890db55912",
+      "alternativeTileIds" : "77aaaed1-e3e7-45e2-aa43-1eee05b104e5,27fab819-ebae-439a-83c6-c3d11cb33749",
+      "output" : "/JWinPercentageWonEqual.java:24: error: <identifier> expected\n\t\tscan.close();\n\t\t          ^\n/JWinPercentageWonEqual.java:26: error: illegal start of type\nwhile ( ties <= 0 || ties >= totalGames ) {\n^\n/JWinPercentageWonEqual.java:26: error: <identifier> expected\nwhile ( ties <= 0 || ties >= totalGames ) {\n            ^\n/JWinPercentageWonEqual.java:26: error: ';' expected\nwhile ( ties <= 0 || ties >= totalGames ) {\n               ^\n/JWinPercentageWonEqual.java:26: error: illegal start of type\nwhile ( ties <= 0 || ties >= totalGames ) {\n                  ^\n/JWinPercentageWonEqual.java:26: error: ';' expected\nwhile ( ties <= 0 || ties >= totalGames ) {\n                         ^\n/JWinPercentageWonEqual.java:26: error: <identifier> expected\nwhile ( ties <= 0 || ties >= totalGames ) {\n                                       ^\n7 errors\n",
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "f01e9bb4-f4ca-469e-a3d1-8fed5ac9c38b",
+      "alternativeTileIds" : "27fab819-ebae-439a-83c6-c3d11cb33749,77aaaed1-e3e7-45e2-aa43-1eee05b104e5",
+      "output" : "Enter the number of games that the sports team won in the tournament: \nEnter the number of games that the sports team won in the tournament: \nEnter the number of games that the sports team won in the tournament: \nEnter the number of games that the sports team won in the tournament: \nEnter the number of games tied: \nWinning percentage:0.75\n",
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "a5a417bd-5bb0-439d-b330-d357544be79c",
+      "alternativeTileIds" : "08804fbd-0be7-44a3-b10c-653110fbbb56,27fab819-ebae-439a-83c6-c3d11cb33749",
+      "output" : "/JWinPercentageWonEqual.java:24: error: <identifier> expected\n\t\tscan.close();\n\t\t          ^\n/JWinPercentageWonEqual.java:26: error: illegal start of type\nwhile ( ties <= 0 || ties >= totalGames ) {\n^\n/JWinPercentageWonEqual.java:26: error: <identifier> expected\nwhile ( ties <= 0 || ties >= totalGames ) {\n            ^\n/JWinPercentageWonEqual.java:26: error: ';' expected\nwhile ( ties <= 0 || ties >= totalGames ) {\n               ^\n/JWinPercentageWonEqual.java:26: error: illegal start of type\nwhile ( ties <= 0 || ties >= totalGames ) {\n                  ^\n/JWinPercentageWonEqual.java:26: error: ';' expected\nwhile ( ties <= 0 || ties >= totalGames ) {\n                         ^\n/JWinPercentageWonEqual.java:26: error: <identifier> expected\nwhile ( ties <= 0 || ties >= totalGames ) {\n                                       ^\n7 errors\n",
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "5116a257-212e-4b96-a68e-22fec56d7fde",
+      "alternativeTileIds" : "27fab819-ebae-439a-83c6-c3d11cb33749,08804fbd-0be7-44a3-b10c-653110fbbb56",
+      "output" : "Enter the number of games that the sports team won in the tournament: \nEnter the number of games that the sports team won in the tournament: \nEnter the number of games that the sports team won in the tournament: \nEnter the number of games that the sports team won in the tournament: \nEnter the number of games tied: \nWinning percentage:1\n",
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "a5108943-d59a-41fe-a32b-69be5deaf918",
+      "alternativeTileIds" : "4f15482b-d68e-44de-811b-d561cb904fca,27fab819-ebae-439a-83c6-c3d11cb33749",
+      "output" : "/JWinPercentageWonEqual.java:24: error: <identifier> expected\n\t\tscan.close();\n\t\t          ^\n/JWinPercentageWonEqual.java:26: error: illegal start of type\nwhile ( ties <= 0 || ties >= totalGames ) {\n^\n/JWinPercentageWonEqual.java:26: error: <identifier> expected\nwhile ( ties <= 0 || ties >= totalGames ) {\n            ^\n/JWinPercentageWonEqual.java:26: error: ';' expected\nwhile ( ties <= 0 || ties >= totalGames ) {\n               ^\n/JWinPercentageWonEqual.java:26: error: illegal start of type\nwhile ( ties <= 0 || ties >= totalGames ) {\n                  ^\n/JWinPercentageWonEqual.java:26: error: ';' expected\nwhile ( ties <= 0 || ties >= totalGames ) {\n                         ^\n/JWinPercentageWonEqual.java:26: error: <identifier> expected\nwhile ( ties <= 0 || ties >= totalGames ) {\n                                       ^\n7 errors\n",
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "1234d28c-a992-4874-a63f-f25309152c19",
+      "alternativeTileIds" : "27fab819-ebae-439a-83c6-c3d11cb33749,4f15482b-d68e-44de-811b-d561cb904fca",
+      "output" : "Enter the number of games that the sports team won in the tournament: \nEnter the number of games that the sports team won in the tournament: \nEnter the number of games that the sports team won in the tournament: \nEnter the number of games that the sports team won in the tournament: \nEnter the number of games tied: \nWinning percentage:0\n",
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "f42ff207-ea88-4246-9d5d-70be16b3bfa3",
+      "alternativeTileIds" : "77aaaed1-e3e7-45e2-aa43-1eee05b104e5,99b5c250-8b2e-499c-983b-87cc4759d096",
+      "output" : "/JWinPercentageWonEqual.java:24: error: <identifier> expected\n\t\tscan.close();\n\t\t          ^\n/JWinPercentageWonEqual.java:26: error: illegal start of type\n\t\twhile ( ties < 0 || totalGames < (ties + wins) ) {\n\t\t^\n/JWinPercentageWonEqual.java:26: error: illegal start of type\n\t\twhile ( ties < 0 || totalGames < (ties + wins) ) {\n\t\t               ^\n/JWinPercentageWonEqual.java:26: error: <identifier> expected\n\t\twhile ( ties < 0 || totalGames < (ties + wins) ) {\n\t\t                ^\n/JWinPercentageWonEqual.java:26: error: ')' expected\n\t\twhile ( ties < 0 || totalGames < (ties + wins) ) {\n\t\t                   ^\n/JWinPercentageWonEqual.java:26: error: ';' expected\n\t\twhile ( ties < 0 || totalGames < (ties + wins) ) {\n\t\t                              ^\n/JWinPercentageWonEqual.java:26: error: illegal start of type\n\t\twhile ( ties < 0 || totalGames < (ties + wins) ) {\n\t\t                                 ^\n/JWinPercentageWonEqual.java:26: error: ';' expected\n\t\twhile ( ties < 0 || totalGames < (ties + wins) ) {\n\t\t                                      ^\n/JWinPercentageWonEqual.java:26: error: <identifier> expected\n\t\twhile ( ties < 0 || totalGames < (ties + wins) ) {\n\t\t                                             ^\n/JWinPercentageWonEqual.java:26: error: illegal start of type\n\t\twhile ( ties < 0 || totalGames < (ties + wins) ) {\n\t\t                                               ^\n/JWinPercentageWonEqual.java:26: error: <identifier> expected\n\t\twhile ( ties < 0 || totalGames < (ties + wins) ) {\n\t\t                                                ^\n/JWinPercentageWonEqual.java:26: error: ';' expected\n\t\twhile ( ties < 0 || totalGames < (ties + wins) ) {\n\t\t                                                  ^\n/JWinPercentageWonEqual.java:27: error: <identifier> expected\n\t\tDecimalFormat fmt = new DecimalFormat(\"0.###\");\n\t\t                 ^\n/JWinPercentageWonEqual.java:28: error: <identifier> expected\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                  ^\n/JWinPercentageWonEqual.java:28: error: illegal start of type\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                   ^\n/JWinPercentageWonEqual.java:28: error: ')' expected\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                                        ^\n/JWinPercentageWonEqual.java:28: error: ';' expected\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                                          ^\n/JWinPercentageWonEqual.java:28: error: illegal start of type\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                                              ^\n/JWinPercentageWonEqual.java:28: error: <identifier> expected\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                                                           ^\n/JWinPercentageWonEqual.java:28: error: ';' expected\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                                                            ^\n/JWinPercentageWonEqual.java:30: error: class, interface, or enum expected\n}\n^\n21 errors\n",
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "0cde7cb9-77c4-4cbf-8276-49d3aeeea442",
+      "alternativeTileIds" : "08804fbd-0be7-44a3-b10c-653110fbbb56,99b5c250-8b2e-499c-983b-87cc4759d096",
+      "output" : "/JWinPercentageWonEqual.java:24: error: <identifier> expected\n\t\tscan.close();\n\t\t          ^\n/JWinPercentageWonEqual.java:26: error: illegal start of type\n\t\twhile ( ties < 0 || totalGames < (ties + wins) ) {\n\t\t^\n/JWinPercentageWonEqual.java:26: error: illegal start of type\n\t\twhile ( ties < 0 || totalGames < (ties + wins) ) {\n\t\t               ^\n/JWinPercentageWonEqual.java:26: error: <identifier> expected\n\t\twhile ( ties < 0 || totalGames < (ties + wins) ) {\n\t\t                ^\n/JWinPercentageWonEqual.java:26: error: ')' expected\n\t\twhile ( ties < 0 || totalGames < (ties + wins) ) {\n\t\t                   ^\n/JWinPercentageWonEqual.java:26: error: ';' expected\n\t\twhile ( ties < 0 || totalGames < (ties + wins) ) {\n\t\t                              ^\n/JWinPercentageWonEqual.java:26: error: illegal start of type\n\t\twhile ( ties < 0 || totalGames < (ties + wins) ) {\n\t\t                                 ^\n/JWinPercentageWonEqual.java:26: error: ';' expected\n\t\twhile ( ties < 0 || totalGames < (ties + wins) ) {\n\t\t                                      ^\n/JWinPercentageWonEqual.java:26: error: <identifier> expected\n\t\twhile ( ties < 0 || totalGames < (ties + wins) ) {\n\t\t                                             ^\n/JWinPercentageWonEqual.java:26: error: illegal start of type\n\t\twhile ( ties < 0 || totalGames < (ties + wins) ) {\n\t\t                                               ^\n/JWinPercentageWonEqual.java:26: error: <identifier> expected\n\t\twhile ( ties < 0 || totalGames < (ties + wins) ) {\n\t\t                                                ^\n/JWinPercentageWonEqual.java:26: error: ';' expected\n\t\twhile ( ties < 0 || totalGames < (ties + wins) ) {\n\t\t                                                  ^\n/JWinPercentageWonEqual.java:27: error: <identifier> expected\n\t\tDecimalFormat fmt = new DecimalFormat(\"0.###\");\n\t\t                 ^\n/JWinPercentageWonEqual.java:28: error: <identifier> expected\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                  ^\n/JWinPercentageWonEqual.java:28: error: illegal start of type\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                   ^\n/JWinPercentageWonEqual.java:28: error: ')' expected\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                                        ^\n/JWinPercentageWonEqual.java:28: error: ';' expected\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                                          ^\n/JWinPercentageWonEqual.java:28: error: illegal start of type\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                                              ^\n/JWinPercentageWonEqual.java:28: error: <identifier> expected\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                                                           ^\n/JWinPercentageWonEqual.java:28: error: ';' expected\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                                                            ^\n/JWinPercentageWonEqual.java:30: error: class, interface, or enum expected\n}\n^\n21 errors\n",
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "d3c58f1e-9dfe-4563-acb2-d23bdcf0f612",
+      "alternativeTileIds" : "99b5c250-8b2e-499c-983b-87cc4759d096,08804fbd-0be7-44a3-b10c-653110fbbb56",
+      "output" : "Enter the number of games that the sports team won in the tournament: \nEnter the number of games that the sports team won in the tournament: \nEnter the number of games that the sports team won in the tournament: \nEnter the number of games that the sports team won in the tournament: \nEnter the number of games tied: \nEnter the number of games tied: \nWinning percentage:0\n",
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "334e93a3-f4bd-4cb8-aa02-e8ce51ef5da5",
+      "alternativeTileIds" : "4f15482b-d68e-44de-811b-d561cb904fca,99b5c250-8b2e-499c-983b-87cc4759d096",
+      "output" : "/JWinPercentageWonEqual.java:24: error: <identifier> expected\n\t\tscan.close();\n\t\t          ^\n/JWinPercentageWonEqual.java:26: error: illegal start of type\n\t\twhile ( ties < 0 || totalGames < (ties + wins) ) {\n\t\t^\n/JWinPercentageWonEqual.java:26: error: illegal start of type\n\t\twhile ( ties < 0 || totalGames < (ties + wins) ) {\n\t\t               ^\n/JWinPercentageWonEqual.java:26: error: <identifier> expected\n\t\twhile ( ties < 0 || totalGames < (ties + wins) ) {\n\t\t                ^\n/JWinPercentageWonEqual.java:26: error: ')' expected\n\t\twhile ( ties < 0 || totalGames < (ties + wins) ) {\n\t\t                   ^\n/JWinPercentageWonEqual.java:26: error: ';' expected\n\t\twhile ( ties < 0 || totalGames < (ties + wins) ) {\n\t\t                              ^\n/JWinPercentageWonEqual.java:26: error: illegal start of type\n\t\twhile ( ties < 0 || totalGames < (ties + wins) ) {\n\t\t                                 ^\n/JWinPercentageWonEqual.java:26: error: ';' expected\n\t\twhile ( ties < 0 || totalGames < (ties + wins) ) {\n\t\t                                      ^\n/JWinPercentageWonEqual.java:26: error: <identifier> expected\n\t\twhile ( ties < 0 || totalGames < (ties + wins) ) {\n\t\t                                             ^\n/JWinPercentageWonEqual.java:26: error: illegal start of type\n\t\twhile ( ties < 0 || totalGames < (ties + wins) ) {\n\t\t                                               ^\n/JWinPercentageWonEqual.java:26: error: <identifier> expected\n\t\twhile ( ties < 0 || totalGames < (ties + wins) ) {\n\t\t                                                ^\n/JWinPercentageWonEqual.java:26: error: ';' expected\n\t\twhile ( ties < 0 || totalGames < (ties + wins) ) {\n\t\t                                                  ^\n/JWinPercentageWonEqual.java:27: error: <identifier> expected\n\t\tDecimalFormat fmt = new DecimalFormat(\"0.###\");\n\t\t                 ^\n/JWinPercentageWonEqual.java:28: error: <identifier> expected\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                  ^\n/JWinPercentageWonEqual.java:28: error: illegal start of type\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                   ^\n/JWinPercentageWonEqual.java:28: error: ')' expected\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                                        ^\n/JWinPercentageWonEqual.java:28: error: ';' expected\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                                          ^\n/JWinPercentageWonEqual.java:28: error: illegal start of type\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                                              ^\n/JWinPercentageWonEqual.java:28: error: <identifier> expected\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                                                           ^\n/JWinPercentageWonEqual.java:28: error: ';' expected\n\t\tSystem.out.println(\"Winning percentage:\" + fmt.format(ratio));\n\t\t                                                            ^\n/JWinPercentageWonEqual.java:30: error: class, interface, or enum expected\n}\n^\n21 errors\n",
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "e776aa50-952e-44da-a112-2b2651e8ebd9",
+      "alternativeTileIds" : "99b5c250-8b2e-499c-983b-87cc4759d096,4f15482b-d68e-44de-811b-d561cb904fca",
+      "output" : "Enter the number of games that the sports team won in the tournament: \nEnter the number of games that the sports team won in the tournament: \nEnter the number of games that the sports team won in the tournament: \nEnter the number of games that the sports team won in the tournament: \nEnter the number of games tied: \nEnter the number of games tied: \nWinning percentage:0\n",
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "c275f69f-e7cd-41d8-975b-9299bd19d2f4",
+      "alternativeTileIds" : "27fab819-ebae-439a-83c6-c3d11cb33749,99b5c250-8b2e-499c-983b-87cc4759d096",
+      "output" : "/JWinPercentageWonEqual.java:30: error: reached end of file while parsing\n}\n ^\n1 error\n",
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "8ea5cde5-5acd-48a6-8c12-4ccfaa2e7a80",
+      "alternativeTileIds" : "99b5c250-8b2e-499c-983b-87cc4759d096,27fab819-ebae-439a-83c6-c3d11cb33749",
+      "output" : "/JWinPercentageWonEqual.java:30: error: reached end of file while parsing\n}\n ^\n1 error\n",
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "9196366c-5811-4f00-9ee8-1a0fa2877d9c",
+      "alternativeTileIds" : "77aaaed1-e3e7-45e2-aa43-1eee05b104e5,b4da9cdc-d3c5-4bd3-8798-5ef45b63623d",
+      "output" : "/JWinPercentageWonEqual.java:24: error: <identifier> expected\n\t\tscan.close();\n\t\t          ^\n/JWinPercentageWonEqual.java:26: error: illegal start of type\nwhile ( ties <= 0 || ties >= win || ties >= totalGames ) {\n^\n/JWinPercentageWonEqual.java:26: error: <identifier> expected\nwhile ( ties <= 0 || ties >= win || ties >= totalGames ) {\n            ^\n/JWinPercentageWonEqual.java:26: error: ';' expected\nwhile ( ties <= 0 || ties >= win || ties >= totalGames ) {\n               ^\n/JWinPercentageWonEqual.java:26: error: illegal start of type\nwhile ( ties <= 0 || ties >= win || ties >= totalGames ) {\n                  ^\n/JWinPercentageWonEqual.java:26: error: ';' expected\nwhile ( ties <= 0 || ties >= win || ties >= totalGames ) {\n                         ^\n/JWinPercentageWonEqual.java:26: error: <identifier> expected\nwhile ( ties <= 0 || ties >= win || ties >= totalGames ) {\n                                ^\n/JWinPercentageWonEqual.java:26: error: <identifier> expected\nwhile ( ties <= 0 || ties >= win || ties >= totalGames ) {\n                                        ^\n/JWinPercentageWonEqual.java:26: error: <identifier> expected\nwhile ( ties <= 0 || ties >= win || ties >= totalGames ) {\n                                                      ^\n9 errors\n",
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "7ca58f77-ce07-4e45-921f-7be02763368c",
+      "alternativeTileIds" : "b4da9cdc-d3c5-4bd3-8798-5ef45b63623d,77aaaed1-e3e7-45e2-aa43-1eee05b104e5",
+      "output" : "/JWinPercentageWonEqual.java:20: error: cannot find symbol\nwhile ( ties <= 0 || ties >= win || ties >= totalGames ) {\n                             ^\n  symbol:   variable win\n  location: class JWinPercentageWonEqual\n1 error\n",
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "72fc3442-9651-4d11-a19a-3b62b0186522",
+      "alternativeTileIds" : "08804fbd-0be7-44a3-b10c-653110fbbb56,b4da9cdc-d3c5-4bd3-8798-5ef45b63623d",
+      "output" : "/JWinPercentageWonEqual.java:24: error: <identifier> expected\n\t\tscan.close();\n\t\t          ^\n/JWinPercentageWonEqual.java:26: error: illegal start of type\nwhile ( ties <= 0 || ties >= win || ties >= totalGames ) {\n^\n/JWinPercentageWonEqual.java:26: error: <identifier> expected\nwhile ( ties <= 0 || ties >= win || ties >= totalGames ) {\n            ^\n/JWinPercentageWonEqual.java:26: error: ';' expected\nwhile ( ties <= 0 || ties >= win || ties >= totalGames ) {\n               ^\n/JWinPercentageWonEqual.java:26: error: illegal start of type\nwhile ( ties <= 0 || ties >= win || ties >= totalGames ) {\n                  ^\n/JWinPercentageWonEqual.java:26: error: ';' expected\nwhile ( ties <= 0 || ties >= win || ties >= totalGames ) {\n                         ^\n/JWinPercentageWonEqual.java:26: error: <identifier> expected\nwhile ( ties <= 0 || ties >= win || ties >= totalGames ) {\n                                ^\n/JWinPercentageWonEqual.java:26: error: <identifier> expected\nwhile ( ties <= 0 || ties >= win || ties >= totalGames ) {\n                                        ^\n/JWinPercentageWonEqual.java:26: error: <identifier> expected\nwhile ( ties <= 0 || ties >= win || ties >= totalGames ) {\n                                                      ^\n9 errors\n",
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "44b99dab-b3a3-4998-82b6-d63cb6180b3d",
+      "alternativeTileIds" : "b4da9cdc-d3c5-4bd3-8798-5ef45b63623d,08804fbd-0be7-44a3-b10c-653110fbbb56",
+      "output" : "/JWinPercentageWonEqual.java:20: error: cannot find symbol\nwhile ( ties <= 0 || ties >= win || ties >= totalGames ) {\n                             ^\n  symbol:   variable win\n  location: class JWinPercentageWonEqual\n1 error\n",
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "41111a6f-3d30-40a6-be45-2d41f4a3d720",
+      "alternativeTileIds" : "4f15482b-d68e-44de-811b-d561cb904fca,b4da9cdc-d3c5-4bd3-8798-5ef45b63623d",
+      "output" : "/JWinPercentageWonEqual.java:24: error: <identifier> expected\n\t\tscan.close();\n\t\t          ^\n/JWinPercentageWonEqual.java:26: error: illegal start of type\nwhile ( ties <= 0 || ties >= win || ties >= totalGames ) {\n^\n/JWinPercentageWonEqual.java:26: error: <identifier> expected\nwhile ( ties <= 0 || ties >= win || ties >= totalGames ) {\n            ^\n/JWinPercentageWonEqual.java:26: error: ';' expected\nwhile ( ties <= 0 || ties >= win || ties >= totalGames ) {\n               ^\n/JWinPercentageWonEqual.java:26: error: illegal start of type\nwhile ( ties <= 0 || ties >= win || ties >= totalGames ) {\n                  ^\n/JWinPercentageWonEqual.java:26: error: ';' expected\nwhile ( ties <= 0 || ties >= win || ties >= totalGames ) {\n                         ^\n/JWinPercentageWonEqual.java:26: error: <identifier> expected\nwhile ( ties <= 0 || ties >= win || ties >= totalGames ) {\n                                ^\n/JWinPercentageWonEqual.java:26: error: <identifier> expected\nwhile ( ties <= 0 || ties >= win || ties >= totalGames ) {\n                                        ^\n/JWinPercentageWonEqual.java:26: error: <identifier> expected\nwhile ( ties <= 0 || ties >= win || ties >= totalGames ) {\n                                                      ^\n9 errors\n",
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "930caae5-5215-46d5-bc99-6506a3cc44a5",
+      "alternativeTileIds" : "b4da9cdc-d3c5-4bd3-8798-5ef45b63623d,4f15482b-d68e-44de-811b-d561cb904fca",
+      "output" : "/JWinPercentageWonEqual.java:20: error: cannot find symbol\nwhile ( ties <= 0 || ties >= win || ties >= totalGames ) {\n                             ^\n  symbol:   variable win\n  location: class JWinPercentageWonEqual\n1 error\n",
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "dfc8c3bc-0285-4edb-ab18-96f0a86839b5",
+      "alternativeTileIds" : "27fab819-ebae-439a-83c6-c3d11cb33749,b4da9cdc-d3c5-4bd3-8798-5ef45b63623d",
+      "output" : "/JWinPercentageWonEqual.java:30: error: reached end of file while parsing\n}\n ^\n1 error\n",
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "f30596b6-0ced-4f11-b71c-793c9dc9618c",
+      "alternativeTileIds" : "b4da9cdc-d3c5-4bd3-8798-5ef45b63623d,27fab819-ebae-439a-83c6-c3d11cb33749",
+      "output" : "/JWinPercentageWonEqual.java:30: error: reached end of file while parsing\n}\n ^\n1 error\n",
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "260f8037-2aa2-4230-a63e-45c9286e8f2c",
+      "alternativeTileIds" : "99b5c250-8b2e-499c-983b-87cc4759d096,b4da9cdc-d3c5-4bd3-8798-5ef45b63623d",
+      "output" : "/JWinPercentageWonEqual.java:30: error: reached end of file while parsing\n}\n ^\n1 error\n",
+      "userInput" : "-1 13 15 5 8 6"
+    }, {
+      "id" : "661dc411-8205-446b-a212-ca38a443afaf",
+      "alternativeTileIds" : "b4da9cdc-d3c5-4bd3-8798-5ef45b63623d,99b5c250-8b2e-499c-983b-87cc4759d096",
+      "output" : "/JWinPercentageWonEqual.java:30: error: reached end of file while parsing\n}\n ^\n1 error\n",
+      "userInput" : "-1 13 15 5 8 6"
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

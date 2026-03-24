@@ -1,0 +1,82 @@
+{
+  "id" : "3e4ff00b-2599-407b-9f38-51c77f3b72b3",
+  "language" : "JAVA",
+  "activityName" : "csedpad.17.ClassesObjects.ClassExample3.classesandobjects_1",
+  "activityGoals" : [ {
+    "id" : "4dced589-dc5e-4183-b2a9-ed1ecafb0924",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.17.ClassesObjects.ClassExample3.classesandobjects_1",
+    "fileName" : "Groceries.java",
+    "goalDescription" : "This program is about creating a class named Courses with static and instance method that prints out the ways to get the groceries",
+    "correctOutput" : "/Groceries.java:1: error: class Courses is public, should be declared in a file named Courses.java\npublic class Courses {\n       ^\n1 error\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "cca0c024-97d8-45ed-a07f-3b3263cce1db",
+      "number" : 1,
+      "content" : "public class Courses {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9567c2f8-16cf-4b43-9ae0-2860a6ab036d",
+      "number" : 2,
+      "content" : "//Create static method.",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "af95a005-f2ad-49eb-b7a5-8ab740ffa5d3",
+      "number" : 3,
+      "content" : "\tstatic void onlineGroceries() {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "1c931b8f-b32f-451f-bb85-b1dba741b044",
+      "number" : 4,
+      "content" : "\t\tSystem.out.println(\"There are numerous online sites and third parties you can use where you just need to order and pay for the groceries online and will show up at your door step without needing to head out for it.\");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9f83e79e-6994-4d21-ba93-fa38e50457b4",
+      "number" : 5,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "21f9589f-8846-4a4c-9705-e2eb7621f7fb",
+      "number" : 6,
+      "content" : "//Create instance method.",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "ec8bb441-9ae2-4953-b894-b78fda0d2567",
+      "number" : 7,
+      "content" : "\tpublic void otherGroceries() {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "ee72f38a-3a5d-4420-81fc-88b5dfbe3525",
+      "number" : 8,
+      "content" : "\t\tSystem.out.println(\"The other way around is by your car or a Cab or Uber and oicking up the groceries by yourself or the other easy way is you can schedule a pickup for that. So, the extra thing here is you need to get to the store for the groceries.\");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "791b42b6-93f2-492e-80d0-9c20077bec7f",
+      "number" : 9,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "f72ddb9e-ff05-46d7-ae58-4acdcc9a2a65",
+      "number" : 10,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

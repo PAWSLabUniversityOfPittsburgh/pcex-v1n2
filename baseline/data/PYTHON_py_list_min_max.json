@@ -1,0 +1,515 @@
+{
+  "id" : "d6be0f47-c2cf-4ac4-824e-f2d71f102690",
+  "language" : "PYTHON",
+  "activityName" : "py_list_min_max",
+  "activityGoals" : [ {
+    "id" : "51fd9ad3-c73c-4cfe-8faf-6eec8fb8210f",
+    "name" : "Finding the Maximum Value in a List",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_list_min_max",
+    "fileName" : "py_list_max.py",
+    "goalDescription" : "Write a program that finds the maximum value in a list.",
+    "correctOutput" : "Maximum value: 95",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "64b02fdc-dab1-4d52-ba7f-ced329abea94",
+      "number" : 1,
+      "content" : "#Step 1: Define and initialize the list",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f0eefb0c-b9e7-4546-8d4c-a84fe8084760",
+      "number" : 2,
+      "content" : "values = [5, 8, 4, 78, 95, 12, 1, 0, 6, 35, 46]",
+      "commentList" : [ "We define the list referred by variable values to hold specified numbers. We initialize the list by separating elements with a comma and enclosing the collection in square brackets [ ]." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "4e441b3d-897c-4619-820d-a06bd0cb17c0",
+      "number" : 3,
+      "content" : "#Step 2: Set the first value to be the maximum value so far.",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "420f2d23-6a2b-41e4-8ab4-608e05e8f79b",
+      "number" : 4,
+      "content" : "max_value = values[0]",
+      "commentList" : [ "We need variable max_value to store the maximum value of the list. We initialize this variable by the first value in the list because we initially assume that the first value is the maximum." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6734d2f9-4999-4149-bf14-b1f86f66ecaa",
+      "number" : 5,
+      "content" : "#Step 3: Iterate through the remaining values in the list and decide which one is the maximum value ",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "22a45833-6cc4-45a9-8ab3-0c1cdd6eb434",
+      "number" : 6,
+      "content" : "for i in range(1, len(values)): ",
+      "commentList" : [ "We use a for loop to iterate over the remaining list indexes and searching for the maximum value. We need the remaining list indexes to start at 1 with every integer number up to but not including the list length. We get this sequence by calling the range(1,len(values)) function.", "Note that the loop starts at 1 because we already checked the value at the index 0 of the list when initializing the variable max_value. Also, note that the function len(values) returns the number of the values in the list.", "Note that all statements inside the loop need to be indented with respect to the loop header." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "4de29937-b0c9-4de8-b25f-b419bff1b55a",
+      "number" : 7,
+      "content" : "    # Step 3.1: Determine if the element at index i is the maximum value so far",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "fefacf32-833d-40df-b186-f07e22dd4680",
+      "number" : 8,
+      "content" : "    if (values[i] > max_value):",
+      "commentList" : [ "We need to compare the value at the index i of the list with the maximum value stored in variable max_value. If the value at index i is larger than the maximum value, then we need to set the maximum value to the value of the element at index i.", "If the list value at index i is greater than the maximum value so far, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "00148a0f-7eb5-4aaf-b73a-f76bef0166f7",
+      "number" : 9,
+      "content" : "        max_value = values[i]",
+      "commentList" : [ "This statement sets the maximum value to the value of the element at index i of the list." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "61c422c7-ad73-4017-8d66-ce17bf2cdfc1",
+      "number" : 10,
+      "content" : "#Step 4: Print the maximum value in the list",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "5e85cc64-f4ad-47c5-aaad-b30feb7742a8",
+      "number" : 11,
+      "content" : "print(\"Maximum value:\", max_value)",
+      "commentList" : [ "This statement prints to the default standard output stream the text \"Maximum value:\" and the value of variable max_value.<br>The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "167004e9-4017-4083-be69-4151c88789ee",
+      "line" : {
+        "id" : "b2e3f725-02b6-4ff3-a57b-f455ab8cdd80",
+        "number" : 0,
+        "content" : "if (values[i] < max_value):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "26b0f31f-3041-4fad-8c97-f1707533b03c",
+      "line" : {
+        "id" : "d9ae56da-9225-46e9-9698-466a945ebd73",
+        "number" : 0,
+        "content" : "values[i] = max_value",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "0c1a55d7-96fe-43a7-9db2-120f8cc15d3b",
+      "line" : {
+        "id" : "44216ff4-ff8b-4fb8-a0dc-67331bddab5b",
+        "number" : 0,
+        "content" : "max_value = i",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "6c199075-429b-405a-b47b-06b0d467a39d",
+      "line" : {
+        "id" : "55a38b89-217c-4d0a-b3d1-1f738519cd06",
+        "number" : 0,
+        "content" : "if (values[i+1] > max_value):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "e16470a4-424f-46be-b1d2-8cfe064ce1e3",
+      "line" : {
+        "id" : "6d847469-5e5d-42b7-b49f-e8f8ede7c6bf",
+        "number" : 0,
+        "content" : "max_value = values[i+1]",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "b4092b14-8913-4efd-9fa8-0b68fdccbb36",
+      "line" : {
+        "id" : "fefacf32-833d-40df-b186-f07e22dd4680",
+        "number" : 8,
+        "content" : "    if (values[i] > max_value):",
+        "commentList" : [ "We need to compare the value at the index i of the list with the maximum value stored in variable max_value. If the value at index i is larger than the maximum value, then we need to set the maximum value to the value of the element at index i.", "If the list value at index i is greater than the maximum value so far, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "We need to compare the value at the index i of the list with the maximum value stored in variable max_value. If the value at index i is larger than the maximum value, then we need to set the maximum value to the value of the element at index i.", "If the list value at index i is greater than the maximum value so far, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ]
+    }, {
+      "id" : "13fa73ab-0ff7-41bc-8cb0-f02dfee82b82",
+      "line" : {
+        "id" : "00148a0f-7eb5-4aaf-b73a-f76bef0166f7",
+        "number" : 9,
+        "content" : "        max_value = values[i]",
+        "commentList" : [ "This statement sets the maximum value to the value of the element at index i of the list." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "This statement sets the maximum value to the value of the element at index i of the list." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "94f852ca-cec4-40d5-976e-c6fcb9fe152e",
+    "name" : "Finding the Minimum Value in a List",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_list_min_max",
+    "fileName" : "py_list_min.py",
+    "goalDescription" : "Write a program that finds the minimum value in a list.",
+    "correctOutput" : "Minimum value: 0",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "48665db4-b854-4afe-be4b-6d929cfa4abe",
+      "number" : 1,
+      "content" : "#Step 1: Define and initialize the list",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e1c50afa-ca6f-4617-b3bd-fa0ca6161580",
+      "number" : 2,
+      "content" : "values = [5, 8, 4, 78, 95, 12, 1, 0, 6, 35, 46]",
+      "commentList" : [ "We define the list referred by variable values to hold specified numbers. We initialize the list by separating elements with a comma and enclosing the collection in square brackets [ ]." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0d7711d6-5e00-4230-94a3-8eb70060e73f",
+      "number" : 3,
+      "content" : "#Step 2: Set the first value to be the minimum value so far.",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "4309f621-6dd9-499f-9090-be0772153bce",
+      "number" : 4,
+      "content" : "min_value = values[0]",
+      "commentList" : [ "We need variable min_value to store the minimum value of the list. We initialize this variable by the first value in the list because we initially assume that the first value is the minimum." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2b9b908e-38f9-443d-8543-688256aa8fbd",
+      "number" : 5,
+      "content" : "#Step 3: Iterate through the remaining values in the list and decide which one is the minimum value ",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "825bd77a-9881-4061-bf8d-ac8d48c3e1cb",
+      "number" : 6,
+      "content" : "for i in range(1, len(values)): ",
+      "commentList" : [ "We use a for loop to iterate over the remaining list indexes and searching for the minimum value. We need the remaining list indexes to start at 1 with every integer number up to but not including the list length. We get this sequence by calling the range(1,len(values)) function.", "Note that the loop starts at 1 because we already checked the value at the index 0 of the list when initializing the variable min_value. Also note that the function len(values) returns the number of the values in the list.", "Note that all statements inside the loop need to be indented with respect to the loop header." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "843e2b5a-7c36-495e-ad19-a9f6a1e1c73e",
+      "number" : 7,
+      "content" : "    # Step 3.1: Determine if the element at index i is the minimum value so far",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "982b53e8-db43-4deb-8f34-0ebeba3bbe95",
+      "number" : 8,
+      "content" : "    if (values[i] < min_value):",
+      "commentList" : [ "We need to compare the value at the index i of the list with the minimum value stored in variable min_value. If the value at index i is smaller than the minimum value, then we need to set the minimum value to the value of the element at index i.", "If the list value at index i is less than the minimum value so far, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "bc85e610-aebd-4fc3-8406-b3edea603e19",
+      "number" : 9,
+      "content" : "        min_value = values[i]",
+      "commentList" : [ "This statement sets the minimum value to the value of the element at index i of the list." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a12cae83-4d77-49d3-8890-27f44e870505",
+      "number" : 10,
+      "content" : "#Step 4: Print the minimum value in the list",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "8fc797b1-725b-4ebc-8c03-fe7f7e9d6fab",
+      "number" : 11,
+      "content" : "print(\"Minimum value:\", min_value)",
+      "commentList" : [ "This statement prints to the default standard output stream the text \"Minimum value:\" and the value of variable min_value.<br>The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "8bcaf11f-5aff-433a-be59-1759ae032c59",
+      "line" : {
+        "id" : "2b454279-c87a-41f0-90b6-2a468954c02f",
+        "number" : 0,
+        "content" : "if (values[i] > min_value):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "3a417e82-4441-400c-9dba-563fbdc35c8a",
+      "line" : {
+        "id" : "2ad4fbe7-5364-4f00-9e08-45575c17e9c5",
+        "number" : 0,
+        "content" : "values[i] = min_value",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "b2cf4971-fb26-4a84-8cdd-33689bae3d20",
+      "line" : {
+        "id" : "796aebc0-2dd4-46c5-8f46-931dc80e72d8",
+        "number" : 0,
+        "content" : "min_value = i",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "9cffbf3e-0711-47a1-aef8-e96b778bba97",
+      "line" : {
+        "id" : "81924d17-e7fb-447d-adaf-98576dc162db",
+        "number" : 0,
+        "content" : "if (values[i+1] > min_value):",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "e07156e9-f0f0-44f2-9103-8f442186bfa4",
+      "line" : {
+        "id" : "1ca4cd0f-2836-42d3-9d8c-d49fdd1cce9f",
+        "number" : 0,
+        "content" : "min_value = values[i+1]",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "ec362aba-f87e-49ce-9018-a2bc28691488",
+      "line" : {
+        "id" : "982b53e8-db43-4deb-8f34-0ebeba3bbe95",
+        "number" : 8,
+        "content" : "    if (values[i] < min_value):",
+        "commentList" : [ "We need to compare the value at the index i of the list with the minimum value stored in variable min_value. If the value at index i is smaller than the minimum value, then we need to set the minimum value to the value of the element at index i.", "If the list value at index i is less than the minimum value so far, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "We need to compare the value at the index i of the list with the minimum value stored in variable min_value. If the value at index i is smaller than the minimum value, then we need to set the minimum value to the value of the element at index i.", "If the list value at index i is less than the minimum value so far, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ]
+    }, {
+      "id" : "284dea07-11fd-4141-bb43-39ed535abb6e",
+      "line" : {
+        "id" : "bc85e610-aebd-4fc3-8406-b3edea603e19",
+        "number" : 9,
+        "content" : "        min_value = values[i]",
+        "commentList" : [ "This statement sets the minimum value to the value of the element at index i of the list." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "This statement sets the minimum value to the value of the element at index i of the list." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "632ebd36-3ebb-41ce-9ad4-821f6c09b420",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "58a9b879-3de6-41fe-b9c6-a33e03e6e25a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "62f9144c-bc32-49a1-aea1-7bad34105e83",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "65e64e1f-598a-4bab-9279-ee9d08956c41",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e3036261-32d8-4a92-aae4-bafbb70c9fb8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b01b3fde-b61d-4949-a9d4-ba885d6da9e7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6dcae406-b097-458f-ab87-ea3623d6ef04",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d65a8bf9-2d7b-40bd-be73-35a095f09d6b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "cfd76cf4-d745-4ae7-ad31-5f4fa8898de7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9ff3cae5-9e8e-4361-8398-f04809034f51",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fcfaf028-b4c2-4c50-bc9c-2ad1c29fa2c8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b4c7dff4-d96e-4549-9b68-6b329ee6bc7d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7938d8fc-7312-4185-a302-278a050aa45a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5fe7d22b-9d86-4d7c-a583-49a06a7cf49c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "595fce32-5292-46ed-96d2-f69bcf1f36a0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3e025705-e819-4d58-ad4b-b3b16de8600d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5a9502b3-0497-4146-9c50-f153d50902cd",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a1828304-f78e-4ccb-94ad-6a7a46acad71",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3e58f307-86cf-4cfc-9e71-feecaab8174a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1a0d8508-4139-46a0-aa99-cf85c11ba324",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c5a83d1c-e79c-4d24-847c-a74516544b1d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f71c3261-8978-4741-9737-431693b05faf",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "be9bfb90-e767-404b-b36a-54946487bc69",
+      "alternativeTileIds" : "bc85e610-aebd-4fc3-8406-b3edea603e19,982b53e8-db43-4deb-8f34-0ebeba3bbe95",
+      "output" : "  File \"<string>\", line 9\n    if (values[i] < min_value):\n                              ^\nIndentationError: unindent does not match any outer indentation level",
+      "userInput" : ""
+    }, {
+      "id" : "c90c1764-c827-423d-a7d3-fa4b7fc9d62b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c449fa2e-d1bd-4c31-a9c9-7ecf255c9e77",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ef0fb07f-5069-47d2-986e-4b97438886da",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a788c2df-72d5-4573-a623-e0dfd3db92d7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f1dd4290-14a7-410f-87e5-ce4157a22c95",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f93014fc-158c-414c-ad7d-0e0ab8694b98",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f2f79848-6852-46ae-806d-7602e0a0c5c0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fc5e28fe-b942-47ed-af64-fd4482c6018c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8543d9ca-68f3-4691-ae2f-2f95d0ab25b6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d13a3de6-5c2a-4152-a6b2-fa2fea167e7b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3aa1a383-bf21-41cf-9d25-03f91590cbe5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ca8317b9-f695-443d-880c-c224b6e71c13",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a620cc49-aceb-4000-a7f2-66f39d670e68",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "24deb11f-8cda-49f3-81b8-43f550df2b30",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2f59d4f2-7626-47ad-91ad-072355a94c55",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "03519890-56a1-49cf-a868-9317769b1aeb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f9b76692-09b3-4142-adc9-74763e2401a4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "41679fc8-68e4-407c-a40c-47b9f81214e9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

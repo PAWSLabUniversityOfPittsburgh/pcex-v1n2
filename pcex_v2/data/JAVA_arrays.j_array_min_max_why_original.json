@@ -1,0 +1,257 @@
+{
+  "id" : "7d85ab8b-1dd9-4175-b01c-7e29fc61aa21",
+  "language" : "JAVA",
+  "activityName" : "arrays.j_array_min_max",
+  "activityGoals" : [ {
+    "id" : "f97da0f9-df4b-4c84-a9f8-c325ac0c5035",
+    "name" : "Finding the Maximum Value in an Array",
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "arrays.j_array_min_max",
+    "fileName" : "JArrayMax.java",
+    "goalDescription" : "Write a program that finds the maximum value in an array.",
+    "correctOutput" : "Maximum value: 95\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "4af51549-7eac-4374-ab81-2aa0e2bb2df9",
+      "number" : 1,
+      "content" : "public class JArrayMax {",
+      "commentList" : [ ],
+      "hintList" : [],
+      "keyWordList": [],
+      "indentLevel" : 0
+    }, {
+      "id" : "2ca1fea9-2003-41ce-8ff1-8b239654963d",
+      "number" : 2,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "hintList" : [],
+      "keyWordList": [],
+      "indentLevel" : 1
+    }, {
+      "id" : "1f67c11f-5bfb-4bbb-8eda-bc2e84c8be93",
+      "number" : 3,
+      "content" : "\t\t//Step 1: Define and initialize the array",
+      "commentList" : [ ],
+      "hintList" : [],
+      "keyWordList": [],
+      "indentLevel" : 2
+    }, {
+      "id" : "d174838c-f970-4992-9a2c-2c2056311237",
+      "number" : 4,
+      "content" : "\t\tint[] values = {5, 8, 4, 78, 95, 12, 1, 0, 6, 35, 46};",
+      "commentList" : [ "We declare an array of values to hold the numbers." ,
+                      "It initializes an array of integers.",
+                    "We initialize an array of values to hold specified numbers.",
+                  "Initialize the array with some values.",
+                "Sets an integer array that has a set of 5 values."],
+      "hintList" : ["We ______ an ______ of values to hold the numbers."],
+      "keyWordList": ["declare|define|assign|set|create", "array"],
+      "indentLevel" : 2
+    }, {
+      "id" : "fd6218b4-208f-433b-bbf3-e2a42c8a59a6",
+      "number" : 5,
+      "content" : "\t\t//Step 2: Set the first value to be the maximum value so far.",
+      "commentList" : [ ],
+      "hintList" : [],
+      "keyWordList": [],
+      "indentLevel" : 2
+    }, {
+      "id" : "26875a44-25d4-4098-a6f1-87cdfdbbe0bb",
+      "number" : 6,
+      "content" : "\t\tint maxValue = values[0];",
+      "commentList" : [ "We need the variable maxValue to store the maximum value of the array inspected so far." ,
+                      "Declare a variable maxValue to hold the maximum value in the array and initialize it with the first value in the array",
+                    "Sets the maxValue as the first value in the array.",
+                  "Assume the first value in the array to be the maximum value and assign it to the variable.",
+                  "Assume the first element in the array to be the maximum value and assign it to the variable."],
+      "hintList" : ["We need the variable maxValue to store the ______ value of the array inspected so far."],
+      "keyWordList": ["maximum|highest|biggest|largest"],
+      "indentLevel" : 2
+    }, {
+      "id" : "8dd319d1-baa5-40aa-b8ce-c94bd92d5342",
+      "number" : 7,
+      "content" : "\t\t//Step 3: Iterate through the remaining values in the array and decide which one is the maximum value ",
+      "commentList" : [ ],
+      "hintList" : [],
+      "keyWordList": [],
+      "indentLevel" : 2
+    }, {
+      "id" : "767100e4-3b79-4c13-8aef-46f40847fcb5",
+      "number" : 8,
+      "content" : "\t\tfor (int i = 1; i < values.length; i++) {",
+      "commentList" : [ "We use a for loop to iterate over the remaining array indexes, searching for the maximum value.",
+                      "We use a for loop to iterate through the remaining values in the array to search for the maximum value."],
+      "hintList" : [ "We use a ______ loop to ______ over the remaining array indexes, searching for the maximum value." ],
+      "keyWordList": ["for", "iterate|scan|repeat|reiterate"],
+      "indentLevel" : 2
+    }, {
+      "id" : "d37a15b2-ccf1-49cb-8659-99f37acdfa8a",
+      "number" : 9,
+      "content" : "\t\t\t//Step 3.1: Determine if the element at index i is the maximum value so far",
+      "commentList" : [ ],
+      "hintList" : [],
+      "keyWordList": [],
+      "indentLevel" : 3
+    }, {
+      "id" : "e97f99cf-ced8-4e02-aac4-402c8f91e5b2",
+      "number" : 10,
+      "content" : "\t\t\tif (values[i] > maxValue) {",
+      "commentList" : [ "We need to compare the value at the index i of the array with the current maximum value stored in variable maxValue.",
+                      "Checks if the value of the array at index i is greater than the current maximum value stored in variable maxValue.",
+                    "Compare the element at the current index of the array to our stored max element"],
+      "hintList" :    [ "We need to ______ the value at the index i of the array with the current ______ value stored in variable maxValue." ],
+      "keyWordList": ["compare|analyze|match", "maximum|biggest|highest|largest"],
+      "indentLevel" : 3
+    }, {
+      "id" : "d2c837ef-d2ec-4950-8df3-1b21a810f510",
+      "number" : 11,
+      "content" : "\t\t\t\tmaxValue = values[i];",
+      "commentList" : [ "This statement sets the maximum value to value of the element at index i of the array.",
+                      "Sets the maximum value to the value of the array at index i.",
+                    "This statement sets the maximum value to value of the element at index i of the array.",
+                  "Sets maxValue to the current index in the values array.",
+                "if previous condition met, maxValue is set to value at i"],
+      "hintList" : [ "This statement sets the ______ value to value of the element at index ______ of the array." ],
+      "keyWordList": ["maximum|biggest|highest|largest", "i"],
+      "indentLevel" : 4
+    }, {
+      "id" : "7b4d29d4-e008-4244-8c74-250a6a6ec2c3",
+      "number" : 12,
+      "content" : "\t\t\t}",
+      "commentList" : [ ],
+      "hintList" : [],
+      "keyWordList": [],
+      "indentLevel" : 3
+    }, {
+      "id" : "6066a4da-313f-410c-89e9-29c377a07218",
+      "number" : 13,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "hintList" : [],
+      "keyWordList": [],
+      "indentLevel" : 2
+    }, {
+      "id" : "6f454d58-da6f-4993-aaa4-938ab04a7226",
+      "number" : 14,
+      "content" : "\t\t//Step 4: Print the maximum value in the array",
+      "commentList" : [ ],
+      "hintList" : [],
+      "keyWordList": [],
+      "indentLevel" : 2
+    }, {
+      "id" : "a8bc12a2-be6b-4e8c-b212-c3b1dd491945",
+      "number" : 15,
+      "content" : "\t\tSystem.out.println(\"Maximum value: \" + maxValue);",
+      "commentList" : [ "This statement prints the maximum value in the array to the default standard output stream.",
+                      "This statement prints the maximum value in the array.",
+                      "We print the maximum value to the screen.",
+                    "Print out the maximum value.",
+                  "Statement to print the maximum value in the array values."],
+      "hintList" :    [ "This statement ______ the maximum value in the array to the default standard output ______." ],
+      "keyWordList": ["prints|displays|outputs", "stream|device"],
+      "indentLevel" : 2
+    }, {
+      "id" : "1ea295c3-8e0c-4ae9-b8c5-de5a871ff2da",
+      "number" : 16,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "hintList" : [],
+      "keyWordList": [],
+      "indentLevel" : 1
+    }, {
+      "id" : "0e3a5620-e3af-4c34-ac28-34511a9155ff",
+      "number" : 17,
+      "content" : "}",
+      "commentList" : [ ],
+      "hintList" : [],
+      "keyWordList": [],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "ca69f7eb-66e0-4072-ae2e-b626ea1136e5",
+      "line" : {
+        "id" : "32b88d53-2d8a-473c-b521-3f1a7c9b5917",
+        "number" : 0,
+        "content" : "if (values[i] < maxValue) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "3f8905fb-c1bb-4a51-a613-45b9b24f575e",
+      "line" : {
+        "id" : "758fa1a0-f820-4310-80c9-b0655f6cb30b",
+        "number" : 0,
+        "content" : "values[i] = maxValue;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "edae22c7-9528-4a69-8216-95eb6ceef6f2",
+      "line" : {
+        "id" : "4f2705d9-1f7c-45b0-a575-d7848cbe4a21",
+        "number" : 0,
+        "content" : "maxValue = i;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "82d5c04d-1ed1-4cce-8127-97d319e84cb8",
+      "line" : {
+        "id" : "bab9cbcb-199f-4e65-be2d-18959733d891",
+        "number" : 0,
+        "content" : "if (values[i+1] > maxValue) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "30c94bce-f8a0-4106-8638-2a9e12eb6773",
+      "line" : {
+        "id" : "ed5ccc1f-d512-4035-9bd6-a7f31503f415",
+        "number" : 0,
+        "content" : "maxValue = values[i+1];",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "fa6cbd4d-2a5c-47a7-b3ce-a5a5bd74114e",
+      "line" : {
+        "id" : "767100e4-3b79-4c13-8aef-46f40847fcb5",
+        "number" : 8,
+        "content" : "\t\tfor (int i = 1; i < values.length; i++) {",
+        "commentList" : [ "We use a for loop to iterate over the remaining array indexes and search for the maximum value. We need the array indexes to start at 1 with every integer number up to but not including the array length.", "In the first part of the loop header, we define a control variable i and initialize it to 1. In the second part of the loop header, we test whether the control variable has reached the termination threshold. The loop is repeated if the control variable is less than the number of the elements in the array and terminates when the control variable reaches the array length. We can get the number of elements in the array by using the values.length expression. In the third part of the loop header, we increment the control variable by 1 after each iteration of the loop.", "Note that the first part is executed once before the loop starts, the second part is executed before each iteration, and the third part is executed after each iteration of the loop.", "Also note that the increment operator (++) adds 1 to the value of variable i and the result is stored back into the variable i. Therefore, it is functionally equivalent to the statement i = i + 1." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We use a for loop to iterate over the remaining array indexes and search for the maximum value. We need the array indexes to start at 1 with every integer number up to but not including the array length.", "In the first part of the loop header, we define a control variable i and initialize it to 1. In the second part of the loop header, we test whether the control variable has reached the termination threshold. The loop is repeated if the control variable is less than the number of the elements in the array and terminates when the control variable reaches the array length. We can get the number of elements in the array by using the values.length expression. In the third part of the loop header, we increment the control variable by 1 after each iteration of the loop.", "Note that the first part is executed once before the loop starts, the second part is executed before each iteration, and the third part is executed after each iteration of the loop.", "Also note that the increment operator (++) adds 1 to the value of variable i and the result is stored back into the variable i. Therefore, it is functionally equivalent to the statement i = i + 1." ]
+    }, {
+      "id" : "f5458664-1fa0-4830-8cd8-3e6874e25ec6",
+      "line" : {
+        "id" : "e97f99cf-ced8-4e02-aac4-402c8f91e5b2",
+        "number" : 10,
+        "content" : "\t\t\tif (values[i] > maxValue) {",
+        "commentList" : [ "We need to compare the value at the index i of the array with the maximum value stored in variable maxValue. If the value at that index is larger than the maximum value, then we need to set the maximum value to the value of the element at index i.", "If the value at index i of the array is greater than the maximum value so far, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+        "indentLevel" : 3
+      },
+      "helpList" : [ "We need to compare the value at the index i of the array with the maximum value stored in variable maxValue. If the value at that index is larger than the maximum value, then we need to set the maximum value to the value of the element at index i.", "If the value at index i of the array is greater than the maximum value so far, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ]
+    }, {
+      "id" : "86050b91-b96c-446d-8ce4-64793443852c",
+      "line" : {
+        "id" : "d2c837ef-d2ec-4950-8df3-1b21a810f510",
+        "number" : 11,
+        "content" : "\t\t\t\tmaxValue = values[i];",
+        "commentList" : [ "This statement sets the maximum value to value of the element at index i of the array." ],
+        "indentLevel" : 4
+      },
+      "helpList" : [ "This statement sets the maximum value to value of the element at index i of the array." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }]
+}

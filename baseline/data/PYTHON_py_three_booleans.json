@@ -1,0 +1,802 @@
+{
+  "id" : "0a5ac88c-d2cd-43cb-a447-22a4600691b2",
+  "language" : "PYTHON",
+  "activityName" : "py_three_booleans",
+  "activityGoals" : [ {
+    "id" : "4b50a703-f6f1-404f-b968-2ea452b80b95",
+    "name" : "Determining When at Least One of the Three Boolean Variables is True",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_three_booleans",
+    "fileName" : "py_three_boolean1.py",
+    "goalDescription" : "Construct a program that determines whether at least one of the three boolean variables is True based on the inputs that it receives from the user.",
+    "correctOutput" : "Enter 1 if the value of the first boolean variable (variable a) is True, otherwise enter 0:\nEnter 1 if the value of the second boolean variable (variable b) is True, otherwise enter 0:\nEnter 1 if the value of the third boolean variable (variable c) is True, otherwise enter 0:\nYes! At least one of the three boolean variables is True.",
+    "userInputList" : [ "0", "0", "1" ],
+    "userInput" : "0 0 1",
+    "lineList" : [ {
+      "id" : "d12d5806-3797-4d6f-9558-482ae83d72c4",
+      "number" : 1,
+      "content" : "#Step 1: Read the user input for the value of the first boolean variable (variable a)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d7993549-8355-488d-8d10-908a984164a9",
+      "number" : 2,
+      "content" : "text = input(\"Enter 1 if the value of the first boolean variable (variable a) is True, otherwise enter 0:\")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the value of the 1st boolean variable, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b2999d20-ca1a-4dc5-b5b6-4bed5383dad7",
+      "number" : 3,
+      "content" : "input_num = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b220281b-e695-47b3-a110-71359c0b78ad",
+      "number" : 4,
+      "content" : "#Step 2: Determine whether the value of the first boolean variable (variable a) is True ",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "73058398-0bfa-4443-b6a2-f2e4ef583b68",
+      "number" : 5,
+      "content" : "if input_num == 1 :",
+      "commentList" : [ "To determine whether the first boolean variable (variable a) is True, we need to compare the integer that the user entered with 1. If the integer is 1, then variable a should be initialized to True. Otherwise, variable a should be initialized to False.", "To check if the integer that the user entered is 1, we need to use == operator. ", "If the integer is equal to 1, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "8b956dd9-4379-4951-8ee0-8e4e47706030",
+      "number" : 6,
+      "content" : "    a = True",
+      "commentList" : [ "This statement initializes variable a to True." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "813438c0-4122-4e16-9695-caaf24a7a1d8",
+      "number" : 7,
+      "content" : "else:",
+      "commentList" : [ "If the above if test fails (i.e., when the integer that the user entered is different from 1), we should initialize variable a to False.", "The statement inside the body of this else statement is executed when the if condition is False, i.e., when the integer that the user entered is different from 1. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a70ae4fd-5b4e-4d27-a5fe-4b101e584d2c",
+      "number" : 8,
+      "content" : "    a = False",
+      "commentList" : [ "This statement initializes variable a to False." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "31337f19-ade6-418d-8da3-2349ccc4f6de",
+      "number" : 9,
+      "content" : "#Step 3: Read the user input for the value of the second boolean variable (variable b)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6f8d0668-04b9-412a-a2cc-547743f20e3b",
+      "number" : 10,
+      "content" : "text = input(\"Enter 1 if the value of the second boolean variable (variable b) is True, otherwise enter 0:\")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the value of the 2nd boolean variable, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "beb294c4-a810-4385-aee0-51af1c84aa54",
+      "number" : 11,
+      "content" : "input_num = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9a68c2d6-9461-4938-96d3-056842597c1f",
+      "number" : 12,
+      "content" : "#Step 4: Determine whether the value of the second boolean variable (variable b) is True ",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "74624c9a-919f-4956-9727-e775f891c1c5",
+      "number" : 13,
+      "content" : "if input_num == 1 :",
+      "commentList" : [ "To determine whether the second boolean variable (variable b) is True, we need to compare the integer that the user entered with 1. If the integer is 1, then variable b should be initialized to True. Otherwise, variable b should be initialized to False.", "To check if the integer that the user entered is 1, we need to use == operator. ", "If the integer is equal to 1, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "54393b55-c81f-47c8-9b61-d6e2eac55f4b",
+      "number" : 14,
+      "content" : "    b = True",
+      "commentList" : [ "This statement initializes variable b to True." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "0970386d-2a3d-448e-89e4-353ecc1c9143",
+      "number" : 15,
+      "content" : "else:",
+      "commentList" : [ "If the above if test fails (i.e., when the integer that the user entered is different from 1), we should initialize variable b to False.", "The statement inside the body of this else statement is executed when the if condition is False, i.e., when the integer that the user entered is different from 1. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ac047d6e-4c15-4685-9e3b-ff7f24c68322",
+      "number" : 16,
+      "content" : "    b = False",
+      "commentList" : [ "This statement initializes variable b to False." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "16e5dddc-ddcc-4211-bf5a-8c3f96c2fb99",
+      "number" : 17,
+      "content" : "#Step 5: Read the user input for the value of the third boolean variable (variable c)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "17e5a86d-83ad-4145-83be-c809ffd9acb0",
+      "number" : 18,
+      "content" : "text = input(\"Enter 1 if the value of the third boolean variable (variable c) is True, otherwise enter 0:\")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the value of the 3rd boolean variable, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "737ae60c-4b9d-4be6-afe9-346ad5bf2196",
+      "number" : 19,
+      "content" : "input_num = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "33ecf9fb-b8f2-44e3-8054-f4732c2180f5",
+      "number" : 20,
+      "content" : "#Step 6: Determine whether the value of the third boolean variable (variable c) is True ",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "45a5535b-dd6b-4bdb-be99-a684229da3e3",
+      "number" : 21,
+      "content" : "if input_num == 1 :",
+      "commentList" : [ "To determine whether the third boolean variable (variable c) is True, we need to compare the integer that the user entered with 1. If the integer is 1, then variable c should be initialized to True. Otherwise, variable c should be initialized to False.", "To check if the integer that the user entered is 1, we need to use == operator. ", "If the integer is equal to 1, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0a6edfcc-9338-4301-b3e3-c5f242a31be5",
+      "number" : 22,
+      "content" : "    c = True",
+      "commentList" : [ "This statement initializes variable c to True." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "204b508f-37ad-4e93-bef2-54e30d1b5576",
+      "number" : 23,
+      "content" : "else:",
+      "commentList" : [ "If the above if test fails (i.e., when the integer that the user entered is different from 1), we should initialize variable c to False.", "The statement inside the body of this else statement is executed when the if condition is False, i.e., when the integer that the user entered is different from 1. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "563ec465-e683-4bfb-a22e-d20b7c14ea9b",
+      "number" : 24,
+      "content" : "    c = False",
+      "commentList" : [ "This statement initializes variable c to False." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "35379ecf-7423-4314-aba7-3812f1b07961",
+      "number" : 25,
+      "content" : "#Step 7: Write the boolean expression to determine whether at least one of the three boolean variables is True",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "cbe52a1c-7142-4500-ad7e-4212daa10070",
+      "number" : 26,
+      "content" : "result = a or b or c",
+      "commentList" : [ "We combine the three conditions sequentially using the or operator to check if one of the conditions is True.", "Note that the or operator yields the result True if at least one of the conditions is True." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "966ef541-8000-41c0-8715-858dc1b5c835",
+      "number" : 27,
+      "content" : "#Step 8: Print the result",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "5eacdad1-2df8-4297-830e-01aa4b746600",
+      "number" : 28,
+      "content" : "if result == True :",
+      "commentList" : [ "To determine whether at least one of the three boolean variables is True, we need to check the value of variable result. If variable result is True, we print a message that shows at least one of the three boolean variables is True. Otherwise, we print a message that shows that none of the boolean variables are True.", "To check if the variable result is True, we need to use == operator. Note that we could also use the following if statement to perform this check:<br>if result : ", "If the variable result is True, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0b9145bc-9ce6-4e20-9d4e-29ea5dbfdfe6",
+      "number" : 29,
+      "content" : "    print(\"Yes! At least one of the three boolean variables is True.\")",
+      "commentList" : [ "This statement prints to the default standard output stream the text in the double quotes. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "485f0843-b6ea-47b3-b1da-a9137da42389",
+      "number" : 30,
+      "content" : "else:",
+      "commentList" : [ "If the above if test fails (i.e., when none of the boolean variables are True), we should print a message that shows none of the boolean variables are True.", "The statement inside the body of this else statement is executed when the if condition is False, i.e., when variable result is False. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6b8f41ea-3a08-4f09-9890-130f2f756317",
+      "number" : 31,
+      "content" : "    print(\"No! None of the boolean variables are True.\")",
+      "commentList" : [ "This statement prints to the default standard output stream the text in the double quotes. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    } ],
+    "distractorList" : [ {
+      "id" : "6510a70c-cb12-4d3e-bf9b-7e2ad8721b69",
+      "line" : {
+        "id" : "599b486b-558f-4657-bbcd-d5d33c027856",
+        "number" : 0,
+        "content" : "result = a or b and c",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "e7cf3581-a7f2-4623-a027-e7e0cd02fb1a",
+      "line" : {
+        "id" : "32b1a573-8bfe-440e-b210-67b840006208",
+        "number" : 0,
+        "content" : "result = a and b and c",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "63d0974f-2a12-469b-9f1a-57b7358e47d7",
+      "line" : {
+        "id" : "ba509da9-ffc4-4242-98ca-02f53a2b9b17",
+        "number" : 0,
+        "content" : "result = a or b and c",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "44cf7301-e7c9-41b2-a184-08e330939df6",
+      "line" : {
+        "id" : "b02a81f7-79c2-49a2-8759-870defafe50b",
+        "number" : 0,
+        "content" : "result = not ( a or b or c )",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "8b8390f2-5a35-4488-a7a2-104845228915",
+      "line" : {
+        "id" : "cbe52a1c-7142-4500-ad7e-4212daa10070",
+        "number" : 26,
+        "content" : "result = a or b or c",
+        "commentList" : [ "We combine the three conditions sequentially using the or operator to check if one of the conditions is True.", "Note that the or operator yields the result True if at least one of the conditions is True." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We combine the three conditions sequentially using the or operator to check if one of the conditions is True.", "Note that the or operator yields the result True if at least one of the conditions is True." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "64544825-5ef7-451d-9d8b-14e4ab76b275",
+    "name" : "Determining When at Least One of the Three Boolean Variables is False",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_three_booleans",
+    "fileName" : "py_three_boolean2.py",
+    "goalDescription" : "Construct a program that determines whether at least one of the three boolean variables is False based on the inputs that it receives from the user.",
+    "correctOutput" : "Enter 1 if the value of the first boolean variable (variable a) is True, otherwise enter 0:\nEnter 1 if the value of the second boolean variable (variable b) is True, otherwise enter 0:\nEnter 1 if the value of the third boolean variable (variable c) is True, otherwise enter 0:\nYes! At least one of the three boolean variables is False.",
+    "userInputList" : [ "0", "0", "1" ],
+    "userInput" : "0 0 1",
+    "lineList" : [ {
+      "id" : "10d8e307-2166-4547-aa35-9157bf943a57",
+      "number" : 1,
+      "content" : "#Step 1: Read the user input for the value of the first boolean variable (variable a)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "bb1685ac-505c-49bf-9cab-08af57f5d366",
+      "number" : 2,
+      "content" : "text = input(\"Enter 1 if the value of the first boolean variable (variable a) is True, otherwise enter 0:\")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the value of the 1st boolean variable, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "67294c07-823f-4bcb-a35e-1d288c25dcbe",
+      "number" : 3,
+      "content" : "input_num = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "5fa3a750-5669-4f63-b6d8-8c6f29053a51",
+      "number" : 4,
+      "content" : "#Step 2: Determine whether the value of the first boolean variable (variable a) is True ",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "678772f7-8780-42b5-b5a6-94f56d0ca753",
+      "number" : 5,
+      "content" : "if input_num == 1 :",
+      "commentList" : [ "To determine whether the first boolean variable (variable a) is True, we need to compare the integer that the user entered with 1. If the integer is 1, then variable a should be initialized to True. Otherwise, variable a should be initialized to False.", "To check if the integer that the user entered is 1, we need to use == operator. ", "If the integer is equal to 1, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "eae6285a-4b41-4d3f-a4aa-1d2612df5c14",
+      "number" : 6,
+      "content" : "    a = True",
+      "commentList" : [ "This statement initializes variable a to True." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "579a57ce-8a6b-40a3-94e4-92be1f9ccd59",
+      "number" : 7,
+      "content" : "else:",
+      "commentList" : [ "If the above if test fails (i.e., when the integer that the user entered is different from 1), we should initialize variable a to False.", "The statement inside the body of this else statement is executed when the if condition is False, i.e., when the integer that the user entered is different from 1. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "11265901-525f-4fc9-901e-f565b68dc0cd",
+      "number" : 8,
+      "content" : "    a = False",
+      "commentList" : [ "This statement initializes variable a to False." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "7c27a92b-f377-4948-98e3-b89e144a3fd4",
+      "number" : 9,
+      "content" : "#Step 3: Read the user input for the value of the second boolean variable (variable b)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b0f749fc-6847-4600-bcfb-3f0a961b68e7",
+      "number" : 10,
+      "content" : "text = input(\"Enter 1 if the value of the second boolean variable (variable b) is True, otherwise enter 0:\")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the value of the 2nd boolean variable, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "05d63dab-a741-4409-8fb7-8063edc1092f",
+      "number" : 11,
+      "content" : "input_num = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d5b27044-3de0-4dca-ae1f-ed395ae1ec72",
+      "number" : 12,
+      "content" : "#Step 4: Determine whether the value of the second boolean variable (variable b) is True ",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d94a6a12-010a-4294-b862-b32f4a535030",
+      "number" : 13,
+      "content" : "if input_num == 1 :",
+      "commentList" : [ "To determine whether the second boolean variable (variable b) is True, we need to compare the integer that the user entered with 1. If the integer is 1, then variable b should be initialized to True. Otherwise, variable b should be initialized to False.", "To check if the integer that the user entered is 1, we need to use == operator. ", "If the integer is equal to 1, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ca032db3-dd74-4d18-af7b-5082b046686c",
+      "number" : 14,
+      "content" : "    b = True",
+      "commentList" : [ "This statement initializes variable b to True." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "ec1165aa-5148-48f0-976d-71e0af37a97f",
+      "number" : 15,
+      "content" : "else:",
+      "commentList" : [ "If the above if test fails (i.e., when the integer that the user entered is different from 1), we should initialize variable b to False.", "The statement inside the body of this else statement is executed when the if condition is False, i.e., when the integer that the user entered is different from 1. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "49f73c8d-3793-4370-ad06-6006d1a2f0ad",
+      "number" : 16,
+      "content" : "    b = False",
+      "commentList" : [ "This statement initializes variable b to False." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "932e4cde-139c-4da2-b5f5-8df68bf5cb6a",
+      "number" : 17,
+      "content" : "#Step 5: Read the user input for the value of the third boolean variable (variable c)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "3c6f22e3-e98a-4347-86c1-4f261e91010c",
+      "number" : 18,
+      "content" : "text = input(\"Enter 1 if the value of the third boolean variable (variable c) is True, otherwise enter 0:\")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the value of the 3rd boolean variable, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6f864973-ac7a-4dc7-86ac-e18bb205f494",
+      "number" : 19,
+      "content" : "input_num = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e7798ef4-46fa-441f-b2f7-846f70b03910",
+      "number" : 20,
+      "content" : "#Step 6: Determine whether the value of the third boolean variable (variable c) is True ",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "caf94cea-93b7-4380-86df-b97764a3d3a7",
+      "number" : 21,
+      "content" : "if input_num == 1 :",
+      "commentList" : [ "To determine whether the third boolean variable (variable c) is True, we need to compare the integer that the user entered with 1. If the integer is 1, then variable c should be initialized to True. Otherwise, variable c should be initialized to False.", "To check if the integer that the user entered is 1, we need to use == operator. ", "If the integer is equal to 1, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "dec4adc1-f0ce-4abd-b5bb-be29a2ad3957",
+      "number" : 22,
+      "content" : "    c = True",
+      "commentList" : [ "This statement initializes variable c to True." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "0829fc17-3adb-4fea-9e2c-f29ace7af72f",
+      "number" : 23,
+      "content" : "else:",
+      "commentList" : [ "If the above if test fails (i.e., when the integer that the user entered is different from 1), we should initialize variable c to False.", "The statement inside the body of this else statement is executed when the if condition is False, i.e., when the integer that the user entered is different from 1. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6c5967d7-308d-43c8-9fe5-79e10254507a",
+      "number" : 24,
+      "content" : "    c = False",
+      "commentList" : [ "This statement initializes variable c to False." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e20c3a74-2533-4b02-96eb-481369eca2c8",
+      "number" : 25,
+      "content" : "#Step 7: Write the boolean expression to determine whether at least one of the three boolean variables is False",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0f86d8ca-f1be-4f77-8243-3b833d9d2e12",
+      "number" : 26,
+      "content" : "result = not (a and b and c)",
+      "commentList" : [ "We check whether at least one of the three boolean variables is False by inverting the condition that checks if all variables are True. We invert the condition by using not operator.", "Note that the and operator yields the result True if both conditions are True. Also note that the not operator takes a single condition and evaluates to True if that condition is False and to False if the condition is True. " ],
+      "indentLevel" : 0
+    }, {
+      "id" : "21f01af0-e3c0-4eb1-a233-baf6e2edda27",
+      "number" : 27,
+      "content" : "#Step 8: Print the result",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6d87ad49-2f04-4d96-bd42-529ea85bd0d0",
+      "number" : 28,
+      "content" : "if result == True :",
+      "commentList" : [ "To determine whether at least one of the three boolean variables is False, we need to check the value of variable result. If variable result is True, we print a message that shows at least one of the three boolean variables is False. Otherwise, we print a message that shows that none of the boolean variables are False.", "To check if the variable result is True, we need to use == operator. Note that we could also use the following if statement to perform this check:<br>if result : ", "If the variable result is True, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "4182bc1c-b4af-48af-a7be-0bbc773987db",
+      "number" : 29,
+      "content" : "    print(\"Yes! At least one of the three boolean variables is False.\")",
+      "commentList" : [ "This statement prints to the default standard output stream the text in the double quotes. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "39ee2cca-884e-443d-ae59-a67b29bc6727",
+      "number" : 30,
+      "content" : "else:",
+      "commentList" : [ "If the above if test fails (i.e., when none of the boolean variables are False), we should print a message that shows none of the boolean variables are False.", "The statement inside the body of this else statement is executed when the if condition is False, i.e., when variable result is False. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2e54ffc3-85b4-4d84-9d92-f6d3e9401aff",
+      "number" : 31,
+      "content" : "    print(\"No! None of the boolean variables are False.\")",
+      "commentList" : [ "This statement prints to the default standard output stream the text in the double quotes. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    } ],
+    "distractorList" : [ {
+      "id" : "16a4cc58-0cb9-469e-96d7-15481bb44c79",
+      "line" : {
+        "id" : "be788694-2d32-4f19-8289-c5e56f4e7ecb",
+        "number" : 0,
+        "content" : "result = a and b and c",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "cd794080-9f9d-4a0a-8ed1-5506b2d540cb",
+      "line" : {
+        "id" : "b5cd930f-ad4d-4072-a4b4-72065733e292",
+        "number" : 0,
+        "content" : "result = a or b or not c",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "c67a4a11-7c51-480f-825d-9953322d3f27",
+      "line" : {
+        "id" : "7d81c67c-858b-4426-b378-afb8219db36a",
+        "number" : 0,
+        "content" : "result = a and b and not c",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "3c602126-988a-44e6-8024-f25e448e22c4",
+      "line" : {
+        "id" : "a15149dc-5c10-4c97-858a-9d560219c99f",
+        "number" : 0,
+        "content" : "result = not (a or b or c)",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "6f46334f-442d-42eb-b9ed-ed06c5463ecd",
+      "line" : {
+        "id" : "0f86d8ca-f1be-4f77-8243-3b833d9d2e12",
+        "number" : 26,
+        "content" : "result = not (a and b and c)",
+        "commentList" : [ "We check whether at least one of the three boolean variables is False by inverting the condition that checks if all variables are True. We invert the condition by using not operator.", "Note that the and operator yields the result True if both conditions are True. Also note that the not operator takes a single condition and evaluates to True if that condition is False and to False if the condition is True. " ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We check whether at least one of the three boolean variables is False by inverting the condition that checks if all variables are True. We invert the condition by using not operator.", "Note that the and operator yields the result True if both conditions are True. Also note that the not operator takes a single condition and evaluates to True if that condition is False and to False if the condition is True. " ]
+    } ],
+    "alternatives" : [ {
+      "id" : "8667565a-f185-4bb0-b230-8cbb4686585d",
+      "alternativeTileIds" : "7d81c67c-858b-4426-b378-afb8219db36a",
+      "output" : null,
+      "userInput" : "0 0 1"
+    }, {
+      "id" : "57129796-44cc-4eec-a0c8-49eacc05a251",
+      "alternativeTileIds" : "b5cd930f-ad4d-4072-a4b4-72065733e292",
+      "output" : null,
+      "userInput" : "0 0 1"
+    }, {
+      "id" : "d2607393-565a-4483-8bc5-dae9d12e4890",
+      "alternativeTileIds" : "a15149dc-5c10-4c97-858a-9d560219c99f",
+      "output" : null,
+      "userInput" : "0 0 1"
+    }, {
+      "id" : "d87581cd-ff97-4246-ba5f-b05e53931337",
+      "alternativeTileIds" : "be788694-2d32-4f19-8289-c5e56f4e7ecb",
+      "output" : null,
+      "userInput" : "0 0 1"
+    } ],
+    "fullyWorkedOut" : false
+  }, {
+    "id" : "1070f9d2-87df-49b5-bea6-c6c15ee66632",
+    "name" : "Determining When All Three Boolean Variables Are Equal",
+    "order" : 2,
+    "language" : "PYTHON",
+    "activityName" : "py_three_booleans",
+    "fileName" : "py_three_boolean3.py",
+    "goalDescription" : "Construct a program that receives the value of three boolean variables from the user and determines whether all variables have the same value, either all three True or all three False.",
+    "correctOutput" : "Enter 1 if the value of the first boolean variable (variable a) is True, otherwise enter 0:\nEnter 1 if the value of the second boolean variable (variable b) is True, otherwise enter 0:\nEnter 1 if the value of the third boolean variable (variable c) is True, otherwise enter 0:\nYes! All the three boolean variables have the same value.",
+    "userInputList" : [ "0", "0", "0" ],
+    "userInput" : "0 0 0",
+    "lineList" : [ {
+      "id" : "338bc797-cdfc-42c1-b80e-4e44810fb7e9",
+      "number" : 1,
+      "content" : "#Step 1: Read the user input for the value of the first boolean variable (variable a)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ad62370a-358c-49b5-a3f4-eb2cc413ae5a",
+      "number" : 2,
+      "content" : "text = input(\"Enter 1 if the value of the first boolean variable (variable a) is True, otherwise enter 0:\")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the value of the 1st boolean variable, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "aa3542b4-f8fd-4c7f-8343-483d03b9aba9",
+      "number" : 3,
+      "content" : "input_num = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d85af8f1-2128-4aca-836e-4ec209a5a6e3",
+      "number" : 4,
+      "content" : "#Step 2: Determine whether the value of the first boolean variable (variable a) is True ",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "24f53a72-cece-453c-9b6f-18b0290ee434",
+      "number" : 5,
+      "content" : "if input_num == 1 :",
+      "commentList" : [ "To determine whether the first boolean variable (variable a) is True, we need to compare the integer that the user entered with 1. If the integer is 1, then variable a should be initialized to True. Otherwise, variable a should be initialized to False.", "To check if the integer that the user entered is 1, we need to use == operator. ", "If the integer is equal to 1, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a7224026-524c-4ba3-9dfb-134b301b4862",
+      "number" : 6,
+      "content" : "    a = True",
+      "commentList" : [ "This statement initializes variable a to True." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "584279f9-fadc-4d78-af8c-56aef8ac8d8c",
+      "number" : 7,
+      "content" : "else:",
+      "commentList" : [ "If the above if test fails (i.e., when the integer that the user entered is different from 1), we should initialize variable a to False.", "The statement inside the body of this else statement is executed when the if condition is False, i.e., when the integer that the user entered is different from 1. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "930a7c19-f45f-49b4-beb1-d4270d1f3c13",
+      "number" : 8,
+      "content" : "    a = False",
+      "commentList" : [ "This statement initializes variable a to False." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "8c4d4b58-480e-4e85-a0d5-0f85a5ef17d0",
+      "number" : 9,
+      "content" : "#Step 3: Read the user input for the value of the second boolean variable (variable b)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ad04ae73-660f-42ea-a292-4f4d541d5e13",
+      "number" : 10,
+      "content" : "text = input(\"Enter 1 if the value of the second boolean variable (variable b) is True, otherwise enter 0:\")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the value of the 2nd boolean variable, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "15412b39-92ea-47d3-b0e6-25d130be30a2",
+      "number" : 11,
+      "content" : "input_num = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "8a449685-49dd-4f8f-a803-826aec53f50a",
+      "number" : 12,
+      "content" : "#Step 4: Determine whether the value of the second boolean variable (variable b) is True ",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "5151e433-dfda-4037-8188-d5e315240b03",
+      "number" : 13,
+      "content" : "if input_num == 1 :",
+      "commentList" : [ "To determine whether the second boolean variable (variable b) is True, we need to compare the integer that the user entered with 1. If the integer is 1, then variable b should be initialized to True. Otherwise, variable b should be initialized to False.", "To check if the integer that the user entered is 1, we need to use == operator. ", "If the integer is equal to 1, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "be2a8b99-8643-454e-8659-366e3211d5f3",
+      "number" : 14,
+      "content" : "    b = True",
+      "commentList" : [ "This statement initializes variable b to True." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "fd9ceba7-f6fb-4b8d-b7d4-d318cffea50a",
+      "number" : 15,
+      "content" : "else:",
+      "commentList" : [ "If the above if test fails (i.e., when the integer that the user entered is different from 1), we should initialize variable b to False.", "The statement inside the body of this else statement is executed when the if condition is False, i.e., when the integer that the user entered is different from 1. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "3a56a4e7-b9e0-4e27-a627-fc99cdbc075b",
+      "number" : 16,
+      "content" : "    b = False",
+      "commentList" : [ "This statement initializes variable b to False." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "bd5c515c-84c2-4848-9ff6-e2a47358d92f",
+      "number" : 17,
+      "content" : "#Step 5: Read the user input for the value of the third boolean variable (variable c)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "cd4e9217-b8bc-4be3-be71-e1e9e8cee09f",
+      "number" : 18,
+      "content" : "text = input(\"Enter 1 if the value of the third boolean variable (variable c) is True, otherwise enter 0:\")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the value of the 3rd boolean variable, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0eda1e06-a957-4796-b442-52c4bd14ab7a",
+      "number" : 19,
+      "content" : "input_num = int(text)",
+      "commentList" : [ "We need to convert the input text to its integer representation. For this purpose, we use the conversion function int().", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "7073a6ee-7f57-4cc1-a964-bd2d40dd0ab3",
+      "number" : 20,
+      "content" : "#Step 6: Determine whether the value of the third boolean variable (variable c) is True ",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "94136578-a338-4b42-a414-f18c61104cc1",
+      "number" : 21,
+      "content" : "if input_num == 1 :",
+      "commentList" : [ "To determine whether the third boolean variable (variable c) is True, we need to compare the integer that the user entered with 1. If the integer is 1, then variable c should be initialized to True. Otherwise, variable c should be initialized to False.", "To check if the integer that the user entered is 1, we need to use == operator. ", "If the integer is equal to 1, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "bdfaed15-e3d7-47c6-b4d9-69e7d5fdd595",
+      "number" : 22,
+      "content" : "    c = True",
+      "commentList" : [ "This statement initializes variable c to True." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "8907c272-6985-4df6-b337-46d0af63d737",
+      "number" : 23,
+      "content" : "else:",
+      "commentList" : [ "If the above if test fails (i.e., when the integer that the user entered is different from 1), we should initialize variable c to False.", "The statement inside the body of this else statement is executed when the if condition is False, i.e., when the integer that the user entered is different from 1. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a85446a5-d28e-4018-a0fe-e95e73a15c00",
+      "number" : 24,
+      "content" : "    c = False",
+      "commentList" : [ "This statement initializes variable c to False." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "0688181c-4e7d-4016-9f50-ee84b29ea5d1",
+      "number" : 25,
+      "content" : "#Step 7: Write the boolean expression to determine whether all the three boolean variables have the same value",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d2523e06-f49b-41a4-a5a0-97349be703ce",
+      "number" : 26,
+      "content" : "result = (a == b and b == c)",
+      "commentList" : [ "We need to check if all three boolean variables have the same value. To do this, we perform two pairwise comparisons, one comparing the first variable to the second variable, and one comparing the second (or first) variable to the third. We need to combine these conditions using the and operator to make sure that both of them are True.", "Note that we could not achieve the same result using the expression a==b==c. Because this comparison chain will be evaluated from the left side to the right and is interpreted as (a == b) == c. One example to show that this is wrong is: False == False == False. In this example, all values are the same but we get the final result of False because the expression is being evaluated from left to right. Therefore, the correct way to do this check is to perform two explicit comparisons.", "Note that the and operator yields the result True if both conditions are True." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "85d3d5f3-1db5-466f-9083-19246c0451c0",
+      "number" : 27,
+      "content" : "#Step 8: Print the result",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "34f76023-2f72-4c37-aa9a-f3b2afc9bbb6",
+      "number" : 28,
+      "content" : "if result == True :",
+      "commentList" : [ "To determine whether all the three boolean variables have the same value, we need to check the value of variable result. If variable result is True, we print a message that shows all the three boolean variables have the same value. Otherwise, we print a message that shows not all the variables have the same value.", "To check if the variable result is True, we need to use == operator. Note that we could also use the following if statement to perform this check:<br>if result : ", "If the variable result is True, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2f668e55-61d9-416d-8a35-94e33e14f00d",
+      "number" : 29,
+      "content" : "    print(\"Yes! All the three boolean variables have the same value.\")",
+      "commentList" : [ "This statement prints to the default standard output stream the text in the double quotes. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "44d29c92-9743-4a95-bde7-00df5f59a992",
+      "number" : 30,
+      "content" : "else:",
+      "commentList" : [ "If the above if test fails (i.e., when none of the boolean variables are False), we should print a message that shows not all the variables have the same value.", "The statement inside the body of this else statement is executed when the if condition is False, i.e., when variable result is False. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "aada16aa-7da7-4817-8509-b3dd422c8b92",
+      "number" : 31,
+      "content" : "    print(\"No! Not all the variables have the same value.\")",
+      "commentList" : [ "This statement prints to the default standard output stream the text in the double quotes. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 1
+    } ],
+    "distractorList" : [ {
+      "id" : "93095971-5460-47b4-99e1-3eb29db21c54",
+      "line" : {
+        "id" : "61825ba9-a7be-40c0-abfa-e91794140d10",
+        "number" : 0,
+        "content" : "result = not ( a == b or b == c )",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "243c038d-28fa-4567-a923-c7862bdde79d",
+      "line" : {
+        "id" : "e4a261ee-3e8b-4b4a-abb6-be98c9d17d9f",
+        "number" : 0,
+        "content" : "result = ( a != b and b != c )",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "63b0ecd9-d2ec-49f5-be4f-3b623b1e744b",
+      "line" : {
+        "id" : "a977f38a-ae1d-419f-8b0e-d1c14f4c7fe6",
+        "number" : 0,
+        "content" : "result = ( a != b or b != c )",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "cf7d06ef-8cd4-4a18-b5e0-19e208e24891",
+      "line" : {
+        "id" : "dbd2cab8-fe14-4d50-b6ca-dbfcbae8e2df",
+        "number" : 0,
+        "content" : "result = ( a == b == c )",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "fbd2de22-b233-4266-a9c4-149fef6411f3",
+      "line" : {
+        "id" : "d2523e06-f49b-41a4-a5a0-97349be703ce",
+        "number" : 26,
+        "content" : "result = (a == b and b == c)",
+        "commentList" : [ "We need to check if all three boolean variables have the same value. To do this, we perform two pairwise comparisons, one comparing the first variable to the second variable, and one comparing the second (or first) variable to the third. We need to combine these conditions using the and operator to make sure that both of them are True.", "Note that we could not achieve the same result using the expression a==b==c. Because this comparison chain will be evaluated from the left side to the right and is interpreted as (a == b) == c. One example to show that this is wrong is: False == False == False. In this example, all values are the same but we get the final result of False because the expression is being evaluated from left to right. Therefore, the correct way to do this check is to perform two explicit comparisons.", "Note that the and operator yields the result True if both conditions are True." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We need to check if all three boolean variables have the same value. To do this, we perform two pairwise comparisons, one comparing the first variable to the second variable, and one comparing the second (or first) variable to the third. We need to combine these conditions using the and operator to make sure that both of them are True.", "Note that we could not achieve the same result using the expression a==b==c. Because this comparison chain will be evaluated from the left side to the right and is interpreted as (a == b) == c. One example to show that this is wrong is: False == False == False. In this example, all values are the same but we get the final result of False because the expression is being evaluated from left to right. Therefore, the correct way to do this check is to perform two explicit comparisons.", "Note that the and operator yields the result True if both conditions are True." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "7a9113f8-263d-42d4-9c03-9830aad499e7",
+      "alternativeTileIds" : "a977f38a-ae1d-419f-8b0e-d1c14f4c7fe6",
+      "output" : null,
+      "userInput" : "0 0 0"
+    }, {
+      "id" : "72e2d718-8b6d-409e-b2e4-b341753ea099",
+      "alternativeTileIds" : "dbd2cab8-fe14-4d50-b6ca-dbfcbae8e2df",
+      "output" : null,
+      "userInput" : "0 0 0"
+    }, {
+      "id" : "23952cce-d904-45a6-81d5-d7a691c95d4e",
+      "alternativeTileIds" : "61825ba9-a7be-40c0-abfa-e91794140d10",
+      "output" : null,
+      "userInput" : "0 0 0"
+    }, {
+      "id" : "663b720e-7daf-46ed-812c-e315a78f0d33",
+      "alternativeTileIds" : "e4a261ee-3e8b-4b4a-abb6-be98c9d17d9f",
+      "output" : null,
+      "userInput" : "0 0 0"
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

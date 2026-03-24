@@ -1,0 +1,124 @@
+{
+  "id" : "46895a03-b013-4dc9-b422-04a05d95e86f",
+  "language" : "JAVA",
+  "activityName" : "csedpad.01.preliminary_topics.variables_expressions_primitivedatatypes",
+  "activityGoals" : [ {
+    "id" : "07b578ac-004a-4bf7-97ad-a0c3eb4b12a2",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.01.preliminary_topics.variables_expressions_primitivedatatypes",
+    "fileName" : "CityStats.java",
+    "goalDescription" : "This program displays Casablanca's statistics.",
+    "correctOutput" : "Country is:Morocco\nRegision Casablanca-Settat\nPopulation is :3359818\nPostalCode is : 20000.0\nMayor of the city is : Omari\nIs Casablanca the capital of Morocco?false\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "ac743fb9-3ee0-4bf2-b02c-ad25906ab73c",
+      "number" : 1,
+      "content" : "       public class CityStats {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "fd189967-dee4-46f1-89a9-a2e1d87aa85e",
+      "number" : 2,
+      "content" : "\t     public static void main(String[] args) {    ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "90125087-2801-4d10-bc58-ea5218eeb68b",
+      "number" : 3,
+      "content" : "//Declare the variables needed to store the city's statistics.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "305604ed-1501-4c90-97bc-48d717f8a674",
+      "number" : 4,
+      "content" : "\t\tString country = \"Morocco\";        ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "567c2a26-c2c0-402c-a839-ee8a1129f4ab",
+      "number" : 5,
+      "content" : "\t\tString region = \"Casablanca-Settat\";       ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a96d4534-5dd9-4fee-ad81-c6902eceba82",
+      "number" : 6,
+      "content" : "\t\tint population = 3359818;        ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1b11b5f1-1dc3-400e-a3ab-f7038530d4e7",
+      "number" : 7,
+      "content" : "\t\tdouble postalCode = 20000;        ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "42a905c8-7dd0-4349-b6d4-539f9e4040c2",
+      "number" : 8,
+      "content" : "\t\tString mayor = \"Omari\";       ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f69df2a8-e745-40d6-9f20-6f7123ab1ea4",
+      "number" : 9,
+      "content" : "\t\tboolean isCapitalOfMorocco = false;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d9071d65-30f5-4209-809e-d535bd5cc991",
+      "number" : 10,
+      "content" : "\t\tSystem.out.println(\"Country is:\" + country);",
+      "commentList" : [ "The following block displays some statistics  of Casablanca city question_1: what is the displayed value of country variable? answer_1: Morocco question_2: what is the displayed value of region variable? answer2: Casablaca-Settat question_3: what is the displayed value of age population? answer2: 3359818 question_4: what is the displayed  value of postalCode  variable? answer4: 20000 question_5: what is the displayed  value of mayor variable? answer5: Omari question_6: what is the displayed value of  isCapitalOfMorocco  variable? answer6: false" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4094220e-31ec-4e07-ad03-dc7aaafe4d26",
+      "number" : 11,
+      "content" : "\t\tSystem.out.println(\"Regision \" + region);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ab5cd002-1fd3-4b48-988a-13481c60eb1e",
+      "number" : 12,
+      "content" : "\t\tSystem.out.println(\"Population is :\" + population);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "61e9169c-5cb0-466a-b7e4-30083601742d",
+      "number" : 13,
+      "content" : "\t\tSystem.out.println(\"PostalCode is : \" + postalCode);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f31e0432-b687-4d44-8b7c-1eb42243dc25",
+      "number" : 14,
+      "content" : "\t\tSystem.out.println(\"Mayor of the city is : \" + mayor);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "bd218d87-a462-446d-9967-fba68c1cb201",
+      "number" : 15,
+      "content" : "\t\tSystem.out.println(\"Is Casablanca the capital of Morocco?\" + isCapitalOfMorocco);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "fd602e74-1481-490c-8206-aff94d9ec338",
+      "number" : 16,
+      "content" : "\t }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "673e9627-27d5-421d-93f1-3894a5d45b62",
+      "number" : 17,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

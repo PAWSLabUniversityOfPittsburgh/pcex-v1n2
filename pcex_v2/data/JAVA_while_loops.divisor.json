@@ -1,0 +1,437 @@
+{
+  "id" : "43eb5bba-92c2-4cab-9f1d-55c305b2233e",
+  "language" : "JAVA",
+  "activityName" : "while_loops.divisor",
+  "activityGoals" : [ {
+    "id" : "4c182117-1ef8-4282-88fd-1c87bfba2b68",
+    "name" : "Finding the Smallest Divisor of a Positive Number",
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "while_loops.divisor",
+    "fileName" : "JSmallestDivisor.java",
+    "goalDescription" : "Construct a program that finds the smallest divisor (other than 1) of a positive number. For example, the smallest divisor of 4 is 2.",
+    "correctOutput" : "The smallest divisor of 15 is 3\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "2dd5f875-d9bf-4d66-8c06-60e52fa7357a",
+      "number" : 1,
+      "content" : "public class JSmallestDivisor {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "618fa908-7fc2-423a-a9f5-b3de7eaba54a",
+      "number" : 2,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "7e854a37-3a4d-483a-9498-83ba293450b1",
+      "number" : 3,
+      "content" : "\t\t//Step 1: Define the variables that we need for this program",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b6648c9f-dd5d-48e2-943d-98005bbc5b5f",
+      "number" : 4,
+      "content" : "\t\tint num = 15;",
+      "commentList" : [ "We define variable num to store the number that we want to find its smallest divisor. We could initialize it to any positive integer greater than 1. In this program, we initialize variable num to 15." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9e5f5067-83da-4c00-926b-d53c9f075bb8",
+      "number" : 5,
+      "content" : "\t\tint divisor = 2;",
+      "commentList" : [ "We define variable divisor to store the smallest divisor of the number. We initialize variable divisor by 2 because we want to find the smallest divisor except 1." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7f660560-5a7d-4ff8-b849-49a47eec8593",
+      "number" : 6,
+      "content" : "\t\t//Step 2: Find the smallest divisor of the number",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8aacc476-8afb-42c9-9c5d-56a297b7d196",
+      "number" : 7,
+      "content" : "\t\twhile (num % divisor != 0) {",
+      "commentList" : [ "We need to increment the divisor repeatedly as long as the divisor is not a factor of the number. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the divisor is not a factor of the number.<br><br>We could check whether the divisor is not a factor of the number by computing the remainder of the division of the number by the divisor.", "The body of the while loop is repeated as long as the divisor is not a factor of the number. The loop terminates when the loop condition evaluates to false, that is when the divisor is a factor of the number.<br>In this program, the while loop executes once and updates the value of divisor to 3. After that, the loop stops repeating because 3 is a factor of 15 and the loop test will be evaluated as false.", "Also note that the % operator returns the remainder of the division." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "de9b7ab7-5e17-4171-8871-7f8c889a74e3",
+      "number" : 8,
+      "content" : "\t\t\tdivisor += 1;",
+      "commentList" : [ "When the divisor is not a factor of the number, we increment the variable divisor by 1.", "The += operator adds 1 to the value of variable divisor and the result is stored back into the variable divisor. Therefore, it is functionally equivalent to the statement divisor = divisor + 1." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "385b2406-2e34-4797-9367-6e7c164598e1",
+      "number" : 9,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5d731886-52cb-4939-a0bb-cdf236778439",
+      "number" : 10,
+      "content" : "\t\tSystem.out.println(\"The smallest divisor of \" + num + \" is \" + divisor);",
+      "commentList" : [ "This statement prints to the default standard output stream the smallest divisor of the number.", "The expression in the argument of the println method returns a string that is obtained by concatenating the given strings and value of the variables." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7994c55b-c5a7-4bdc-9fe4-c7483a8e8256",
+      "number" : 11,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "96d230c0-6e84-4f42-9f6a-f15e4fbe8320",
+      "number" : 12,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "35238ac5-1592-4d2e-b100-665bd8f2dfa5",
+      "line" : {
+        "id" : "45ffe263-b19d-429e-8462-f6580441c85c",
+        "number" : 0,
+        "content" : "while ( num % divisor >= 0 ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "f4726469-4dd0-4375-a6e6-1f7b443b8a1b",
+      "line" : {
+        "id" : "6eab81b4-d9f4-4f1b-a4b1-712bad3bb59c",
+        "number" : 0,
+        "content" : "while ( num % divisor == 0 ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "a56bfdce-38ca-4808-ab45-ded426252491",
+      "line" : {
+        "id" : "c4d6d436-55f6-456d-9207-eb09f6ea919a",
+        "number" : 0,
+        "content" : "while ( num / divisor > 0 ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "bf9033e8-4db7-404c-adc1-d7d7a3b1c05b",
+      "line" : {
+        "id" : "7c4a8343-e061-4087-aa20-03620c09864a",
+        "number" : 0,
+        "content" : "while ( num / divisor != 0 ) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "ff2eb2be-c917-4f77-996e-14d7a1c2bc6e",
+      "line" : {
+        "id" : "8aacc476-8afb-42c9-9c5d-56a297b7d196",
+        "number" : 7,
+        "content" : "\t\twhile (num % divisor != 0) {",
+        "commentList" : [ "We need to increment the divisor repeatedly as long as the divisor is not a factor of the number. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the divisor is not a factor of the number.<br><br>We could check whether the divisor is not a factor of the number by computing the remainder of the division of the number by the divisor.", "The body of the while loop is repeated as long as the divisor is not a factor of the number. The loop terminates when the loop condition evaluates to false, that is when the divisor is a factor of the number.<br>In this program, the while loop executes once and updates the value of divisor to 3. After that, the loop stops repeating because 3 is a factor of 15 and the loop test will be evaluated as false.", "Also note that the % operator returns the remainder of the division." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need to increment the divisor repeatedly as long as the divisor is not a factor of the number. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the divisor is not a factor of the number.<br><br>We could check whether the divisor is not a factor of the number by computing the remainder of the division of the number by the divisor.", "The body of the while loop is repeated as long as the divisor is not a factor of the number. The loop terminates when the loop condition evaluates to false, that is when the divisor is a factor of the number.<br>In this program, the while loop executes once and updates the value of divisor to 3. After that, the loop stops repeating because 3 is a factor of 15 and the loop test will be evaluated as false.", "Also note that the % operator returns the remainder of the division." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "032ec84e-92d0-4f3e-9bde-c71e306191f8",
+    "name" : "Finding the Largest Divisor of a Positive Number",
+    "order" : 1,
+    "language" : "JAVA",
+    "activityName" : "while_loops.divisor",
+    "fileName" : "JLargestDivisor.java",
+    "goalDescription" : "Construct a program that finds the largest divisor of a positive number, excluding the number itself. For example, the largest divisor of 24 is 12.",
+    "correctOutput" : "The largest divisor of 15 is 5\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "4d70cfc0-ae8c-4ecd-86dd-198f0b8f77df",
+      "number" : 1,
+      "content" : "public class JLargestDivisor {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6d1a5c1a-f369-4c12-8fe7-a88735b4c3ef",
+      "number" : 2,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e461ebc3-02eb-4d8b-aee6-2df311aebca0",
+      "number" : 3,
+      "content" : "\t\t//Step 1: Define the variables that we need for this program",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "41a0b2ae-8d53-4545-bef9-e89c723a896d",
+      "number" : 4,
+      "content" : "\t\tint num = 15;",
+      "commentList" : [ "We define variable num to store the number that we want to find its largest divisor. We could initialize it to any positive integer greater than 1. In this program, we initialize variable num to 15." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b74356d6-69f5-43b6-a9c9-0e31dca08a79",
+      "number" : 5,
+      "content" : "\t\tint divisor = num-1;",
+      "commentList" : [ "We define variable divisor to store the largest divisor of the number. We initialize variable divisor to num-1 because we want to find the largest divisor of the number, excluding the number itself. This means that the maximum possible value that the divisor could take is num -1." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9185b136-bf10-48e3-ba21-676ed3ba29f0",
+      "number" : 6,
+      "content" : "\t\t//Step 2: Find the largest divisor of the number\t\t",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "565c49c3-ae2b-4ff1-9b37-31f76fda4c89",
+      "number" : 7,
+      "content" : "\t\twhile ( num % divisor != 0 ) {",
+      "commentList" : [ "We need to decrement the divisor repeatedly as long as the divisor is not a factor of the number. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the divisor is not a factor of the number.<br><br>We could check whether the divisor is not a factor of the number by computing the remainder of the division of the number by the divisor.", "The body of the while loop is repeated as long as the divisor is not a factor of the number. The loop terminates when the loop condition evaluates to false, that is when the divisor is a factor of the number.<br>In this program, the while loop executes 9 times and updates the value of divisor to 5. After that, the loop stops repeating because 5 is a factor of 15 and the loop test will be evaluated as false.", "Also note that the % operator returns the remainder of the division." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "610fdac9-166c-4711-be44-f18fbfa429d7",
+      "number" : 8,
+      "content" : "\t\t\tdivisor -= 1;",
+      "commentList" : [ "When the divisor is not a factor of the number, we decrement the variable divisor by 1.", "The -= operator subtract 1 from the value of variable divisor and the result is stored back into the variable divisor. Therefore, it is functionally equivalent to the statement divisor = divisor - 1." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "7b08782d-61f0-48af-b9b3-8d0394252b12",
+      "number" : 9,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "14287b83-9074-424a-beee-eaf47355f2f2",
+      "number" : 10,
+      "content" : "\t\tSystem.out.println(\"The largest divisor of \" + num + \" is \" + divisor);",
+      "commentList" : [ "This statement prints to the default standard output stream the largest divisor of the number.", "The expression in the argument of the println method returns a string that is obtained by concatenating the given strings and value of the variables." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "bb11aa7f-9b7b-4d05-bccd-a5d01f3c2d54",
+      "number" : 11,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "3c14ac76-1e30-4675-b73e-aefaa38e5385",
+      "number" : 12,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "1a3b7472-33fa-4552-bdd6-8b61074521a5",
+      "line" : {
+        "id" : "27158772-62d5-4c1e-a4eb-4bac3a865b41",
+        "number" : 0,
+        "content" : "int divisor = 1;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "ded0cca2-29ee-4612-9c57-f1ecaa294d54",
+      "line" : {
+        "id" : "9671320a-540e-4661-a1b7-05c97a614ad3",
+        "number" : 0,
+        "content" : "int divisor = num;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "3f90b038-1843-46bb-a35d-0d82bd1eb69d",
+      "line" : {
+        "id" : "e9109d92-2dea-4f31-a92a-387ad0f6d34d",
+        "number" : 0,
+        "content" : "divisor += 1;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "625739fe-4415-4c11-92bc-0134c7fb6994",
+      "line" : {
+        "id" : "6009e89a-f064-4555-8cc3-23edd2019ceb",
+        "number" : 0,
+        "content" : "divisor = num % divisor;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "082a7d4b-2c98-46ca-b328-86ce4eeaae73",
+      "line" : {
+        "id" : "b74356d6-69f5-43b6-a9c9-0e31dca08a79",
+        "number" : 5,
+        "content" : "\t\tint divisor = num-1;",
+        "commentList" : [ "We define variable divisor to store the largest divisor of the number. We initialize variable divisor to num-1 because we want to find the largest divisor of the number, excluding the number itself. This means that the maximum possible value that the divisor could take is num -1." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We define variable divisor to store the largest divisor of the number. We initialize variable divisor to num-1 because we want to find the largest divisor of the number, excluding the number itself. This means that the maximum possible value that the divisor could take is num -1." ]
+    }, {
+      "id" : "dc02b18c-9a48-4c59-b1be-3d5f86ba8877",
+      "line" : {
+        "id" : "610fdac9-166c-4711-be44-f18fbfa429d7",
+        "number" : 8,
+        "content" : "\t\t\tdivisor -= 1;",
+        "commentList" : [ "When the divisor is not a factor of the number, we decrement the variable divisor by 1.", "The -= operator subtract 1 from the value of variable divisor and the result is stored back into the variable divisor. Therefore, it is functionally equivalent to the statement divisor = divisor - 1." ],
+        "indentLevel" : 3
+      },
+      "helpList" : [ "When the divisor is not a factor of the number, we decrement the variable divisor by 1.", "The -= operator subtract 1 from the value of variable divisor and the result is stored back into the variable divisor. Therefore, it is functionally equivalent to the statement divisor = divisor - 1." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "88bc585e-f59e-4e4d-942e-e557afa7b918",
+      "alternativeTileIds" : "b74356d6-69f5-43b6-a9c9-0e31dca08a79,9671320a-540e-4661-a1b7-05c97a614ad3",
+      "output" : "/JLargestDivisor.java:8: error: variable divisor is already defined in method main(String[])\nint divisor = num;\n    ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "cb2de8d0-5599-4f9e-b66f-316ad3d14f6d",
+      "alternativeTileIds" : "9671320a-540e-4661-a1b7-05c97a614ad3,b74356d6-69f5-43b6-a9c9-0e31dca08a79",
+      "output" : "/JLargestDivisor.java:8: error: variable divisor is already defined in method main(String[])\n\t\tint divisor = num-1;\n\t\t    ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "ccf584eb-ba1a-4cb2-aa1d-a89569b66dd7",
+      "alternativeTileIds" : "b74356d6-69f5-43b6-a9c9-0e31dca08a79,e9109d92-2dea-4f31-a92a-387ad0f6d34d",
+      "output" : "The largest divisor of 15 is 15\n",
+      "userInput" : ""
+    }, {
+      "id" : "153e6600-e6d3-414c-9314-0d1e50e3aad0",
+      "alternativeTileIds" : "e9109d92-2dea-4f31-a92a-387ad0f6d34d,b74356d6-69f5-43b6-a9c9-0e31dca08a79",
+      "output" : "/JLargestDivisor.java:5: error: cannot find symbol\ndivisor += 1;\n^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n/JLargestDivisor.java:7: error: cannot find symbol\n\t\twhile ( num % divisor != 0 ) {\n\t\t              ^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n/JLargestDivisor.java:10: error: cannot find symbol\n\t\tSystem.out.println(\"The largest divisor of \" + num + \" is \" + divisor);\n\t\t                                                              ^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n3 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "67b8f369-a5a9-4cbe-bdde-ec6971e71e62",
+      "alternativeTileIds" : "9671320a-540e-4661-a1b7-05c97a614ad3,e9109d92-2dea-4f31-a92a-387ad0f6d34d",
+      "output" : "The largest divisor of 15 is 15\n",
+      "userInput" : ""
+    }, {
+      "id" : "f1637fda-ad81-4009-8d74-10331dbbf87a",
+      "alternativeTileIds" : "e9109d92-2dea-4f31-a92a-387ad0f6d34d,9671320a-540e-4661-a1b7-05c97a614ad3",
+      "output" : "/JLargestDivisor.java:5: error: cannot find symbol\ndivisor += 1;\n^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n/JLargestDivisor.java:7: error: cannot find symbol\n\t\twhile ( num % divisor != 0 ) {\n\t\t              ^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n/JLargestDivisor.java:10: error: cannot find symbol\n\t\tSystem.out.println(\"The largest divisor of \" + num + \" is \" + divisor);\n\t\t                                                              ^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n3 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "b521206c-6843-4026-96a8-479e80904506",
+      "alternativeTileIds" : "b74356d6-69f5-43b6-a9c9-0e31dca08a79,27158772-62d5-4c1e-a4eb-4bac3a865b41",
+      "output" : "/JLargestDivisor.java:8: error: variable divisor is already defined in method main(String[])\nint divisor = 1;\n    ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "92af2985-1c85-472a-aba2-8f16384d7d8b",
+      "alternativeTileIds" : "27158772-62d5-4c1e-a4eb-4bac3a865b41,b74356d6-69f5-43b6-a9c9-0e31dca08a79",
+      "output" : "/JLargestDivisor.java:8: error: variable divisor is already defined in method main(String[])\n\t\tint divisor = num-1;\n\t\t    ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "78496db5-63bb-46a2-8a79-b245e3176405",
+      "alternativeTileIds" : "9671320a-540e-4661-a1b7-05c97a614ad3,27158772-62d5-4c1e-a4eb-4bac3a865b41",
+      "output" : "/JLargestDivisor.java:8: error: variable divisor is already defined in method main(String[])\nint divisor = 1;\n    ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "8b794564-d349-41e4-b6cc-a05470566bde",
+      "alternativeTileIds" : "27158772-62d5-4c1e-a4eb-4bac3a865b41,9671320a-540e-4661-a1b7-05c97a614ad3",
+      "output" : "/JLargestDivisor.java:8: error: variable divisor is already defined in method main(String[])\nint divisor = num;\n    ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "cde2e1b6-2b76-4cc9-84ec-e3c3ed8404b8",
+      "alternativeTileIds" : "e9109d92-2dea-4f31-a92a-387ad0f6d34d,27158772-62d5-4c1e-a4eb-4bac3a865b41",
+      "output" : "/JLargestDivisor.java:5: error: cannot find symbol\ndivisor += 1;\n^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n/JLargestDivisor.java:7: error: cannot find symbol\n\t\twhile ( num % divisor != 0 ) {\n\t\t              ^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n/JLargestDivisor.java:10: error: cannot find symbol\n\t\tSystem.out.println(\"The largest divisor of \" + num + \" is \" + divisor);\n\t\t                                                              ^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n3 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "159ed712-4a32-4d45-951f-9330034c4e26",
+      "alternativeTileIds" : "27158772-62d5-4c1e-a4eb-4bac3a865b41,e9109d92-2dea-4f31-a92a-387ad0f6d34d",
+      "output" : "The largest divisor of 15 is 1\n",
+      "userInput" : ""
+    }, {
+      "id" : "06d215d5-4c3e-4d8a-ab54-2816087ce6ca",
+      "alternativeTileIds" : "b74356d6-69f5-43b6-a9c9-0e31dca08a79,6009e89a-f064-4555-8cc3-23edd2019ceb",
+      "output" : "The largest divisor of 15 is 1\n",
+      "userInput" : ""
+    }, {
+      "id" : "dd158238-cb3b-424f-84bd-e675a7a616ca",
+      "alternativeTileIds" : "6009e89a-f064-4555-8cc3-23edd2019ceb,b74356d6-69f5-43b6-a9c9-0e31dca08a79",
+      "output" : "/JLargestDivisor.java:5: error: cannot find symbol\ndivisor = num % divisor;\n^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n/JLargestDivisor.java:5: error: cannot find symbol\ndivisor = num % divisor;\n                ^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n/JLargestDivisor.java:7: error: cannot find symbol\n\t\twhile ( num % divisor != 0 ) {\n\t\t              ^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n/JLargestDivisor.java:10: error: cannot find symbol\n\t\tSystem.out.println(\"The largest divisor of \" + num + \" is \" + divisor);\n\t\t                                                              ^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n4 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "2dfed303-e396-490d-aa18-7e4e2bbb8302",
+      "alternativeTileIds" : "9671320a-540e-4661-a1b7-05c97a614ad3,6009e89a-f064-4555-8cc3-23edd2019ceb",
+      "output" : "The largest divisor of 15 is 15\n",
+      "userInput" : ""
+    }, {
+      "id" : "bb00102a-cfac-4f1d-b854-4d1213449e31",
+      "alternativeTileIds" : "6009e89a-f064-4555-8cc3-23edd2019ceb,9671320a-540e-4661-a1b7-05c97a614ad3",
+      "output" : "/JLargestDivisor.java:5: error: cannot find symbol\ndivisor = num % divisor;\n^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n/JLargestDivisor.java:5: error: cannot find symbol\ndivisor = num % divisor;\n                ^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n/JLargestDivisor.java:7: error: cannot find symbol\n\t\twhile ( num % divisor != 0 ) {\n\t\t              ^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n/JLargestDivisor.java:10: error: cannot find symbol\n\t\tSystem.out.println(\"The largest divisor of \" + num + \" is \" + divisor);\n\t\t                                                              ^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n4 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "8c373fec-5d43-47dc-81d1-0193d6a4d086",
+      "alternativeTileIds" : "e9109d92-2dea-4f31-a92a-387ad0f6d34d,6009e89a-f064-4555-8cc3-23edd2019ceb",
+      "output" : "/JLargestDivisor.java:5: error: cannot find symbol\ndivisor += 1;\n^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n/JLargestDivisor.java:7: error: cannot find symbol\n\t\twhile ( num % divisor != 0 ) {\n\t\t              ^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n/JLargestDivisor.java:8: error: cannot find symbol\ndivisor = num % divisor;\n^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n/JLargestDivisor.java:8: error: cannot find symbol\ndivisor = num % divisor;\n                ^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n/JLargestDivisor.java:10: error: cannot find symbol\n\t\tSystem.out.println(\"The largest divisor of \" + num + \" is \" + divisor);\n\t\t                                                              ^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n5 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "f6e821e0-a9ad-49cc-8e35-c7a95e0b6dde",
+      "alternativeTileIds" : "6009e89a-f064-4555-8cc3-23edd2019ceb,e9109d92-2dea-4f31-a92a-387ad0f6d34d",
+      "output" : "/JLargestDivisor.java:5: error: cannot find symbol\ndivisor = num % divisor;\n^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n/JLargestDivisor.java:5: error: cannot find symbol\ndivisor = num % divisor;\n                ^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n/JLargestDivisor.java:7: error: cannot find symbol\n\t\twhile ( num % divisor != 0 ) {\n\t\t              ^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n/JLargestDivisor.java:8: error: cannot find symbol\ndivisor += 1;\n^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n/JLargestDivisor.java:10: error: cannot find symbol\n\t\tSystem.out.println(\"The largest divisor of \" + num + \" is \" + divisor);\n\t\t                                                              ^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n5 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "6fff732c-7d98-41af-8d1d-cfe2a39ef865",
+      "alternativeTileIds" : "27158772-62d5-4c1e-a4eb-4bac3a865b41,6009e89a-f064-4555-8cc3-23edd2019ceb",
+      "output" : "The largest divisor of 15 is 1\n",
+      "userInput" : ""
+    }, {
+      "id" : "f2a3f23c-abbd-46ca-9b68-e6c921409c4d",
+      "alternativeTileIds" : "6009e89a-f064-4555-8cc3-23edd2019ceb,27158772-62d5-4c1e-a4eb-4bac3a865b41",
+      "output" : "/JLargestDivisor.java:5: error: cannot find symbol\ndivisor = num % divisor;\n^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n/JLargestDivisor.java:5: error: cannot find symbol\ndivisor = num % divisor;\n                ^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n/JLargestDivisor.java:7: error: cannot find symbol\n\t\twhile ( num % divisor != 0 ) {\n\t\t              ^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n/JLargestDivisor.java:10: error: cannot find symbol\n\t\tSystem.out.println(\"The largest divisor of \" + num + \" is \" + divisor);\n\t\t                                                              ^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n4 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "51624b71-eea0-4259-aa69-0f082f98baf2",
+      "alternativeTileIds" : "610fdac9-166c-4711-be44-f18fbfa429d7,b74356d6-69f5-43b6-a9c9-0e31dca08a79",
+      "output" : "/JLargestDivisor.java:5: error: cannot find symbol\n\t\t\tdivisor -= 1;\n\t\t\t^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n/JLargestDivisor.java:7: error: cannot find symbol\n\t\twhile ( num % divisor != 0 ) {\n\t\t              ^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n/JLargestDivisor.java:10: error: cannot find symbol\n\t\tSystem.out.println(\"The largest divisor of \" + num + \" is \" + divisor);\n\t\t                                                              ^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n3 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "241a8410-79f9-4a5f-ae8b-76adea0341da",
+      "alternativeTileIds" : "9671320a-540e-4661-a1b7-05c97a614ad3,610fdac9-166c-4711-be44-f18fbfa429d7",
+      "output" : "The largest divisor of 15 is 15\n",
+      "userInput" : ""
+    }, {
+      "id" : "5147836a-df06-4bfe-9220-d592a4b77916",
+      "alternativeTileIds" : "610fdac9-166c-4711-be44-f18fbfa429d7,9671320a-540e-4661-a1b7-05c97a614ad3",
+      "output" : "/JLargestDivisor.java:5: error: cannot find symbol\n\t\t\tdivisor -= 1;\n\t\t\t^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n/JLargestDivisor.java:7: error: cannot find symbol\n\t\twhile ( num % divisor != 0 ) {\n\t\t              ^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n/JLargestDivisor.java:10: error: cannot find symbol\n\t\tSystem.out.println(\"The largest divisor of \" + num + \" is \" + divisor);\n\t\t                                                              ^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n3 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "b8a0ed44-1610-41be-a900-3ff0055f00a4",
+      "alternativeTileIds" : "e9109d92-2dea-4f31-a92a-387ad0f6d34d,610fdac9-166c-4711-be44-f18fbfa429d7",
+      "output" : "/JLargestDivisor.java:5: error: cannot find symbol\ndivisor += 1;\n^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n/JLargestDivisor.java:7: error: cannot find symbol\n\t\twhile ( num % divisor != 0 ) {\n\t\t              ^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n/JLargestDivisor.java:8: error: cannot find symbol\n\t\t\tdivisor -= 1;\n\t\t\t^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n/JLargestDivisor.java:10: error: cannot find symbol\n\t\tSystem.out.println(\"The largest divisor of \" + num + \" is \" + divisor);\n\t\t                                                              ^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n4 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "6cea71f9-4844-442d-90e6-f1e44b473a05",
+      "alternativeTileIds" : "610fdac9-166c-4711-be44-f18fbfa429d7,e9109d92-2dea-4f31-a92a-387ad0f6d34d",
+      "output" : "/JLargestDivisor.java:5: error: cannot find symbol\n\t\t\tdivisor -= 1;\n\t\t\t^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n/JLargestDivisor.java:7: error: cannot find symbol\n\t\twhile ( num % divisor != 0 ) {\n\t\t              ^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n/JLargestDivisor.java:8: error: cannot find symbol\ndivisor += 1;\n^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n/JLargestDivisor.java:10: error: cannot find symbol\n\t\tSystem.out.println(\"The largest divisor of \" + num + \" is \" + divisor);\n\t\t                                                              ^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n4 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "e9421d98-5205-4f3c-8df8-633cdf987f6f",
+      "alternativeTileIds" : "27158772-62d5-4c1e-a4eb-4bac3a865b41,610fdac9-166c-4711-be44-f18fbfa429d7",
+      "output" : "The largest divisor of 15 is 1\n",
+      "userInput" : ""
+    }, {
+      "id" : "8c3d6005-b66e-4c75-90a5-6b26e9b75926",
+      "alternativeTileIds" : "610fdac9-166c-4711-be44-f18fbfa429d7,27158772-62d5-4c1e-a4eb-4bac3a865b41",
+      "output" : "/JLargestDivisor.java:5: error: cannot find symbol\n\t\t\tdivisor -= 1;\n\t\t\t^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n/JLargestDivisor.java:7: error: cannot find symbol\n\t\twhile ( num % divisor != 0 ) {\n\t\t              ^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n/JLargestDivisor.java:10: error: cannot find symbol\n\t\tSystem.out.println(\"The largest divisor of \" + num + \" is \" + divisor);\n\t\t                                                              ^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n3 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "eac69a21-00ab-4f31-97d9-0194250ca9f9",
+      "alternativeTileIds" : "6009e89a-f064-4555-8cc3-23edd2019ceb,610fdac9-166c-4711-be44-f18fbfa429d7",
+      "output" : "/JLargestDivisor.java:5: error: cannot find symbol\ndivisor = num % divisor;\n^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n/JLargestDivisor.java:5: error: cannot find symbol\ndivisor = num % divisor;\n                ^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n/JLargestDivisor.java:7: error: cannot find symbol\n\t\twhile ( num % divisor != 0 ) {\n\t\t              ^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n/JLargestDivisor.java:8: error: cannot find symbol\n\t\t\tdivisor -= 1;\n\t\t\t^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n/JLargestDivisor.java:10: error: cannot find symbol\n\t\tSystem.out.println(\"The largest divisor of \" + num + \" is \" + divisor);\n\t\t                                                              ^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n5 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "6b7d42e8-17ef-4366-9527-bfe0503d6498",
+      "alternativeTileIds" : "610fdac9-166c-4711-be44-f18fbfa429d7,6009e89a-f064-4555-8cc3-23edd2019ceb",
+      "output" : "/JLargestDivisor.java:5: error: cannot find symbol\n\t\t\tdivisor -= 1;\n\t\t\t^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n/JLargestDivisor.java:7: error: cannot find symbol\n\t\twhile ( num % divisor != 0 ) {\n\t\t              ^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n/JLargestDivisor.java:8: error: cannot find symbol\ndivisor = num % divisor;\n^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n/JLargestDivisor.java:8: error: cannot find symbol\ndivisor = num % divisor;\n                ^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n/JLargestDivisor.java:10: error: cannot find symbol\n\t\tSystem.out.println(\"The largest divisor of \" + num + \" is \" + divisor);\n\t\t                                                              ^\n  symbol:   variable divisor\n  location: class JLargestDivisor\n5 errors\n",
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

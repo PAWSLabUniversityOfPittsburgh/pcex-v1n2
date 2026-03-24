@@ -1,0 +1,585 @@
+{
+  "id" : "a4bb6c62-ffcd-486a-b855-23bc9db6ab80",
+  "language" : "JAVA",
+  "activityName" : "ifelse.if_else_if_grade",
+  "activityGoals" : [ {
+    "id" : "b0fa7386-56d8-42cf-8372-d034628e0f7b",
+    "name" : "Determining the Letter Grade Of a Student",
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "ifelse.if_else_if_grade",
+    "fileName" : "JIfElseIfGrade1.java",
+    "goalDescription" : "Construct a program that receives a score from the user and determines the grade as follows:\\nA for scores ≥ 90\\nB for scores ≥ 80\\nC for scores ≥ 70\\nD for scores ≥ 60\\nF for scores < 60\\n",
+    "correctOutput" : "Enter a score: \nGrade = C\n",
+    "userInputList" : [ "75" ],
+    "userInput" : "75",
+    "lineList" : [ {
+      "id" : "a7cd4bfa-15db-43d6-9549-849cc9252a2f",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "7408d413-52b4-4180-803b-fdd800b262e9",
+      "number" : 2,
+      "content" : "public class JIfElseIfGrade1 {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f4ac4e0c-2bc8-4b7f-b6f4-f09093a797e8",
+      "number" : 3,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "1d2fd7ae-f5f4-432d-abec-a693bfb63eea",
+      "number" : 4,
+      "content" : "\t\t//Step 1: Read the score ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2ef2bd87-fbda-4ebd-8daa-ec72f03dd6f3",
+      "number" : 5,
+      "content" : "\t\tScanner scan = new Scanner (System.in);",
+      "commentList" : [ "We need to read and process the score that the user enters. To read the input value from the user, we need to define a Scanner object.", "We can create a Scanner object using the operator new, as shown in this statement. The System.in object represents the standard input stream, which by default is the keyboard. It tells the java compiler that the input will be provided through keyboard." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b4654e88-6bc5-45b6-be70-ce2bad120856",
+      "number" : 6,
+      "content" : "\t\tSystem.out.println(\"Enter a score: \"); ",
+      "commentList" : [ "We prompt the user to enter a score." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4e7bb22f-37a2-4489-89d3-5b5d771ab16f",
+      "number" : 7,
+      "content" : "\t\tint score = scan.nextInt();",
+      "commentList" : [ "We need to read the score that the user enters and store it in a variable. We read the input score by calling the nextInt() method because this input is an integer.", "Note that if the user provides a non-integer number, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., int." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "134659df-7ab6-499e-a4ca-aaf31e185724",
+      "number" : 8,
+      "content" : "\t\tscan.close();",
+      "commentList" : [ "We close the scanner as we do not want to process any input from the user in the rest of the program." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f0b858b4-cc7a-4b93-a65c-25d6aff5905c",
+      "number" : 9,
+      "content" : "\t\t//Step 2: Determine the grade for the score ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8b40360b-a747-49a0-93f0-ab43bad2d432",
+      "number" : 10,
+      "content" : "\t\tString grade;",
+      "commentList" : [ "We define this variable for the grade." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3611c62f-50e7-4ca6-aeed-d1ebe81f5776",
+      "number" : 11,
+      "content" : "\t\tif (score >= 90) {",
+      "commentList" : [ "We have 5 possible letter grades that are A, B, C, D, and F. We could determine the letter grade for the score by performing four tests that check whether the score range matches the grade A, B, C, or D. If all of these tests fail, then we could conclude that the grade is F.<br><br>The conditions that we want to use to test the score range are not mutually exclusive (i.e., more than one of the conditions can be true, for example, if the score is 85, all the conditions that test whether the score is greater than or equal to 60, 70, and 80 evaluate to true); therefore, the order that we perform these tests matters and we should test the general conditions only after we have tested the specific conditions first. The most specific condition that we have is the one that tests whether the score is greater than or equal to 90. The second most specific condition that we have is the one that tests whether the score is greater than or equal to 80, and so on. We use if-else if statements instead of sequential if statements because we should stop performing the tests as soon as we find the test that evaluates to true.<br>Based on what is explained above, we need to first test if the score is greater than or equal to 90.", "To check if the letter grade is A, we need to check whether the score is greater than or equal to 90.", "If the score is greater than or equal to 90, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b490c406-dc13-45bf-a46b-8e4869887d8a",
+      "number" : 12,
+      "content" : "\t\t\tgrade = \"A\";",
+      "commentList" : [ "This statement assigns A to the grade (only if score is greater than or equal to 90)." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "325d2c53-c592-4d8f-9dc1-262c267f752b",
+      "number" : 13,
+      "content" : "\t\t} else if (score >= 80) {",
+      "commentList" : [ "If the first test fails (i.e., when score is less than 90), we need to test if the score is greater than or equal to 80.", "If the first test fails (i.e., when score is less than 90), the body of the previous if statement will not be executed, instead the program jumps to this else if statement, where we test whether the score is greater than or equal to 80.<br><br>If score is greater than or equal to 80, then the body of the else if statement is executed. Otherwise, the body of the else if statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1890780e-cb91-4d53-b420-e77d5c4bda0e",
+      "number" : 14,
+      "content" : "\t\t\tgrade = \"B\";",
+      "commentList" : [ "This statement assigns B to the grade only if the first if statement is false (i.e., when score is less than 90) and the else if statement is true (i.e., when score is greater than or equal to 80)." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "6dcd3c11-d600-4dbd-8a77-b2002e1b33bf",
+      "number" : 15,
+      "content" : "\t\t} else if (score >= 70) {",
+      "commentList" : [ "If all of the above tests fail, we need to test if the score is greater than or equal to 70.", "If all of the above tests fail, the body of the previous else if statement will not be executed, instead the program jumps to this else if statement, where we test whether the score is greater than or equal to 70.<br><br>If score is greater than or equal to 70, then the body of this else if statement gets executed. Otherwise, the body of this else if statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "dc966b6a-766a-4f62-afc3-0d59c6578d7d",
+      "number" : 16,
+      "content" : "\t\t\tgrade = \"C\";",
+      "commentList" : [ "This statement assigns C to the grade only if the previous tests fail, i.e., when the score is greater than or equal to 70 but less than 80." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "a05a4020-a3d1-4ce3-be36-014d0b2d290a",
+      "number" : 17,
+      "content" : "\t\t} else if (score >= 60) {",
+      "commentList" : [ "If all of the above tests fail, we need to test if the score is greater than or equal to 60.", "If all of the above tests fail, the body of the previous else if statement will not be executed, instead the program jumps to this else if statement, where we test whether the score is greater than or equal to 60.<br><br>If score is greater than or equal to 60, then the body of this else if statement gets executed. Otherwise, the body of this else if statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "fffd6c9a-a989-4d98-b6dd-46379443ed5e",
+      "number" : 18,
+      "content" : "\t\t\tgrade = \"D\";",
+      "commentList" : [ "This statement assigns D to the grade only if the previous tests fail, i.e., when the score is greater than or equal to 60 but less than 70." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "ff943fec-0453-41e1-ab0c-2d929e6d0a42",
+      "number" : 19,
+      "content" : "\t\t} else {",
+      "commentList" : [ "We need to end the above if-else if statements with an else statement that its body is executed when none of the above tests are true, that is when the score is less than 60.", "The body of the else statement gets executed only if the score is less than 60.", "Note than when we end series of if-else if statements with an else statement, we make sure to execute the body of exactly one of those statements." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "df5ec14d-7ea3-4d1a-8eea-8a6c7dc7a029",
+      "number" : 20,
+      "content" : "\t\t\tgrade = \"F\";",
+      "commentList" : [ "This statement assigns F to the grade only if all of the previous tests fail, i.e., when the score is less than 60." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "a8806ec4-1ccd-44ed-9047-4b54579b8b76",
+      "number" : 21,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "76fe0d92-ea59-4707-83fd-ded17c4c16b7",
+      "number" : 22,
+      "content" : "\t\t//Step 3: Print the grade",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a0d6d54c-cfc8-4293-b765-19871aeb7430",
+      "number" : 23,
+      "content" : "\t\tSystem.out.println(\"Grade = \" + grade);\t",
+      "commentList" : [ "This statement prints to the default standard output stream the text \"Grade = \", and the value of variable grade. The printed text is followed by the end-of-line character at the end.", "The expression in the argument of the println method returns a string that is obtained by concatenating the given string and value of the variable." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "cd5bb10b-1a18-4828-aee3-68eab655c5d8",
+      "number" : 24,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "7d01c7bf-27be-4035-9220-c866da0bbb1f",
+      "number" : 25,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "0222870d-7eeb-4d0d-90d0-7ea06428ec02",
+      "line" : {
+        "id" : "6fb63c65-95fa-4d97-9124-750bbb2b6610",
+        "number" : 0,
+        "content" : "} else if (score < 70) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "8ae440ea-e99b-4ffb-945e-68e44b9bdb74",
+      "line" : {
+        "id" : "1477f2c4-2927-4475-917c-13e44b2040fd",
+        "number" : 0,
+        "content" : "} if (score < 60) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "0ef36620-f466-41f2-a37b-efe38510d921",
+      "line" : {
+        "id" : "79c2651f-fdf6-4ef2-a422-750c8401f406",
+        "number" : 0,
+        "content" : "} if (score >= 60) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "a0d8c407-e65d-4638-a2a6-d281c3d9da07",
+      "line" : {
+        "id" : "8d1d4f19-f88b-4ae7-a2ae-078980cb76da",
+        "number" : 0,
+        "content" : "} if (score < 70) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "2eb4e6bd-7930-4807-b489-2d177a4eb716",
+      "line" : {
+        "id" : "6dcd3c11-d600-4dbd-8a77-b2002e1b33bf",
+        "number" : 15,
+        "content" : "\t\t} else if (score >= 70) {",
+        "commentList" : [ "If all of the above tests fail, we need to test if the score is greater than or equal to 70.", "If all of the above tests fail, the body of the previous else if statement will not be executed, instead the program jumps to this else if statement, where we test whether the score is greater than or equal to 70.<br><br>If score is greater than or equal to 70, then the body of this else if statement gets executed. Otherwise, the body of this else if statement is skipped." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "If all of the above tests fail, we need to test if the score is greater than or equal to 70.", "If all of the above tests fail, the body of the previous else if statement will not be executed, instead the program jumps to this else if statement, where we test whether the score is greater than or equal to 70.<br><br>If score is greater than or equal to 70, then the body of this else if statement gets executed. Otherwise, the body of this else if statement is skipped." ]
+    }, {
+      "id" : "7b5c5e1f-0ee0-4fec-83e5-c4a5e01ec097",
+      "line" : {
+        "id" : "a05a4020-a3d1-4ce3-be36-014d0b2d290a",
+        "number" : 17,
+        "content" : "\t\t} else if (score >= 60) {",
+        "commentList" : [ "If all of the above tests fail, we need to test if the score is greater than or equal to 60.", "If all of the above tests fail, the body of the previous else if statement will not be executed, instead the program jumps to this else if statement, where we test whether the score is greater than or equal to 60.<br><br>If score is greater than or equal to 60, then the body of this else if statement gets executed. Otherwise, the body of this else if statement is skipped." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "If all of the above tests fail, we need to test if the score is greater than or equal to 60.", "If all of the above tests fail, the body of the previous else if statement will not be executed, instead the program jumps to this else if statement, where we test whether the score is greater than or equal to 60.<br><br>If score is greater than or equal to 60, then the body of this else if statement gets executed. Otherwise, the body of this else if statement is skipped." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "2dac4a97-3ade-400f-9bf4-74036dacf0bf",
+    "name" : "Converting the Letter Grade of a Student to It's Numeric Range",
+    "order" : 1,
+    "language" : "JAVA",
+    "activityName" : "ifelse.if_else_if_grade",
+    "fileName" : "JIfElseIfGrade2.java",
+    "goalDescription" : "Construct a program that receives a grade from the user and prints the numeric range for that grade using the following grading rules:\\nA for scores ≥ 90\\nB for scores ≥ 80\\nC for scores ≥ 70\\nD for scores ≥ 60\\nF for scores < 60\\nFor example, if the user enters the grade D, the program prints \"Score is in range [60-70)\". ",
+    "correctOutput" : "Enter a grade letter in uppercase: \nScore is in range [80-90).\n",
+    "userInputList" : [ "B" ],
+    "userInput" : "B",
+    "lineList" : [ {
+      "id" : "4d4ef8db-ac67-4470-8790-78576a197597",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "804f0873-a2e4-4dbd-8120-f1f6fab633f2",
+      "number" : 2,
+      "content" : "public class JIfElseIfGrade2 {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c5c06388-a95e-498a-a37f-ecb5b83e7a95",
+      "number" : 3,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "bcf90bef-18a2-424f-a932-877b697ed189",
+      "number" : 4,
+      "content" : "\t\t//Step 1: Read the letter grade",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7e7a803e-23e2-4fc4-a76f-677652333a7c",
+      "number" : 5,
+      "content" : "\t\tScanner scan = new Scanner (System.in);",
+      "commentList" : [ "We need to read and process the value that the user enters. To read the input value from the user, we need to define a Scanner object.", "We can create a Scanner object using the operator new, as shown in this statement. The System.in object represents the standard input stream, which by default is the keyboard. It tells the java compiler that the input will be provided through keyboard." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9c9538f8-07cc-4701-94cb-0fdb10fb5bdb",
+      "number" : 6,
+      "content" : "\t\tSystem.out.println(\"Enter a grade letter in uppercase: \"); ",
+      "commentList" : [ "We prompt the user to enter a grade (in uppercase)." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7ab97794-b8ec-463f-97bb-b0c110f45ca8",
+      "number" : 7,
+      "content" : "\t\tString grade = scan.next();",
+      "commentList" : [ "We need to read the letter grade that the user enters and store it in a variable. We read the input letter grade by calling the next() method because this input is a string." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a693caeb-c42e-4a32-91f3-25220e5a63a0",
+      "number" : 8,
+      "content" : "\t\tscan.close();",
+      "commentList" : [ "We close the scanner as we do not want to process any input from the user in the rest of the program." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b67f7138-2f87-42d6-be22-9f4302548dc9",
+      "number" : 9,
+      "content" : "\t\t//Step 2: Determine and print the numeric range for the input letter grade",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8da89fcc-29d1-47ac-a642-fc57d347a6ba",
+      "number" : 10,
+      "content" : "\t\tif (grade.equals(\"A\")) {",
+      "commentList" : [ "We have 5 possible letter grades that are A, B, C, D, and F. We could determine the score range by testing whether the letter grade matches the grade A, B, C, or D. If all of these tests fail, then we could conclude that the grade is F.<br><br>The conditions that we want to use to test what is the letter grade are mutually exclusive (i.e., one and only one condition can be true); therefore, the order that we perform these tests does not matter. Also, it's better to use if-else if statements instead of sequential if statements because each grade corresponds to only one score range and once we find the matching grade, we don't need to perform more tests.<br>In this program, we first test if the grade is A.", "To test if the grade is A, we need to compare the grade with string A using the equals method.", "If the grade equals A (including case), then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "51f1dc47-8762-4f60-a339-8e4cc14384d8",
+      "number" : 11,
+      "content" : "\t\t\tSystem.out.println(\"Score is greater than or equal 90.\");",
+      "commentList" : [ "This statement prints that the score is greater than or equal to 90. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "2919e580-5d4e-4a87-b96b-2d137357f8b2",
+      "number" : 12,
+      "content" : "\t\t} else if (grade.equals(\"B\")) {",
+      "commentList" : [ "If the first test failed (i.e., when grade is not A), we test if the grade is B.", "To test if the grade is B, we need to compare the grade with string B using the equals method.", "If the grade is not equal to A (including case), then the body of the previous if statement will not be executed, instead the program jumps to this else if statement, where we test whether the grade is B.<br><br>If the grade is B (including case), The body of this else if statement gets executed. Otherwise, the body of this else if statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f77f6b21-aa3e-4464-9828-2c2f7014d6bb",
+      "number" : 13,
+      "content" : "\t\t\tSystem.out.println(\"Score is in range [80-90).\");",
+      "commentList" : [ "This statement prints that the score is in range [80-90). The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "03acb900-ecb6-42e9-98ea-348f23129cd5",
+      "number" : 14,
+      "content" : "\t\t} else if (grade.equals(\"C\")) {",
+      "commentList" : [ "If all of the above tests fail, we test if the grade is C.", "We compare the grade with string C using the equals method.", "If all of the above tests fail, the body of the previous else if statements will not be executed, instead the program jumps to this else if statement, where we test whether the grade is C.<br><br>If the grade equals C (including case), then the body of this else if statement gets executed. Otherwise, the body of this else if statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2d85574c-d813-406d-b778-746aff4ede53",
+      "number" : 15,
+      "content" : "\t\t\tSystem.out.println(\"Score is in range [70-80).\");",
+      "commentList" : [ "This statement prints that the score is in range [70-80). The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "3fc73845-3b4f-4bd8-a4c5-5de33adfb1bf",
+      "number" : 16,
+      "content" : "\t\t} else if (grade.equals(\"D\")) {",
+      "commentList" : [ "If all of the above tests fail, we need to test if the grade is D.", "We compare the grade with string D using the equals method.", "If all of the above tests fail, the body of the previous else if statements will not be executed, instead the program jumps to this else if statement, where we test whether the grade is D.<br><br>If the grade equals D (including case), then the body of this else if statement gets executed. Otherwise, the body of this else if statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0a5ae544-e181-428b-a894-975e0302fa62",
+      "number" : 17,
+      "content" : "\t\t\tSystem.out.println(\"Score is in range [60-70).\");",
+      "commentList" : [ "This statement prints that the score is in range [60-70). The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "c3d6beb3-f336-4188-8861-cc94851c813c",
+      "number" : 18,
+      "content" : "\t\t} else {",
+      "commentList" : [ "We need to end the above if-else if statements with an else statement that its body is executed when none of the above tests are true, that is when the grade is not A, B, C, or D.", "The body of the else statement gets executed only if the grade is F.", "Note than when we end series of if-else if statements with an else statement, we make sure to execute the body of exactly one of those statements." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2fcbfcee-f7f8-4af1-a938-8654c2daf249",
+      "number" : 19,
+      "content" : "\t\t\tSystem.out.println(\"Score is below 60.\");",
+      "commentList" : [ "This statement prints that the score is below 60. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "7e8cd682-fd19-455f-91ef-5c3d303833a5",
+      "number" : 20,
+      "content" : "\t\t}\t\t",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2059d174-2c1c-4822-a18e-1c6f7bf66260",
+      "number" : 21,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d9d71313-597c-427c-9e7f-18538e88c105",
+      "number" : 22,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "6875e66f-ab8e-4c8a-a67c-7e5af9dab8b4",
+      "line" : {
+        "id" : "0a1a91e9-c436-492c-a250-6beac49be66a",
+        "number" : 0,
+        "content" : "if (!grade.equals(\"A\")) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "430c2e35-3214-4af7-83eb-cf1c83ad0842",
+      "line" : {
+        "id" : "b0dec332-ab7a-4dc2-a40c-cca718ea7a07",
+        "number" : 0,
+        "content" : "} else if (grade == \"B\") {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "119c29b0-52d8-4b22-8981-ed89d1032220",
+      "line" : {
+        "id" : "d467fd14-d7b4-4958-81fa-96a3c48025ce",
+        "number" : 0,
+        "content" : "} if (grade == \"B\") {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "6af31603-6ad2-4103-9791-ab2c2fdf2e82",
+      "line" : {
+        "id" : "635ca639-ba84-41fb-a055-bad26ce6f122",
+        "number" : 0,
+        "content" : "if (!(grade == \"A\")) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "750f0ed5-2fd3-452a-b5c1-7dd4a1d82fcf",
+      "line" : {
+        "id" : "8da89fcc-29d1-47ac-a642-fc57d347a6ba",
+        "number" : 10,
+        "content" : "\t\tif (grade.equals(\"A\")) {",
+        "commentList" : [ "We have 5 possible letter grades that are A, B, C, D, and F. We could determine the score range by testing whether the letter grade matches the grade A, B, C, or D. If all of these tests fail, then we could conclude that the grade is F.<br><br>The conditions that we want to use to test what is the letter grade are mutually exclusive (i.e., one and only one condition can be true); therefore, the order that we perform these tests does not matter. Also, it's better to use if-else if statements instead of sequential if statements because each grade corresponds to only one score range and once we find the matching grade, we don't need to perform more tests.<br>In this program, we first test if the grade is A.", "To test if the grade is A, we need to compare the grade with string A using the equals method.", "If the grade equals A (including case), then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We have 5 possible letter grades that are A, B, C, D, and F. We could determine the score range by testing whether the letter grade matches the grade A, B, C, or D. If all of these tests fail, then we could conclude that the grade is F.<br><br>The conditions that we want to use to test what is the letter grade are mutually exclusive (i.e., one and only one condition can be true); therefore, the order that we perform these tests does not matter. Also, it's better to use if-else if statements instead of sequential if statements because each grade corresponds to only one score range and once we find the matching grade, we don't need to perform more tests.<br>In this program, we first test if the grade is A.", "To test if the grade is A, we need to compare the grade with string A using the equals method.", "If the grade equals A (including case), then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ]
+    }, {
+      "id" : "59287338-d83d-4100-9a4c-d42dd44c9660",
+      "line" : {
+        "id" : "2919e580-5d4e-4a87-b96b-2d137357f8b2",
+        "number" : 12,
+        "content" : "\t\t} else if (grade.equals(\"B\")) {",
+        "commentList" : [ "If the first test failed (i.e., when grade is not A), we test if the grade is B.", "To test if the grade is B, we need to compare the grade with string B using the equals method.", "If the grade is not equal to A (including case), then the body of the previous if statement will not be executed, instead the program jumps to this else if statement, where we test whether the grade is B.<br><br>If the grade is B (including case), The body of this else if statement gets executed. Otherwise, the body of this else if statement is skipped." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "If the first test failed (i.e., when grade is not A), we test if the grade is B.", "To test if the grade is B, we need to compare the grade with string B using the equals method.", "If the grade is not equal to A (including case), then the body of the previous if statement will not be executed, instead the program jumps to this else if statement, where we test whether the grade is B.<br><br>If the grade is B (including case), The body of this else if statement gets executed. Otherwise, the body of this else if statement is skipped." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "55deedaf-4e6f-4732-9bd4-f3e2673750ec",
+      "alternativeTileIds" : "2919e580-5d4e-4a87-b96b-2d137357f8b2,b0dec332-ab7a-4dc2-a40c-cca718ea7a07",
+      "output" : "/JIfElseIfGrade2.java:10: error: illegal start of type\n\t\t} else if (grade.equals(\"B\")) {\n\t\t  ^\n/JIfElseIfGrade2.java:10: error: ';' expected\n\t\t} else if (grade.equals(\"B\")) {\n\t\t      ^\n/JIfElseIfGrade2.java:10: error: illegal start of type\n\t\t} else if (grade.equals(\"B\")) {\n\t\t          ^\n/JIfElseIfGrade2.java:10: error: ';' expected\n\t\t} else if (grade.equals(\"B\")) {\n\t\t                ^\n/JIfElseIfGrade2.java:10: error: invalid method declaration; return type required\n\t\t} else if (grade.equals(\"B\")) {\n\t\t                 ^\n/JIfElseIfGrade2.java:10: error: illegal start of type\n\t\t} else if (grade.equals(\"B\")) {\n\t\t                        ^\n/JIfElseIfGrade2.java:10: error: ';' expected\n\t\t} else if (grade.equals(\"B\")) {\n\t\t                            ^\n/JIfElseIfGrade2.java:12: error: illegal start of type\n} else if (grade == \"B\") {\n  ^\n/JIfElseIfGrade2.java:12: error: ';' expected\n} else if (grade == \"B\") {\n      ^\n/JIfElseIfGrade2.java:12: error: illegal start of type\n} else if (grade == \"B\") {\n          ^\n/JIfElseIfGrade2.java:12: error: ';' expected\n} else if (grade == \"B\") {\n                ^\n/JIfElseIfGrade2.java:14: error: illegal start of type\n\t\t} else if (grade.equals(\"C\")) {\n\t\t  ^\n/JIfElseIfGrade2.java:14: error: ';' expected\n\t\t} else if (grade.equals(\"C\")) {\n\t\t      ^\n/JIfElseIfGrade2.java:14: error: illegal start of type\n\t\t} else if (grade.equals(\"C\")) {\n\t\t          ^\n/JIfElseIfGrade2.java:14: error: ';' expected\n\t\t} else if (grade.equals(\"C\")) {\n\t\t                ^\n/JIfElseIfGrade2.java:14: error: invalid method declaration; return type required\n\t\t} else if (grade.equals(\"C\")) {\n\t\t                 ^\n/JIfElseIfGrade2.java:14: error: illegal start of type\n\t\t} else if (grade.equals(\"C\")) {\n\t\t                        ^\n/JIfElseIfGrade2.java:14: error: ';' expected\n\t\t} else if (grade.equals(\"C\")) {\n\t\t                            ^\n/JIfElseIfGrade2.java:16: error: illegal start of type\n\t\t} else if (grade.equals(\"D\")) {\n\t\t  ^\n/JIfElseIfGrade2.java:16: error: ';' expected\n\t\t} else if (grade.equals(\"D\")) {\n\t\t      ^\n/JIfElseIfGrade2.java:16: error: illegal start of type\n\t\t} else if (grade.equals(\"D\")) {\n\t\t          ^\n/JIfElseIfGrade2.java:16: error: ';' expected\n\t\t} else if (grade.equals(\"D\")) {\n\t\t                ^\n/JIfElseIfGrade2.java:16: error: invalid method declaration; return type required\n\t\t} else if (grade.equals(\"D\")) {\n\t\t                 ^\n/JIfElseIfGrade2.java:16: error: illegal start of type\n\t\t} else if (grade.equals(\"D\")) {\n\t\t                        ^\n/JIfElseIfGrade2.java:16: error: ';' expected\n\t\t} else if (grade.equals(\"D\")) {\n\t\t                            ^\n/JIfElseIfGrade2.java:18: error: illegal start of type\n\t\t} else {\n\t\t  ^\n/JIfElseIfGrade2.java:18: error: ';' expected\n\t\t} else {\n\t\t      ^\n/JIfElseIfGrade2.java:19: error: <identifier> expected\n\t\t\tSystem.out.println(\"Score is below 60.\");\n\t\t\t                  ^\n/JIfElseIfGrade2.java:19: error: illegal start of type\n\t\t\tSystem.out.println(\"Score is below 60.\");\n\t\t\t                   ^\n/JIfElseIfGrade2.java:21: error: class, interface, or enum expected\n\t}\n\t^\n30 errors\n",
+      "userInput" : "B"
+    }, {
+      "id" : "6e4d243f-1170-4f10-827c-b9c95961972a",
+      "alternativeTileIds" : "b0dec332-ab7a-4dc2-a40c-cca718ea7a07,2919e580-5d4e-4a87-b96b-2d137357f8b2",
+      "output" : "/JIfElseIfGrade2.java:10: error: illegal start of type\n} else if (grade == \"B\") {\n  ^\n/JIfElseIfGrade2.java:10: error: ';' expected\n} else if (grade == \"B\") {\n      ^\n/JIfElseIfGrade2.java:10: error: illegal start of type\n} else if (grade == \"B\") {\n          ^\n/JIfElseIfGrade2.java:10: error: ';' expected\n} else if (grade == \"B\") {\n                ^\n/JIfElseIfGrade2.java:12: error: illegal start of type\n\t\t} else if (grade.equals(\"B\")) {\n\t\t  ^\n/JIfElseIfGrade2.java:12: error: ';' expected\n\t\t} else if (grade.equals(\"B\")) {\n\t\t      ^\n/JIfElseIfGrade2.java:12: error: illegal start of type\n\t\t} else if (grade.equals(\"B\")) {\n\t\t          ^\n/JIfElseIfGrade2.java:12: error: ';' expected\n\t\t} else if (grade.equals(\"B\")) {\n\t\t                ^\n/JIfElseIfGrade2.java:12: error: invalid method declaration; return type required\n\t\t} else if (grade.equals(\"B\")) {\n\t\t                 ^\n/JIfElseIfGrade2.java:12: error: illegal start of type\n\t\t} else if (grade.equals(\"B\")) {\n\t\t                        ^\n/JIfElseIfGrade2.java:12: error: ';' expected\n\t\t} else if (grade.equals(\"B\")) {\n\t\t                            ^\n/JIfElseIfGrade2.java:14: error: illegal start of type\n\t\t} else if (grade.equals(\"C\")) {\n\t\t  ^\n/JIfElseIfGrade2.java:14: error: ';' expected\n\t\t} else if (grade.equals(\"C\")) {\n\t\t      ^\n/JIfElseIfGrade2.java:14: error: illegal start of type\n\t\t} else if (grade.equals(\"C\")) {\n\t\t          ^\n/JIfElseIfGrade2.java:14: error: ';' expected\n\t\t} else if (grade.equals(\"C\")) {\n\t\t                ^\n/JIfElseIfGrade2.java:14: error: invalid method declaration; return type required\n\t\t} else if (grade.equals(\"C\")) {\n\t\t                 ^\n/JIfElseIfGrade2.java:14: error: illegal start of type\n\t\t} else if (grade.equals(\"C\")) {\n\t\t                        ^\n/JIfElseIfGrade2.java:14: error: ';' expected\n\t\t} else if (grade.equals(\"C\")) {\n\t\t                            ^\n/JIfElseIfGrade2.java:16: error: illegal start of type\n\t\t} else if (grade.equals(\"D\")) {\n\t\t  ^\n/JIfElseIfGrade2.java:16: error: ';' expected\n\t\t} else if (grade.equals(\"D\")) {\n\t\t      ^\n/JIfElseIfGrade2.java:16: error: illegal start of type\n\t\t} else if (grade.equals(\"D\")) {\n\t\t          ^\n/JIfElseIfGrade2.java:16: error: ';' expected\n\t\t} else if (grade.equals(\"D\")) {\n\t\t                ^\n/JIfElseIfGrade2.java:16: error: invalid method declaration; return type required\n\t\t} else if (grade.equals(\"D\")) {\n\t\t                 ^\n/JIfElseIfGrade2.java:16: error: illegal start of type\n\t\t} else if (grade.equals(\"D\")) {\n\t\t                        ^\n/JIfElseIfGrade2.java:16: error: ';' expected\n\t\t} else if (grade.equals(\"D\")) {\n\t\t                            ^\n/JIfElseIfGrade2.java:18: error: illegal start of type\n\t\t} else {\n\t\t  ^\n/JIfElseIfGrade2.java:18: error: ';' expected\n\t\t} else {\n\t\t      ^\n/JIfElseIfGrade2.java:19: error: <identifier> expected\n\t\t\tSystem.out.println(\"Score is below 60.\");\n\t\t\t                  ^\n/JIfElseIfGrade2.java:19: error: illegal start of type\n\t\t\tSystem.out.println(\"Score is below 60.\");\n\t\t\t                   ^\n/JIfElseIfGrade2.java:21: error: class, interface, or enum expected\n\t}\n\t^\n30 errors\n",
+      "userInput" : "B"
+    }, {
+      "id" : "bbc0ee82-bd14-450c-b752-2015ecbfe104",
+      "alternativeTileIds" : "2919e580-5d4e-4a87-b96b-2d137357f8b2,d467fd14-d7b4-4958-81fa-96a3c48025ce",
+      "output" : "/JIfElseIfGrade2.java:10: error: illegal start of type\n\t\t} else if (grade.equals(\"B\")) {\n\t\t  ^\n/JIfElseIfGrade2.java:10: error: ';' expected\n\t\t} else if (grade.equals(\"B\")) {\n\t\t      ^\n/JIfElseIfGrade2.java:10: error: illegal start of type\n\t\t} else if (grade.equals(\"B\")) {\n\t\t          ^\n/JIfElseIfGrade2.java:10: error: ';' expected\n\t\t} else if (grade.equals(\"B\")) {\n\t\t                ^\n/JIfElseIfGrade2.java:10: error: invalid method declaration; return type required\n\t\t} else if (grade.equals(\"B\")) {\n\t\t                 ^\n/JIfElseIfGrade2.java:10: error: illegal start of type\n\t\t} else if (grade.equals(\"B\")) {\n\t\t                        ^\n/JIfElseIfGrade2.java:10: error: ';' expected\n\t\t} else if (grade.equals(\"B\")) {\n\t\t                            ^\n/JIfElseIfGrade2.java:12: error: illegal start of type\n} if (grade == \"B\") {\n  ^\n/JIfElseIfGrade2.java:12: error: <identifier> expected\n} if (grade == \"B\") {\n           ^\n/JIfElseIfGrade2.java:12: error: ';' expected\n} if (grade == \"B\") {\n              ^\n/JIfElseIfGrade2.java:12: error: illegal start of type\n} if (grade == \"B\") {\n                  ^\n/JIfElseIfGrade2.java:12: error: <identifier> expected\n} if (grade == \"B\") {\n                   ^\n/JIfElseIfGrade2.java:12: error: ';' expected\n} if (grade == \"B\") {\n                     ^\n/JIfElseIfGrade2.java:13: error: illegal start of type\n\t\t\tSystem.out.println(\"Score is in range [80-90).\");\n\t\t\t      ^\n/JIfElseIfGrade2.java:13: error: ';' expected\n\t\t\tSystem.out.println(\"Score is in range [80-90).\");\n\t\t\t          ^\n/JIfElseIfGrade2.java:13: error: invalid method declaration; return type required\n\t\t\tSystem.out.println(\"Score is in range [80-90).\");\n\t\t\t           ^\n/JIfElseIfGrade2.java:13: error: illegal start of type\n\t\t\tSystem.out.println(\"Score is in range [80-90).\");\n\t\t\t                   ^\n/JIfElseIfGrade2.java:14: error: class, interface, or enum expected\n\t\t} else if (grade.equals(\"C\")) {\n\t\t  ^\n/JIfElseIfGrade2.java:16: error: class, interface, or enum expected\n\t\t} else if (grade.equals(\"D\")) {\n\t\t^\n/JIfElseIfGrade2.java:18: error: class, interface, or enum expected\n\t\t} else {\n\t\t^\n/JIfElseIfGrade2.java:20: error: class, interface, or enum expected\n\t\t}\t\t\n\t\t^\n21 errors\n",
+      "userInput" : "B"
+    }, {
+      "id" : "0919a480-31ee-432a-b0a7-be74b2b491ec",
+      "alternativeTileIds" : "d467fd14-d7b4-4958-81fa-96a3c48025ce,2919e580-5d4e-4a87-b96b-2d137357f8b2",
+      "output" : "/JIfElseIfGrade2.java:10: error: illegal start of type\n} if (grade == \"B\") {\n  ^\n/JIfElseIfGrade2.java:10: error: <identifier> expected\n} if (grade == \"B\") {\n           ^\n/JIfElseIfGrade2.java:10: error: ';' expected\n} if (grade == \"B\") {\n              ^\n/JIfElseIfGrade2.java:10: error: illegal start of type\n} if (grade == \"B\") {\n                  ^\n/JIfElseIfGrade2.java:10: error: <identifier> expected\n} if (grade == \"B\") {\n                   ^\n/JIfElseIfGrade2.java:10: error: ';' expected\n} if (grade == \"B\") {\n                     ^\n/JIfElseIfGrade2.java:11: error: illegal start of type\n\t\t\tSystem.out.println(\"Score is greater than or equal 90.\");\n\t\t\t      ^\n/JIfElseIfGrade2.java:11: error: ';' expected\n\t\t\tSystem.out.println(\"Score is greater than or equal 90.\");\n\t\t\t          ^\n/JIfElseIfGrade2.java:11: error: invalid method declaration; return type required\n\t\t\tSystem.out.println(\"Score is greater than or equal 90.\");\n\t\t\t           ^\n/JIfElseIfGrade2.java:11: error: illegal start of type\n\t\t\tSystem.out.println(\"Score is greater than or equal 90.\");\n\t\t\t                   ^\n/JIfElseIfGrade2.java:12: error: class, interface, or enum expected\n\t\t} else if (grade.equals(\"B\")) {\n\t\t  ^\n/JIfElseIfGrade2.java:14: error: class, interface, or enum expected\n\t\t} else if (grade.equals(\"C\")) {\n\t\t^\n/JIfElseIfGrade2.java:16: error: class, interface, or enum expected\n\t\t} else if (grade.equals(\"D\")) {\n\t\t^\n/JIfElseIfGrade2.java:18: error: class, interface, or enum expected\n\t\t} else {\n\t\t^\n/JIfElseIfGrade2.java:20: error: class, interface, or enum expected\n\t\t}\t\t\n\t\t^\n15 errors\n",
+      "userInput" : "B"
+    }, {
+      "id" : "cb34e2a4-1094-4b0b-b839-b4d365299af8",
+      "alternativeTileIds" : "b0dec332-ab7a-4dc2-a40c-cca718ea7a07,d467fd14-d7b4-4958-81fa-96a3c48025ce",
+      "output" : "/JIfElseIfGrade2.java:10: error: illegal start of type\n} else if (grade == \"B\") {\n  ^\n/JIfElseIfGrade2.java:10: error: ';' expected\n} else if (grade == \"B\") {\n      ^\n/JIfElseIfGrade2.java:10: error: illegal start of type\n} else if (grade == \"B\") {\n          ^\n/JIfElseIfGrade2.java:10: error: ';' expected\n} else if (grade == \"B\") {\n                ^\n/JIfElseIfGrade2.java:12: error: illegal start of type\n} if (grade == \"B\") {\n  ^\n/JIfElseIfGrade2.java:12: error: <identifier> expected\n} if (grade == \"B\") {\n           ^\n/JIfElseIfGrade2.java:12: error: ';' expected\n} if (grade == \"B\") {\n              ^\n/JIfElseIfGrade2.java:12: error: illegal start of type\n} if (grade == \"B\") {\n                  ^\n/JIfElseIfGrade2.java:12: error: <identifier> expected\n} if (grade == \"B\") {\n                   ^\n/JIfElseIfGrade2.java:12: error: ';' expected\n} if (grade == \"B\") {\n                     ^\n/JIfElseIfGrade2.java:13: error: illegal start of type\n\t\t\tSystem.out.println(\"Score is in range [80-90).\");\n\t\t\t      ^\n/JIfElseIfGrade2.java:13: error: ';' expected\n\t\t\tSystem.out.println(\"Score is in range [80-90).\");\n\t\t\t          ^\n/JIfElseIfGrade2.java:13: error: invalid method declaration; return type required\n\t\t\tSystem.out.println(\"Score is in range [80-90).\");\n\t\t\t           ^\n/JIfElseIfGrade2.java:13: error: illegal start of type\n\t\t\tSystem.out.println(\"Score is in range [80-90).\");\n\t\t\t                   ^\n/JIfElseIfGrade2.java:14: error: class, interface, or enum expected\n\t\t} else if (grade.equals(\"C\")) {\n\t\t  ^\n/JIfElseIfGrade2.java:16: error: class, interface, or enum expected\n\t\t} else if (grade.equals(\"D\")) {\n\t\t^\n/JIfElseIfGrade2.java:18: error: class, interface, or enum expected\n\t\t} else {\n\t\t^\n/JIfElseIfGrade2.java:20: error: class, interface, or enum expected\n\t\t}\t\t\n\t\t^\n18 errors\n",
+      "userInput" : "B"
+    }, {
+      "id" : "c4e30073-140b-457a-813d-3193146887fa",
+      "alternativeTileIds" : "d467fd14-d7b4-4958-81fa-96a3c48025ce,b0dec332-ab7a-4dc2-a40c-cca718ea7a07",
+      "output" : "/JIfElseIfGrade2.java:10: error: illegal start of type\n} if (grade == \"B\") {\n  ^\n/JIfElseIfGrade2.java:10: error: <identifier> expected\n} if (grade == \"B\") {\n           ^\n/JIfElseIfGrade2.java:10: error: ';' expected\n} if (grade == \"B\") {\n              ^\n/JIfElseIfGrade2.java:10: error: illegal start of type\n} if (grade == \"B\") {\n                  ^\n/JIfElseIfGrade2.java:10: error: <identifier> expected\n} if (grade == \"B\") {\n                   ^\n/JIfElseIfGrade2.java:10: error: ';' expected\n} if (grade == \"B\") {\n                     ^\n/JIfElseIfGrade2.java:11: error: illegal start of type\n\t\t\tSystem.out.println(\"Score is greater than or equal 90.\");\n\t\t\t      ^\n/JIfElseIfGrade2.java:11: error: ';' expected\n\t\t\tSystem.out.println(\"Score is greater than or equal 90.\");\n\t\t\t          ^\n/JIfElseIfGrade2.java:11: error: invalid method declaration; return type required\n\t\t\tSystem.out.println(\"Score is greater than or equal 90.\");\n\t\t\t           ^\n/JIfElseIfGrade2.java:11: error: illegal start of type\n\t\t\tSystem.out.println(\"Score is greater than or equal 90.\");\n\t\t\t                   ^\n/JIfElseIfGrade2.java:12: error: class, interface, or enum expected\n} else if (grade == \"B\") {\n  ^\n/JIfElseIfGrade2.java:14: error: class, interface, or enum expected\n\t\t} else if (grade.equals(\"C\")) {\n\t\t^\n/JIfElseIfGrade2.java:16: error: class, interface, or enum expected\n\t\t} else if (grade.equals(\"D\")) {\n\t\t^\n/JIfElseIfGrade2.java:18: error: class, interface, or enum expected\n\t\t} else {\n\t\t^\n/JIfElseIfGrade2.java:20: error: class, interface, or enum expected\n\t\t}\t\t\n\t\t^\n15 errors\n",
+      "userInput" : "B"
+    }, {
+      "id" : "b30f83a4-83e8-4201-93d0-cb649a29dfad",
+      "alternativeTileIds" : "2919e580-5d4e-4a87-b96b-2d137357f8b2,0a1a91e9-c436-492c-a250-6beac49be66a",
+      "output" : "/JIfElseIfGrade2.java:10: error: illegal start of type\n\t\t} else if (grade.equals(\"B\")) {\n\t\t  ^\n/JIfElseIfGrade2.java:10: error: ';' expected\n\t\t} else if (grade.equals(\"B\")) {\n\t\t      ^\n/JIfElseIfGrade2.java:10: error: illegal start of type\n\t\t} else if (grade.equals(\"B\")) {\n\t\t          ^\n/JIfElseIfGrade2.java:10: error: ';' expected\n\t\t} else if (grade.equals(\"B\")) {\n\t\t                ^\n/JIfElseIfGrade2.java:10: error: invalid method declaration; return type required\n\t\t} else if (grade.equals(\"B\")) {\n\t\t                 ^\n/JIfElseIfGrade2.java:10: error: illegal start of type\n\t\t} else if (grade.equals(\"B\")) {\n\t\t                        ^\n/JIfElseIfGrade2.java:10: error: ';' expected\n\t\t} else if (grade.equals(\"B\")) {\n\t\t                            ^\n7 errors\n",
+      "userInput" : "B"
+    }, {
+      "id" : "4d100474-b075-4b08-8a31-980fd8e57543",
+      "alternativeTileIds" : "0a1a91e9-c436-492c-a250-6beac49be66a,2919e580-5d4e-4a87-b96b-2d137357f8b2",
+      "output" : "Enter a grade letter in uppercase: \nScore is greater than or equal 90.\n",
+      "userInput" : "B"
+    }, {
+      "id" : "f3a5c838-b743-46e6-93db-0fd27c85d056",
+      "alternativeTileIds" : "b0dec332-ab7a-4dc2-a40c-cca718ea7a07,0a1a91e9-c436-492c-a250-6beac49be66a",
+      "output" : "/JIfElseIfGrade2.java:10: error: illegal start of type\n} else if (grade == \"B\") {\n  ^\n/JIfElseIfGrade2.java:10: error: ';' expected\n} else if (grade == \"B\") {\n      ^\n/JIfElseIfGrade2.java:10: error: illegal start of type\n} else if (grade == \"B\") {\n          ^\n/JIfElseIfGrade2.java:10: error: ';' expected\n} else if (grade == \"B\") {\n                ^\n4 errors\n",
+      "userInput" : "B"
+    }, {
+      "id" : "2c994084-8508-477a-9d68-ddb70fea119d",
+      "alternativeTileIds" : "0a1a91e9-c436-492c-a250-6beac49be66a,b0dec332-ab7a-4dc2-a40c-cca718ea7a07",
+      "output" : "Enter a grade letter in uppercase: \nScore is greater than or equal 90.\n",
+      "userInput" : "B"
+    }, {
+      "id" : "15ac5bde-8ad4-44fa-ad52-0f7811feaac9",
+      "alternativeTileIds" : "d467fd14-d7b4-4958-81fa-96a3c48025ce,0a1a91e9-c436-492c-a250-6beac49be66a",
+      "output" : "/JIfElseIfGrade2.java:10: error: illegal start of type\n} if (grade == \"B\") {\n  ^\n/JIfElseIfGrade2.java:10: error: <identifier> expected\n} if (grade == \"B\") {\n           ^\n/JIfElseIfGrade2.java:10: error: ';' expected\n} if (grade == \"B\") {\n              ^\n/JIfElseIfGrade2.java:10: error: illegal start of type\n} if (grade == \"B\") {\n                  ^\n/JIfElseIfGrade2.java:10: error: <identifier> expected\n} if (grade == \"B\") {\n                   ^\n/JIfElseIfGrade2.java:10: error: ';' expected\n} if (grade == \"B\") {\n                     ^\n/JIfElseIfGrade2.java:11: error: illegal start of type\n\t\t\tSystem.out.println(\"Score is greater than or equal 90.\");\n\t\t\t      ^\n/JIfElseIfGrade2.java:11: error: ';' expected\n\t\t\tSystem.out.println(\"Score is greater than or equal 90.\");\n\t\t\t          ^\n/JIfElseIfGrade2.java:11: error: invalid method declaration; return type required\n\t\t\tSystem.out.println(\"Score is greater than or equal 90.\");\n\t\t\t           ^\n/JIfElseIfGrade2.java:11: error: illegal start of type\n\t\t\tSystem.out.println(\"Score is greater than or equal 90.\");\n\t\t\t                   ^\n/JIfElseIfGrade2.java:12: error: illegal start of type\nif (!grade.equals(\"A\")) {\n^\n/JIfElseIfGrade2.java:12: error: illegal start of type\nif (!grade.equals(\"A\")) {\n    ^\n/JIfElseIfGrade2.java:12: error: ')' expected\nif (!grade.equals(\"A\")) {\n     ^\n/JIfElseIfGrade2.java:12: error: ';' expected\nif (!grade.equals(\"A\")) {\n          ^\n/JIfElseIfGrade2.java:12: error: invalid method declaration; return type required\nif (!grade.equals(\"A\")) {\n           ^\n/JIfElseIfGrade2.java:12: error: illegal start of type\nif (!grade.equals(\"A\")) {\n                  ^\n/JIfElseIfGrade2.java:12: error: ';' expected\nif (!grade.equals(\"A\")) {\n                      ^\n/JIfElseIfGrade2.java:14: error: illegal start of type\n\t\t} else if (grade.equals(\"C\")) {\n\t\t  ^\n/JIfElseIfGrade2.java:14: error: ';' expected\n\t\t} else if (grade.equals(\"C\")) {\n\t\t      ^\n/JIfElseIfGrade2.java:14: error: illegal start of type\n\t\t} else if (grade.equals(\"C\")) {\n\t\t          ^\n/JIfElseIfGrade2.java:14: error: ';' expected\n\t\t} else if (grade.equals(\"C\")) {\n\t\t                ^\n/JIfElseIfGrade2.java:14: error: invalid method declaration; return type required\n\t\t} else if (grade.equals(\"C\")) {\n\t\t                 ^\n/JIfElseIfGrade2.java:14: error: illegal start of type\n\t\t} else if (grade.equals(\"C\")) {\n\t\t                        ^\n/JIfElseIfGrade2.java:14: error: ';' expected\n\t\t} else if (grade.equals(\"C\")) {\n\t\t                            ^\n/JIfElseIfGrade2.java:16: error: illegal start of type\n\t\t} else if (grade.equals(\"D\")) {\n\t\t  ^\n/JIfElseIfGrade2.java:16: error: ';' expected\n\t\t} else if (grade.equals(\"D\")) {\n\t\t      ^\n/JIfElseIfGrade2.java:16: error: illegal start of type\n\t\t} else if (grade.equals(\"D\")) {\n\t\t          ^\n/JIfElseIfGrade2.java:16: error: ';' expected\n\t\t} else if (grade.equals(\"D\")) {\n\t\t                ^\n/JIfElseIfGrade2.java:16: error: invalid method declaration; return type required\n\t\t} else if (grade.equals(\"D\")) {\n\t\t                 ^\n/JIfElseIfGrade2.java:16: error: illegal start of type\n\t\t} else if (grade.equals(\"D\")) {\n\t\t                        ^\n/JIfElseIfGrade2.java:16: error: ';' expected\n\t\t} else if (grade.equals(\"D\")) {\n\t\t                            ^\n/JIfElseIfGrade2.java:18: error: illegal start of type\n\t\t} else {\n\t\t  ^\n/JIfElseIfGrade2.java:18: error: ';' expected\n\t\t} else {\n\t\t      ^\n/JIfElseIfGrade2.java:19: error: <identifier> expected\n\t\t\tSystem.out.println(\"Score is below 60.\");\n\t\t\t                  ^\n/JIfElseIfGrade2.java:19: error: illegal start of type\n\t\t\tSystem.out.println(\"Score is below 60.\");\n\t\t\t                   ^\n/JIfElseIfGrade2.java:21: error: class, interface, or enum expected\n\t}\n\t^\n36 errors\n",
+      "userInput" : "B"
+    }, {
+      "id" : "c28fcc12-db76-44b4-9ce8-c42380238c7e",
+      "alternativeTileIds" : "0a1a91e9-c436-492c-a250-6beac49be66a,d467fd14-d7b4-4958-81fa-96a3c48025ce",
+      "output" : "Enter a grade letter in uppercase: \nScore is greater than or equal 90.\nScore is below 60.\n",
+      "userInput" : "B"
+    }, {
+      "id" : "7542dfb1-3b0a-4f09-bce8-1f4d8478775c",
+      "alternativeTileIds" : "2919e580-5d4e-4a87-b96b-2d137357f8b2,8da89fcc-29d1-47ac-a642-fc57d347a6ba",
+      "output" : "/JIfElseIfGrade2.java:10: error: illegal start of type\n\t\t} else if (grade.equals(\"B\")) {\n\t\t  ^\n/JIfElseIfGrade2.java:10: error: ';' expected\n\t\t} else if (grade.equals(\"B\")) {\n\t\t      ^\n/JIfElseIfGrade2.java:10: error: illegal start of type\n\t\t} else if (grade.equals(\"B\")) {\n\t\t          ^\n/JIfElseIfGrade2.java:10: error: ';' expected\n\t\t} else if (grade.equals(\"B\")) {\n\t\t                ^\n/JIfElseIfGrade2.java:10: error: invalid method declaration; return type required\n\t\t} else if (grade.equals(\"B\")) {\n\t\t                 ^\n/JIfElseIfGrade2.java:10: error: illegal start of type\n\t\t} else if (grade.equals(\"B\")) {\n\t\t                        ^\n/JIfElseIfGrade2.java:10: error: ';' expected\n\t\t} else if (grade.equals(\"B\")) {\n\t\t                            ^\n7 errors\n",
+      "userInput" : "B"
+    }, {
+      "id" : "0079a128-6265-4f30-a7c3-7945b340e13e",
+      "alternativeTileIds" : "b0dec332-ab7a-4dc2-a40c-cca718ea7a07,8da89fcc-29d1-47ac-a642-fc57d347a6ba",
+      "output" : "/JIfElseIfGrade2.java:10: error: illegal start of type\n} else if (grade == \"B\") {\n  ^\n/JIfElseIfGrade2.java:10: error: ';' expected\n} else if (grade == \"B\") {\n      ^\n/JIfElseIfGrade2.java:10: error: illegal start of type\n} else if (grade == \"B\") {\n          ^\n/JIfElseIfGrade2.java:10: error: ';' expected\n} else if (grade == \"B\") {\n                ^\n4 errors\n",
+      "userInput" : "B"
+    }, {
+      "id" : "645181fc-13bb-4064-a640-38365c1addb6",
+      "alternativeTileIds" : "8da89fcc-29d1-47ac-a642-fc57d347a6ba,b0dec332-ab7a-4dc2-a40c-cca718ea7a07",
+      "output" : "Enter a grade letter in uppercase: \nScore is below 60.\n",
+      "userInput" : "B"
+    }, {
+      "id" : "2ac2c70e-9fff-46c8-87f6-cd1b40c3d5e4",
+      "alternativeTileIds" : "d467fd14-d7b4-4958-81fa-96a3c48025ce,8da89fcc-29d1-47ac-a642-fc57d347a6ba",
+      "output" : "/JIfElseIfGrade2.java:10: error: illegal start of type\n} if (grade == \"B\") {\n  ^\n/JIfElseIfGrade2.java:10: error: <identifier> expected\n} if (grade == \"B\") {\n           ^\n/JIfElseIfGrade2.java:10: error: ';' expected\n} if (grade == \"B\") {\n              ^\n/JIfElseIfGrade2.java:10: error: illegal start of type\n} if (grade == \"B\") {\n                  ^\n/JIfElseIfGrade2.java:10: error: <identifier> expected\n} if (grade == \"B\") {\n                   ^\n/JIfElseIfGrade2.java:10: error: ';' expected\n} if (grade == \"B\") {\n                     ^\n/JIfElseIfGrade2.java:11: error: illegal start of type\n\t\t\tSystem.out.println(\"Score is greater than or equal 90.\");\n\t\t\t      ^\n/JIfElseIfGrade2.java:11: error: ';' expected\n\t\t\tSystem.out.println(\"Score is greater than or equal 90.\");\n\t\t\t          ^\n/JIfElseIfGrade2.java:11: error: invalid method declaration; return type required\n\t\t\tSystem.out.println(\"Score is greater than or equal 90.\");\n\t\t\t           ^\n/JIfElseIfGrade2.java:11: error: illegal start of type\n\t\t\tSystem.out.println(\"Score is greater than or equal 90.\");\n\t\t\t                   ^\n/JIfElseIfGrade2.java:12: error: illegal start of type\n\t\tif (grade.equals(\"A\")) {\n\t\t^\n/JIfElseIfGrade2.java:12: error: <identifier> expected\n\t\tif (grade.equals(\"A\")) {\n\t\t                ^\n/JIfElseIfGrade2.java:12: error: ';' expected\n\t\tif (grade.equals(\"A\")) {\n\t\t                 ^\n/JIfElseIfGrade2.java:12: error: illegal start of type\n\t\tif (grade.equals(\"A\")) {\n\t\t                    ^\n/JIfElseIfGrade2.java:12: error: <identifier> expected\n\t\tif (grade.equals(\"A\")) {\n\t\t                     ^\n/JIfElseIfGrade2.java:12: error: ';' expected\n\t\tif (grade.equals(\"A\")) {\n\t\t                      ^\n/JIfElseIfGrade2.java:13: error: <identifier> expected\n\t\t\tSystem.out.println(\"Score is in range [80-90).\");\n\t\t\t                  ^\n/JIfElseIfGrade2.java:13: error: illegal start of type\n\t\t\tSystem.out.println(\"Score is in range [80-90).\");\n\t\t\t                   ^\n/JIfElseIfGrade2.java:14: error: class, interface, or enum expected\n\t\t} else if (grade.equals(\"C\")) {\n\t\t  ^\n/JIfElseIfGrade2.java:16: error: class, interface, or enum expected\n\t\t} else if (grade.equals(\"D\")) {\n\t\t^\n/JIfElseIfGrade2.java:18: error: class, interface, or enum expected\n\t\t} else {\n\t\t^\n/JIfElseIfGrade2.java:20: error: class, interface, or enum expected\n\t\t}\t\t\n\t\t^\n22 errors\n",
+      "userInput" : "B"
+    }, {
+      "id" : "bc7e64b9-0a48-4999-b4d3-9bb2fda82dd9",
+      "alternativeTileIds" : "8da89fcc-29d1-47ac-a642-fc57d347a6ba,d467fd14-d7b4-4958-81fa-96a3c48025ce",
+      "output" : "Enter a grade letter in uppercase: \nScore is below 60.\n",
+      "userInput" : "B"
+    }, {
+      "id" : "4e13ff51-24ba-43fa-908e-d7b80bb2741f",
+      "alternativeTileIds" : "0a1a91e9-c436-492c-a250-6beac49be66a,8da89fcc-29d1-47ac-a642-fc57d347a6ba",
+      "output" : "/JIfElseIfGrade2.java:22: error: reached end of file while parsing\n}\n ^\n1 error\n",
+      "userInput" : "B"
+    }, {
+      "id" : "36e00583-be79-41da-a3bb-6b8fc5a37e7c",
+      "alternativeTileIds" : "8da89fcc-29d1-47ac-a642-fc57d347a6ba,0a1a91e9-c436-492c-a250-6beac49be66a",
+      "output" : "/JIfElseIfGrade2.java:22: error: reached end of file while parsing\n}\n ^\n1 error\n",
+      "userInput" : "B"
+    }, {
+      "id" : "e04bbcad-3702-49d5-9156-8639faeee7a2",
+      "alternativeTileIds" : "2919e580-5d4e-4a87-b96b-2d137357f8b2,635ca639-ba84-41fb-a055-bad26ce6f122",
+      "output" : "/JIfElseIfGrade2.java:10: error: illegal start of type\n\t\t} else if (grade.equals(\"B\")) {\n\t\t  ^\n/JIfElseIfGrade2.java:10: error: ';' expected\n\t\t} else if (grade.equals(\"B\")) {\n\t\t      ^\n/JIfElseIfGrade2.java:10: error: illegal start of type\n\t\t} else if (grade.equals(\"B\")) {\n\t\t          ^\n/JIfElseIfGrade2.java:10: error: ';' expected\n\t\t} else if (grade.equals(\"B\")) {\n\t\t                ^\n/JIfElseIfGrade2.java:10: error: invalid method declaration; return type required\n\t\t} else if (grade.equals(\"B\")) {\n\t\t                 ^\n/JIfElseIfGrade2.java:10: error: illegal start of type\n\t\t} else if (grade.equals(\"B\")) {\n\t\t                        ^\n/JIfElseIfGrade2.java:10: error: ';' expected\n\t\t} else if (grade.equals(\"B\")) {\n\t\t                            ^\n7 errors\n",
+      "userInput" : "B"
+    }, {
+      "id" : "8a7729cf-2579-4a40-85b6-415d90f66f78",
+      "alternativeTileIds" : "635ca639-ba84-41fb-a055-bad26ce6f122,2919e580-5d4e-4a87-b96b-2d137357f8b2",
+      "output" : "Enter a grade letter in uppercase: \nScore is greater than or equal 90.\n",
+      "userInput" : "B"
+    }, {
+      "id" : "11dadbd3-49dc-43e0-90bc-35055c300ca1",
+      "alternativeTileIds" : "b0dec332-ab7a-4dc2-a40c-cca718ea7a07,635ca639-ba84-41fb-a055-bad26ce6f122",
+      "output" : "/JIfElseIfGrade2.java:10: error: illegal start of type\n} else if (grade == \"B\") {\n  ^\n/JIfElseIfGrade2.java:10: error: ';' expected\n} else if (grade == \"B\") {\n      ^\n/JIfElseIfGrade2.java:10: error: illegal start of type\n} else if (grade == \"B\") {\n          ^\n/JIfElseIfGrade2.java:10: error: ';' expected\n} else if (grade == \"B\") {\n                ^\n4 errors\n",
+      "userInput" : "B"
+    }, {
+      "id" : "9bd30c05-36e2-4a0f-ac95-b12630406c1f",
+      "alternativeTileIds" : "635ca639-ba84-41fb-a055-bad26ce6f122,b0dec332-ab7a-4dc2-a40c-cca718ea7a07",
+      "output" : "Enter a grade letter in uppercase: \nScore is greater than or equal 90.\n",
+      "userInput" : "B"
+    }, {
+      "id" : "ca8f96db-015f-451e-9607-dc0ff0e778ce",
+      "alternativeTileIds" : "d467fd14-d7b4-4958-81fa-96a3c48025ce,635ca639-ba84-41fb-a055-bad26ce6f122",
+      "output" : "/JIfElseIfGrade2.java:10: error: illegal start of type\n} if (grade == \"B\") {\n  ^\n/JIfElseIfGrade2.java:10: error: <identifier> expected\n} if (grade == \"B\") {\n           ^\n/JIfElseIfGrade2.java:10: error: ';' expected\n} if (grade == \"B\") {\n              ^\n/JIfElseIfGrade2.java:10: error: illegal start of type\n} if (grade == \"B\") {\n                  ^\n/JIfElseIfGrade2.java:10: error: <identifier> expected\n} if (grade == \"B\") {\n                   ^\n/JIfElseIfGrade2.java:10: error: ';' expected\n} if (grade == \"B\") {\n                     ^\n/JIfElseIfGrade2.java:11: error: illegal start of type\n\t\t\tSystem.out.println(\"Score is greater than or equal 90.\");\n\t\t\t      ^\n/JIfElseIfGrade2.java:11: error: ';' expected\n\t\t\tSystem.out.println(\"Score is greater than or equal 90.\");\n\t\t\t          ^\n/JIfElseIfGrade2.java:11: error: invalid method declaration; return type required\n\t\t\tSystem.out.println(\"Score is greater than or equal 90.\");\n\t\t\t           ^\n/JIfElseIfGrade2.java:11: error: illegal start of type\n\t\t\tSystem.out.println(\"Score is greater than or equal 90.\");\n\t\t\t                   ^\n/JIfElseIfGrade2.java:12: error: illegal start of type\nif (!(grade == \"A\")) {\n^\n/JIfElseIfGrade2.java:12: error: illegal start of type\nif (!(grade == \"A\")) {\n    ^\n/JIfElseIfGrade2.java:12: error: ')' expected\nif (!(grade == \"A\")) {\n     ^\n/JIfElseIfGrade2.java:12: error: ';' expected\nif (!(grade == \"A\")) {\n      ^\n/JIfElseIfGrade2.java:12: error: illegal start of type\nif (!(grade == \"A\")) {\n            ^\n/JIfElseIfGrade2.java:12: error: <identifier> expected\nif (!(grade == \"A\")) {\n              ^\n/JIfElseIfGrade2.java:12: error: ';' expected\nif (!(grade == \"A\")) {\n                  ^\n/JIfElseIfGrade2.java:12: error: illegal start of type\nif (!(grade == \"A\")) {\n                   ^\n/JIfElseIfGrade2.java:12: error: <identifier> expected\nif (!(grade == \"A\")) {\n                    ^\n/JIfElseIfGrade2.java:12: error: ';' expected\nif (!(grade == \"A\")) {\n                      ^\n/JIfElseIfGrade2.java:13: error: illegal start of type\n\t\t\tSystem.out.println(\"Score is in range [80-90).\");\n\t\t\t      ^\n/JIfElseIfGrade2.java:13: error: ';' expected\n\t\t\tSystem.out.println(\"Score is in range [80-90).\");\n\t\t\t          ^\n/JIfElseIfGrade2.java:13: error: invalid method declaration; return type required\n\t\t\tSystem.out.println(\"Score is in range [80-90).\");\n\t\t\t           ^\n/JIfElseIfGrade2.java:13: error: illegal start of type\n\t\t\tSystem.out.println(\"Score is in range [80-90).\");\n\t\t\t                   ^\n/JIfElseIfGrade2.java:14: error: class, interface, or enum expected\n\t\t} else if (grade.equals(\"C\")) {\n\t\t  ^\n/JIfElseIfGrade2.java:16: error: class, interface, or enum expected\n\t\t} else if (grade.equals(\"D\")) {\n\t\t^\n/JIfElseIfGrade2.java:18: error: class, interface, or enum expected\n\t\t} else {\n\t\t^\n/JIfElseIfGrade2.java:20: error: class, interface, or enum expected\n\t\t}\t\t\n\t\t^\n28 errors\n",
+      "userInput" : "B"
+    }, {
+      "id" : "d32180ca-8b3b-467d-b57b-55f7302e2753",
+      "alternativeTileIds" : "635ca639-ba84-41fb-a055-bad26ce6f122,d467fd14-d7b4-4958-81fa-96a3c48025ce",
+      "output" : "Enter a grade letter in uppercase: \nScore is greater than or equal 90.\nScore is below 60.\n",
+      "userInput" : "B"
+    }, {
+      "id" : "5d65f19e-61ce-4ca0-8279-57dcb9c6f171",
+      "alternativeTileIds" : "0a1a91e9-c436-492c-a250-6beac49be66a,635ca639-ba84-41fb-a055-bad26ce6f122",
+      "output" : "/JIfElseIfGrade2.java:22: error: reached end of file while parsing\n}\n ^\n1 error\n",
+      "userInput" : "B"
+    }, {
+      "id" : "305aa76c-b6e8-40f2-b345-a3243751ac0f",
+      "alternativeTileIds" : "635ca639-ba84-41fb-a055-bad26ce6f122,0a1a91e9-c436-492c-a250-6beac49be66a",
+      "output" : "/JIfElseIfGrade2.java:22: error: reached end of file while parsing\n}\n ^\n1 error\n",
+      "userInput" : "B"
+    }, {
+      "id" : "e4a607bb-95cc-41df-bf8b-543ad4c332fd",
+      "alternativeTileIds" : "8da89fcc-29d1-47ac-a642-fc57d347a6ba,635ca639-ba84-41fb-a055-bad26ce6f122",
+      "output" : "/JIfElseIfGrade2.java:22: error: reached end of file while parsing\n}\n ^\n1 error\n",
+      "userInput" : "B"
+    }, {
+      "id" : "e7d3f31c-ac57-49ed-afd6-6363a79989d0",
+      "alternativeTileIds" : "635ca639-ba84-41fb-a055-bad26ce6f122,8da89fcc-29d1-47ac-a642-fc57d347a6ba",
+      "output" : "/JIfElseIfGrade2.java:22: error: reached end of file while parsing\n}\n ^\n1 error\n",
+      "userInput" : "B"
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

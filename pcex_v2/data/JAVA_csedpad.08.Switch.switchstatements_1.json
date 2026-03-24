@@ -1,0 +1,750 @@
+{
+  "id" : "a4588bcd-77d1-4556-85af-dcf66ea080ec",
+  "language" : "JAVA",
+  "activityName" : "csedpad.08.Switch.switchstatements_1",
+  "activityGoals" : [ {
+    "id" : "55879e34-be73-46b5-8e9e-e1f151260995",
+    "name" : "Course Recommendations by Major and Year of Study",
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.08.Switch.switchstatements_1",
+    "fileName" : "RecommendCoursesByMajorAndYear.java",
+    "goalDescription" : "Prompt an undergraduate engineering student for their major (CSE or ECE) and a year of study (1, 2, 3, or 4), and recommend some appropriate courses they might take during that year of study.",
+    "correctOutput" : "java.util.NoSuchElementException\njava.base/java.util.Scanner.throwFor(Scanner.java:937)\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "73d267b6-98c8-47f2-8dd4-0abce4e0249e",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6f138445-7501-41ed-90b3-d7f3c5385f2f",
+      "number" : 2,
+      "content" : "public class RecommendCoursesByMajorAndYear {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d08b1060-46b6-4d5c-8af3-25173cbf165c",
+      "number" : 3,
+      "content" : "    public static void main(String[] args) {        ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "fcb984c4-1dcd-45c8-9000-9b6880e0207c",
+      "number" : 4,
+      "content" : "//Input a major subject and a year of study from the user.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "86bc60ba-12fb-4051-8ffe-efb62418a201",
+      "number" : 5,
+      "content" : "        Scanner scan = new Scanner(System.in);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8b7bafe4-088d-48f8-8147-d6681609343b",
+      "number" : 6,
+      "content" : "        System.out.print(\"\\nEnter your major (CSE or ECE): \");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a5b40e69-02f8-4c7a-b5bf-20c4891c0319",
+      "number" : 7,
+      "content" : "        String major = scan.next();",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9f667316-685d-40c6-8a48-bd2ae5c1caa7",
+      "number" : 8,
+      "content" : "        if (!major.equals(\"CSE\") && !major.equals(\"ECE\")) {",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a1943934-af79-43ec-a79f-ebc6973a647d",
+      "number" : 9,
+      "content" : "            System.out.println(\"\\nError: \\\"\" + major + \"\\\" is not a valid major\");",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "24876e7d-7967-47f8-af8d-027c864e4e2d",
+      "number" : 10,
+      "content" : "            scan.close();",
+      "commentList" : [ "It is a best practice to close the scanner before exiting." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "0cd4539a-ec55-407e-9f81-0b766a8395e0",
+      "number" : 11,
+      "content" : "            return;",
+      "commentList" : [ "This `return` statement causes the `main` method to finish, effectively exiting the program." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "07d489ea-8355-4c6e-8734-b0cba1b809f6",
+      "number" : 12,
+      "content" : "        }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f1391f18-e38e-4c14-9309-7a2529fa728f",
+      "number" : 13,
+      "content" : "        System.out.print(\"\\nEnter the year of study for which you would like course recommendations (1, 2, 3, or 4): \");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6fe4e1ac-e98d-4795-a5e2-72a8bd636b6a",
+      "number" : 14,
+      "content" : "        int year = scan.nextInt();",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d6b493ea-14ea-4e2a-8d61-12b69ffc3049",
+      "number" : 15,
+      "content" : "        if (year < 1 || year > 4) {",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "da708982-0713-4cf7-9149-3719f0893735",
+      "number" : 16,
+      "content" : "            System.out.println(\"\\nError: \" + year + \" is not a valid year of study\");",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "3587547b-64a4-4b5b-8ce8-df2cb793dca5",
+      "number" : 17,
+      "content" : "            scan.close();",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "acfc3b87-8ecb-4636-a6be-f0c0e47ba479",
+      "number" : 18,
+      "content" : "            return;",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "9e7563eb-c6ba-4d62-9b35-d315c7587ab4",
+      "number" : 19,
+      "content" : "        }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4c6ac677-ad76-4a20-b1e6-81eef9ea4ac1",
+      "number" : 20,
+      "content" : "        scan.close();",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1c754976-d0e4-4b30-92c5-4a3eba611d81",
+      "number" : 21,
+      "content" : "        System.out.println(\"\");",
+      "commentList" : [ "Print a blank line." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2c4fc47a-6239-4b00-a13b-b717167fca1a",
+      "number" : 22,
+      "content" : "//Print the recommended courses based on the major and year of study that were inputted.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d42487c7-aa4c-4f5b-928b-f17c2f1a685f",
+      "number" : 23,
+      "content" : "        switch (year) {",
+      "commentList" : [ "The value of each `case` label in the body of the outer `switch` statement is checked to see if it is equal to the value of the `year` variable. The statements in the body begin executing at the first label that matches. If the `case 2` label matches, an inner `switch` statement will execute such that the value of each of the `case` labels in its body is checked to see if it is equal to the value of the `major` variable. The statements in this inner switch body begin executing at the first label that matches." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b401acce-ff13-4310-b47a-92501da0bf92",
+      "number" : 24,
+      "content" : "        case 1:",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "9cbeabfa-49c8-4cc5-8b03-fbd7e542dde1",
+      "number" : 25,
+      "content" : "            System.out.println(\"Elective Courses: Advanced English, Algebra\");",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "9923d756-107d-405d-83c5-9fbaa079edc1",
+      "number" : 26,
+      "content" : "            break;",
+      "commentList" : [ "The `break` statement causes execution to jump to the end of the switch body." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "4295cfae-39e8-4c78-8844-2603f057b673",
+      "number" : 27,
+      "content" : "        case 2:",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "03cf4c00-9e2d-4b64-8a8e-1bbe07c82db1",
+      "number" : 28,
+      "content" : "            switch (major)  {",
+      "commentList" : [ "The inner `switch` statement begins here." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "6a7c206d-2dfe-4961-9132-9729e5e351f9",
+      "number" : 29,
+      "content" : "            case \"CSE\":",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "bd013404-8abc-42f9-8fba-e43a2a9eaeb5",
+      "number" : 30,
+      "content" : "                System.out.println(\"Elective Courses: Machine Learning, Big Data\");",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "ac324677-8f1c-405e-a018-325059b08e5f",
+      "number" : 31,
+      "content" : "                  break;",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "e180df84-2c91-4dac-8520-e1b20002a8db",
+      "number" : 32,
+      "content" : "            case \"ECE\":",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "1191f682-f3ff-42f2-8b27-3e4fd5cd2c0e",
+      "number" : 33,
+      "content" : "                System.out.println(\"Elective Courses: Antenna Engineering\");",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "c3a508c1-c2f5-4676-9d25-744317fa0745",
+      "number" : 34,
+      "content" : "                break;",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "e54bd37e-9850-420d-b7a0-c58e6d0a0811",
+      "number" : 35,
+      "content" : "            }",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "25e5dd7b-66cb-488f-be79-6a2462abc9a9",
+      "number" : 36,
+      "content" : "            break;",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "e73823cd-a8c0-4311-ad28-a88628f1d637",
+      "number" : 37,
+      "content" : "        default:",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "d57d7e35-3725-49b0-b81f-d4d9508aa363",
+      "number" : 38,
+      "content" : "            System.out.println(\"Elective Courses: Optimization\");",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "2bf4224a-442f-4e41-ac64-1b13d1fd9ba8",
+      "number" : 39,
+      "content" : "            break;",
+      "commentList" : [ "Although a `break` statement at the end of the switch body is essentially redundant, it is considered a best practice to have it for sake of consistency with the other labeled sections." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "bbe3def0-120a-4cd0-b651-df125087d217",
+      "number" : 40,
+      "content" : "        }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "21cd281e-e1a8-49f3-82db-953694fec8bf",
+      "number" : 41,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "adc8c162-a3ee-4d84-9653-d50afced4ed4",
+      "number" : 42,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "bf532e05-aa16-414b-99ec-3bc17c6a90c4",
+    "name" : "Numeric Dress Size to Nominal Size Conversion",
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.08.Switch.switchstatements_1",
+    "fileName" : "ConvertDressSizeNumberToName.java",
+    "goalDescription" : "Given a user-supplied US dress size (2, 4, 6, etc.), output the corresponding size label (XS, S, M, L, etc.).",
+    "correctOutput" : "java.util.NoSuchElementException\njava.base/java.util.Scanner.throwFor(Scanner.java:937)\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "d28423f7-58f2-479f-89ad-a5dc26b034bc",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "06bfbc65-6a90-42c3-aaef-7f37b10a9661",
+      "number" : 2,
+      "content" : "public class ConvertDressSizeNumberToName {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "24224674-82c7-4067-8b69-01aa5b941ec9",
+      "number" : 3,
+      "content" : "     public static void main(String args[]) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "871c6fe7-95ff-4a8b-a500-9d45b27e4b44",
+      "number" : 4,
+      "content" : "//Input a US dress size from the user.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3d72a5b3-262a-467c-9ef4-f84ffb525031",
+      "number" : 5,
+      "content" : "        Scanner scan = new Scanner(System.in);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "919d5bce-b52f-4871-bb8d-9358e8a1ddfb",
+      "number" : 6,
+      "content" : "        System.out.print(\"\\nEnter a US dress size (2, 4, 6, 8, 10, or 12): \");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0b128676-318b-4ff4-8e5f-5b39d89ba656",
+      "number" : 7,
+      "content" : "        int size = scan.nextInt();",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "41976b11-5b06-44d6-9d06-fb14f309f29e",
+      "number" : 8,
+      "content" : "        scan.close();",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "415ca1df-29a8-4ca6-8c4e-f6c910ed1958",
+      "number" : 9,
+      "content" : "//Set the output string based on the user input.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ebd7d616-ef85-4af6-871f-6b57b9d1e080",
+      "number" : 10,
+      "content" : "        String output = \"Size: \";",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "13e5006a-81df-4413-9c13-aa2798aed351",
+      "number" : 11,
+      "content" : "        switch (size) {",
+      "commentList" : [ "The value of each `case` label is checked to see if it is equal to the value of the `size` variable. The statements in the switch body begin executing at the first label that matches." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "02307c82-4776-4dc5-b73e-0ed371dac011",
+      "number" : 12,
+      "content" : "        case 2:",
+      "commentList" : [ "The dress sizes of 2 and 4 both map to the size XS." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "9a543d1f-ddeb-43b5-a123-304391abcd1b",
+      "number" : 13,
+      "content" : "        case 4:",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "96ccdc0c-e5ee-44ce-91f1-07430ca5342f",
+      "number" : 14,
+      "content" : "            output += \"XS\";",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "922b83bb-ef4d-4230-ada2-1632aa20e4e1",
+      "number" : 15,
+      "content" : "            break;",
+      "commentList" : [ "The `break` statement causes execution to jump to the end of the switch body." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "3471c746-e821-4272-abf2-63dc2cca76d4",
+      "number" : 16,
+      "content" : "        case 6:",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "20556936-d4ba-4e44-b3c5-4aabb595dafb",
+      "number" : 17,
+      "content" : "            output += \"S\";",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "dfc22fea-84ca-42c9-9ae2-c046b45c635c",
+      "number" : 18,
+      "content" : "            break;",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "8c958722-cba7-42d3-ba28-9e964b453c4f",
+      "number" : 19,
+      "content" : "        case 8:",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "d6e2b447-decc-4594-a645-c1d6a1877f57",
+      "number" : 20,
+      "content" : "            output += \"M\";",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "8aabf029-b702-43a8-9ef5-35b6616c4c81",
+      "number" : 21,
+      "content" : "            break;",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "f5c9b61d-c3d1-4ba7-940e-d5dbefec071e",
+      "number" : 22,
+      "content" : "        case 10:",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "17bc36e5-6de5-4261-84af-a7c5e6a9079c",
+      "number" : 23,
+      "content" : "            output += \"L\";",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "ccacd879-099a-4c93-a887-8af949432403",
+      "number" : 24,
+      "content" : "            break;",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "837afd6a-7612-4cd7-a50a-7b7e2424b5fc",
+      "number" : 25,
+      "content" : "        case 12:",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "d488e737-67f8-462a-b7af-c492cb3cb2f1",
+      "number" : 26,
+      "content" : "            output += \"XL\";",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "a9fb3901-cce8-488b-b20e-819ec0c80ebf",
+      "number" : 27,
+      "content" : "            break;",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "35404fc4-c099-467b-a694-7f66896a5a95",
+      "number" : 28,
+      "content" : "        default:",
+      "commentList" : [ "If no other `case` label value matches the `size`, the `default` label will effectively match by default, and the statements following the label will execute." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "96928ed4-bbf5-4b84-aed3-68862905505f",
+      "number" : 29,
+      "content" : "            output = \"Error: \" + size + \" is not a valid US dress size\";",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "46246dc8-bb75-422c-be49-90db3ea6ffa9",
+      "number" : 30,
+      "content" : "            break;",
+      "commentList" : [ "Although a `break` statement at the end of the switch body is essentially redundant, it is considered a best practice to have it for sake of consistency with the other labeled sections." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "311948da-ebbf-4ec1-83cb-1e57a04b6634",
+      "number" : 31,
+      "content" : "        }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0ae09eac-242f-4824-a48e-0b6632c47a01",
+      "number" : 32,
+      "content" : "//Print the output string.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c92614fa-097d-4733-abf9-4d4509e6a983",
+      "number" : 33,
+      "content" : "        System.out.println(\"\\n\" + output);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8ed003a4-d100-4503-902b-383a0b3b1853",
+      "number" : 34,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "041a4786-a61f-4f71-a7f8-0b0eb10360d7",
+      "number" : 35,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "2682e2b5-e9ce-4d6f-8881-af21edaee45f",
+    "name" : "Letter-Grade Comment Generator",
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.08.Switch.switchstatements_1",
+    "fileName" : "GenerateCommentBasedOnGrade.java",
+    "goalDescription" : "Prompts a user to enter their letter grade (A+, A, A-, etc.) and provides some words of encouragement based on the grade.",
+    "correctOutput" : "java.util.NoSuchElementException\njava.base/java.util.Scanner.throwFor(Scanner.java:937)\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "4f861229-3016-4398-9070-152196284b4c",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "3d908e7f-1f38-4f4d-bf02-d64c32c94d6f",
+      "number" : 2,
+      "content" : "public class GenerateCommentBasedOnGrade {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "4f1a4091-9b46-4c09-8298-39674e554389",
+      "number" : 3,
+      "content" : "    public static void main(String args[]) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "0b9ac145-8ef5-4e08-a18b-0267bd6185e0",
+      "number" : 4,
+      "content" : "//Input a letter grade from the user.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "cfef9601-4e8f-4bb4-ab5f-d42a185b7102",
+      "number" : 5,
+      "content" : "        Scanner scan = new Scanner(System.in);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d649ffcc-62e4-4ff4-8e94-162cb97c07a4",
+      "number" : 6,
+      "content" : "        System.out.print(\"\\nEnter your letter grade (A+, A, A-, etc.): \");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "decee065-ee00-4294-9809-a6c4775b2c7f",
+      "number" : 7,
+      "content" : "        String grade = scan.next();",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "20d056ee-1b16-4599-92d7-148cff718455",
+      "number" : 8,
+      "content" : "        scan.close();",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "24295a4b-131b-464f-a117-be36777121a7",
+      "number" : 9,
+      "content" : "        System.out.println(\"\");",
+      "commentList" : [ "Print a blank line to separate the input from the output." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "84447379-8ba0-4f1e-a69a-a25f259fcf3f",
+      "number" : 10,
+      "content" : "//Print the words of encouragement based on the letter grade that was inputted.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "88cd26df-7d25-4026-b460-4963f809e8f7",
+      "number" : 11,
+      "content" : "        switch (grade) {",
+      "commentList" : [ "The value of each `case` label in the switch body is checked to see if it is equal to the value of the `grade` variable. The statements in the switch body begin executing at the first label that matches." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "095d1fdf-1394-43eb-a8af-78ca9954a6d9",
+      "number" : 12,
+      "content" : "        case \"A+\":",
+      "commentList" : [ "If grade equals A+, A, or A-, the message \"Excellent work!\" will be printed." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "80500835-7581-42dd-b9dc-3ff9cccdd671",
+      "number" : 13,
+      "content" : "        case \"A\":",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "f4b69bad-3e3a-49e1-81a8-622538c6fc50",
+      "number" : 14,
+      "content" : "        case \"A-\":",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "018810b7-359f-4541-88c9-3d33efbbab4c",
+      "number" : 15,
+      "content" : "            System.out.println(\"Excellent work!\");",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "0b564201-ae74-49d5-9fcf-f407c541dbaf",
+      "number" : 16,
+      "content" : "            break;",
+      "commentList" : [ "The `break` statement causes execution to jump to the end of the switch body." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "d09f349d-4c12-422f-9475-fad58b5e566d",
+      "number" : 17,
+      "content" : "        case \"B+\":",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "ac5f3e53-4fc3-48f7-80f9-9934009b84b6",
+      "number" : 18,
+      "content" : "        case \"B\":",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "6ed9ebcd-1bad-46d1-bc5a-4e00c02648f9",
+      "number" : 19,
+      "content" : "        case \"B-\":",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "17dda986-c2b4-429c-8442-6dbef8963f3a",
+      "number" : 20,
+      "content" : "            System.out.println(\"Good job!\");",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "43dc8f18-a539-4824-b513-f1caf1c82bf9",
+      "number" : 21,
+      "content" : "            break;",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "9f6c9134-8322-4ab9-9cbb-d6b8ddd5febc",
+      "number" : 22,
+      "content" : "        case \"C+\":",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "34564847-7fba-4754-a877-a164340b025f",
+      "number" : 23,
+      "content" : "        case \"C\":",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "291d57ea-ccfd-43da-b84a-ef551571fdfa",
+      "number" : 24,
+      "content" : "        case \"C-\":",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "68a6b24a-bb7a-45cb-b374-93a4823084b0",
+      "number" : 25,
+      "content" : "            System.out.println(\"There's nothing wrong with being average!\");",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "9b67fe3a-a8c1-45c9-8e5e-41714373fe52",
+      "number" : 26,
+      "content" : "            break;",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "c7958524-60f6-49d6-b4ac-0efe5e9fe11d",
+      "number" : 27,
+      "content" : "        case \"D+\":",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "65535afb-0eb5-41f3-8267-e215265be009",
+      "number" : 28,
+      "content" : "        case \"D\":",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "f0fb858e-8c40-4687-bd58-2df3e4f91d8c",
+      "number" : 29,
+      "content" : "            System.out.println(\"At least you passed!\");",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "1362c684-3e36-40a0-a5fc-8551ece25acc",
+      "number" : 30,
+      "content" : "            break;",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "98a06efc-5238-4f60-9787-86fb18a70d7c",
+      "number" : 31,
+      "content" : "        case \"F\":",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "85d181a7-9221-4e57-b709-65cf1c9bd5d3",
+      "number" : 32,
+      "content" : "            System.out.println(\"Better luck next time!\");",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "e8aa43df-65a9-4092-8dbc-73f163df22db",
+      "number" : 33,
+      "content" : "            break;",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "a1ccf6d0-36d6-4ec7-b835-64aa99f083b6",
+      "number" : 34,
+      "content" : "        default:",
+      "commentList" : [ "If no other `case` label value matches the value of `grade`, the `default` label will effectively match by default, and the statements following the label will execute." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "fa7974f0-5d0e-4215-98d5-43fd7e894039",
+      "number" : 35,
+      "content" : "            System.out.println(\"Error: \\\"\" + grade +\"\\\" is not a valid letter grade\");",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "e0524e64-1bb3-4a3d-ac45-85c9098aed95",
+      "number" : 36,
+      "content" : "            break;",
+      "commentList" : [ "Although a `break` statement at the end of the switch body is essentially redundant, it is considered a best practice to have it for sake of consistency with the other labeled sections." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "ace83b9c-e6da-4ec9-bfca-0ba1917af0d1",
+      "number" : 37,
+      "content" : "        }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0c133732-327c-4dd1-9dcb-b5ca7af08585",
+      "number" : 38,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "f83e5fc3-0d6b-426c-8cca-2e366cc9f246",
+      "number" : 39,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

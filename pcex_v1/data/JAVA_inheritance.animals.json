@@ -1,0 +1,1755 @@
+{
+  "id" : "1d3673cb-8cb8-4fa5-92fd-1b7f7a490a3d",
+  "language" : "JAVA",
+  "activityName" : "inheritance.animals",
+  "activityGoals" : [ {
+    "id" : "6bd5e307-5412-469f-ad64-d95d1863879a",
+    "name" : "Animal Class Hierarchy (Case 1) ",
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "inheritance.animals",
+    "fileName" : "AnimalTester1.java",
+    "goalDescription" : "Suppose we have a class Animal and we want to extend it to produce class Dog. An animal has a name. A Dog has a name and an owner. Write the class declarations, the constructors, and the toString methods for these two classes.\\n\\nThe class AnimalTester1 tests these classes and their methods.",
+    "correctOutput" : " Name: Fido\n Name: Smokey,  Owner: Bob\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "9cb0e686-27df-43ad-aeeb-eaf03ff3d365",
+      "number" : 1,
+      "content" : "public class AnimalTester1 {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9f082743-c829-4364-a7af-4fc520a6883c",
+      "number" : 2,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "593214e3-d519-4677-8d60-bbc4260cdd1e",
+      "number" : 3,
+      "content" : "\t\tAnimal anim = new Animal(\"Fido\");   ",
+      "commentList" : [ "This statement creates an Animal object with the specified name. Note that we create this object by using the new keyword and writing its initial value in parentheses (name). The variable anim holds a reference to the Animal object.", "Note that we can create an Animal object with the specified name only when we have a constructor in the class Animal that accepts this parameter." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "28b26e69-1266-4af0-86bd-f2e0c1988e29",
+      "number" : 4,
+      "content" : "\t\tSystem.out.println(anim);",
+      "commentList" : [ "When we pass an Animal object to a print or println method (or when we concatenate an object to a character string), the toString method of that object gets called automatically. Therefore, this statement prints the string that is returned from invoking the toString method of the Animal. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ec16d7ec-9bfc-4f17-a25a-bf93c1b30c91",
+      "number" : 5,
+      "content" : "\t\tDog doggy = new Dog(\"Smokey\",\"Bob\");  ",
+      "commentList" : [ "This statement creates a Dog object with the specified name and owner. Note that we create this object by using the new keyword and writing its initial values in parentheses (name, owner). The variable doggy holds a reference to the Dog object.", "Note that we can create a Dog object with the specified name and owner only when we have a constructor in the class Dog that accepts these parameters in the order that they are specified." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5bfa8d2e-c8af-44ec-ab2a-8308d98c3694",
+      "number" : 6,
+      "content" : "\t\tSystem.out.println(doggy);",
+      "commentList" : [ "When we pass a Dog object to a print or println method (or when we concatenate an object to a character string), the toString method of that object gets called automatically. Therefore, this statement prints the string that is returned from invoking the toString method of the Dog. The printed text is followed by the end-of-line character at the end." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "62908cc6-5bcd-427c-9298-e48fcbfed7d8",
+      "number" : 7,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "4cb7129d-ddfd-4301-8c45-c5e65d08724b",
+      "number" : 8,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d8a9fc58-0e99-499d-a55e-3b5b63064acb",
+      "number" : 9,
+      "content" : "//Step 1: Define the class Animal",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6d570027-18c7-4995-bb3e-ba169527c37a",
+      "number" : 10,
+      "content" : "class Animal {",
+      "commentList" : [ "The class Animal provides some functionality for an Animal that has a name." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ddad294f-20da-4db1-aac3-ab95ef6bcbf9",
+      "number" : 11,
+      "content" : "\t//Step 1.1: Declare the instance variable",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "bd7f41a5-4f6c-404a-b51f-3f27aee7ca15",
+      "number" : 12,
+      "content" : "\tprivate String name;",
+      "commentList" : [ "Every object of the class Animal will have its own name. Therefore, we need to declare an instance variable for the class to store the name of the animal. We declare it as String.<br>Note that an instance variable is a variable defined in a class, for which each instantiated object of the class has a separate copy, or instance.", "We declare the instance variable of the animal as private to restrict the direct access or change from outside the class. In this way, no unexpected modification of the object data is possible.<br><br>We could access the private instance variable of the class only through a getter method in that class." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "bf8d6d67-f9c7-4b00-8067-9c6aa6228098",
+      "number" : 13,
+      "content" : "\t//Step 1.2: Define the constructor to create an animal with the specified name",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "bcfd5be9-09a5-47bc-93fd-523d243a8a96",
+      "number" : 14,
+      "content" : "\tpublic Animal(String name) {",
+      "commentList" : [ "To create an animal with the specified name, we need to have a constructor of the class Animal that accepts initial value for the Animal's name.", "Note that the constructor definition starts with the access specifier (public), name of the constructor (always the same as the name of the class) and the list of parameters (to initialize the instance fields of newly created objects). Unlike methods, constructors do not have a return type." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "af42d0a6-fe2f-494a-b558-d6b49c6fcdca",
+      "number" : 15,
+      "content" : "\t\tthis.name = name;",
+      "commentList" : [ "This statement sets instance variable name to the parameter value (name). Note that the this reference is used to distinguish the parameter of the constructor from its corresponding instance variable with the same name." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "be94e6de-f448-4db4-aa0d-55a21457f0f9",
+      "number" : 16,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "8888ad40-74dc-4e66-8d39-f58994ebd0fe",
+      "number" : 17,
+      "content" : "\t//Step 1.3: Define the toString method to get the string representation of the Animal instance",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "6fe4d01a-5da9-4ec7-8e33-1fbcc5424ee4",
+      "number" : 18,
+      "content" : "\tpublic String toString() {",
+      "commentList" : [ "This method returns a String representation of the Animal object. We define this method as public to provide access to this method from outside of the class. Also, we define its return type as String, as it returns a description of the animal that is a String.", "Note that this method is called automatically when we pass an Animal's object to a print or println method (or when we concatenate an object to a character string)." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "9eb42beb-09c5-4770-a4bf-9406a7dc8823",
+      "number" : 19,
+      "content" : "\t\treturn \" Name: \" + name;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b9e0bb6c-831b-40c7-a60e-018ecf78a5d9",
+      "number" : 20,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "bfb14f87-c9f7-47ce-b5ec-589199e67cab",
+      "number" : 21,
+      "content" : "\t//Step 1.4: Define the method to get the animal's name",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "f89c0dc7-9953-4304-a2f6-968c9d4c9cf6",
+      "number" : 22,
+      "content" : "\tpublic String getName() {",
+      "commentList" : [ "This method returns the name of the animal. We define this method as public to provide access to this method from outside of the class. Also, we define its return type as String, as it returns the name of the animal which is a String.", "Note that the instance variable name is private; thus, it cannot be directly accessed from outside the class. It can be accessed from outside the class only through this method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "68fac693-3161-4c62-bbe3-ef8ea4d00597",
+      "number" : 23,
+      "content" : "\t\treturn name;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d797995b-4d51-4952-93cb-a57b72e707f8",
+      "number" : 24,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "7a4825b0-65dd-40ac-a8d1-33eb68fb2e7b",
+      "number" : 25,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "cdffb714-e717-47ab-a450-65cf48886799",
+      "number" : 26,
+      "content" : "//Step 2: Extend the class Animal to define the class Dog",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "22451a5b-f283-4a4e-8858-62371c8a02c2",
+      "number" : 27,
+      "content" : "class Dog extends Animal {",
+      "commentList" : [ "The class Dog extends the Animal to model the Dog objects. By extending Animal, Dog inherits all the member data (instance variable) and methods that belong to class Animal, provided that the data/method is declared with either a public or protected access modifier." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a5004e53-97e4-439c-8e18-51b7967b4878",
+      "number" : 28,
+      "content" : "\t//Step 2.1: Declare the instance variable",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "f18d9081-bf4d-4263-ad8a-33c72ecf7c67",
+      "number" : 29,
+      "content" : "\tprivate String owner;",
+      "commentList" : [ "Every object of the class Dog will have a name and owner. The \"name\" variable is indirectly available in Dog because Dog inherited the public accessor method \"getName()\" from Animal. Therefore, we only need to declare an instance variable for the class to store the owner of the dog. We declare the owner as String.<br><br>Note that an instance variable is a variable defined in a class, for which each instantiated object of the class has a separate copy, or instance.", "We declare the instance variable of the Dog as private to restrict the direct access or change from outside the class. In this way, no unexpected modification of the object data is possible.<br><br>We could access the private instance variable of the class only through a getter method in that class." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "90dac16d-9f9b-4994-98a0-ed979ffa6ecc",
+      "number" : 30,
+      "content" : "\t//Step 2.2: Define the constructor to create a dog with the specified name and owner",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "8098a5dc-14b1-4456-a0a6-a25b84064a53",
+      "number" : 31,
+      "content" : " \tpublic Dog(String name, String owner) {",
+      "commentList" : [ "To create a dog with the specified name and owner, we need to have a constructor of the class Dog that accepts initial value for the Dog's name and owner.", "Note that the constructor definition starts with the access specifier (public), name of the constructor (always the same as the name of the class) and the list of parameters (to initialize the instance fields of newly created objects). Unlike methods, constructors do not have a return type." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d6cc2e57-3027-427a-93d1-43044ca5ce30",
+      "number" : 32,
+      "content" : " \t\tsuper(name); ",
+      "commentList" : [ "Dog is a subclass of class Animal. Therefore; when we want to create a Dog object, we need to first invoke the constructor of the class Animal that creates an Animal object with the specified name. The call to constructor of the super class MUST be made in the first line of the subclass, otherwise we will get a compile error.", "If a constructor does not explicitly invoke a superclass constructor, the Java compiler automatically inserts a call to the no-argument constructor of the superclass. However, if the super class does not have a no-argument constructor (as in the class Animal), we will get an error." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ca066d45-abf4-4edb-afec-3600d9ce2862",
+      "number" : 33,
+      "content" : "\t\tthis.owner = owner;\t",
+      "commentList" : [ "This statement sets instance variable owner to the value of the second parameter of the constructor (owner). Note that the this reference is used to distinguish the parameter of the constructor from its corresponding instance variable with the same name." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8a8b27b8-9b11-4280-ae62-905a358a5019",
+      "number" : 34,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "40b499d5-b9b4-4cea-9446-6014bd4ca95a",
+      "number" : 35,
+      "content" : "\t//Step 2.3: Override the toString method of class Animal to get the string representation of the Dog instance",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "7cfaf2b0-fc9a-4087-b6cd-746a7f6fef69",
+      "number" : 36,
+      "content" : "\tpublic String toString() {",
+      "commentList" : [ "Since the class Dog includes the method \"toString()\", the toString() method in class Animal is overridden in class Dog. We override the toString method of the class Animal to return the String representation of the Dog object that not only shows the dog's name but also show's the dog's owner. We get this string by invoking the toString method of the class Animal and concatenating that with the Dog's owner.", "We define this method as public to provide access to this method from outside of the class. Also, we define its return type as String, as it returns a description of the Dog instance that is a String.", "Note that this method is called automatically when we pass a Dog's object to a print or println method (or when we concatenate an object to a character string)." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "2f4d0fb5-3f15-4488-ac01-3a2dafc4ce1c",
+      "number" : 37,
+      "content" : "\t\treturn super.toString() + \",  Owner: \" + owner;",
+      "commentList" : [ "This statement concatenates the string returned from invoking the toString method of the superclass with the given string and value of instance variable owner.<br>super.toString() invokes the toString method of the superclass (Animal)." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8ceaa907-c1ef-4aca-8430-572d7d594db0",
+      "number" : 38,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c808c408-77e0-4831-9510-872d1541b75a",
+      "number" : 39,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "0fece427-71d4-4a7d-9894-a3dca764d78d",
+      "line" : {
+        "id" : "7ed9713b-f378-4928-91cd-340727383bba",
+        "number" : 0,
+        "content" : "name = name;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "650b9486-d71a-4d35-bda8-a853eda4380f",
+      "line" : {
+        "id" : "ec6edc18-780c-4d42-bed9-e1856098d5c7",
+        "number" : 0,
+        "content" : "super();",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "85ef6f64-d630-4e14-baf7-cd8c01cf0722",
+      "line" : {
+        "id" : "bf124b8f-d070-48d6-86e8-4e3e010317cc",
+        "number" : 0,
+        "content" : "Animal(name);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "a444715d-71ec-4646-a70f-da538671baf5",
+      "line" : {
+        "id" : "7470c687-4148-42b1-8bf5-77d9c1b4936d",
+        "number" : 0,
+        "content" : "owner = owner;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "f9950efb-a9d7-4813-91e6-763675df4847",
+      "line" : {
+        "id" : "af42d0a6-fe2f-494a-b558-d6b49c6fcdca",
+        "number" : 15,
+        "content" : "\t\tthis.name = name;",
+        "commentList" : [ "This statement sets instance variable name to the parameter value (name). Note that the this reference is used to distinguish the parameter of the constructor from its corresponding instance variable with the same name." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "This statement sets instance variable name to the parameter value (name). Note that the this reference is used to distinguish the parameter of the constructor from its corresponding instance variable with the same name." ]
+    }, {
+      "id" : "46599ced-4cad-44de-b265-6eb43579f467",
+      "line" : {
+        "id" : "d6cc2e57-3027-427a-93d1-43044ca5ce30",
+        "number" : 32,
+        "content" : " \t\tsuper(name); ",
+        "commentList" : [ "Dog is a subclass of class Animal. Therefore; when we want to create a Dog object, we need to first invoke the constructor of the class Animal that creates an Animal object with the specified name. The call to constructor of the super class MUST be made in the first line of the subclass, otherwise we will get a compile error.", "If a constructor does not explicitly invoke a superclass constructor, the Java compiler automatically inserts a call to the no-argument constructor of the superclass. However, if the super class does not have a no-argument constructor (as in the class Animal), we will get an error." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "Dog is a subclass of class Animal. Therefore; when we want to create a Dog object, we need to first invoke the constructor of the class Animal that creates an Animal object with the specified name. The call to constructor of the super class MUST be made in the first line of the subclass, otherwise we will get a compile error.", "If a constructor does not explicitly invoke a superclass constructor, the Java compiler automatically inserts a call to the no-argument constructor of the superclass. However, if the super class does not have a no-argument constructor (as in the class Animal), we will get an error." ]
+    }, {
+      "id" : "0f8060f8-bff2-42b1-a639-e97d44e5261b",
+      "line" : {
+        "id" : "ca066d45-abf4-4edb-afec-3600d9ce2862",
+        "number" : 33,
+        "content" : "\t\tthis.owner = owner;\t",
+        "commentList" : [ "This statement sets instance variable owner to the value of the second parameter of the constructor (owner). Note that the this reference is used to distinguish the parameter of the constructor from its corresponding instance variable with the same name." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "This statement sets instance variable owner to the value of the second parameter of the constructor (owner). Note that the this reference is used to distinguish the parameter of the constructor from its corresponding instance variable with the same name." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "18c870ef-38e4-4bfe-96ea-bebcc9a22b9f",
+    "name" : " Animal Class Hierarchy (Case 2) ",
+    "order" : 1,
+    "language" : "JAVA",
+    "activityName" : "inheritance.animals",
+    "fileName" : "AnimalTester2.java",
+    "goalDescription" : "Suppose we have a class Animal and we want to extend it to produce class Dog. An animal has a name. A Dog has a name and an owner. Write the class declarations, the constructors, and the toString methods for these two classes. Also, include a method called speak to print a string that represents an animal's and a dog's voice. We show the voice of an animal by printing its name. We show the voice of a dog by printing its name followed by the text Woof Woof.\\n\\nThe class AnimalTester2 tests these classes and their methods.",
+    "correctOutput" : "My name is Fido\nMy name is Smokey\nWoof, Woof!\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "f990fecc-af88-45f3-9a52-310b02a9c371",
+      "number" : 1,
+      "content" : "public class AnimalTester2 {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6352ae81-ac94-4216-895d-c4e77d71470e",
+      "number" : 2,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "dcdbf66c-b65e-4671-9911-509abdffc405",
+      "number" : 3,
+      "content" : "\t\tAnimal anim = new Animal(\"Fido\");   ",
+      "commentList" : [ "This statement creates an Animal object with the specified name. Note that we create this object by using the new keyword and writing its initial value in parentheses (name). The variable anim holds a reference to the Animal object.", "Note that we can create an Animal object with the specified name only when we have a constructor in the class Animal that accepts this parameter." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a4236393-55df-4c8d-9120-536b5ffb82f1",
+      "number" : 4,
+      "content" : "\t\tanim.speak();",
+      "commentList" : [ "This statement invokes the method speak in the class Animal." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "441635ad-39f3-4423-82bf-ee209148e754",
+      "number" : 5,
+      "content" : "\t\tDog doggy = new Dog(\"Smokey\",\"Bob\"); ",
+      "commentList" : [ "This statement creates a Dog object with the specified name and owner. Note that we create this object by using the new keyword and writing its initial values in parentheses (name, owner). The variable doggy holds a reference to the Dog object.", "Note that we can create a Dog object with the specified name and owner only when we have a constructor in the class Dog that accepts these parameters in the order that they are specified." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ef729074-2e42-49dc-a498-770d76a943c8",
+      "number" : 6,
+      "content" : "\t\tdoggy.speak();",
+      "commentList" : [ "This statement invokes the method speak in the class Dog." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "07e3d441-5328-4019-8da9-2ce1fa7ec498",
+      "number" : 7,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "5c2b3663-6d74-469d-bbf0-87694dfb0c87",
+      "number" : 8,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "1239fe6e-2e64-45c0-a4ed-ed6f46541905",
+      "number" : 9,
+      "content" : "//Step 1: Define the class Animal",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2b588ec3-12c9-4412-82ce-71131c44cb4f",
+      "number" : 10,
+      "content" : "class Animal {",
+      "commentList" : [ "The class Animal provides some functionality for an Animal that has a name." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "431ee1d1-1e06-4783-9988-04bbbfe88ce8",
+      "number" : 11,
+      "content" : "\t//Step 1.1: Declare the instance variable",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a478fe14-2f7f-4de3-9e1a-5e3b8b92cc97",
+      "number" : 12,
+      "content" : "\tprivate String name;",
+      "commentList" : [ "Every object of the class Animal will have its own name. Therefore, we need to declare an instance variable for the class to store the name of the animal. We declare it as String.<br>Note that an instance variable is a variable defined in a class, for which each instantiated object of the class has a separate copy, or instance.", "We declare the instance variable of the animal as private to restrict the direct access or change from outside the class. In this way, no unexpected modification of the object data is possible.<br><br>We could access the private instance variable of the class only through a getter method in that class." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "0a191eac-7962-411d-9375-55728193c020",
+      "number" : 13,
+      "content" : "\t//Step 1.2: Define the constructor to create an animal with the specified name",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c18af85e-ed24-4848-b3ff-ea2205a70951",
+      "number" : 14,
+      "content" : "\tpublic Animal(String name) {",
+      "commentList" : [ "To create an animal with the specified name, we need to have a constructor of the class Animal that accepts initial value for the Animal's name.", "Note that the constructor definition starts with the access specifier (public), name of the constructor (always the same as the name of the class) and the list of parameters (to initialize the instance fields of newly created objects). Unlike methods, constructors do not have a return type." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "9cbb916a-68bd-4fb3-84c6-5e1025cb9c84",
+      "number" : 15,
+      "content" : "\t\tthis.name = name;",
+      "commentList" : [ "This statement sets instance variable name to the parameter value (name). Note that the this reference is used to distinguish the parameter of the constructor from its corresponding instance variable with the same name." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "aba85e99-3e98-4373-9da4-8a3157f1bf78",
+      "number" : 16,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "0d2bf710-0491-485c-9c3c-de725bdd4690",
+      "number" : 17,
+      "content" : "\t //Step 1.3: Define the method to give a voice to the animal",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e0c97955-2ff0-4fb3-8df0-3fe2588e591c",
+      "number" : 18,
+      "content" : "\tpublic void speak() {",
+      "commentList" : [ "The speak() method prints a text that shows the name of the animal. We define this method as public to provide access to this method from outside of the class. Also, we define its return type as void, as it does not return any value." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "f473e44d-a836-4206-9f04-bf218004e648",
+      "number" : 19,
+      "content" : "\t\tSystem.out.println(\"My name is \" + name);",
+      "commentList" : [ "This statement concatenates the given text and value of variable name and prints the result of concatenation. The printed text is followed by the end-of-line character at the end.", "Note that we concatenate the content of two strings using the + operator. Also, note that the concatenating and printing are done in the same line. That is, we don't have to store the concatenated string to a new variable at first and then print it in the next line." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f0ca7ee4-b7be-4b28-9609-f696e436a064",
+      "number" : 20,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "8aa3ad17-54b9-430e-a31a-a3129378dfa7",
+      "number" : 21,
+      "content" : "\t//Step 1.4: Define the toString method to get the string representation of the Animal instance",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "53c2895e-f8e1-4206-b67f-0380a41b09ef",
+      "number" : 22,
+      "content" : "\tpublic String toString() {",
+      "commentList" : [ "This method returns a String representation of the Animal object. We define this method as public to provide access to this method from outside of the class. Also, we define its return type as String, as it returns a description of the animal that is a String.", "Note that this method is called automatically when we pass an Animal's object to a print or println method (or when we concatenate an object to a character string)." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "0c30418e-dbac-4d7a-8065-d0b7375f8f4a",
+      "number" : 23,
+      "content" : "\t\treturn \" Name: \" + name;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f27a52a7-d8d4-463a-85d7-e7b667d72032",
+      "number" : 24,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b409bb5c-04f0-4844-82cf-fe6b15aee7bd",
+      "number" : 25,
+      "content" : "\t//Step 1.5: Define the method to get the animal's name",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d03f0831-ad40-4013-be44-aa416cccf735",
+      "number" : 26,
+      "content" : "\tpublic String getName() {",
+      "commentList" : [ "This method returns the name of the animal. We define this method as public to provide access to this method from outside of the class. Also, we define its return type as String, as it returns the name of the animal which is a String.", "Note that the instance variable name is private; thus, it cannot be directly accessed from outside the class. It can be accessed from outside the class only through this method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "8242c1a4-075e-4b9c-8cee-52a4b6a3d919",
+      "number" : 27,
+      "content" : "\t\treturn name;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d1198ac9-44da-41a1-93be-b74f699a08d2",
+      "number" : 28,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "fae04546-ed84-4a63-b0c6-da32fc3e5257",
+      "number" : 29,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "86d9ec22-70aa-4c05-bcf2-7e378d2497d3",
+      "number" : 30,
+      "content" : "//Step 2: Extend the class Animal to define the class Dog",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a626c8df-799a-419a-a787-f96cc44103c9",
+      "number" : 31,
+      "content" : "class Dog extends Animal {",
+      "commentList" : [ "The class Dog extends the Animal to model the Dog objects. By extending Animal, Dog inherits all the member data (instance variable) and methods that belong to class Animal, provided that the data/method is declared with either a public or protected access modifier." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "4562530b-911a-4441-86b0-6be251760d23",
+      "number" : 32,
+      "content" : "\t//Step 2.1: Declare the instance variable",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "2ec7c964-8502-4c8f-9823-b9b95611cd84",
+      "number" : 33,
+      "content" : "\tprivate String owner;",
+      "commentList" : [ "Every object of the class Dog will have a name and owner. The \"name\" variable is indirectly available in Dog because Dog inherited the public accessor method \"getName()\" from Animal. Therefore, we only need to declare an instance variable for the class to store the owner of the dog. We declare the owner as String.<br><br>Note that an instance variable is a variable defined in a class, for which each instantiated object of the class has a separate copy, or instance.", "We declare the instance variable of the Dog as private to restrict the direct access or change from outside the class. In this way, no unexpected modification of the object data is possible.<br><br>We could access the private instance variable of the class only through a getter method in that class." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b0925e44-b5c4-42aa-8ea6-82c9339d7fc9",
+      "number" : 34,
+      "content" : "\t//Step 2.2: Define the constructor to create a dog with the specified name and owner",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "0a2acc63-d392-49ac-8e98-56db065ed755",
+      "number" : 35,
+      "content" : " \tpublic Dog(String name, String owner) {",
+      "commentList" : [ "To create a dog with the specified name and owner, we need to have a constructor of the class Dog that accepts initial value for the Dog's name and owner.", "Note that the constructor definition starts with the access specifier (public), name of the constructor (always the same as the name of the class) and the list of parameters (to initialize the instance fields of newly created objects). Unlike methods, constructors do not have a return type." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "846c839f-cfa6-43f1-93fa-2961a61b25ca",
+      "number" : 36,
+      "content" : " \t\tsuper(name); ",
+      "commentList" : [ "Dog is a subclass of class Animal. Therefore; when we want to create a Dog object, we need to first invoke the constructor of the class Animal that creates an Animal object with the specified name. The call to constructor of the super class MUST be made in the first line of the subclass, otherwise we will get a compile error.", "If a constructor does not explicitly invoke a superclass constructor, the Java compiler automatically inserts a call to the no-argument constructor of the superclass. However, if the super class does not have a no-argument constructor (as in the class Animal), we will get an error." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c6b476f3-d61d-4d25-9b03-00b80ae893cd",
+      "number" : 37,
+      "content" : "\t\tthis.owner = owner;\t",
+      "commentList" : [ "This statement sets instance variable owner to the value of the second parameter of the constructor (owner). Note that the this reference is used to distinguish the parameter of the constructor from its corresponding instance variable with the same name." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "bb955fde-8ef2-4db3-8813-ebb4eb2f2099",
+      "number" : 38,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "94600433-3246-4ff3-ac4b-6606c82e03be",
+      "number" : 39,
+      "content" : "\t//Step 2.3: Override the speak method of the class Animal to give a voice to the Dog",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "5546f277-520b-4e9d-a27b-11abda106833",
+      "number" : 40,
+      "content" : "\tpublic void speak() {",
+      "commentList" : [ "Since the class Dog includes the method \"speak()\", the speak() method in class Animal is overridden in class Dog. We override the speak method of the class Animal to return a string that represents what a Dog would say." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "71d336e5-f70d-4a29-9417-2eee62832e3a",
+      "number" : 41,
+      "content" : "\t\tsuper.speak();",
+      "commentList" : [ "This statement invokes the speak method of the superclass to get a string representing the voice of an Animal." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5615e5d0-8e18-4a01-884f-29b1aacf2eab",
+      "number" : 42,
+      "content" : "\t\tSystem.out.println(\"Woof, Woof!\");",
+      "commentList" : [ "This statement prints Woof Woof. The printed text is followed by the end-of-line character." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "890484f5-55d4-438f-a82b-a043e53131bc",
+      "number" : 43,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "9f0e8499-57cb-49ac-8eda-c93037f75c22",
+      "number" : 44,
+      "content" : "\t//Step 2.4: Override the toString method of class Animal to get the string representation of the Dog instance",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "17a49716-0da2-46cd-b4c1-9284f71b38c6",
+      "number" : 45,
+      "content" : "\tpublic String toString() {",
+      "commentList" : [ "Since the class Dog includes the method \"toString()\", the toString() method in class Animal is overridden in class Dog. We override the toString method of the class Animal to return the String representation of the Dog object that not only shows the dog's name but also show's the dog's owner. We get this string by invoking the toString method of the class Animal and concatenating that with the Dog's owner.", "We define this method as public to provide access to this method from outside of the class. Also, we define its return type as String, as it returns a description of the Dog instance that is a String.", "Note that this method is called automatically when we pass a Dog's object to a print or println method (or when we concatenate an object to a character string)." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "6a4b239b-fd60-48e5-979a-99eae3f2871e",
+      "number" : 46,
+      "content" : "\t\treturn super.toString() + \",  Owner: \" + owner;",
+      "commentList" : [ "This statement concatenates the string returned from invoking the toString method of the superclass with the given string and value of instance variable owner.<br>super.toString() invokes the toString method of the superclass (Animal)." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "878ab733-1fe1-402a-a441-5a996dd2face",
+      "number" : 47,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "897c3566-bf72-4b6e-b52f-2169388a6ca0",
+      "number" : 48,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "c1ea8c74-92b7-462b-a1c8-725efd290417",
+      "line" : {
+        "id" : "5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb",
+        "number" : 0,
+        "content" : "speak();",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "1a37b693-54c7-4829-b4ad-04eb99645319",
+      "line" : {
+        "id" : "6b4d52e2-8481-474b-935c-e68576e1e21d",
+        "number" : 0,
+        "content" : "Animal.speak();",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "55a45d7a-ec3c-4b6f-b3de-0352562cb5a2",
+      "line" : {
+        "id" : "7250807a-8e06-4fe9-ad19-0c925a771fda",
+        "number" : 0,
+        "content" : "System.out.println(\"My name is \" + owner);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "4e6be66f-e85a-4ad9-9142-bebae365a796",
+      "line" : {
+        "id" : "1fd7834a-003b-4ab0-8b7a-2edd4c9ac18c",
+        "number" : 0,
+        "content" : "Animal.speak();",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "15e57060-77b7-4910-b427-39b28a9cdf29",
+      "line" : {
+        "id" : "f39779da-1e5a-4f8c-afbd-03347f1571a1",
+        "number" : 0,
+        "content" : "super.getName();",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "28808f89-86b3-4423-bb86-8f75e2073ced",
+      "line" : {
+        "id" : "f473e44d-a836-4206-9f04-bf218004e648",
+        "number" : 19,
+        "content" : "\t\tSystem.out.println(\"My name is \" + name);",
+        "commentList" : [ "This statement concatenates the given text and value of variable name and prints the result of concatenation. The printed text is followed by the end-of-line character at the end.", "Note that we concatenate the content of two strings using the + operator. Also, note that the concatenating and printing are done in the same line. That is, we don't have to store the concatenated string to a new variable at first and then print it in the next line." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "This statement concatenates the given text and value of variable name and prints the result of concatenation. The printed text is followed by the end-of-line character at the end.", "Note that we concatenate the content of two strings using the + operator. Also, note that the concatenating and printing are done in the same line. That is, we don't have to store the concatenated string to a new variable at first and then print it in the next line." ]
+    }, {
+      "id" : "f2e37b2d-c217-411d-9030-31e8dcd8cf0f",
+      "line" : {
+        "id" : "71d336e5-f70d-4a29-9417-2eee62832e3a",
+        "number" : 41,
+        "content" : "\t\tsuper.speak();",
+        "commentList" : [ "This statement invokes the speak method of the superclass to get a string representing the voice of an Animal." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "This statement invokes the speak method of the superclass to get a string representing the voice of an Animal." ]
+    }, {
+      "id" : "0cf33c97-d97b-4c31-bc3f-ae120431045f",
+      "line" : {
+        "id" : "5615e5d0-8e18-4a01-884f-29b1aacf2eab",
+        "number" : 42,
+        "content" : "\t\tSystem.out.println(\"Woof, Woof!\");",
+        "commentList" : [ "This statement prints Woof Woof. The printed text is followed by the end-of-line character." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "This statement prints Woof Woof. The printed text is followed by the end-of-line character." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "d1b1d576-f75d-45d3-9ba1-27f35a15374e",
+      "alternativeTileIds" : "7250807a-8e06-4fe9-ad19-0c925a771fda,f39779da-1e5a-4f8c-afbd-03347f1571a1,f473e44d-a836-4206-9f04-bf218004e648",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nSystem.out.println(\"My name is \" + owner);\n                                   ^\n  symbol:   variable owner\n  location: class Animal\n/AnimalTester2.java:42: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "83e0f982-905e-4915-b884-65b498109496",
+      "alternativeTileIds" : "7250807a-8e06-4fe9-ad19-0c925a771fda,f473e44d-a836-4206-9f04-bf218004e648,f39779da-1e5a-4f8c-afbd-03347f1571a1",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nSystem.out.println(\"My name is \" + owner);\n                                   ^\n  symbol:   variable owner\n  location: class Animal\n/AnimalTester2.java:41: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "125141c2-804a-4e5e-84ce-d534d090a3cb",
+      "alternativeTileIds" : "f473e44d-a836-4206-9f04-bf218004e648,7250807a-8e06-4fe9-ad19-0c925a771fda,f39779da-1e5a-4f8c-afbd-03347f1571a1",
+      "output" : "My name is Fido\nMy name is Bob\n",
+      "userInput" : ""
+    }, {
+      "id" : "6000219a-b313-4729-bd60-a9879acf8bc1",
+      "alternativeTileIds" : "f473e44d-a836-4206-9f04-bf218004e648,f39779da-1e5a-4f8c-afbd-03347f1571a1,7250807a-8e06-4fe9-ad19-0c925a771fda",
+      "output" : "My name is Fido\nMy name is Bob\n",
+      "userInput" : ""
+    }, {
+      "id" : "6fcd198a-ec23-4b3e-bf8f-72c074e71efc",
+      "alternativeTileIds" : "f39779da-1e5a-4f8c-afbd-03347f1571a1,f473e44d-a836-4206-9f04-bf218004e648,7250807a-8e06-4fe9-ad19-0c925a771fda",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nsuper.getName();\n     ^\n  symbol: method getName()\n/AnimalTester2.java:41: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "c0933d5d-dcf9-4530-b44e-193e6a7da0cd",
+      "alternativeTileIds" : "f39779da-1e5a-4f8c-afbd-03347f1571a1,7250807a-8e06-4fe9-ad19-0c925a771fda,f473e44d-a836-4206-9f04-bf218004e648",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nsuper.getName();\n     ^\n  symbol: method getName()\n/AnimalTester2.java:42: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "68b2d904-2ef7-4719-888a-e2c978fc651d",
+      "alternativeTileIds" : "7250807a-8e06-4fe9-ad19-0c925a771fda,f39779da-1e5a-4f8c-afbd-03347f1571a1,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nSystem.out.println(\"My name is \" + owner);\n                                   ^\n  symbol:   variable owner\n  location: class Animal\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "51f87959-bc4e-4b30-9cee-7a74ed3bcab7",
+      "alternativeTileIds" : "7250807a-8e06-4fe9-ad19-0c925a771fda,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,f39779da-1e5a-4f8c-afbd-03347f1571a1",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nSystem.out.println(\"My name is \" + owner);\n                                   ^\n  symbol:   variable owner\n  location: class Animal\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "7b04486b-4974-4cda-9da6-a2b6f16b6af7",
+      "alternativeTileIds" : "5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,7250807a-8e06-4fe9-ad19-0c925a771fda,f39779da-1e5a-4f8c-afbd-03347f1571a1",
+      "output" : "java.lang.StackOverflowError\nAnimal.speak(AnimalTester2.java:19)\n",
+      "userInput" : ""
+    }, {
+      "id" : "6078918e-fbcb-49ff-bb50-bdd2d8ba40ef",
+      "alternativeTileIds" : "5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,f39779da-1e5a-4f8c-afbd-03347f1571a1,7250807a-8e06-4fe9-ad19-0c925a771fda",
+      "output" : "java.lang.StackOverflowError\nAnimal.speak(AnimalTester2.java:19)\n",
+      "userInput" : ""
+    }, {
+      "id" : "6f27f421-07d5-4889-af93-836c588fb9d6",
+      "alternativeTileIds" : "f39779da-1e5a-4f8c-afbd-03347f1571a1,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,7250807a-8e06-4fe9-ad19-0c925a771fda",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nsuper.getName();\n     ^\n  symbol: method getName()\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "b3b554df-fdb7-4aef-86c1-aa957f6ef59e",
+      "alternativeTileIds" : "f39779da-1e5a-4f8c-afbd-03347f1571a1,7250807a-8e06-4fe9-ad19-0c925a771fda,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nsuper.getName();\n     ^\n  symbol: method getName()\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "e092fc4f-1e1c-4a12-96dd-285562e40b30",
+      "alternativeTileIds" : "7250807a-8e06-4fe9-ad19-0c925a771fda,f473e44d-a836-4206-9f04-bf218004e648,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nSystem.out.println(\"My name is \" + owner);\n                                   ^\n  symbol:   variable owner\n  location: class Animal\n/AnimalTester2.java:41: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "e1611e8f-23bf-45a8-bba9-aeb5b51f1185",
+      "alternativeTileIds" : "7250807a-8e06-4fe9-ad19-0c925a771fda,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,f473e44d-a836-4206-9f04-bf218004e648",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nSystem.out.println(\"My name is \" + owner);\n                                   ^\n  symbol:   variable owner\n  location: class Animal\n/AnimalTester2.java:42: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "5c9ae2e9-53e4-4f56-95e6-ab3a003434be",
+      "alternativeTileIds" : "5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,7250807a-8e06-4fe9-ad19-0c925a771fda,f473e44d-a836-4206-9f04-bf218004e648",
+      "output" : "/AnimalTester2.java:42: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "3cf375c3-4895-4ff5-b5e4-8783661cb68d",
+      "alternativeTileIds" : "5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,f473e44d-a836-4206-9f04-bf218004e648,7250807a-8e06-4fe9-ad19-0c925a771fda",
+      "output" : "/AnimalTester2.java:41: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "615aa000-befc-407e-95b2-dad3bfa8b01c",
+      "alternativeTileIds" : "f473e44d-a836-4206-9f04-bf218004e648,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,7250807a-8e06-4fe9-ad19-0c925a771fda",
+      "output" : "java.lang.StackOverflowError\nDog.speak(AnimalTester2.java:41)\n",
+      "userInput" : ""
+    }, {
+      "id" : "a9a1556f-d4a1-43da-a883-508edf4161d0",
+      "alternativeTileIds" : "f473e44d-a836-4206-9f04-bf218004e648,7250807a-8e06-4fe9-ad19-0c925a771fda,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb",
+      "output" : "java.lang.StackOverflowError\nsun.nio.cs.UTF_8.updatePositions(UTF_8.java:77)\n",
+      "userInput" : ""
+    }, {
+      "id" : "3c8e6a78-9f8e-4512-b875-c10b2899b883",
+      "alternativeTileIds" : "f39779da-1e5a-4f8c-afbd-03347f1571a1,f473e44d-a836-4206-9f04-bf218004e648,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nsuper.getName();\n     ^\n  symbol: method getName()\n/AnimalTester2.java:41: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "58037e7a-d435-4fe0-b0f8-4ba502444dab",
+      "alternativeTileIds" : "f39779da-1e5a-4f8c-afbd-03347f1571a1,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,f473e44d-a836-4206-9f04-bf218004e648",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nsuper.getName();\n     ^\n  symbol: method getName()\n/AnimalTester2.java:42: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "73b30783-917e-4b61-98bc-73f07a229720",
+      "alternativeTileIds" : "5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,f39779da-1e5a-4f8c-afbd-03347f1571a1,f473e44d-a836-4206-9f04-bf218004e648",
+      "output" : "/AnimalTester2.java:42: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "d9421f6e-2883-48be-ae99-3944a3b6e552",
+      "alternativeTileIds" : "5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,f473e44d-a836-4206-9f04-bf218004e648,f39779da-1e5a-4f8c-afbd-03347f1571a1",
+      "output" : "/AnimalTester2.java:41: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "48a8802d-8bba-4c51-b238-0ea0182b79a6",
+      "alternativeTileIds" : "f473e44d-a836-4206-9f04-bf218004e648,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,f39779da-1e5a-4f8c-afbd-03347f1571a1",
+      "output" : "java.lang.StackOverflowError\nDog.speak(AnimalTester2.java:41)\n",
+      "userInput" : ""
+    }, {
+      "id" : "2800d006-c6f7-4776-b732-70094b5762aa",
+      "alternativeTileIds" : "f473e44d-a836-4206-9f04-bf218004e648,f39779da-1e5a-4f8c-afbd-03347f1571a1,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb",
+      "output" : "java.lang.StackOverflowError\nDog.speak(AnimalTester2.java:42)\n",
+      "userInput" : ""
+    }, {
+      "id" : "0e3d6ff6-51d9-4463-8902-0fcae8d11964",
+      "alternativeTileIds" : "7250807a-8e06-4fe9-ad19-0c925a771fda,f39779da-1e5a-4f8c-afbd-03347f1571a1,71d336e5-f70d-4a29-9417-2eee62832e3a",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nSystem.out.println(\"My name is \" + owner);\n                                   ^\n  symbol:   variable owner\n  location: class Animal\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "2d5334f4-4755-4411-b7e3-0f8a2c5f77a1",
+      "alternativeTileIds" : "7250807a-8e06-4fe9-ad19-0c925a771fda,71d336e5-f70d-4a29-9417-2eee62832e3a,f39779da-1e5a-4f8c-afbd-03347f1571a1",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nSystem.out.println(\"My name is \" + owner);\n                                   ^\n  symbol:   variable owner\n  location: class Animal\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "df32464d-70ae-44db-9d27-175e33bdeb2f",
+      "alternativeTileIds" : "71d336e5-f70d-4a29-9417-2eee62832e3a,7250807a-8e06-4fe9-ad19-0c925a771fda,f39779da-1e5a-4f8c-afbd-03347f1571a1",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\n\t\tsuper.speak();\n\t\t     ^\n  symbol: method speak()\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "37c7e6b1-c273-45e3-9ad4-952a237562f8",
+      "alternativeTileIds" : "71d336e5-f70d-4a29-9417-2eee62832e3a,f39779da-1e5a-4f8c-afbd-03347f1571a1,7250807a-8e06-4fe9-ad19-0c925a771fda",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\n\t\tsuper.speak();\n\t\t     ^\n  symbol: method speak()\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "1f0f42aa-bc72-47e6-8150-1c7c921771e4",
+      "alternativeTileIds" : "f39779da-1e5a-4f8c-afbd-03347f1571a1,71d336e5-f70d-4a29-9417-2eee62832e3a,7250807a-8e06-4fe9-ad19-0c925a771fda",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nsuper.getName();\n     ^\n  symbol: method getName()\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "9f09cb72-b7c5-4e24-8b20-32b2e0b858a5",
+      "alternativeTileIds" : "f39779da-1e5a-4f8c-afbd-03347f1571a1,7250807a-8e06-4fe9-ad19-0c925a771fda,71d336e5-f70d-4a29-9417-2eee62832e3a",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nsuper.getName();\n     ^\n  symbol: method getName()\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "f6587daf-15a3-4f58-8259-c75996ba0434",
+      "alternativeTileIds" : "7250807a-8e06-4fe9-ad19-0c925a771fda,f473e44d-a836-4206-9f04-bf218004e648,71d336e5-f70d-4a29-9417-2eee62832e3a",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nSystem.out.println(\"My name is \" + owner);\n                                   ^\n  symbol:   variable owner\n  location: class Animal\n/AnimalTester2.java:41: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "bc8b089f-1036-4da2-b71b-5837d6297282",
+      "alternativeTileIds" : "7250807a-8e06-4fe9-ad19-0c925a771fda,71d336e5-f70d-4a29-9417-2eee62832e3a,f473e44d-a836-4206-9f04-bf218004e648",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nSystem.out.println(\"My name is \" + owner);\n                                   ^\n  symbol:   variable owner\n  location: class Animal\n/AnimalTester2.java:42: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "b505c4a9-f8cc-4e27-98cb-5a229caaeed9",
+      "alternativeTileIds" : "71d336e5-f70d-4a29-9417-2eee62832e3a,7250807a-8e06-4fe9-ad19-0c925a771fda,f473e44d-a836-4206-9f04-bf218004e648",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\n\t\tsuper.speak();\n\t\t     ^\n  symbol: method speak()\n/AnimalTester2.java:42: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "274d922a-37d9-4e37-83c8-cc91c0c3ebfd",
+      "alternativeTileIds" : "71d336e5-f70d-4a29-9417-2eee62832e3a,f473e44d-a836-4206-9f04-bf218004e648,7250807a-8e06-4fe9-ad19-0c925a771fda",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\n\t\tsuper.speak();\n\t\t     ^\n  symbol: method speak()\n/AnimalTester2.java:41: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "306bbd69-800f-4ee9-90c7-2c56767ee715",
+      "alternativeTileIds" : "f473e44d-a836-4206-9f04-bf218004e648,71d336e5-f70d-4a29-9417-2eee62832e3a,7250807a-8e06-4fe9-ad19-0c925a771fda",
+      "output" : "My name is Fido\nMy name is Smokey\nMy name is Bob\n",
+      "userInput" : ""
+    }, {
+      "id" : "bb01e8c9-d856-49c2-8ade-0f4e3343b0f0",
+      "alternativeTileIds" : "f473e44d-a836-4206-9f04-bf218004e648,7250807a-8e06-4fe9-ad19-0c925a771fda,71d336e5-f70d-4a29-9417-2eee62832e3a",
+      "output" : "My name is Fido\nMy name is Bob\nMy name is Smokey\n",
+      "userInput" : ""
+    }, {
+      "id" : "dcb93fe2-bd63-4c62-9b0f-c0da5849be69",
+      "alternativeTileIds" : "f39779da-1e5a-4f8c-afbd-03347f1571a1,f473e44d-a836-4206-9f04-bf218004e648,71d336e5-f70d-4a29-9417-2eee62832e3a",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nsuper.getName();\n     ^\n  symbol: method getName()\n/AnimalTester2.java:41: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "2ed9af88-bcd9-45ee-92f7-2b79cc6c3f40",
+      "alternativeTileIds" : "f39779da-1e5a-4f8c-afbd-03347f1571a1,71d336e5-f70d-4a29-9417-2eee62832e3a,f473e44d-a836-4206-9f04-bf218004e648",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nsuper.getName();\n     ^\n  symbol: method getName()\n/AnimalTester2.java:42: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "b3fed458-dc59-4712-bcdb-87f2b7e1218e",
+      "alternativeTileIds" : "71d336e5-f70d-4a29-9417-2eee62832e3a,f39779da-1e5a-4f8c-afbd-03347f1571a1,f473e44d-a836-4206-9f04-bf218004e648",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\n\t\tsuper.speak();\n\t\t     ^\n  symbol: method speak()\n/AnimalTester2.java:42: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "16ef62b3-48e6-4d78-9035-a0423be4e841",
+      "alternativeTileIds" : "71d336e5-f70d-4a29-9417-2eee62832e3a,f473e44d-a836-4206-9f04-bf218004e648,f39779da-1e5a-4f8c-afbd-03347f1571a1",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\n\t\tsuper.speak();\n\t\t     ^\n  symbol: method speak()\n/AnimalTester2.java:41: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "f864e44a-84bf-4b14-ace9-4a45d0b322d8",
+      "alternativeTileIds" : "f473e44d-a836-4206-9f04-bf218004e648,71d336e5-f70d-4a29-9417-2eee62832e3a,f39779da-1e5a-4f8c-afbd-03347f1571a1",
+      "output" : "My name is Fido\nMy name is Smokey\n",
+      "userInput" : ""
+    }, {
+      "id" : "1cfd6553-e757-4eac-8678-69cd989cd5a1",
+      "alternativeTileIds" : "f473e44d-a836-4206-9f04-bf218004e648,f39779da-1e5a-4f8c-afbd-03347f1571a1,71d336e5-f70d-4a29-9417-2eee62832e3a",
+      "output" : "My name is Fido\nMy name is Smokey\n",
+      "userInput" : ""
+    }, {
+      "id" : "5c5215dc-9063-4d2f-9fe4-3f85a7b2413c",
+      "alternativeTileIds" : "7250807a-8e06-4fe9-ad19-0c925a771fda,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,71d336e5-f70d-4a29-9417-2eee62832e3a",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nSystem.out.println(\"My name is \" + owner);\n                                   ^\n  symbol:   variable owner\n  location: class Animal\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "1511c26b-26ce-48f7-bc1f-4040c6c6b643",
+      "alternativeTileIds" : "7250807a-8e06-4fe9-ad19-0c925a771fda,71d336e5-f70d-4a29-9417-2eee62832e3a,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nSystem.out.println(\"My name is \" + owner);\n                                   ^\n  symbol:   variable owner\n  location: class Animal\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "aed6d467-8f2c-45da-b381-99eae9aa1182",
+      "alternativeTileIds" : "71d336e5-f70d-4a29-9417-2eee62832e3a,7250807a-8e06-4fe9-ad19-0c925a771fda,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\n\t\tsuper.speak();\n\t\t     ^\n  symbol: method speak()\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "faf9f3a7-bdad-438e-a225-217a537991fb",
+      "alternativeTileIds" : "71d336e5-f70d-4a29-9417-2eee62832e3a,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,7250807a-8e06-4fe9-ad19-0c925a771fda",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\n\t\tsuper.speak();\n\t\t     ^\n  symbol: method speak()\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "25ebed6b-c108-45a9-ba4a-74f137490248",
+      "alternativeTileIds" : "5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,71d336e5-f70d-4a29-9417-2eee62832e3a,7250807a-8e06-4fe9-ad19-0c925a771fda",
+      "output" : "java.lang.StackOverflowError\nAnimal.speak(AnimalTester2.java:19)\n",
+      "userInput" : ""
+    }, {
+      "id" : "e0aaa0fd-1a20-4381-8dbe-e51af18e3365",
+      "alternativeTileIds" : "5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,7250807a-8e06-4fe9-ad19-0c925a771fda,71d336e5-f70d-4a29-9417-2eee62832e3a",
+      "output" : "java.lang.StackOverflowError\nAnimal.speak(AnimalTester2.java:19)\n",
+      "userInput" : ""
+    }, {
+      "id" : "91bf4de5-39e9-4b0d-b3ec-3ab2a0de02a2",
+      "alternativeTileIds" : "f39779da-1e5a-4f8c-afbd-03347f1571a1,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,71d336e5-f70d-4a29-9417-2eee62832e3a",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nsuper.getName();\n     ^\n  symbol: method getName()\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "b82daab7-d0b1-40c5-8731-9e36851b265a",
+      "alternativeTileIds" : "f39779da-1e5a-4f8c-afbd-03347f1571a1,71d336e5-f70d-4a29-9417-2eee62832e3a,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nsuper.getName();\n     ^\n  symbol: method getName()\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "71aa12ec-d522-4c66-be84-fde089754516",
+      "alternativeTileIds" : "71d336e5-f70d-4a29-9417-2eee62832e3a,f39779da-1e5a-4f8c-afbd-03347f1571a1,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\n\t\tsuper.speak();\n\t\t     ^\n  symbol: method speak()\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "eb0b6146-f9ef-4f2a-bb6d-64cbec96ce58",
+      "alternativeTileIds" : "71d336e5-f70d-4a29-9417-2eee62832e3a,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,f39779da-1e5a-4f8c-afbd-03347f1571a1",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\n\t\tsuper.speak();\n\t\t     ^\n  symbol: method speak()\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "7cccbd70-2710-4971-b3a9-ab85103d3239",
+      "alternativeTileIds" : "5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,71d336e5-f70d-4a29-9417-2eee62832e3a,f39779da-1e5a-4f8c-afbd-03347f1571a1",
+      "output" : "java.lang.StackOverflowError\nAnimal.speak(AnimalTester2.java:19)\n",
+      "userInput" : ""
+    }, {
+      "id" : "f27a6544-a2f2-4056-bd8c-0b5124479b42",
+      "alternativeTileIds" : "5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,f39779da-1e5a-4f8c-afbd-03347f1571a1,71d336e5-f70d-4a29-9417-2eee62832e3a",
+      "output" : "java.lang.StackOverflowError\nAnimal.speak(AnimalTester2.java:19)\n",
+      "userInput" : ""
+    }, {
+      "id" : "2b21ea64-692a-4ae5-97ae-a576c2107546",
+      "alternativeTileIds" : "f473e44d-a836-4206-9f04-bf218004e648,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,71d336e5-f70d-4a29-9417-2eee62832e3a",
+      "output" : "java.lang.StackOverflowError\nDog.speak(AnimalTester2.java:41)\n",
+      "userInput" : ""
+    }, {
+      "id" : "d1fc6d57-6a79-436c-b959-399b18c08848",
+      "alternativeTileIds" : "f473e44d-a836-4206-9f04-bf218004e648,71d336e5-f70d-4a29-9417-2eee62832e3a,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb",
+      "output" : "java.lang.StackOverflowError\nsun.nio.cs.UTF_8.updatePositions(UTF_8.java:77)\n",
+      "userInput" : ""
+    }, {
+      "id" : "aa8bb27e-8a15-4230-b6f1-917bfab91772",
+      "alternativeTileIds" : "71d336e5-f70d-4a29-9417-2eee62832e3a,f473e44d-a836-4206-9f04-bf218004e648,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\n\t\tsuper.speak();\n\t\t     ^\n  symbol: method speak()\n/AnimalTester2.java:41: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "0dabbed1-fd4d-4e9c-984a-4b864de62d67",
+      "alternativeTileIds" : "71d336e5-f70d-4a29-9417-2eee62832e3a,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,f473e44d-a836-4206-9f04-bf218004e648",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\n\t\tsuper.speak();\n\t\t     ^\n  symbol: method speak()\n/AnimalTester2.java:42: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "e44d2171-5862-4d75-adaf-c9f3d16d2f49",
+      "alternativeTileIds" : "5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,71d336e5-f70d-4a29-9417-2eee62832e3a,f473e44d-a836-4206-9f04-bf218004e648",
+      "output" : "/AnimalTester2.java:42: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "d2bb7843-b0b0-4d4b-83f1-d36fa265a172",
+      "alternativeTileIds" : "5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,f473e44d-a836-4206-9f04-bf218004e648,71d336e5-f70d-4a29-9417-2eee62832e3a",
+      "output" : "/AnimalTester2.java:41: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "022681c1-c0ba-4799-be5e-a6bb71c41ff3",
+      "alternativeTileIds" : "7250807a-8e06-4fe9-ad19-0c925a771fda,f39779da-1e5a-4f8c-afbd-03347f1571a1,5615e5d0-8e18-4a01-884f-29b1aacf2eab",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nSystem.out.println(\"My name is \" + owner);\n                                   ^\n  symbol:   variable owner\n  location: class Animal\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "bd30e55c-19b4-493b-9a99-6fe3770e7fb0",
+      "alternativeTileIds" : "7250807a-8e06-4fe9-ad19-0c925a771fda,5615e5d0-8e18-4a01-884f-29b1aacf2eab,f39779da-1e5a-4f8c-afbd-03347f1571a1",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nSystem.out.println(\"My name is \" + owner);\n                                   ^\n  symbol:   variable owner\n  location: class Animal\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "cdc94b62-f902-486e-bbfc-7c1afdece060",
+      "alternativeTileIds" : "5615e5d0-8e18-4a01-884f-29b1aacf2eab,7250807a-8e06-4fe9-ad19-0c925a771fda,f39779da-1e5a-4f8c-afbd-03347f1571a1",
+      "output" : "Woof, Woof!\nMy name is Bob\n",
+      "userInput" : ""
+    }, {
+      "id" : "d003750a-f57c-4f98-865b-021098fd5532",
+      "alternativeTileIds" : "5615e5d0-8e18-4a01-884f-29b1aacf2eab,f39779da-1e5a-4f8c-afbd-03347f1571a1,7250807a-8e06-4fe9-ad19-0c925a771fda",
+      "output" : "Woof, Woof!\nMy name is Bob\n",
+      "userInput" : ""
+    }, {
+      "id" : "9d7e4dfc-bf37-4f30-b034-9f67c254a164",
+      "alternativeTileIds" : "f39779da-1e5a-4f8c-afbd-03347f1571a1,5615e5d0-8e18-4a01-884f-29b1aacf2eab,7250807a-8e06-4fe9-ad19-0c925a771fda",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nsuper.getName();\n     ^\n  symbol: method getName()\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "e50b4ae3-114d-4f23-85e3-977d52480dbb",
+      "alternativeTileIds" : "f39779da-1e5a-4f8c-afbd-03347f1571a1,7250807a-8e06-4fe9-ad19-0c925a771fda,5615e5d0-8e18-4a01-884f-29b1aacf2eab",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nsuper.getName();\n     ^\n  symbol: method getName()\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "6d26beab-4035-48c9-9682-135d23babc5f",
+      "alternativeTileIds" : "7250807a-8e06-4fe9-ad19-0c925a771fda,f473e44d-a836-4206-9f04-bf218004e648,5615e5d0-8e18-4a01-884f-29b1aacf2eab",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nSystem.out.println(\"My name is \" + owner);\n                                   ^\n  symbol:   variable owner\n  location: class Animal\n/AnimalTester2.java:41: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "06764311-3305-4f48-899c-3e1e702da252",
+      "alternativeTileIds" : "7250807a-8e06-4fe9-ad19-0c925a771fda,5615e5d0-8e18-4a01-884f-29b1aacf2eab,f473e44d-a836-4206-9f04-bf218004e648",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nSystem.out.println(\"My name is \" + owner);\n                                   ^\n  symbol:   variable owner\n  location: class Animal\n/AnimalTester2.java:42: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "2ffb4e87-a43c-46d3-8c64-8e66483d415a",
+      "alternativeTileIds" : "5615e5d0-8e18-4a01-884f-29b1aacf2eab,7250807a-8e06-4fe9-ad19-0c925a771fda,f473e44d-a836-4206-9f04-bf218004e648",
+      "output" : "/AnimalTester2.java:42: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "6e68c3fb-f5f6-44a9-8187-445575eff0c0",
+      "alternativeTileIds" : "5615e5d0-8e18-4a01-884f-29b1aacf2eab,f473e44d-a836-4206-9f04-bf218004e648,7250807a-8e06-4fe9-ad19-0c925a771fda",
+      "output" : "/AnimalTester2.java:41: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "d134c054-ccf6-4760-9300-1e3f7adc7857",
+      "alternativeTileIds" : "f473e44d-a836-4206-9f04-bf218004e648,5615e5d0-8e18-4a01-884f-29b1aacf2eab,7250807a-8e06-4fe9-ad19-0c925a771fda",
+      "output" : "My name is Fido\nWoof, Woof!\nMy name is Bob\n",
+      "userInput" : ""
+    }, {
+      "id" : "d513ec1e-5f83-4943-aa8c-a7830aa073e9",
+      "alternativeTileIds" : "f473e44d-a836-4206-9f04-bf218004e648,7250807a-8e06-4fe9-ad19-0c925a771fda,5615e5d0-8e18-4a01-884f-29b1aacf2eab",
+      "output" : "My name is Fido\nMy name is Bob\nWoof, Woof!\n",
+      "userInput" : ""
+    }, {
+      "id" : "fe3191da-1742-4438-9f37-c146f0524958",
+      "alternativeTileIds" : "f39779da-1e5a-4f8c-afbd-03347f1571a1,f473e44d-a836-4206-9f04-bf218004e648,5615e5d0-8e18-4a01-884f-29b1aacf2eab",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nsuper.getName();\n     ^\n  symbol: method getName()\n/AnimalTester2.java:41: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "e4daa11e-965e-475d-be25-2f47ebfc4989",
+      "alternativeTileIds" : "f39779da-1e5a-4f8c-afbd-03347f1571a1,5615e5d0-8e18-4a01-884f-29b1aacf2eab,f473e44d-a836-4206-9f04-bf218004e648",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nsuper.getName();\n     ^\n  symbol: method getName()\n/AnimalTester2.java:42: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "ebe625ba-9a25-454c-a203-18fed1a841a3",
+      "alternativeTileIds" : "5615e5d0-8e18-4a01-884f-29b1aacf2eab,f39779da-1e5a-4f8c-afbd-03347f1571a1,f473e44d-a836-4206-9f04-bf218004e648",
+      "output" : "/AnimalTester2.java:42: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "6f011359-9fd6-498b-aa9e-a9f30ef7274d",
+      "alternativeTileIds" : "5615e5d0-8e18-4a01-884f-29b1aacf2eab,f473e44d-a836-4206-9f04-bf218004e648,f39779da-1e5a-4f8c-afbd-03347f1571a1",
+      "output" : "/AnimalTester2.java:41: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "5dc682ac-2dea-4165-bcae-e01dee998cef",
+      "alternativeTileIds" : "f473e44d-a836-4206-9f04-bf218004e648,5615e5d0-8e18-4a01-884f-29b1aacf2eab,f39779da-1e5a-4f8c-afbd-03347f1571a1",
+      "output" : "My name is Fido\nWoof, Woof!\n",
+      "userInput" : ""
+    }, {
+      "id" : "e4299df9-b2ee-4939-8070-b1cf68931010",
+      "alternativeTileIds" : "f473e44d-a836-4206-9f04-bf218004e648,f39779da-1e5a-4f8c-afbd-03347f1571a1,5615e5d0-8e18-4a01-884f-29b1aacf2eab",
+      "output" : "My name is Fido\nWoof, Woof!\n",
+      "userInput" : ""
+    }, {
+      "id" : "325e5761-c651-4bbc-8892-50d019e3db9e",
+      "alternativeTileIds" : "7250807a-8e06-4fe9-ad19-0c925a771fda,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,5615e5d0-8e18-4a01-884f-29b1aacf2eab",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nSystem.out.println(\"My name is \" + owner);\n                                   ^\n  symbol:   variable owner\n  location: class Animal\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "2a141a1f-272c-48b0-b2f1-d7dd17c35e14",
+      "alternativeTileIds" : "7250807a-8e06-4fe9-ad19-0c925a771fda,5615e5d0-8e18-4a01-884f-29b1aacf2eab,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nSystem.out.println(\"My name is \" + owner);\n                                   ^\n  symbol:   variable owner\n  location: class Animal\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "dba5a0b0-355c-4e9c-b8a9-1426b4f90620",
+      "alternativeTileIds" : "5615e5d0-8e18-4a01-884f-29b1aacf2eab,7250807a-8e06-4fe9-ad19-0c925a771fda,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb",
+      "output" : "java.lang.StackOverflowError\nsun.nio.cs.UTF_8$Encoder.encodeLoop(UTF_8.java:691)\n",
+      "userInput" : ""
+    }, {
+      "id" : "48e30ea0-52df-4b11-a682-8eff87c389e9",
+      "alternativeTileIds" : "5615e5d0-8e18-4a01-884f-29b1aacf2eab,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,7250807a-8e06-4fe9-ad19-0c925a771fda",
+      "output" : "java.lang.StackOverflowError\nDog.speak(AnimalTester2.java:41)\n",
+      "userInput" : ""
+    }, {
+      "id" : "1ae0d994-ceb4-4c49-9da9-af1c04652614",
+      "alternativeTileIds" : "5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,5615e5d0-8e18-4a01-884f-29b1aacf2eab,7250807a-8e06-4fe9-ad19-0c925a771fda",
+      "output" : "java.lang.StackOverflowError\nAnimal.speak(AnimalTester2.java:19)\n",
+      "userInput" : ""
+    }, {
+      "id" : "6b6a7817-989e-4321-8ff9-5ca9c859ee24",
+      "alternativeTileIds" : "5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,7250807a-8e06-4fe9-ad19-0c925a771fda,5615e5d0-8e18-4a01-884f-29b1aacf2eab",
+      "output" : "java.lang.StackOverflowError\nAnimal.speak(AnimalTester2.java:19)\n",
+      "userInput" : ""
+    }, {
+      "id" : "a03c1073-0223-41a8-9d09-bc893c3e5b9d",
+      "alternativeTileIds" : "f39779da-1e5a-4f8c-afbd-03347f1571a1,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,5615e5d0-8e18-4a01-884f-29b1aacf2eab",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nsuper.getName();\n     ^\n  symbol: method getName()\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "f186fb0b-19c1-468c-831f-9008dd308633",
+      "alternativeTileIds" : "f39779da-1e5a-4f8c-afbd-03347f1571a1,5615e5d0-8e18-4a01-884f-29b1aacf2eab,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nsuper.getName();\n     ^\n  symbol: method getName()\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "592f5034-fcf3-4178-8b9e-4eee8cbafbae",
+      "alternativeTileIds" : "5615e5d0-8e18-4a01-884f-29b1aacf2eab,f39779da-1e5a-4f8c-afbd-03347f1571a1,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb",
+      "output" : "java.lang.StackOverflowError\nDog.speak(AnimalTester2.java:42)\n",
+      "userInput" : ""
+    }, {
+      "id" : "f401ae8d-1b66-42c3-9284-25fbeed311ec",
+      "alternativeTileIds" : "5615e5d0-8e18-4a01-884f-29b1aacf2eab,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,f39779da-1e5a-4f8c-afbd-03347f1571a1",
+      "output" : "java.lang.StackOverflowError\nDog.speak(AnimalTester2.java:41)\n",
+      "userInput" : ""
+    }, {
+      "id" : "7cf5412a-4d6b-4031-b808-8cbe19d7ca79",
+      "alternativeTileIds" : "5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,5615e5d0-8e18-4a01-884f-29b1aacf2eab,f39779da-1e5a-4f8c-afbd-03347f1571a1",
+      "output" : "java.lang.StackOverflowError\nAnimal.speak(AnimalTester2.java:19)\n",
+      "userInput" : ""
+    }, {
+      "id" : "1fc44f81-5a85-458f-b9bd-2e57ed7dfbfa",
+      "alternativeTileIds" : "5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,f39779da-1e5a-4f8c-afbd-03347f1571a1,5615e5d0-8e18-4a01-884f-29b1aacf2eab",
+      "output" : "java.lang.StackOverflowError\nAnimal.speak(AnimalTester2.java:19)\n",
+      "userInput" : ""
+    }, {
+      "id" : "43704b91-88b2-4894-9ea6-ebc99130da62",
+      "alternativeTileIds" : "f473e44d-a836-4206-9f04-bf218004e648,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,5615e5d0-8e18-4a01-884f-29b1aacf2eab",
+      "output" : "java.lang.StackOverflowError\nDog.speak(AnimalTester2.java:41)\n",
+      "userInput" : ""
+    }, {
+      "id" : "a21b9773-a964-4cd5-a446-1a0e668099ca",
+      "alternativeTileIds" : "f473e44d-a836-4206-9f04-bf218004e648,5615e5d0-8e18-4a01-884f-29b1aacf2eab,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb",
+      "output" : "java.lang.StackOverflowError\nsun.nio.cs.UTF_8$Encoder.encodeLoop(UTF_8.java:691)\n",
+      "userInput" : ""
+    }, {
+      "id" : "8d216056-0228-4abb-bff2-b3e118253355",
+      "alternativeTileIds" : "5615e5d0-8e18-4a01-884f-29b1aacf2eab,f473e44d-a836-4206-9f04-bf218004e648,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb",
+      "output" : "/AnimalTester2.java:41: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "2d1e18e7-77df-4dc5-85e1-a085126e1182",
+      "alternativeTileIds" : "5615e5d0-8e18-4a01-884f-29b1aacf2eab,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,f473e44d-a836-4206-9f04-bf218004e648",
+      "output" : "/AnimalTester2.java:42: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "707dbe69-0745-453b-becb-e6540e4cf94c",
+      "alternativeTileIds" : "5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,5615e5d0-8e18-4a01-884f-29b1aacf2eab,f473e44d-a836-4206-9f04-bf218004e648",
+      "output" : "/AnimalTester2.java:42: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "35f43b9e-8c83-4f10-871a-bfa1ed1d1aff",
+      "alternativeTileIds" : "5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,f473e44d-a836-4206-9f04-bf218004e648,5615e5d0-8e18-4a01-884f-29b1aacf2eab",
+      "output" : "/AnimalTester2.java:41: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "636f169b-773d-476a-a95f-7c54d6212ec5",
+      "alternativeTileIds" : "7250807a-8e06-4fe9-ad19-0c925a771fda,71d336e5-f70d-4a29-9417-2eee62832e3a,5615e5d0-8e18-4a01-884f-29b1aacf2eab",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nSystem.out.println(\"My name is \" + owner);\n                                   ^\n  symbol:   variable owner\n  location: class Animal\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "57850cdc-b1f8-4668-9fb1-722c2757f410",
+      "alternativeTileIds" : "7250807a-8e06-4fe9-ad19-0c925a771fda,5615e5d0-8e18-4a01-884f-29b1aacf2eab,71d336e5-f70d-4a29-9417-2eee62832e3a",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nSystem.out.println(\"My name is \" + owner);\n                                   ^\n  symbol:   variable owner\n  location: class Animal\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "85cc3c8c-0c08-435d-b195-576b38cbb0f2",
+      "alternativeTileIds" : "5615e5d0-8e18-4a01-884f-29b1aacf2eab,7250807a-8e06-4fe9-ad19-0c925a771fda,71d336e5-f70d-4a29-9417-2eee62832e3a",
+      "output" : "Woof, Woof!\nMy name is Bob\nWoof, Woof!\n",
+      "userInput" : ""
+    }, {
+      "id" : "99b1a85a-5eac-43ae-9732-25c040d54e09",
+      "alternativeTileIds" : "5615e5d0-8e18-4a01-884f-29b1aacf2eab,71d336e5-f70d-4a29-9417-2eee62832e3a,7250807a-8e06-4fe9-ad19-0c925a771fda",
+      "output" : "Woof, Woof!\nWoof, Woof!\nMy name is Bob\n",
+      "userInput" : ""
+    }, {
+      "id" : "01c1e709-c6d1-4f9c-a689-54a63c14d41f",
+      "alternativeTileIds" : "71d336e5-f70d-4a29-9417-2eee62832e3a,5615e5d0-8e18-4a01-884f-29b1aacf2eab,7250807a-8e06-4fe9-ad19-0c925a771fda",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\n\t\tsuper.speak();\n\t\t     ^\n  symbol: method speak()\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "80802fe2-490f-47d6-94d9-80f88fd444af",
+      "alternativeTileIds" : "71d336e5-f70d-4a29-9417-2eee62832e3a,7250807a-8e06-4fe9-ad19-0c925a771fda,5615e5d0-8e18-4a01-884f-29b1aacf2eab",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\n\t\tsuper.speak();\n\t\t     ^\n  symbol: method speak()\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "ace6e213-d643-444c-bbcc-48ba2f1a4c3b",
+      "alternativeTileIds" : "f39779da-1e5a-4f8c-afbd-03347f1571a1,71d336e5-f70d-4a29-9417-2eee62832e3a,5615e5d0-8e18-4a01-884f-29b1aacf2eab",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nsuper.getName();\n     ^\n  symbol: method getName()\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "1d088660-7924-4e45-8737-7eb8a4d6285b",
+      "alternativeTileIds" : "f39779da-1e5a-4f8c-afbd-03347f1571a1,5615e5d0-8e18-4a01-884f-29b1aacf2eab,71d336e5-f70d-4a29-9417-2eee62832e3a",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nsuper.getName();\n     ^\n  symbol: method getName()\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "d179b455-3ec8-49b3-8126-d32ffe8f4444",
+      "alternativeTileIds" : "5615e5d0-8e18-4a01-884f-29b1aacf2eab,f39779da-1e5a-4f8c-afbd-03347f1571a1,71d336e5-f70d-4a29-9417-2eee62832e3a",
+      "output" : "Woof, Woof!\nWoof, Woof!\n",
+      "userInput" : ""
+    }, {
+      "id" : "7f42c5bd-026e-4609-9d0a-6f41fec20dc5",
+      "alternativeTileIds" : "5615e5d0-8e18-4a01-884f-29b1aacf2eab,71d336e5-f70d-4a29-9417-2eee62832e3a,f39779da-1e5a-4f8c-afbd-03347f1571a1",
+      "output" : "Woof, Woof!\nWoof, Woof!\n",
+      "userInput" : ""
+    }, {
+      "id" : "98b06883-942b-4375-9390-11cd55578fa7",
+      "alternativeTileIds" : "71d336e5-f70d-4a29-9417-2eee62832e3a,5615e5d0-8e18-4a01-884f-29b1aacf2eab,f39779da-1e5a-4f8c-afbd-03347f1571a1",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\n\t\tsuper.speak();\n\t\t     ^\n  symbol: method speak()\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "8673de33-9dae-432a-a63c-27214948bb5f",
+      "alternativeTileIds" : "71d336e5-f70d-4a29-9417-2eee62832e3a,f39779da-1e5a-4f8c-afbd-03347f1571a1,5615e5d0-8e18-4a01-884f-29b1aacf2eab",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\n\t\tsuper.speak();\n\t\t     ^\n  symbol: method speak()\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "68d002cb-75f0-42f9-958a-ec095921a4ba",
+      "alternativeTileIds" : "f473e44d-a836-4206-9f04-bf218004e648,5615e5d0-8e18-4a01-884f-29b1aacf2eab,71d336e5-f70d-4a29-9417-2eee62832e3a",
+      "output" : "My name is Fido\nWoof, Woof!\nMy name is Smokey\n",
+      "userInput" : ""
+    }, {
+      "id" : "ea4342fe-275d-4b66-b445-d3b34d7ce0f6",
+      "alternativeTileIds" : "5615e5d0-8e18-4a01-884f-29b1aacf2eab,f473e44d-a836-4206-9f04-bf218004e648,71d336e5-f70d-4a29-9417-2eee62832e3a",
+      "output" : "/AnimalTester2.java:41: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "fa24300c-30d4-42bc-a68d-5e58d4f462e7",
+      "alternativeTileIds" : "5615e5d0-8e18-4a01-884f-29b1aacf2eab,71d336e5-f70d-4a29-9417-2eee62832e3a,f473e44d-a836-4206-9f04-bf218004e648",
+      "output" : "/AnimalTester2.java:42: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "79e91f18-277a-4502-8a26-bcca04fe10e2",
+      "alternativeTileIds" : "71d336e5-f70d-4a29-9417-2eee62832e3a,5615e5d0-8e18-4a01-884f-29b1aacf2eab,f473e44d-a836-4206-9f04-bf218004e648",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\n\t\tsuper.speak();\n\t\t     ^\n  symbol: method speak()\n/AnimalTester2.java:42: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "57a1d040-c9c8-4877-bf01-11a03680e0d1",
+      "alternativeTileIds" : "71d336e5-f70d-4a29-9417-2eee62832e3a,f473e44d-a836-4206-9f04-bf218004e648,5615e5d0-8e18-4a01-884f-29b1aacf2eab",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\n\t\tsuper.speak();\n\t\t     ^\n  symbol: method speak()\n/AnimalTester2.java:41: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "5b65f452-641d-4405-b7c3-bd2d630c2f43",
+      "alternativeTileIds" : "5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,71d336e5-f70d-4a29-9417-2eee62832e3a,5615e5d0-8e18-4a01-884f-29b1aacf2eab",
+      "output" : "java.lang.StackOverflowError\nAnimal.speak(AnimalTester2.java:19)\n",
+      "userInput" : ""
+    }, {
+      "id" : "89c72578-0c9c-4afe-9a55-3c890a9d9ac8",
+      "alternativeTileIds" : "5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,5615e5d0-8e18-4a01-884f-29b1aacf2eab,71d336e5-f70d-4a29-9417-2eee62832e3a",
+      "output" : "java.lang.StackOverflowError\nAnimal.speak(AnimalTester2.java:19)\n",
+      "userInput" : ""
+    }, {
+      "id" : "b420337a-7234-4a84-8039-bd70789a5323",
+      "alternativeTileIds" : "5615e5d0-8e18-4a01-884f-29b1aacf2eab,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,71d336e5-f70d-4a29-9417-2eee62832e3a",
+      "output" : "java.lang.StackOverflowError\nDog.speak(AnimalTester2.java:41)\n",
+      "userInput" : ""
+    }, {
+      "id" : "5e8afcb1-14af-4b6a-a61f-b9dbc953db7f",
+      "alternativeTileIds" : "5615e5d0-8e18-4a01-884f-29b1aacf2eab,71d336e5-f70d-4a29-9417-2eee62832e3a,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb",
+      "output" : "java.lang.StackOverflowError\nsun.nio.cs.UTF_8$Encoder.encodeLoop(UTF_8.java:691)\n",
+      "userInput" : ""
+    }, {
+      "id" : "bc46a8d8-858e-47a0-bd4c-587a216faccd",
+      "alternativeTileIds" : "71d336e5-f70d-4a29-9417-2eee62832e3a,5615e5d0-8e18-4a01-884f-29b1aacf2eab,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\n\t\tsuper.speak();\n\t\t     ^\n  symbol: method speak()\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "a7cdb065-73a9-4b20-84e7-03fd94d262f8",
+      "alternativeTileIds" : "71d336e5-f70d-4a29-9417-2eee62832e3a,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,5615e5d0-8e18-4a01-884f-29b1aacf2eab",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\n\t\tsuper.speak();\n\t\t     ^\n  symbol: method speak()\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "59ae143e-8552-4239-82cd-4e4d2c19dd0c",
+      "alternativeTileIds" : "7250807a-8e06-4fe9-ad19-0c925a771fda,f39779da-1e5a-4f8c-afbd-03347f1571a1,6b4d52e2-8481-474b-935c-e68576e1e21d",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nSystem.out.println(\"My name is \" + owner);\n                                   ^\n  symbol:   variable owner\n  location: class Animal\n/AnimalTester2.java:42: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "0cc1dcc4-a571-48e5-a265-096a69e979d8",
+      "alternativeTileIds" : "7250807a-8e06-4fe9-ad19-0c925a771fda,6b4d52e2-8481-474b-935c-e68576e1e21d,f39779da-1e5a-4f8c-afbd-03347f1571a1",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nSystem.out.println(\"My name is \" + owner);\n                                   ^\n  symbol:   variable owner\n  location: class Animal\n/AnimalTester2.java:41: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "5a1bcd1c-f30f-451c-99a2-0491678959e8",
+      "alternativeTileIds" : "6b4d52e2-8481-474b-935c-e68576e1e21d,7250807a-8e06-4fe9-ad19-0c925a771fda,f39779da-1e5a-4f8c-afbd-03347f1571a1",
+      "output" : "/AnimalTester2.java:19: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "7eda4b62-8cda-439a-b20e-64f1beb77ca7",
+      "alternativeTileIds" : "6b4d52e2-8481-474b-935c-e68576e1e21d,f39779da-1e5a-4f8c-afbd-03347f1571a1,7250807a-8e06-4fe9-ad19-0c925a771fda",
+      "output" : "/AnimalTester2.java:19: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "1872a4bd-6429-4b5d-92e1-c8e3d8c5e40a",
+      "alternativeTileIds" : "f39779da-1e5a-4f8c-afbd-03347f1571a1,6b4d52e2-8481-474b-935c-e68576e1e21d,7250807a-8e06-4fe9-ad19-0c925a771fda",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nsuper.getName();\n     ^\n  symbol: method getName()\n/AnimalTester2.java:41: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "64278a52-d08b-49a8-a3d6-e766fd3f6137",
+      "alternativeTileIds" : "f39779da-1e5a-4f8c-afbd-03347f1571a1,7250807a-8e06-4fe9-ad19-0c925a771fda,6b4d52e2-8481-474b-935c-e68576e1e21d",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nsuper.getName();\n     ^\n  symbol: method getName()\n/AnimalTester2.java:42: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "b88a6085-0470-45ae-a847-b8bcb497898f",
+      "alternativeTileIds" : "7250807a-8e06-4fe9-ad19-0c925a771fda,f473e44d-a836-4206-9f04-bf218004e648,6b4d52e2-8481-474b-935c-e68576e1e21d",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nSystem.out.println(\"My name is \" + owner);\n                                   ^\n  symbol:   variable owner\n  location: class Animal\n/AnimalTester2.java:41: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n/AnimalTester2.java:42: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n3 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "23578e72-a721-45a4-9b5c-136bfc59ff8b",
+      "alternativeTileIds" : "7250807a-8e06-4fe9-ad19-0c925a771fda,6b4d52e2-8481-474b-935c-e68576e1e21d,f473e44d-a836-4206-9f04-bf218004e648",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nSystem.out.println(\"My name is \" + owner);\n                                   ^\n  symbol:   variable owner\n  location: class Animal\n/AnimalTester2.java:41: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n/AnimalTester2.java:42: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n3 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "16a090dc-ef08-4e33-97d1-2aeecbf8fb31",
+      "alternativeTileIds" : "6b4d52e2-8481-474b-935c-e68576e1e21d,7250807a-8e06-4fe9-ad19-0c925a771fda,f473e44d-a836-4206-9f04-bf218004e648",
+      "output" : "/AnimalTester2.java:19: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n/AnimalTester2.java:42: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "d03f8cdd-a0ed-4a87-a629-62e47abae05e",
+      "alternativeTileIds" : "6b4d52e2-8481-474b-935c-e68576e1e21d,f473e44d-a836-4206-9f04-bf218004e648,7250807a-8e06-4fe9-ad19-0c925a771fda",
+      "output" : "/AnimalTester2.java:19: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n/AnimalTester2.java:41: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "c421c36a-6647-45e3-9a12-0cef8636e36c",
+      "alternativeTileIds" : "f473e44d-a836-4206-9f04-bf218004e648,6b4d52e2-8481-474b-935c-e68576e1e21d,7250807a-8e06-4fe9-ad19-0c925a771fda",
+      "output" : "/AnimalTester2.java:41: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "4be28d11-1698-4a74-af76-fa791ecfe9d9",
+      "alternativeTileIds" : "f473e44d-a836-4206-9f04-bf218004e648,7250807a-8e06-4fe9-ad19-0c925a771fda,6b4d52e2-8481-474b-935c-e68576e1e21d",
+      "output" : "/AnimalTester2.java:42: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "ff6ae2fe-ac5f-4676-85b7-b8aa9d3af9b0",
+      "alternativeTileIds" : "f39779da-1e5a-4f8c-afbd-03347f1571a1,f473e44d-a836-4206-9f04-bf218004e648,6b4d52e2-8481-474b-935c-e68576e1e21d",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nsuper.getName();\n     ^\n  symbol: method getName()\n/AnimalTester2.java:41: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n/AnimalTester2.java:42: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n3 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "0561b6cc-74b9-4ed1-bba8-0011afe57f3c",
+      "alternativeTileIds" : "f39779da-1e5a-4f8c-afbd-03347f1571a1,6b4d52e2-8481-474b-935c-e68576e1e21d,f473e44d-a836-4206-9f04-bf218004e648",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nsuper.getName();\n     ^\n  symbol: method getName()\n/AnimalTester2.java:41: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n/AnimalTester2.java:42: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n3 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "9126beff-d05c-4523-b86f-9b9cfee4c772",
+      "alternativeTileIds" : "6b4d52e2-8481-474b-935c-e68576e1e21d,f39779da-1e5a-4f8c-afbd-03347f1571a1,f473e44d-a836-4206-9f04-bf218004e648",
+      "output" : "/AnimalTester2.java:19: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n/AnimalTester2.java:42: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "77ff7d79-f2d1-4f7c-8f32-ec250b920d2c",
+      "alternativeTileIds" : "6b4d52e2-8481-474b-935c-e68576e1e21d,f473e44d-a836-4206-9f04-bf218004e648,f39779da-1e5a-4f8c-afbd-03347f1571a1",
+      "output" : "/AnimalTester2.java:19: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n/AnimalTester2.java:41: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "6883a0fe-19f0-48b6-84bb-666dc5493361",
+      "alternativeTileIds" : "f473e44d-a836-4206-9f04-bf218004e648,6b4d52e2-8481-474b-935c-e68576e1e21d,f39779da-1e5a-4f8c-afbd-03347f1571a1",
+      "output" : "/AnimalTester2.java:41: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "4f3a4b9e-2f4b-4228-a5c1-09d0b76f85bc",
+      "alternativeTileIds" : "f473e44d-a836-4206-9f04-bf218004e648,f39779da-1e5a-4f8c-afbd-03347f1571a1,6b4d52e2-8481-474b-935c-e68576e1e21d",
+      "output" : "/AnimalTester2.java:42: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "16eab048-d956-41bf-be5b-5d677cb366c4",
+      "alternativeTileIds" : "7250807a-8e06-4fe9-ad19-0c925a771fda,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,6b4d52e2-8481-474b-935c-e68576e1e21d",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nSystem.out.println(\"My name is \" + owner);\n                                   ^\n  symbol:   variable owner\n  location: class Animal\n/AnimalTester2.java:42: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "89fa1d63-eb9b-434e-beeb-5f92a7d5d6e0",
+      "alternativeTileIds" : "7250807a-8e06-4fe9-ad19-0c925a771fda,6b4d52e2-8481-474b-935c-e68576e1e21d,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nSystem.out.println(\"My name is \" + owner);\n                                   ^\n  symbol:   variable owner\n  location: class Animal\n/AnimalTester2.java:41: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "c084b3dc-9172-4a49-8658-ec5794c63e4b",
+      "alternativeTileIds" : "6b4d52e2-8481-474b-935c-e68576e1e21d,7250807a-8e06-4fe9-ad19-0c925a771fda,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb",
+      "output" : "/AnimalTester2.java:19: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "be4fb494-9cd7-4bcc-8fb9-47cb1c908804",
+      "alternativeTileIds" : "6b4d52e2-8481-474b-935c-e68576e1e21d,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,7250807a-8e06-4fe9-ad19-0c925a771fda",
+      "output" : "/AnimalTester2.java:19: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "d104c879-9f7c-411f-a14e-e8d3e3e04371",
+      "alternativeTileIds" : "5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,6b4d52e2-8481-474b-935c-e68576e1e21d,7250807a-8e06-4fe9-ad19-0c925a771fda",
+      "output" : "/AnimalTester2.java:41: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "22d8dd35-8c03-450a-b8fa-bfc874a1d951",
+      "alternativeTileIds" : "5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,7250807a-8e06-4fe9-ad19-0c925a771fda,6b4d52e2-8481-474b-935c-e68576e1e21d",
+      "output" : "/AnimalTester2.java:42: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "9f5e41f7-bd78-47ed-9431-89a75ab4b686",
+      "alternativeTileIds" : "f39779da-1e5a-4f8c-afbd-03347f1571a1,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,6b4d52e2-8481-474b-935c-e68576e1e21d",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nsuper.getName();\n     ^\n  symbol: method getName()\n/AnimalTester2.java:42: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "46005d39-7447-4bd9-8a89-9f7aa031cd0e",
+      "alternativeTileIds" : "f39779da-1e5a-4f8c-afbd-03347f1571a1,6b4d52e2-8481-474b-935c-e68576e1e21d,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nsuper.getName();\n     ^\n  symbol: method getName()\n/AnimalTester2.java:41: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "3a2fb55f-ca3e-4a83-95c9-471bb27f13e6",
+      "alternativeTileIds" : "6b4d52e2-8481-474b-935c-e68576e1e21d,f39779da-1e5a-4f8c-afbd-03347f1571a1,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb",
+      "output" : "/AnimalTester2.java:19: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "9663fc40-5dee-4a39-8efd-e1fac3155c9c",
+      "alternativeTileIds" : "6b4d52e2-8481-474b-935c-e68576e1e21d,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,f39779da-1e5a-4f8c-afbd-03347f1571a1",
+      "output" : "/AnimalTester2.java:19: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "2d239540-9b8f-4527-9345-91185e7a9c0a",
+      "alternativeTileIds" : "5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,6b4d52e2-8481-474b-935c-e68576e1e21d,f39779da-1e5a-4f8c-afbd-03347f1571a1",
+      "output" : "/AnimalTester2.java:41: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "a55ac46f-fc68-462b-9ebc-b3519fecd283",
+      "alternativeTileIds" : "5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,f39779da-1e5a-4f8c-afbd-03347f1571a1,6b4d52e2-8481-474b-935c-e68576e1e21d",
+      "output" : "/AnimalTester2.java:42: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "5ef80455-80a3-472e-88ec-9bb131714186",
+      "alternativeTileIds" : "f473e44d-a836-4206-9f04-bf218004e648,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,6b4d52e2-8481-474b-935c-e68576e1e21d",
+      "output" : "/AnimalTester2.java:42: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "dfa411fd-da64-4372-8a90-af584522cd63",
+      "alternativeTileIds" : "f473e44d-a836-4206-9f04-bf218004e648,6b4d52e2-8481-474b-935c-e68576e1e21d,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb",
+      "output" : "/AnimalTester2.java:41: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "953d3b9a-90e4-40ca-940e-79ffbd9f4bfd",
+      "alternativeTileIds" : "6b4d52e2-8481-474b-935c-e68576e1e21d,f473e44d-a836-4206-9f04-bf218004e648,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb",
+      "output" : "/AnimalTester2.java:19: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n/AnimalTester2.java:41: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "add4650d-6dab-45b8-a31f-1c0cb80ebc39",
+      "alternativeTileIds" : "6b4d52e2-8481-474b-935c-e68576e1e21d,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,f473e44d-a836-4206-9f04-bf218004e648",
+      "output" : "/AnimalTester2.java:19: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n/AnimalTester2.java:42: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "043943f5-2252-4991-b3a6-6ad986a3b142",
+      "alternativeTileIds" : "5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,6b4d52e2-8481-474b-935c-e68576e1e21d,f473e44d-a836-4206-9f04-bf218004e648",
+      "output" : "/AnimalTester2.java:41: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n/AnimalTester2.java:42: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "488b22d1-5505-481f-92ee-d97148e4cfdb",
+      "alternativeTileIds" : "5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,f473e44d-a836-4206-9f04-bf218004e648,6b4d52e2-8481-474b-935c-e68576e1e21d",
+      "output" : "/AnimalTester2.java:41: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n/AnimalTester2.java:42: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "f3350ef4-8dc8-4bb6-bc93-1e39b38641d2",
+      "alternativeTileIds" : "7250807a-8e06-4fe9-ad19-0c925a771fda,71d336e5-f70d-4a29-9417-2eee62832e3a,6b4d52e2-8481-474b-935c-e68576e1e21d",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nSystem.out.println(\"My name is \" + owner);\n                                   ^\n  symbol:   variable owner\n  location: class Animal\n/AnimalTester2.java:42: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "a1388db1-3f2a-4260-9f68-97f5deee709b",
+      "alternativeTileIds" : "7250807a-8e06-4fe9-ad19-0c925a771fda,6b4d52e2-8481-474b-935c-e68576e1e21d,71d336e5-f70d-4a29-9417-2eee62832e3a",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nSystem.out.println(\"My name is \" + owner);\n                                   ^\n  symbol:   variable owner\n  location: class Animal\n/AnimalTester2.java:41: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "0a031fb7-4074-4ca7-a10f-f97b1c01a65a",
+      "alternativeTileIds" : "6b4d52e2-8481-474b-935c-e68576e1e21d,7250807a-8e06-4fe9-ad19-0c925a771fda,71d336e5-f70d-4a29-9417-2eee62832e3a",
+      "output" : "/AnimalTester2.java:19: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "89339f62-e6d7-4177-8815-8f13197cd90a",
+      "alternativeTileIds" : "6b4d52e2-8481-474b-935c-e68576e1e21d,71d336e5-f70d-4a29-9417-2eee62832e3a,7250807a-8e06-4fe9-ad19-0c925a771fda",
+      "output" : "/AnimalTester2.java:19: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "f3808429-2458-45a3-904f-dfef9cdc068c",
+      "alternativeTileIds" : "71d336e5-f70d-4a29-9417-2eee62832e3a,6b4d52e2-8481-474b-935c-e68576e1e21d,7250807a-8e06-4fe9-ad19-0c925a771fda",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\n\t\tsuper.speak();\n\t\t     ^\n  symbol: method speak()\n/AnimalTester2.java:41: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "757ccdb6-637f-4db9-b63f-76028597205e",
+      "alternativeTileIds" : "71d336e5-f70d-4a29-9417-2eee62832e3a,7250807a-8e06-4fe9-ad19-0c925a771fda,6b4d52e2-8481-474b-935c-e68576e1e21d",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\n\t\tsuper.speak();\n\t\t     ^\n  symbol: method speak()\n/AnimalTester2.java:42: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "645f419c-609f-4317-9557-eec46ca2a2cd",
+      "alternativeTileIds" : "f39779da-1e5a-4f8c-afbd-03347f1571a1,71d336e5-f70d-4a29-9417-2eee62832e3a,6b4d52e2-8481-474b-935c-e68576e1e21d",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nsuper.getName();\n     ^\n  symbol: method getName()\n/AnimalTester2.java:42: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "43f55477-9538-47af-ad20-4fb7fc726720",
+      "alternativeTileIds" : "f39779da-1e5a-4f8c-afbd-03347f1571a1,6b4d52e2-8481-474b-935c-e68576e1e21d,71d336e5-f70d-4a29-9417-2eee62832e3a",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nsuper.getName();\n     ^\n  symbol: method getName()\n/AnimalTester2.java:41: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "dea1a4ba-96f7-47ca-addc-e1b2f528e290",
+      "alternativeTileIds" : "6b4d52e2-8481-474b-935c-e68576e1e21d,f39779da-1e5a-4f8c-afbd-03347f1571a1,71d336e5-f70d-4a29-9417-2eee62832e3a",
+      "output" : "/AnimalTester2.java:19: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "856fd600-0b9e-4bab-8735-9786b43789ed",
+      "alternativeTileIds" : "6b4d52e2-8481-474b-935c-e68576e1e21d,71d336e5-f70d-4a29-9417-2eee62832e3a,f39779da-1e5a-4f8c-afbd-03347f1571a1",
+      "output" : "/AnimalTester2.java:19: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "c7dbd0e5-19b6-435b-b85e-e47f2c353009",
+      "alternativeTileIds" : "71d336e5-f70d-4a29-9417-2eee62832e3a,6b4d52e2-8481-474b-935c-e68576e1e21d,f39779da-1e5a-4f8c-afbd-03347f1571a1",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\n\t\tsuper.speak();\n\t\t     ^\n  symbol: method speak()\n/AnimalTester2.java:41: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "452097af-ef46-418f-8fbf-d2c84c2584d2",
+      "alternativeTileIds" : "71d336e5-f70d-4a29-9417-2eee62832e3a,f39779da-1e5a-4f8c-afbd-03347f1571a1,6b4d52e2-8481-474b-935c-e68576e1e21d",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\n\t\tsuper.speak();\n\t\t     ^\n  symbol: method speak()\n/AnimalTester2.java:42: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "408eeb4c-8bdf-4fc7-aa2b-fedea856bb4f",
+      "alternativeTileIds" : "f473e44d-a836-4206-9f04-bf218004e648,71d336e5-f70d-4a29-9417-2eee62832e3a,6b4d52e2-8481-474b-935c-e68576e1e21d",
+      "output" : "/AnimalTester2.java:42: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "88106402-12cc-4f92-9d95-b6d7c6feb7c1",
+      "alternativeTileIds" : "f473e44d-a836-4206-9f04-bf218004e648,6b4d52e2-8481-474b-935c-e68576e1e21d,71d336e5-f70d-4a29-9417-2eee62832e3a",
+      "output" : "/AnimalTester2.java:41: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "cd890ade-3c05-4d58-85ce-2205d961159c",
+      "alternativeTileIds" : "6b4d52e2-8481-474b-935c-e68576e1e21d,f473e44d-a836-4206-9f04-bf218004e648,71d336e5-f70d-4a29-9417-2eee62832e3a",
+      "output" : "/AnimalTester2.java:19: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n/AnimalTester2.java:41: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "64d47b65-3f2b-4d69-9cfa-94ddd71935ef",
+      "alternativeTileIds" : "6b4d52e2-8481-474b-935c-e68576e1e21d,71d336e5-f70d-4a29-9417-2eee62832e3a,f473e44d-a836-4206-9f04-bf218004e648",
+      "output" : "/AnimalTester2.java:19: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n/AnimalTester2.java:42: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "56a6387c-0074-4588-8dd5-5f4c32f7864f",
+      "alternativeTileIds" : "71d336e5-f70d-4a29-9417-2eee62832e3a,6b4d52e2-8481-474b-935c-e68576e1e21d,f473e44d-a836-4206-9f04-bf218004e648",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\n\t\tsuper.speak();\n\t\t     ^\n  symbol: method speak()\n/AnimalTester2.java:41: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n/AnimalTester2.java:42: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n3 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "b0bfc7bf-f603-445e-99f2-c0931e5d6d0a",
+      "alternativeTileIds" : "71d336e5-f70d-4a29-9417-2eee62832e3a,f473e44d-a836-4206-9f04-bf218004e648,6b4d52e2-8481-474b-935c-e68576e1e21d",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\n\t\tsuper.speak();\n\t\t     ^\n  symbol: method speak()\n/AnimalTester2.java:41: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n/AnimalTester2.java:42: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n3 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "9c913561-c99e-4c47-b997-e9eb8026aac9",
+      "alternativeTileIds" : "5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,71d336e5-f70d-4a29-9417-2eee62832e3a,6b4d52e2-8481-474b-935c-e68576e1e21d",
+      "output" : "/AnimalTester2.java:42: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "7be3a82a-4065-4411-ab6b-1e2ad4159b18",
+      "alternativeTileIds" : "5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,6b4d52e2-8481-474b-935c-e68576e1e21d,71d336e5-f70d-4a29-9417-2eee62832e3a",
+      "output" : "/AnimalTester2.java:41: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "b8b88060-41e1-48f4-a0f8-5fbf9588880e",
+      "alternativeTileIds" : "6b4d52e2-8481-474b-935c-e68576e1e21d,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,71d336e5-f70d-4a29-9417-2eee62832e3a",
+      "output" : "/AnimalTester2.java:19: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "1dbe4bcf-4ff4-4da0-8813-d15996ccc46c",
+      "alternativeTileIds" : "6b4d52e2-8481-474b-935c-e68576e1e21d,71d336e5-f70d-4a29-9417-2eee62832e3a,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb",
+      "output" : "/AnimalTester2.java:19: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "9d9df240-b7b7-4df6-b996-9d9cb834bfd0",
+      "alternativeTileIds" : "71d336e5-f70d-4a29-9417-2eee62832e3a,6b4d52e2-8481-474b-935c-e68576e1e21d,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\n\t\tsuper.speak();\n\t\t     ^\n  symbol: method speak()\n/AnimalTester2.java:41: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "510f97c9-d853-4344-b0f5-fd9df0213029",
+      "alternativeTileIds" : "71d336e5-f70d-4a29-9417-2eee62832e3a,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,6b4d52e2-8481-474b-935c-e68576e1e21d",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\n\t\tsuper.speak();\n\t\t     ^\n  symbol: method speak()\n/AnimalTester2.java:42: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "3b38e444-bce7-4d51-8efd-ea5380c9ba39",
+      "alternativeTileIds" : "7250807a-8e06-4fe9-ad19-0c925a771fda,5615e5d0-8e18-4a01-884f-29b1aacf2eab,6b4d52e2-8481-474b-935c-e68576e1e21d",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nSystem.out.println(\"My name is \" + owner);\n                                   ^\n  symbol:   variable owner\n  location: class Animal\n/AnimalTester2.java:42: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "2a3c9e0f-6189-46c5-aa45-63c4f9e0dbd1",
+      "alternativeTileIds" : "7250807a-8e06-4fe9-ad19-0c925a771fda,6b4d52e2-8481-474b-935c-e68576e1e21d,5615e5d0-8e18-4a01-884f-29b1aacf2eab",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nSystem.out.println(\"My name is \" + owner);\n                                   ^\n  symbol:   variable owner\n  location: class Animal\n/AnimalTester2.java:41: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "37e2c62a-a4cd-4e28-850a-452248e665e4",
+      "alternativeTileIds" : "6b4d52e2-8481-474b-935c-e68576e1e21d,7250807a-8e06-4fe9-ad19-0c925a771fda,5615e5d0-8e18-4a01-884f-29b1aacf2eab",
+      "output" : "/AnimalTester2.java:19: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "ca7e463e-db4d-4b45-94ec-90c904985d35",
+      "alternativeTileIds" : "6b4d52e2-8481-474b-935c-e68576e1e21d,5615e5d0-8e18-4a01-884f-29b1aacf2eab,7250807a-8e06-4fe9-ad19-0c925a771fda",
+      "output" : "/AnimalTester2.java:19: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "e81c71c0-2781-4b39-8a51-b3960594814a",
+      "alternativeTileIds" : "5615e5d0-8e18-4a01-884f-29b1aacf2eab,6b4d52e2-8481-474b-935c-e68576e1e21d,7250807a-8e06-4fe9-ad19-0c925a771fda",
+      "output" : "/AnimalTester2.java:41: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "124bbe4d-e035-457c-817e-f2fb021fcad2",
+      "alternativeTileIds" : "5615e5d0-8e18-4a01-884f-29b1aacf2eab,7250807a-8e06-4fe9-ad19-0c925a771fda,6b4d52e2-8481-474b-935c-e68576e1e21d",
+      "output" : "/AnimalTester2.java:42: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "be189665-c0e1-49c5-ad51-7dc6b9b44d0b",
+      "alternativeTileIds" : "f39779da-1e5a-4f8c-afbd-03347f1571a1,5615e5d0-8e18-4a01-884f-29b1aacf2eab,6b4d52e2-8481-474b-935c-e68576e1e21d",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nsuper.getName();\n     ^\n  symbol: method getName()\n/AnimalTester2.java:42: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "cf273f70-9ce3-448e-9fa6-2737ce9ac8d6",
+      "alternativeTileIds" : "f39779da-1e5a-4f8c-afbd-03347f1571a1,6b4d52e2-8481-474b-935c-e68576e1e21d,5615e5d0-8e18-4a01-884f-29b1aacf2eab",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\nsuper.getName();\n     ^\n  symbol: method getName()\n/AnimalTester2.java:41: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "7fda6fe8-2dd2-4b2d-b75b-7da9ba5baaf0",
+      "alternativeTileIds" : "6b4d52e2-8481-474b-935c-e68576e1e21d,f39779da-1e5a-4f8c-afbd-03347f1571a1,5615e5d0-8e18-4a01-884f-29b1aacf2eab",
+      "output" : "/AnimalTester2.java:19: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "7252ccd9-45f8-45ba-962a-e846b451c4a4",
+      "alternativeTileIds" : "6b4d52e2-8481-474b-935c-e68576e1e21d,5615e5d0-8e18-4a01-884f-29b1aacf2eab,f39779da-1e5a-4f8c-afbd-03347f1571a1",
+      "output" : "/AnimalTester2.java:19: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "0e4d43b4-fc2f-4a5d-8d38-cd4b76a561cf",
+      "alternativeTileIds" : "5615e5d0-8e18-4a01-884f-29b1aacf2eab,6b4d52e2-8481-474b-935c-e68576e1e21d,f39779da-1e5a-4f8c-afbd-03347f1571a1",
+      "output" : "/AnimalTester2.java:41: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "dfafe2e9-621b-4adf-becd-0346a7a76c6a",
+      "alternativeTileIds" : "5615e5d0-8e18-4a01-884f-29b1aacf2eab,f39779da-1e5a-4f8c-afbd-03347f1571a1,6b4d52e2-8481-474b-935c-e68576e1e21d",
+      "output" : "/AnimalTester2.java:42: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "85e216ee-0b6c-44db-ad95-81d1049d896f",
+      "alternativeTileIds" : "f473e44d-a836-4206-9f04-bf218004e648,5615e5d0-8e18-4a01-884f-29b1aacf2eab,6b4d52e2-8481-474b-935c-e68576e1e21d",
+      "output" : "/AnimalTester2.java:42: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "1a93f6fe-8e05-4605-981b-2c91ccb47d1e",
+      "alternativeTileIds" : "f473e44d-a836-4206-9f04-bf218004e648,6b4d52e2-8481-474b-935c-e68576e1e21d,5615e5d0-8e18-4a01-884f-29b1aacf2eab",
+      "output" : "/AnimalTester2.java:41: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "b624ebeb-6e37-41a8-8a53-5c21d43b5109",
+      "alternativeTileIds" : "6b4d52e2-8481-474b-935c-e68576e1e21d,f473e44d-a836-4206-9f04-bf218004e648,5615e5d0-8e18-4a01-884f-29b1aacf2eab",
+      "output" : "/AnimalTester2.java:19: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n/AnimalTester2.java:41: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "a76a1da9-21ce-4142-93f9-25c6490ac689",
+      "alternativeTileIds" : "6b4d52e2-8481-474b-935c-e68576e1e21d,5615e5d0-8e18-4a01-884f-29b1aacf2eab,f473e44d-a836-4206-9f04-bf218004e648",
+      "output" : "/AnimalTester2.java:19: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n/AnimalTester2.java:42: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "fe35c48e-6615-46c6-9a84-540e9b308103",
+      "alternativeTileIds" : "5615e5d0-8e18-4a01-884f-29b1aacf2eab,6b4d52e2-8481-474b-935c-e68576e1e21d,f473e44d-a836-4206-9f04-bf218004e648",
+      "output" : "/AnimalTester2.java:41: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n/AnimalTester2.java:42: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "c96f169c-22a5-4c9d-a7c5-bf0a65523848",
+      "alternativeTileIds" : "5615e5d0-8e18-4a01-884f-29b1aacf2eab,f473e44d-a836-4206-9f04-bf218004e648,6b4d52e2-8481-474b-935c-e68576e1e21d",
+      "output" : "/AnimalTester2.java:41: error: name has private access in Animal\n\t\tSystem.out.println(\"My name is \" + name);\n\t\t                                   ^\n/AnimalTester2.java:42: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "0dcf52ae-12af-4cee-8365-463d7b6dfd7b",
+      "alternativeTileIds" : "5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,5615e5d0-8e18-4a01-884f-29b1aacf2eab,6b4d52e2-8481-474b-935c-e68576e1e21d",
+      "output" : "/AnimalTester2.java:42: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "ecd9cb10-b50e-49ba-b6e8-505200bfa99e",
+      "alternativeTileIds" : "5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,6b4d52e2-8481-474b-935c-e68576e1e21d,5615e5d0-8e18-4a01-884f-29b1aacf2eab",
+      "output" : "/AnimalTester2.java:41: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "95a1520c-d6dd-42c7-ad2e-e7fb9c78f2d8",
+      "alternativeTileIds" : "6b4d52e2-8481-474b-935c-e68576e1e21d,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,5615e5d0-8e18-4a01-884f-29b1aacf2eab",
+      "output" : "/AnimalTester2.java:19: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "ffe6e395-2082-40d5-b729-238e460ea964",
+      "alternativeTileIds" : "6b4d52e2-8481-474b-935c-e68576e1e21d,5615e5d0-8e18-4a01-884f-29b1aacf2eab,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb",
+      "output" : "/AnimalTester2.java:19: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "ff733473-bc65-4b3c-81e5-9b0a3f56621d",
+      "alternativeTileIds" : "5615e5d0-8e18-4a01-884f-29b1aacf2eab,6b4d52e2-8481-474b-935c-e68576e1e21d,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb",
+      "output" : "/AnimalTester2.java:41: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "387fb8fe-7130-405e-99cf-742eaf6fcac2",
+      "alternativeTileIds" : "5615e5d0-8e18-4a01-884f-29b1aacf2eab,5f6c3234-1a5d-4ee1-a9a1-d9c763cddadb,6b4d52e2-8481-474b-935c-e68576e1e21d",
+      "output" : "/AnimalTester2.java:42: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "3bf70278-cd04-4f98-bbbf-08e3973b1e93",
+      "alternativeTileIds" : "71d336e5-f70d-4a29-9417-2eee62832e3a,5615e5d0-8e18-4a01-884f-29b1aacf2eab,6b4d52e2-8481-474b-935c-e68576e1e21d",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\n\t\tsuper.speak();\n\t\t     ^\n  symbol: method speak()\n/AnimalTester2.java:42: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "ac0436fa-0401-4288-9787-6b99e41dcb26",
+      "alternativeTileIds" : "71d336e5-f70d-4a29-9417-2eee62832e3a,6b4d52e2-8481-474b-935c-e68576e1e21d,5615e5d0-8e18-4a01-884f-29b1aacf2eab",
+      "output" : "/AnimalTester2.java:19: error: cannot find symbol\n\t\tsuper.speak();\n\t\t     ^\n  symbol: method speak()\n/AnimalTester2.java:41: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n2 errors\n",
+      "userInput" : ""
+    }, {
+      "id" : "a21deaa7-ca8d-4768-9bb8-69f9b9d2e855",
+      "alternativeTileIds" : "6b4d52e2-8481-474b-935c-e68576e1e21d,71d336e5-f70d-4a29-9417-2eee62832e3a,5615e5d0-8e18-4a01-884f-29b1aacf2eab",
+      "output" : "/AnimalTester2.java:19: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "f0a35759-d96e-489b-af78-704cef26567e",
+      "alternativeTileIds" : "6b4d52e2-8481-474b-935c-e68576e1e21d,5615e5d0-8e18-4a01-884f-29b1aacf2eab,71d336e5-f70d-4a29-9417-2eee62832e3a",
+      "output" : "/AnimalTester2.java:19: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "937d6fc3-95f3-4a05-85ae-a2e3e2fe323b",
+      "alternativeTileIds" : "5615e5d0-8e18-4a01-884f-29b1aacf2eab,6b4d52e2-8481-474b-935c-e68576e1e21d,71d336e5-f70d-4a29-9417-2eee62832e3a",
+      "output" : "/AnimalTester2.java:41: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n1 error\n",
+      "userInput" : ""
+    }, {
+      "id" : "87d0ca71-9e23-4bca-9b50-34d85fdb37c9",
+      "alternativeTileIds" : "5615e5d0-8e18-4a01-884f-29b1aacf2eab,71d336e5-f70d-4a29-9417-2eee62832e3a,6b4d52e2-8481-474b-935c-e68576e1e21d",
+      "output" : "/AnimalTester2.java:42: error: non-static method speak() cannot be referenced from a static context\nAnimal.speak();\n      ^\n1 error\n",
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

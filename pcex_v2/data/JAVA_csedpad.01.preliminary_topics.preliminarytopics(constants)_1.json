@@ -1,0 +1,64 @@
+{
+  "id" : "bc5583af-61ae-47d2-9a51-69fc0bca3c2c",
+  "language" : "JAVA",
+  "activityName" : "csedpad.01.preliminary_topics.preliminarytopics(constants)_1",
+  "activityGoals" : [ {
+    "id" : "67890d3f-c697-451c-99af-9525d528cdf8",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.01.preliminary_topics.preliminarytopics(constants)_1",
+    "fileName" : "Constant.java",
+    "goalDescription" : "Your system doesn't have a set value mathematical constant for Pi. Assign a value of Pi in your system and make sure it remains set.",
+    "correctOutput" : "3.1416\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "9a4831e7-bbca-45f8-a928-837da7fb4c40",
+      "number" : 1,
+      "content" : "public class Constant {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b110e037-7988-444d-8506-9f35a1b965ff",
+      "number" : 2,
+      "content" : "    public static void main(String args[]) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "5ba9cab5-ae9d-4983-a0e0-4d280dc73267",
+      "number" : 3,
+      "content" : "//Declare a variable of type double. Use and assign a double value (i.e. pi value). Declare the variable as final.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5dda8c44-fdd6-4658-abff-5a7794c4c297",
+      "number" : 4,
+      "content" : "        final double PI = 3.1416;",
+      "commentList" : [ "We declare a double variable which stores the value of PI. We use the modifier final to store it since in Java constants are declared as final. question_1: What is the displayed value? answewr_1: the displayed value is 3.1416" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4988b999-8c3b-4a72-b0dc-c539a49aeceb",
+      "number" : 5,
+      "content" : "        System.out.println(PI);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "bb1f2b60-4e8b-49ac-8a1a-a82ff06858d8",
+      "number" : 6,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "92e8f882-0545-451f-896d-e729e9eb0376",
+      "number" : 7,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

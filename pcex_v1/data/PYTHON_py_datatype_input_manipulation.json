@@ -1,0 +1,267 @@
+{
+  "id" : "2af35f02-c3e6-4d01-8807-819907480519",
+  "language" : "PYTHON",
+  "activityName" : "py_datatype_input_manipulation",
+  "activityGoals" : [ {
+    "id" : "f37c6def-d8e4-44b4-ac06-59b05ac2497f",
+    "name" : "Input Manipulation",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_datatype_input_manipulation",
+    "fileName" : "input_manipulation.py",
+    "goalDescription" : "Construct a program that takes a user's inputs and multiplies the inputs.Then print the type of the result, convert the result to float and print its float absolute value. ",
+    "correctOutput" : "Enter the first integer:\nEnter the second integer:\n<class 'int'>\n85.0\n85.0",
+    "userInputList" : [ "17", "5" ],
+    "userInput" : "17 5",
+    "lineList" : [ {
+      "id" : "1540751a-95aa-44d2-bdc7-8b944406e669",
+      "number" : 1,
+      "content" : "# Step 1: Import math library",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9210d5fd-4782-4171-a47b-bad8a8353efe",
+      "number" : 2,
+      "content" : "import math",
+      "commentList" : [ "We need to first import the math library since we are going to use built-in functions in the math library later." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "4fe9a40a-5042-45b8-ac9a-e7dbdaee5332",
+      "number" : 3,
+      "content" : "# Step 2: Take the first input from the user",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "46de4589-6e65-4bf2-acf5-cbb1eea1b7e3",
+      "number" : 4,
+      "content" : "input_a = input(\"Enter the first integer:\")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the first value, then reads the text entered by the user and places it in the variable input_a. The value that will be stored in variable input_a is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "02b41084-4225-4e05-b73a-45621e719fb8",
+      "number" : 5,
+      "content" : "a = int(input_a)",
+      "commentList" : [ "We need to convert the input input_a to its integer representation. For this purpose, we use the conversion function int()", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "01945c14-9080-4ef5-9af2-0e3291353cbf",
+      "number" : 6,
+      "content" : "# Step 3: Take the second input from the user",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "33423028-fcbc-4ab8-b757-ba037dbd65d7",
+      "number" : 7,
+      "content" : "input_b = input(\"Enter the second integer:\")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the first value, then reads the text entered by the user and places it in the variable input_b. The value that will be stored in variable input_b is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9857c712-f633-4cdb-8e9e-c086189884e0",
+      "number" : 8,
+      "content" : "b = int(input_b)",
+      "commentList" : [ "We need to convert the input input_b to its integer representation. For this purpose, we use the conversion function int()", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "94dd8de0-427e-48e2-a5e9-5f8627832d3a",
+      "number" : 9,
+      "content" : "# Step 3: Multiply the two variables",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2416bbfc-6294-44c8-951a-e82edb5db911",
+      "number" : 10,
+      "content" : "c = a*b",
+      "commentList" : [ "We multiply the two input values by using the mathematical expression *" ],
+      "indentLevel" : 0
+    }, {
+      "id" : "1af3fa6f-9e45-4bb4-9bc2-d67889e69de5",
+      "number" : 11,
+      "content" : "print(type(c))",
+      "commentList" : [ "We want to print and check the type of the variable c.  We use the built-in function type()." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c04cfc87-0e4c-4c5c-8396-7edd96439730",
+      "number" : 12,
+      "content" : "print(float(c))",
+      "commentList" : [ "We want to print and convert the variable c to float. We use the built-in function float()." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0f3d3857-4913-4719-a6e0-fbeb0241f290",
+      "number" : 13,
+      "content" : "print(math.fabs(c))",
+      "commentList" : [ "We want to print the float absolute value of the variable c. We use the built-in function fabs() from math library." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "e92fe30c-8c6e-4733-851d-c5d314204dfc",
+    "name" : "Input Manipulation",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_datatype_input_manipulation",
+    "fileName" : "input_multiplication_ch.py",
+    "goalDescription" : "Construct a program that takes a user's inputs and calculate the division of the inputs.Then convert the division result into an integer, check the current division result's type and print the original division result, converted result and the original division result's float absolute value.",
+    "correctOutput" : "Enter the first integer:\nEnter the second integer:\n3\nTrue\n3.75",
+    "userInputList" : [ "15", "4" ],
+    "userInput" : "15 4",
+    "lineList" : [ {
+      "id" : "e0722a24-a0be-45ef-a6f2-b4a88b9cf215",
+      "number" : 1,
+      "content" : "# Step 1: Import math library",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "5cf436f1-aac2-4d05-8652-7bdead4c2ce5",
+      "number" : 2,
+      "content" : "import math",
+      "commentList" : [ "We need to first import the math library since we are going to use built-in functions in the math library later." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "23311b00-ecf2-4642-9eb0-2d588f5a3ad7",
+      "number" : 3,
+      "content" : "# Step 2: Take the first input from the user",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ede48b6e-c2bd-4550-9bfe-15e7a4008d53",
+      "number" : 4,
+      "content" : "input_a = input(\"Enter the first integer:\")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the first value, then reads the text entered by the user and places it in the variable inputA. The value that will be stored in variable inputA is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "7bd8cffd-ab13-4fc4-86df-9af743088e39",
+      "number" : 5,
+      "content" : "a = int(input_a)",
+      "commentList" : [ "We need to convert the input inputA to its integer representation. For this purpose, we use the conversion function int()", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "71e4f484-7676-4a74-933a-5c7fe6d1e338",
+      "number" : 6,
+      "content" : "# Step 3: Take the second input from the user",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b246b0c1-1d13-496b-ba9a-d76a4a5e013d",
+      "number" : 7,
+      "content" : "input_b = input(\"Enter the second integer:\")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the first value, then reads the text entered by the user and places it in the variable inputB. The value that will be stored in variable inputB is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "1915b087-5680-4b90-adc1-a7e913aa8222",
+      "number" : 8,
+      "content" : "b = int(input_b)",
+      "commentList" : [ "We need to convert the input inputB to its integer representation. For this purpose, we use the conversion function int()", "Note that the conversion to integer can only be done if the string actually presents a number. If the input number is a float, the int() function cuts off the fractional part of the floating-point number to create an integer." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "24de1661-85ee-41a5-805a-13f3276558b4",
+      "number" : 9,
+      "content" : "# Step 3: Division",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "8ef843ab-00fe-4cbf-a595-0976695f749b",
+      "number" : 10,
+      "content" : "c = a/b",
+      "commentList" : [ "We divide a by b by using the mathematical expression /" ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9cb93623-a40f-4243-9f14-c5cae6365a91",
+      "number" : 11,
+      "content" : "d = int(c)",
+      "commentList" : [ "We want to convert c to int type. We use the built-in function int() and store it into variable d." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "8206ea98-253b-48d1-bfab-fa1f9c887ce6",
+      "number" : 12,
+      "content" : "# Check if d's type is integer and store the boolean result into the variable f",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "72fd47d1-aa48-4ad3-a10c-e3e25acd6a73",
+      "number" : 13,
+      "content" : "f = isinstance(d,int)",
+      "commentList" : [ "We want to check if the division result d is an integer type. We use the built-in function isinstance(), and store the Boolean result into the variable f." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "28104ed5-a0f3-4160-a8a5-d5542f1acde3",
+      "number" : 14,
+      "content" : "print(d)",
+      "commentList" : [ "We use the built-in function print to print the variable d." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a97155d6-ff40-45f9-aadd-d175371fe674",
+      "number" : 15,
+      "content" : "print(f)",
+      "commentList" : [ "We use the built-in function print to print the Boolean variable f." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "211f3352-2d44-47ab-918a-ee5559317540",
+      "number" : 16,
+      "content" : "print(math.fabs(c))",
+      "commentList" : [ "We use the built-in function print to print the float absolute value of c. We use the built-in function fabs() from math library. " ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "47f6c7b4-4a62-414b-a2fe-86a236101de5",
+      "line" : {
+        "id" : "56ec6ce7-be64-4987-b6f2-a120a2bf3fd1",
+        "number" : 0,
+        "content" : "f = d",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "84a0f165-3180-4410-be80-1c8e5f09fcee",
+      "line" : {
+        "id" : "a4003eaf-f10e-44b6-88a9-7b372d980ec6",
+        "number" : 0,
+        "content" : "f = d is int",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "9ae71a91-9204-47d1-97e6-519053991c51",
+      "line" : {
+        "id" : "9e7d0285-f44b-496c-b979-207cbf7b75ca",
+        "number" : 0,
+        "content" : "f = type(d)",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "1d90162a-3813-4aff-8220-47e3d8b4d69b",
+      "line" : {
+        "id" : "72fd47d1-aa48-4ad3-a10c-e3e25acd6a73",
+        "number" : 13,
+        "content" : "f = isinstance(d,int)",
+        "commentList" : [ "We want to check if the division result d is an integer type. We use the built-in function isinstance(), and store the Boolean result into the variable f." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We want to check if the division result d is an integer type. We use the built-in function isinstance(), and store the Boolean result into the variable f." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "d5a35ee2-ba6f-418c-9d87-11f650216a0d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "15 4"
+    }, {
+      "id" : "15201bd1-92cb-4ef3-bdda-2f780d5cd5ef",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "15 4"
+    }, {
+      "id" : "f670b1a7-98f4-474f-acd0-f4d13eed6a19",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "15 4"
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

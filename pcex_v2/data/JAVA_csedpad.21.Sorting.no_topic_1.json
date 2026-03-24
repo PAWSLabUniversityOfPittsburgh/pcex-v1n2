@@ -1,0 +1,524 @@
+{
+  "id" : "d6b28bd6-b047-4fcb-8aec-a2b040ca9c62",
+  "language" : "JAVA",
+  "activityName" : "csedpad.21.Sorting.no_topic_1",
+  "activityGoals" : [ {
+    "id" : "104ffc19-3c89-44ca-8e84-2a14e144ebb9",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.21.Sorting.no_topic_1",
+    "fileName" : "QuickSort.java",
+    "goalDescription" : "Given a list of unsorted game cards, sort them in ascending order using the quick sort algorithm.",
+    "correctOutput" : "sorted array\n1 5 7 8 9 10 \n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "856c50bf-644f-45ce-9bd2-afa657c39e8c",
+      "number" : 1,
+      "content" : "public class QuickSort",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "43a714ff-6d19-434e-8649-5777636fc678",
+      "number" : 2,
+      "content" : "{ ",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "880d313a-fe58-408b-9557-39af05d9d600",
+      "number" : 3,
+      "content" : "//Declare a method partition() which will swap the position of the array element according to the pivot value.",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "1f3a17d4-de47-404b-be94-33d93e02a76e",
+      "number" : 4,
+      "content" : "    public int partition(int arr[], int low, int high)",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "9eae8681-630f-40f9-b03d-f907cbc75a5c",
+      "number" : 5,
+      "content" : "    { ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a2c31576-11df-4efa-961d-2f4e7a3ef4b9",
+      "number" : 6,
+      "content" : "        int pivot = arr[high];  ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5a291330-0c50-4b3a-9b4f-0e76bfa91ec8",
+      "number" : 7,
+      "content" : "        int i = (low-1); ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "59dd2892-8534-4ecc-829d-7f3cbda7ee4f",
+      "number" : 8,
+      "content" : "        for (int j=low; j<high; j++) ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f141934c-7ac9-4c95-b4e9-1d695dbc0f9a",
+      "number" : 9,
+      "content" : "        { ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "012499ac-8007-4500-8454-ba87a7a226ec",
+      "number" : 10,
+      "content" : "            if (arr[j] < pivot) ",
+      "commentList" : [ "If current element is smaller than the pivot , swap arr[i] and arr[j]" ],
+      "indentLevel" : 3
+    }, {
+      "id" : "163569bf-8834-45fa-b294-cb70294f4c65",
+      "number" : 11,
+      "content" : "            { ",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "05d6522c-cd8c-4f79-8afc-3ed22261aeaa",
+      "number" : 12,
+      "content" : "                i++; ",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "58e3e5f7-35a1-47af-9bdd-bc3a9ab241be",
+      "number" : 13,
+      "content" : "                int temp = arr[i]; ",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "c1db2f12-f098-475e-8c4d-2ccdba9eab51",
+      "number" : 14,
+      "content" : "                arr[i] = arr[j]; ",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "a6b04413-50ce-43c7-8cf2-0cb14d7909e6",
+      "number" : 15,
+      "content" : "                arr[j] = temp; ",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "093a66fb-e144-4e5c-ab52-2e83290fb3ad",
+      "number" : 16,
+      "content" : "            } ",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "bc4a7e27-54e7-4d2b-a982-5b8b264322d2",
+      "number" : 17,
+      "content" : "        } ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "293287be-7f2c-4776-9a05-a0ea7248c444",
+      "number" : 18,
+      "content" : "        int temp = arr[i+1]; ",
+      "commentList" : [ "swap arr[i+1] and arr[high] (or pivot)" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d76a9d3a-9067-49a4-9249-37167449e596",
+      "number" : 19,
+      "content" : "        arr[i+1] = arr[high]; ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b4679e77-b949-46bc-a0f9-dbb07931a466",
+      "number" : 20,
+      "content" : "        arr[high] = temp; ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f8d92bc3-6089-440a-9b64-ec2da780f10b",
+      "number" : 21,
+      "content" : "        return i+1; ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7c5e81b8-714c-4978-8b04-e69524307207",
+      "number" : 22,
+      "content" : "    } ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d31e68fb-72df-4d02-a18f-5494aa09863d",
+      "number" : 23,
+      "content" : "//Declare static method sort() which will sort a given unsorted array in ascending order.",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "de5e4b38-84d7-4668-9f67-cee7651451b3",
+      "number" : 24,
+      "content" : "    public void sort(int arr[], int low, int high)",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "54e324ef-d0fb-478e-9781-13d7a23285e0",
+      "number" : 25,
+      "content" : "    { ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "63c62d17-d387-4dee-be08-4700f1c35fe6",
+      "number" : 26,
+      "content" : "        if (low < high) ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a77b621c-6cad-4753-bfae-05e364cfcfa9",
+      "number" : 27,
+      "content" : "        { ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ac622273-64bc-46f0-a950-1a7c286d885e",
+      "number" : 28,
+      "content" : "            int pi = partition(arr, low, high); ",
+      "commentList" : [ "pi is partitioning index, arr[pi] is now at right place" ],
+      "indentLevel" : 3
+    }, {
+      "id" : "b26d5114-0c4a-4af2-8a18-85b25c50f49c",
+      "number" : 29,
+      "content" : "            sort(arr, low, pi-1); ",
+      "commentList" : [ "Recursively sort elements before partition and after partition" ],
+      "indentLevel" : 3
+    }, {
+      "id" : "305d0f81-196a-4ab3-b3c9-d4dbdac66f36",
+      "number" : 30,
+      "content" : "            sort(arr, pi+1, high); ",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "09650aa4-e88f-45b4-a841-86ed6cdde33f",
+      "number" : 31,
+      "content" : "        } ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0b7878fc-684d-4163-a290-dbebdb0cafdb",
+      "number" : 32,
+      "content" : "    } ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "7be6b509-1358-4612-8fb5-11b67bd37e54",
+      "number" : 33,
+      "content" : "    public static void printArray(int arr[])",
+      "commentList" : [ "A utility function to print array of size n" ],
+      "indentLevel" : 1
+    }, {
+      "id" : "57b7658e-0885-415a-8be8-bb3df2ad57a9",
+      "number" : 34,
+      "content" : "    { ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "ac54a8ff-75d7-4b20-990e-1ec69d744032",
+      "number" : 35,
+      "content" : "        int n = arr.length; ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ed67782b-153f-4611-84e1-bc9b3839567e",
+      "number" : 36,
+      "content" : "        for (int i=0; i<n; ++i) ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1f43d0c1-3c95-4198-8498-a44c6cf2aef9",
+      "number" : 37,
+      "content" : "            System.out.print(arr[i]+\" \"); ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "18ff7d34-1fec-475c-ba49-1b038b864d57",
+      "number" : 38,
+      "content" : "        System.out.println(); ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "95bce781-1144-4e6c-9c17-ba4f0488718a",
+      "number" : 39,
+      "content" : "    } ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "2cc34db0-dd16-47e1-ab40-30e52f804448",
+      "number" : 40,
+      "content" : "//Declare an array with elements in it, call the method sort, and pass the array as a parameter.",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d2d3dc2e-1e44-4275-90ce-a994ce03ceb6",
+      "number" : 41,
+      "content" : "    public static void main(String args[]) ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e0258725-d722-423d-8696-f2e9e78df1fb",
+      "number" : 42,
+      "content" : "    { ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c31adf29-c7b0-4d52-8c02-5da765837326",
+      "number" : 43,
+      "content" : "        int arr[] = {10, 7, 8, 9, 1, 5}; ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "90e2c249-1333-48bd-b0bf-2bc8d87cc8f7",
+      "number" : 44,
+      "content" : "        int n = arr.length; ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5ce9dcb2-47e5-4de9-9176-41858b0cc3b9",
+      "number" : 45,
+      "content" : "        QuickSort ob = new QuickSort(); ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2955f202-969a-47e5-90ee-e67dace1eb9e",
+      "number" : 46,
+      "content" : "        ob.sort(arr, 0, n-1); ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "cbb7a67d-2f81-43a2-8c99-caa5cf1ab116",
+      "number" : 47,
+      "content" : "        System.out.println(\"sorted array\"); ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a6f529ef-87d7-4e47-ab8c-4c62783d41dd",
+      "number" : 48,
+      "content" : "        printArray(arr); ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a65406b3-d21d-4dee-8fae-9440b617ead0",
+      "number" : 49,
+      "content" : "    } ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "5e901486-43ab-41e6-92ef-68d10c8c341a",
+      "number" : 50,
+      "content" : "} ",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "6bb85813-6d14-42b1-983f-06026ddf63ca",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.21.Sorting.no_topic_1",
+    "fileName" : "BubbleSort.java",
+    "goalDescription" : "Sort a given unsorted array using bubble sort in ascending order.",
+    "correctOutput" : "Array Before Bubble Sort\n2 5 -2 6 -3 8 0 -7 -9 4 \nArray after Bubble Sort\n-9 -7 -3 -2 0 2 4 5 6 8 ",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "fe4fb56e-f248-4e85-8d5b-ded6d81ebc8b",
+      "number" : 1,
+      "content" : "public class BubbleSort {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "114f1618-7b43-4189-9be8-963642642109",
+      "number" : 2,
+      "content" : "    public static void sorting(int[] list) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "2a1a4093-6e98-4a79-86b3-72030151b0e6",
+      "number" : 3,
+      "content" : "//Declare a static method sorting() which will sort a given unsorted array in ascending order.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "805031f0-d87c-477e-a2c2-199aa0ad92e2",
+      "number" : 4,
+      "content" : "        int n = list.length;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "46f6b872-8f11-4e0a-ad7f-62ce1b2e2bf4",
+      "number" : 5,
+      "content" : "        int temp = 0;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b0300bca-9be4-4e3f-ad96-a85f8bafa949",
+      "number" : 6,
+      "content" : "        for (int i = 0; i < n; i++) {",
+      "commentList" : [ "for each element of the list, it compares with the rest of the values in the array and swap their position when list[j - 1] > list[j]." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1c491300-69b2-4f75-8080-4122aa2a236d",
+      "number" : 7,
+      "content" : "            for (int j = 1; j < (n - i); j++) {",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "7df79693-0a69-442f-991c-8ea336bf290b",
+      "number" : 8,
+      "content" : "                if (list[j - 1] > list[j]) { ",
+      "commentList" : [ "comparing each element with the next element. If the previous element is bigger then it gets swapped with each other." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "1da7bc92-92fd-4f7e-b843-c53f978d4320",
+      "number" : 9,
+      "content" : "                    temp = list[j - 1]; ",
+      "commentList" : [ "swapping elements using a temp variable." ],
+      "indentLevel" : 5
+    }, {
+      "id" : "56c6fefb-8d8d-4ba6-a1d2-a3c36fb3b6b9",
+      "number" : 10,
+      "content" : "                    list[j - 1] = list[j];",
+      "commentList" : [ ],
+      "indentLevel" : 5
+    }, {
+      "id" : "3c839ccf-7e4d-46f8-8030-b6226924459f",
+      "number" : 11,
+      "content" : "                    list[j] = temp;",
+      "commentList" : [ ],
+      "indentLevel" : 5
+    }, {
+      "id" : "0cf57e75-73bf-4b61-a7d6-9566b8e9c481",
+      "number" : 12,
+      "content" : "                }",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "efa3919a-021e-4cd0-8007-ab9e668f36b1",
+      "number" : 13,
+      "content" : "            }",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "a4755aed-7998-46f0-a2e3-2e22edeedd20",
+      "number" : 14,
+      "content" : "        }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a1ce2228-8a7b-4fad-b1bf-2a7c4de512e3",
+      "number" : 15,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "54a3fbb1-bdd7-4a39-a1bc-2b9c17936248",
+      "number" : 16,
+      "content" : "    public static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c87953c2-7dc7-4b8f-b409-7ec1bc41d3e5",
+      "number" : 17,
+      "content" : "//Declare an integer array that stores unsorted books with numbers items in a shelf.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e87ee7b7-58b6-479d-b30c-c20f056185d3",
+      "number" : 18,
+      "content" : "        int UnsortedList[] = {2, 5, -2, 6, -3, 8, 0, -7, -9, 4};",
+      "commentList" : [ "We define the unsorted list and its values." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "bbd4f5e3-78d8-4716-b2bf-b141d169cceb",
+      "number" : 19,
+      "content" : "        System.out.println(\"Array Before Bubble Sort\");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1128a711-c879-4847-b667-c4184d077145",
+      "number" : 20,
+      "content" : "//Print the unsorted array using a for-loop.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "fac619f9-98f1-4bea-b758-e62e9f81c2a6",
+      "number" : 21,
+      "content" : "        for (int i = 0; i < UnsortedList.length; i++) {",
+      "commentList" : [ "Print the unsorted list as given." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f0a21325-3bc6-4e90-ae7f-3cdacd53b9d0",
+      "number" : 22,
+      "content" : "            System.out.print(UnsortedList[i] + \" \");",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "9b9d587e-8de8-4670-833a-6ef175925b2d",
+      "number" : 23,
+      "content" : "        }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "65fbcfb7-c7af-42fd-bf7f-4e9cf55d230a",
+      "number" : 24,
+      "content" : "        System.out.print('\\n' + \"Array after Bubble Sort\" + '\\n');",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a89e6488-253e-4da8-b5de-e90a73297128",
+      "number" : 25,
+      "content" : "//Call the sorting method and pass the array as a parameter.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3095bda0-53a6-47c5-901b-046f315564ca",
+      "number" : 26,
+      "content" : "        sorting(UnsortedList); ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1338e974-e180-4c8e-bc98-d1bfc7adc893",
+      "number" : 27,
+      "content" : "        for (int i = 0; i < UnsortedList.length; i++) {",
+      "commentList" : [ "Print the sorted list after bubble sort" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2638d8e9-cbde-44ae-9fe0-df20f2c41fc1",
+      "number" : 28,
+      "content" : "            System.out.print(UnsortedList[i] + \" \");",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "d5d5b0bd-ec19-44b5-890e-bee4bb9caf05",
+      "number" : 29,
+      "content" : "        }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b07b5536-7e9c-439f-8b01-802bace99d29",
+      "number" : 30,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e2d67bd4-f533-42df-9e41-bd435499621c",
+      "number" : 31,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

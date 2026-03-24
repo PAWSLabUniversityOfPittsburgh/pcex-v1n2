@@ -1,0 +1,348 @@
+{
+  "id" : "3636105f-169e-4f6d-a62c-659b5500a712",
+  "language" : "PYTHON",
+  "activityName" : "py_classes_inheritance-1",
+  "activityGoals" : [ {
+    "id" : "167f96a7-4290-4713-aeaa-86e88c37f0a1",
+    "name" : "Person and Employee Inheritance",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_classes_inheritance-1",
+    "fileName" : "person_employee.py",
+    "goalDescription" : "Construct two classes: one represents a Person and another one represents an Employee that should be defined as Person's child class. The classes should define the functions to check if the person is an employee and return the person's name.",
+    "correctOutput" : "('Melody', False)\n('Linda', True)",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "908f8cb7-2741-4ca5-858b-4a4c8540efad",
+      "number" : 1,
+      "content" : "# Step1: Define the class",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "29aa295f-389f-4cdc-a21d-fd28630b6f4c",
+      "number" : 2,
+      "content" : "class Person(object):",
+      "commentList" : [ "We define the class named Person to represent a person." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f5975565-8c65-4ca0-9969-80acee74e6d7",
+      "number" : 3,
+      "content" : "    # Step 1.1: Initialize the state of the name",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "3c6fd337-feef-48a9-a841-f56e4ae8c14f",
+      "number" : 4,
+      "content" : "    def __init__(self, name):",
+      "commentList" : [ "We want to initialize the attributes of the Person when we create an instance of the Person class. We do this by defining an __init__ method, which is run automatically by Python each time an instance is created. This method passes the name of a person that is specified as the method's parameter. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "93931af1-2672-4084-9b1f-e687e821cb63",
+      "number" : 5,
+      "content" : "        self.name = name",
+      "commentList" : [ "This statement sets the person’s name to the passed parameter. self is the instance of the class and self.name shows the person’s name." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "75cc2a56-31b6-4ed9-84b7-dbf619033048",
+      "number" : 6,
+      "content" : "    # Step 1.2: Define the method to return the person’s name",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "88460a33-380c-40f5-bb59-bbf992c4584c",
+      "number" : 7,
+      "content" : "    def get_Name(self):",
+      "commentList" : [ "This method returns the person’s name. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "0513f2b9-4af7-47b7-9e1c-5ccb75ca21d1",
+      "number" : 8,
+      "content" : "        return self.name",
+      "commentList" : [ "This statement returns the name of the person. self is the instance of the class and self.name is the name of the instance." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "94f6c928-77ce-4750-a9cd-51261a4d460c",
+      "number" : 9,
+      "content" : "    # Step 1.3: Define the method to return if the person is an employee",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "cd56efc5-12d1-4a23-89aa-51ebb321dffd",
+      "number" : 10,
+      "content" : "    def is_Employee(self):",
+      "commentList" : [ "The method is to return if the current person is not an employee. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "51c39fa1-680f-43b0-9db6-0ad8013da5e7",
+      "number" : 11,
+      "content" : "        return False",
+      "commentList" : [ "The statement returns False to represent this person is not an employee." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3655fc39-e1c1-4b4f-81a2-f1c7e7044966",
+      "number" : 12,
+      "content" : "# Step2: Define a class that is Person’s child class or subclass",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a9fc1f06-e293-49df-ad26-c0581df07753",
+      "number" : 13,
+      "content" : "class Employee(Person):",
+      "commentList" : [ "We define the subclass of Person named Employee to return the person is an employee." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a239fe2f-ad1c-45e5-ba5e-c419e08db2b2",
+      "number" : 14,
+      "content" : "    # Step 2.1: Define the method to return if the person is an employee",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "3039afb9-18c6-4ac1-a034-18003082d697",
+      "number" : 15,
+      "content" : "    def is_Employee(self):",
+      "commentList" : [ "The method is to return the current person is an employ. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "35478d6e-19c0-43b3-b442-96d4fd266475",
+      "number" : 16,
+      "content" : "        return True",
+      "commentList" : [ "The statement returns True to represent this person is not an employee." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5a9f7e99-a8a9-46fe-b071-0e8979ff77cf",
+      "number" : 17,
+      "content" : "# Step3: Test the class",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "acb590e5-e623-4617-a5fa-46c55e1dc5d4",
+      "number" : 18,
+      "content" : "emp = Person(\"Melody\")",
+      "commentList" : [ "We create an instance of the class Person to demonstrate the creation and use of Person instances.", "This statement creates a Person instance. The variable person holds a reference to a Person instance." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f97a5fe2-8dd8-4fa5-8020-af9ca5c97530",
+      "number" : 19,
+      "content" : "print(emp.get_Name(), emp.is_Employee())",
+      "commentList" : [ "This statement invokes getName and isEmployee methods of class Person and prints the current person’s name and if the person is an employee." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "3be64a59-8b0d-4b77-9246-29b849a554ee",
+      "number" : 20,
+      "content" : "emp = Employee(\"Linda\")",
+      "commentList" : [ "We created an instance of the child class Employee to demonstrate the creation and use of both Person and Employee’s instances.", "This statement creates a Employee instance. The variable emp holds a reference to an Employee instance and its parent class Person’s instance." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "93b7e1f2-8676-4fbc-aa5d-a998f8e70d15",
+      "number" : 21,
+      "content" : "print(emp.get_Name(), emp.is_Employee())",
+      "commentList" : [ "This statement invokes getName and isEmployee methods of class Person and the child class Employee respectively and prints the current person’s name and if the person is an employ." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "66fc109c-8c52-4585-b83a-c56f8ffa4e28",
+    "name" : "Person and Employee Inheritance Information",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_classes_inheritance-1",
+    "fileName" : "person_employee_ch.py",
+    "goalDescription" : "Construct two classes: one represents a Person and another one represents an Employee that should be defined as Person's child class. The classes should define functions to display the employee's information",
+    "correctOutput" : "Rahul\n886012\n200000\nIntern",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "9bc86152-c592-4908-8c8e-0779b79d463c",
+      "number" : 1,
+      "content" : "# Step1: Define the class",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ba69e191-636a-401c-8cdd-c5a1902d47cc",
+      "number" : 2,
+      "content" : "class Person():",
+      "commentList" : [ "We define the class named Person to represent a person." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b7ffcd58-f774-4b25-b627-a24acde5b718",
+      "number" : 3,
+      "content" : "    #Step 1.1: Initialize the state of the name",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "5cdb0062-6025-4d57-a645-64f03b729768",
+      "number" : 4,
+      "content" : "    def __init__(self, name, idnumber):",
+      "commentList" : [ "We want to initialize the attributes of the Person when we create an instance of the Person class. We do this by defining an __init__ method, which is run automatically by Python each time an instance is created. This method passes the name and idnumber of a person that are specified as the method's parameter. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e4f0efe4-18da-4f92-9d28-523308cc83cd",
+      "number" : 5,
+      "content" : "        self.name = name",
+      "commentList" : [ "This statement sets the person's name to the passed parameter. self is the instance of the class and self.name shows the person's name." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d6a8c70b-9fa9-4263-a1b0-b6b848c9657d",
+      "number" : 6,
+      "content" : "        self.idnumber = idnumber",
+      "commentList" : [ "This statement sets the person's idnumber to the passed parameter. self is the instance of the class and self.idnumber shows the person's idnumber." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "32a0ecb6-3c4a-4723-8706-2ed8a02abf56",
+      "number" : 7,
+      "content" : "    # Step 1.2: Define the method to print the person's name and id",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "5d83def5-7cdf-4d1b-a78c-6650dbff8899",
+      "number" : 8,
+      "content" : "    def display(self):",
+      "commentList" : [ "This method displays the person's name and idnumber. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "fadeb0c7-f397-4199-9ff0-2ff113ffd16c",
+      "number" : 9,
+      "content" : "        print(self.name)",
+      "commentList" : [ "This statement prints the name of the person. self is the instance of the class and self.name is the name of the instance." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1b385a6f-a376-4d52-85dd-2037c99c2fb3",
+      "number" : 10,
+      "content" : "        print(self.idnumber)",
+      "commentList" : [ "This statement prints the idnumber of the person. self is the instance of the class and self.idnumber is the idnumber of the instance." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a734b790-a96a-4028-8acb-957d39866850",
+      "number" : 11,
+      "content" : "# Step2: Define a class that is Person's child class or subclass",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f686872f-96e5-49c7-94c6-bd71603777d7",
+      "number" : 12,
+      "content" : "class Employee(Person):",
+      "commentList" : [ "We define the subclass of Person named Employee to display the person's other information." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2f7455d0-396f-4ac4-b820-e9555a8ae91b",
+      "number" : 13,
+      "content" : "    # Step 2.1: Initialize the state of the name",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "46ded0d3-18b7-4c26-b6fb-7e14f9858254",
+      "number" : 14,
+      "content" : "    def __init__(self, name, idnumber, salary, post):",
+      "commentList" : [ "We want to initialize the attributes of the Employee when we create an instance of the Employee class. We do this by defining an __init__ method, which is run automatically by Python each time an instance is created. This method passes the name, idnumber, salary and post of a person that are specified as the method's parameter. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a64d3c67-fd16-44ba-b141-030c7dd5b8f3",
+      "number" : 15,
+      "content" : "        self.salary = salary",
+      "commentList" : [ "This statement sets the person's salary to the passed parameter. self is the instance of the class and self.salary shows the person's salary." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "70bc3508-0c40-4d8e-8082-8c19baaaf5f8",
+      "number" : 16,
+      "content" : "        self.post = post",
+      "commentList" : [ "This statement sets the person's post to the passed parameter. self is the instance of the class and self.post shows the person's post." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d49aba17-3f7c-4a23-9839-a14a78331a9f",
+      "number" : 17,
+      "content" : "        Person.__init__(self, name, idnumber)",
+      "commentList" : [ "This statement invokes the __init__ of the parent class" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f5ccf92d-dbc9-451e-8bca-083c1f83453d",
+      "number" : 18,
+      "content" : "    # Step 1.2: Define the method to print the person's salary and post",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "8076c4f9-deb3-4402-ba2b-f5e94bdb6b51",
+      "number" : 19,
+      "content" : "    def info(self):",
+      "commentList" : [ "This method displays the person's salary and post. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "6fb65924-f41e-4c29-af53-528386610fee",
+      "number" : 20,
+      "content" : "        print(self.salary)",
+      "commentList" : [ "This statement prints the salary of the person. self is the instance of the class and self.salary is the salary of the instance." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "22c3f2c9-2e77-4133-991d-7eec6608241b",
+      "number" : 21,
+      "content" : "        print(self.post)",
+      "commentList" : [ "This statement prints the post of the person. self is the instance of the class and self.post is the post of the instance." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "398f03c0-ff65-47ce-8d16-f0672acfe182",
+      "number" : 22,
+      "content" : "a = Employee('Rahul', 886012, 200000, 'Intern')",
+      "commentList" : [ "We created an instance of the child class Employee to demonstrate the creation and use of both Person and Employee's instances.", "This statement creates an Employee instance. The variable a holds a reference to an Employee instance and its parent class Person's instance." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0edde08c-f9b1-4fc5-a017-25824b4d94e0",
+      "number" : 23,
+      "content" : "a.display()",
+      "commentList" : [ "This statement invokes display method of class Person." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "be89e7f0-3ea4-4149-91ef-ff4418965664",
+      "number" : 24,
+      "content" : "a.info()",
+      "commentList" : [ "This statement invokes info method of class Person." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "04c5ef08-b063-4e02-a1fa-002388c52481",
+      "line" : {
+        "id" : "acfc86ac-e269-4b5c-a621-5baff880ae3f",
+        "number" : 0,
+        "content" : "Person.self.name",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "4e031cca-57e9-4f72-8bd0-c36e52ba40c3",
+      "line" : {
+        "id" : "b82e13d9-0951-4a5b-8654-e055949161d9",
+        "number" : 0,
+        "content" : "Person()",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "db154172-f25a-43d6-8429-788ece4ac92e",
+      "line" : {
+        "id" : "d49aba17-3f7c-4a23-9839-a14a78331a9f",
+        "number" : 17,
+        "content" : "        Person.__init__(self, name, idnumber)",
+        "commentList" : [ "This statement invokes the __init__ of the parent class" ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "This statement invokes the __init__ of the parent class" ]
+    } ],
+    "alternatives" : [ {
+      "id" : "24d55f9a-94bc-4c21-a65e-2dbd78b6a016",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9e2fe534-8d12-4e1a-9bdb-ce50a47ea6fb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

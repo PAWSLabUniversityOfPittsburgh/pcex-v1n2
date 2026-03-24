@@ -1,0 +1,387 @@
+{
+  "id" : "91f2530a-5350-4ada-9ec7-9935388f19ab",
+  "language" : "PYTHON",
+  "activityName" : "py_references_passing_values",
+  "activityGoals" : [ {
+    "id" : "0a08912b-d9e4-43b8-bf0e-3758ac3fa890",
+    "name" : "Passing Values",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_references_passing_values",
+    "fileName" : "passing_values.py",
+    "goalDescription" : "Construct a function that increases the original integer's value by 1 and return the increased value's memory address.",
+    "correctOutput" : "Initial address of n: 4456437616\nInitial address of x: 4456437616\nFinal address of x: 4456436624\nFinal address of n: 4456437616",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "8a6ebd61-648d-4eac-adae-59e169660274",
+      "number" : 1,
+      "content" : "# Step 1: Define the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b744981d-e177-4497-a6a0-38097e4f6c76",
+      "number" : 2,
+      "content" : "def increment(x):",
+      "commentList" : [ "We need to first declare the function so that we can call it later. The following lines declare the function increment that takes an integer and prints its original memory address and increases the original integer by 1 and then prints its current memory address.", "Note that all statements following the header line are indented." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "41e8830f-9c1d-4e1e-aa8e-f1227eaea8c2",
+      "number" : 3,
+      "content" : "    # Step 1.1: Print x’s original memory address",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "332abd30-a321-49e3-ab9e-d5eea7ac74ae",
+      "number" : 4,
+      "content" : "    print(f\"Initial address of x: {id(x)}\")",
+      "commentList" : [ "This statement prints the original memory address of x. We use a built in function id( ) to get the value’s memory address." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "02f4d509-31e3-4191-9a92-26b8c0519fe2",
+      "number" : 5,
+      "content" : "    # Step 1.2: Increase x by 1",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "9bd7bda6-4df1-42bc-8079-36bba52a840e",
+      "number" : 6,
+      "content" : "    x += 1",
+      "commentList" : [ "This statement increases x’s value by 1." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e6990a33-f11a-4afe-b929-ac38e97f8a7a",
+      "number" : 7,
+      "content" : "    # Step 1.3: Print x’s current memory address",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "42310f5c-7880-41da-ad70-bc55498a3d4a",
+      "number" : 8,
+      "content" : "    print(f\"Final address of x: {id(x)}\")",
+      "commentList" : [ "This statement prints the increased value’s memory address. We use a built in function id( ) to get the value’s memory address." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "01e468f6-f668-49f9-832a-fdd812e1864c",
+      "number" : 9,
+      "content" : "#Step2: Initiate n",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "33529ede-2580-4dd1-bf2d-944ba7b83784",
+      "number" : 10,
+      "content" : "n = 9001",
+      "commentList" : [ "The statement initiates the integer n’s value." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "18cb56c2-c30f-4a18-949b-d5e152bcf2e4",
+      "number" : 11,
+      "content" : "print(f\"Initial address of n: {id(n)}\")",
+      "commentList" : [ " This statement prints the original memory address of n. We use a built in function id( ) to get the value’s memory address." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "50f795f2-c1a4-46a9-ad8a-db0bf79d831d",
+      "number" : 12,
+      "content" : "#Step2: Call the funtion",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a90a34f0-4bc8-4055-9424-a228aca8b9de",
+      "number" : 13,
+      "content" : "increment(n)",
+      "commentList" : [ "This statement calls the increment function and passes the value n as its argument.", "Note that the function call must be done after the function is declared." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "90c11871-e7b9-49a4-89a1-4721b045ed76",
+      "number" : 14,
+      "content" : "print(f\"Final address of n: {id(n)}\")",
+      "commentList" : [ " This statement prints the original memory address of n. We use a built-in function id( ) to get the value’s memory address.", "Note that the address of x initially matches the address of n but changes after reassignment. However, the address of n never changes." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "e7ba02e0-a271-47bd-a0ff-84595c044916",
+    "name" : "Passing Values",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_references_passing_values",
+    "fileName" : "passing_values_ch.py",
+    "goalDescription" : "Construct a program that convert Celsius to Fahrenheit.",
+    "correctOutput" : "The Fahrenheit is: 89.6\nThe Celsius is: 32",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "09077e8f-a58f-4a1a-82ac-19d25cff45a0",
+      "number" : 1,
+      "content" : "#Step 1: Define the function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "5b4f1a87-7ee9-41e7-8a32-5fbec9de47eb",
+      "number" : 2,
+      "content" : "def convert(x):",
+      "commentList" : [ "We need to first declare the function so that we can call it later. The following lines declare the function convert that takes a Celsius temperature and convert it to Fahrenheit", "Note that all statements following the header line are indented." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "4c7b1f13-d698-4577-9223-597071fd05a4",
+      "number" : 3,
+      "content" : "    F = (x * 1.8) + 32",
+      "commentList" : [ "This statement converts Celsius to Fahrenheit.", "Note that F = C * 1.8 + 32" ],
+      "indentLevel" : 1
+    }, {
+      "id" : "657173fb-0eb9-43ab-bab6-4590288a8a4f",
+      "number" : 4,
+      "content" : "    return F",
+      "commentList" : [ "This statement returns the converted Fahrenheit temperature value." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "0663711d-b4ee-4f0f-a6c2-b1b2bccbca5c",
+      "number" : 5,
+      "content" : "# Step 2: Initiate the value",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "daee26fc-1a8a-4d5f-882b-7f97beffde87",
+      "number" : 6,
+      "content" : "c = 32",
+      "commentList" : [ "The statement initiates the Celsius temperature value" ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c0296db3-3c95-4740-aeeb-e762fc041399",
+      "number" : 7,
+      "content" : "# Step 3: Print the converted temperature",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "bf277ff8-f847-488b-8908-fc763b794168",
+      "number" : 8,
+      "content" : "print(\"The Fahrenheit is:\", convert(c))",
+      "commentList" : [ "This statement prints converted Fahrenheit value. In order to get c’s Fahrenheit value, we call the function convert and pass the value c as its argument." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "08ec3dff-bd55-4851-a764-06b5126aeaac",
+      "number" : 9,
+      "content" : "# Step 4: Print the original Celsius.",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "05127492-40f7-4df2-bdf9-dd68f14a4df3",
+      "number" : 10,
+      "content" : "print(\"The Celsius is:\",c)",
+      "commentList" : [ "This statement prints the original Celsius value" ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "76c41b11-50b3-412c-aabc-deba5a56aa52",
+      "line" : {
+        "id" : "e675f6ef-db0a-4009-8694-364c0bbcd71f",
+        "number" : 0,
+        "content" : "print(\"The Fahrenheit is:\", c)",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "43991e92-fc0f-483e-b04d-d4ea063207f0",
+      "line" : {
+        "id" : "e0cc05e1-44fb-4c31-8585-75d86dddbab9",
+        "number" : 0,
+        "content" : "print(\"The Fahrenheit is:\", F)",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "4f973167-beaa-4ba3-a5c4-6f3502d65166",
+      "line" : {
+        "id" : "e5a018de-51ba-41bc-b5e8-2394bede4805",
+        "number" : 0,
+        "content" : "print(\"The Celsius is:\",convert(c))",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "948ff581-9d7e-4f0e-98fc-cd4fdb007e7e",
+      "line" : {
+        "id" : "9e0d2637-a191-44b1-9542-4d75ce3d7b22",
+        "number" : 0,
+        "content" : "print(\"The Celsius is:\",F)",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "7dabcca6-881f-4b41-8809-e902c0013180",
+      "line" : {
+        "id" : "bf277ff8-f847-488b-8908-fc763b794168",
+        "number" : 8,
+        "content" : "print(\"The Fahrenheit is:\", convert(c))",
+        "commentList" : [ "This statement prints converted Fahrenheit value. In order to get c’s Fahrenheit value, we call the function convert and pass the value c as its argument." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "This statement prints converted Fahrenheit value. In order to get c’s Fahrenheit value, we call the function convert and pass the value c as its argument." ]
+    }, {
+      "id" : "bd86902e-06ef-4615-a37c-0a079ed2b9ac",
+      "line" : {
+        "id" : "05127492-40f7-4df2-bdf9-dd68f14a4df3",
+        "number" : 10,
+        "content" : "print(\"The Celsius is:\",c)",
+        "commentList" : [ "This statement prints the original Celsius value" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "This statement prints the original Celsius value" ]
+    } ],
+    "alternatives" : [ {
+      "id" : "769ea807-047a-4460-b985-5a55fcdfef09",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f98238e8-9ca5-42a8-a91f-86ab9a58361b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7d56b237-f733-4670-8c3e-707d44d92e9d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c9e187aa-c646-49e7-b5c5-abea5b99ed42",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2defe16d-2c91-4650-bad1-f37f86b2ce9c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f3aa1e9f-a5d7-4682-8d4d-943932f39d14",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ccfa8502-6ed6-4834-9822-daf860fc7e15",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "df17cca8-d3d2-4087-880a-7767d695d0d4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6f6629a3-9bfb-4eeb-9e40-cbe2abdb6460",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "52b63753-ad5f-427b-9d6e-a55896edfceb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c9d7cbbc-2479-4770-9071-8de7ae229d4a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9036567b-5e07-4993-86a3-5df6f180e1d0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "32587b07-9806-449c-a725-a48abf2740ac",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2f9c7ce9-fab4-45d4-988e-86b2b0d72630",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6c327806-05f8-4d74-be3a-308907af9112",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ba8584b5-7e14-46a6-be60-ae09b1348d06",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d8ab9628-8b4d-4bb0-ad40-60bdc442c9c3",
+      "alternativeTileIds" : "05127492-40f7-4df2-bdf9-dd68f14a4df3,bf277ff8-f847-488b-8908-fc763b794168",
+      "output" : "The Celsius is: 32\nThe Fahrenheit is: 89.6",
+      "userInput" : ""
+    }, {
+      "id" : "3a92d304-860d-41d5-8e11-f0e07ef22642",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fc5723f7-4ebd-400a-939a-33b930513f62",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "303699fb-54c7-4d00-8237-e8468a20a834",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a88f3ce6-8700-4a01-9eb1-b9dfe74ff98e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a7e0c926-7946-4df8-a3ac-10ec59bbb5c7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "aefde148-c856-4f67-a84f-1e74ff2de63d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "19f65154-aac3-4820-ba90-d0069f7a3f94",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "04049e8a-3029-4b56-be04-fd742f92db8d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "aba1ece6-fa3b-4ff2-9e10-c4d430423429",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "37a2b358-d1fa-4a98-8588-11f7d57690be",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e4c2d222-d3c9-413f-8a2e-0dc3092bae68",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6ce6a921-bbed-408b-bbc0-4bd9e2f715f8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

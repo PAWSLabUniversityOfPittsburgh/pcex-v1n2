@@ -1,0 +1,377 @@
+{
+  "id" : "75ddd952-9e1d-4fd4-9dd7-d72aa906070d",
+  "language" : "PYTHON",
+  "activityName" : "py_divisor",
+  "activityGoals" : [ {
+    "id" : "915df323-dcac-44a8-b84c-c69254cca3d2",
+    "name" : "Finding the Smallest Divisor of a Positive Number",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_divisor",
+    "fileName" : "py_smallest_divisor.py",
+    "goalDescription" : "Construct a program that finds the smallest divisor (other than 1) of a positive number. For example, the smallest divisor of 4 is 2.",
+    "correctOutput" : "The smallest divisor of 15 is 3",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "8548cbec-3cee-49fb-8027-f42c87ebeeea",
+      "number" : 1,
+      "content" : "#Step 1: Assign initial values to the variables which we need for this program",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f39f5dbb-2ab0-44af-a54f-5437e93f2c90",
+      "number" : 2,
+      "content" : "num = 15",
+      "commentList" : [ "We define variable num to store the number that we want to find its smallest divisor. We could initialize it to any positive integer greater than 1. In this program, we initialize variable num to 15." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "63c9bf2d-b96b-44d4-b70e-677ced4491fc",
+      "number" : 3,
+      "content" : "divisor = 2",
+      "commentList" : [ "We define variable divisor to store the smallest divisor of the number. We initialize variable divisor by 2 because we want to find the smallest divisor except 1." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "7be7a077-794c-436e-8324-01dc515e1f85",
+      "number" : 4,
+      "content" : "#Step 2: Find the smallest divisor of the number",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "4a653f39-d17c-4b42-a0d0-11b5dbf35017",
+      "number" : 5,
+      "content" : "while num % divisor != 0 :",
+      "commentList" : [ "We need to increment the divisor repeatedly as long as the divisor is not a factor of the number. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the divisor is not a factor of the number.<br><br>We could check whether the divisor is not a factor of the number by computing the remainder of the division of the number by the divisor.", "The body of the while loop is repeated as long as the divisor is not a factor of the number. The loop terminates when the loop condition evaluates to False, that is when the divisor is a factor of the number.<br>In this program, the while loop executes once and updates the value of divisor to 3. After that, the loop stops repeating because 3 is a factor of 15 and the loop test will be evaluated as False.", "Also note that the % operator returns the remainder of the division." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c2960a83-fc53-45d0-9474-2af40de75493",
+      "number" : 6,
+      "content" : "    divisor += 1",
+      "commentList" : [ "When the divisor is not a factor of the number, we increment the variable divisor by 1.", "The += operator adds 1 to the value of variable divisor and the result is stored back into the variable divisor. Therefore, it is functionally equivalent to the statement divisor = divisor + 1." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e73ad399-84f6-4738-a5d5-f326d9494712",
+      "number" : 7,
+      "content" : "print(\"The smallest divisor of\", num, \"is\", divisor)",
+      "commentList" : [ "This statement prints to the default standard output stream the smallest divisor of the number.<br>The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "d7b07360-9b6d-4822-a987-b80c1b315139",
+      "line" : {
+        "id" : "0024759e-a0d6-4636-a70c-bc510f0088a5",
+        "number" : 0,
+        "content" : "while num % divisor >= 0 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "3cddd1dd-951c-4b38-9867-ffe3c56766e0",
+      "line" : {
+        "id" : "42cdabfb-05e9-4fa4-83f4-794af0ad3ed7",
+        "number" : 0,
+        "content" : "while num % divisor == 0 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "c8e4998e-e0bf-4ae4-84e6-6fb27a2707b3",
+      "line" : {
+        "id" : "2097d354-826c-4629-890e-945c6c41a075",
+        "number" : 0,
+        "content" : "while num / divisor > 0 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "fa7f63ae-b5f5-4a56-b91b-49a3a0f2aa18",
+      "line" : {
+        "id" : "c14140cc-326e-4839-9e37-f1991477c5ec",
+        "number" : 0,
+        "content" : "while num / divisor != 0 :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "3fd98949-b663-4451-8e02-ff75815deb67",
+      "line" : {
+        "id" : "4a653f39-d17c-4b42-a0d0-11b5dbf35017",
+        "number" : 5,
+        "content" : "while num % divisor != 0 :",
+        "commentList" : [ "We need to increment the divisor repeatedly as long as the divisor is not a factor of the number. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the divisor is not a factor of the number.<br><br>We could check whether the divisor is not a factor of the number by computing the remainder of the division of the number by the divisor.", "The body of the while loop is repeated as long as the divisor is not a factor of the number. The loop terminates when the loop condition evaluates to False, that is when the divisor is a factor of the number.<br>In this program, the while loop executes once and updates the value of divisor to 3. After that, the loop stops repeating because 3 is a factor of 15 and the loop test will be evaluated as False.", "Also note that the % operator returns the remainder of the division." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We need to increment the divisor repeatedly as long as the divisor is not a factor of the number. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the divisor is not a factor of the number.<br><br>We could check whether the divisor is not a factor of the number by computing the remainder of the division of the number by the divisor.", "The body of the while loop is repeated as long as the divisor is not a factor of the number. The loop terminates when the loop condition evaluates to False, that is when the divisor is a factor of the number.<br>In this program, the while loop executes once and updates the value of divisor to 3. After that, the loop stops repeating because 3 is a factor of 15 and the loop test will be evaluated as False.", "Also note that the % operator returns the remainder of the division." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "b3382d8b-2b04-4400-92b3-b4e9b2104801",
+    "name" : "Finding the Largest Divisor of a Positive Number",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_divisor",
+    "fileName" : "py_largest_divisor.py",
+    "goalDescription" : "Construct a program that finds the largest divisor of a positive number, excluding the number itself. For example, the largest divisor of 24 is 12.",
+    "correctOutput" : "The largest divisor of 15 is 5",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "c6f0d426-cbaa-4f6c-bcec-e628448f947e",
+      "number" : 1,
+      "content" : "#Step 1: Assign initial values to the variables which we need for this program",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f460fb75-07fb-46e1-b874-87d809fa04e5",
+      "number" : 2,
+      "content" : "num = 15",
+      "commentList" : [ "We define variable num to store the number that we want to find its largest divisor. We could initialize it to any positive integer greater than 1. In this program, we initialize variable num to 15." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b04eb320-ea35-405e-8cc4-63f12244d8db",
+      "number" : 3,
+      "content" : "divisor = num-1",
+      "commentList" : [ "We define variable divisor to store the largest divisor of the number. We initialize variable divisor to num-1 because we want to find the largest divisor of the number, excluding the number itself. This means that the maximum possible value that the divisor could take is num -1." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2693a470-1e9d-481e-8abd-12d53f4727e8",
+      "number" : 4,
+      "content" : "#Step 2: Find the largest divisor of the number        ",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "039358b2-c996-4347-baaf-ab7b32a31a73",
+      "number" : 5,
+      "content" : "while num % divisor != 0 :",
+      "commentList" : [ "We need to decrement the divisor repeatedly as long as the divisor is not a factor of the number. Therefore, we need to use a loop structure. Since we don't know ahead of time how many times the loop will be repeated, we need to use a while loop. The condition in the while loop tests whether the body of the loop should be repeated, so it should test whether the divisor is not a factor of the number.<br><br>We could check whether the divisor is not a factor of the number by computing the remainder of the division of the number by the divisor.", "The body of the while loop is repeated as long as the divisor is not a factor of the number. The loop terminates when the loop condition evaluates to False, that is when the divisor is a factor of the number.<br>In this program, the while loop executes 9 times and updates the value of divisor to 5. After that, the loop stops repeating because 5 is a factor of 15 and the loop test will be evaluated as False.", "Also note that the % operator returns the remainder of the division." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "1da8ead5-cd1c-4918-9ed1-3834be31f592",
+      "number" : 6,
+      "content" : "    divisor -= 1",
+      "commentList" : [ "When the divisor is not a factor of the number, we decrement the variable divisor by 1.", "The -= operator subtract 1 from the value of variable divisor and the result is stored back into the variable divisor. Therefore, it is functionally equivalent to the statement divisor = divisor - 1." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "fa592540-f813-4a9c-a5a6-92646c8fe6cd",
+      "number" : 7,
+      "content" : "print(\"The largest divisor of\", num, \"is\", divisor)",
+      "commentList" : [ "This statement prints to the default standard output stream the largest divisor of the number.<br>The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "2fb81a77-7de4-4f0d-b040-477f2a98a5de",
+      "line" : {
+        "id" : "2b32ba7a-087c-42c9-a5c6-748f55ed7c85",
+        "number" : 0,
+        "content" : "divisor = 1",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "1feb880d-6ca7-4907-927b-5f7c91e1bbec",
+      "line" : {
+        "id" : "462efa31-8b44-4373-af2f-571276193a1c",
+        "number" : 0,
+        "content" : "divisor = num",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "d4ad250f-61ac-4cbe-800c-c9b3541e4430",
+      "line" : {
+        "id" : "9e61fd8b-c899-4390-962c-ad735cbdbcc7",
+        "number" : 0,
+        "content" : "divisor += 1",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "007cf086-97b2-4baa-9325-7c453ac1d8b7",
+      "line" : {
+        "id" : "502c8605-e8d7-4dca-a0db-5d0e2dfdc1e6",
+        "number" : 0,
+        "content" : "divisor = num % divisor",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "b7056d7a-3202-4031-9e4d-aae69484ef4f",
+      "line" : {
+        "id" : "b04eb320-ea35-405e-8cc4-63f12244d8db",
+        "number" : 3,
+        "content" : "divisor = num-1",
+        "commentList" : [ "We define variable divisor to store the largest divisor of the number. We initialize variable divisor to num-1 because we want to find the largest divisor of the number, excluding the number itself. This means that the maximum possible value that the divisor could take is num -1." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We define variable divisor to store the largest divisor of the number. We initialize variable divisor to num-1 because we want to find the largest divisor of the number, excluding the number itself. This means that the maximum possible value that the divisor could take is num -1." ]
+    }, {
+      "id" : "c5b34f39-47bc-43f3-8e85-fe2d4e8bee1a",
+      "line" : {
+        "id" : "1da8ead5-cd1c-4918-9ed1-3834be31f592",
+        "number" : 6,
+        "content" : "    divisor -= 1",
+        "commentList" : [ "When the divisor is not a factor of the number, we decrement the variable divisor by 1.", "The -= operator subtract 1 from the value of variable divisor and the result is stored back into the variable divisor. Therefore, it is functionally equivalent to the statement divisor = divisor - 1." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "When the divisor is not a factor of the number, we decrement the variable divisor by 1.", "The -= operator subtract 1 from the value of variable divisor and the result is stored back into the variable divisor. Therefore, it is functionally equivalent to the statement divisor = divisor - 1." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "67520f66-ab30-42dd-95bf-021329a75c16",
+      "alternativeTileIds" : "462efa31-8b44-4373-af2f-571276193a1c,2b32ba7a-087c-42c9-a5c6-748f55ed7c85",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "87bc9b25-3c5b-4aac-b2cb-968510dd22f0",
+      "alternativeTileIds" : "2b32ba7a-087c-42c9-a5c6-748f55ed7c85,462efa31-8b44-4373-af2f-571276193a1c",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "58345c0f-83d5-4a5b-af7c-37965bf57e74",
+      "alternativeTileIds" : "462efa31-8b44-4373-af2f-571276193a1c,b04eb320-ea35-405e-8cc4-63f12244d8db",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a548f4c9-3eed-4313-91d6-45f2774e7f71",
+      "alternativeTileIds" : "b04eb320-ea35-405e-8cc4-63f12244d8db,462efa31-8b44-4373-af2f-571276193a1c",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fc7a4ddc-57f3-4439-b581-5b3bbf183de1",
+      "alternativeTileIds" : "2b32ba7a-087c-42c9-a5c6-748f55ed7c85,b04eb320-ea35-405e-8cc4-63f12244d8db",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ad9b7a45-d2bd-4b58-bb17-17ecc574f33f",
+      "alternativeTileIds" : "b04eb320-ea35-405e-8cc4-63f12244d8db,2b32ba7a-087c-42c9-a5c6-748f55ed7c85",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fb769acd-4d18-4059-b749-2078baa1c409",
+      "alternativeTileIds" : "462efa31-8b44-4373-af2f-571276193a1c,9e61fd8b-c899-4390-962c-ad735cbdbcc7",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0cc30d87-410e-4725-b317-ef3564a5b640",
+      "alternativeTileIds" : "9e61fd8b-c899-4390-962c-ad735cbdbcc7,462efa31-8b44-4373-af2f-571276193a1c",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "52301ead-9bcb-4bbd-b5f1-4c24610c699c",
+      "alternativeTileIds" : "2b32ba7a-087c-42c9-a5c6-748f55ed7c85,9e61fd8b-c899-4390-962c-ad735cbdbcc7",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2708b92d-0918-444d-9a00-07fd843960f0",
+      "alternativeTileIds" : "9e61fd8b-c899-4390-962c-ad735cbdbcc7,2b32ba7a-087c-42c9-a5c6-748f55ed7c85",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6d260486-0015-4c64-8291-c3981fbae7e4",
+      "alternativeTileIds" : "b04eb320-ea35-405e-8cc4-63f12244d8db,9e61fd8b-c899-4390-962c-ad735cbdbcc7",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "12aadc03-201b-4fec-8c5c-5d1636e7f53b",
+      "alternativeTileIds" : "9e61fd8b-c899-4390-962c-ad735cbdbcc7,b04eb320-ea35-405e-8cc4-63f12244d8db",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a3078408-2eff-4646-9abf-6e3c48c6f837",
+      "alternativeTileIds" : "462efa31-8b44-4373-af2f-571276193a1c,502c8605-e8d7-4dca-a0db-5d0e2dfdc1e6",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fe43d5f8-5526-4f52-95a3-5264298d7ed1",
+      "alternativeTileIds" : "502c8605-e8d7-4dca-a0db-5d0e2dfdc1e6,462efa31-8b44-4373-af2f-571276193a1c",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d656fbeb-bdc9-473c-beaa-35325f2a6b2e",
+      "alternativeTileIds" : "2b32ba7a-087c-42c9-a5c6-748f55ed7c85,502c8605-e8d7-4dca-a0db-5d0e2dfdc1e6",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0f21cf2e-4e8f-4ef1-83f7-526a33656b91",
+      "alternativeTileIds" : "502c8605-e8d7-4dca-a0db-5d0e2dfdc1e6,2b32ba7a-087c-42c9-a5c6-748f55ed7c85",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3bca1d1e-6954-4aa2-bc50-6436f3407681",
+      "alternativeTileIds" : "b04eb320-ea35-405e-8cc4-63f12244d8db,502c8605-e8d7-4dca-a0db-5d0e2dfdc1e6",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7386041f-471a-4486-8a54-5f1a52864a29",
+      "alternativeTileIds" : "502c8605-e8d7-4dca-a0db-5d0e2dfdc1e6,b04eb320-ea35-405e-8cc4-63f12244d8db",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "21a3a059-b620-46fc-b4d2-aff046fa665a",
+      "alternativeTileIds" : "9e61fd8b-c899-4390-962c-ad735cbdbcc7,502c8605-e8d7-4dca-a0db-5d0e2dfdc1e6",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2f7fd6bd-1a56-465d-bf35-f65774b6d868",
+      "alternativeTileIds" : "502c8605-e8d7-4dca-a0db-5d0e2dfdc1e6,9e61fd8b-c899-4390-962c-ad735cbdbcc7",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2c174210-5256-460e-9c55-b0415e7bcfe4",
+      "alternativeTileIds" : "462efa31-8b44-4373-af2f-571276193a1c,1da8ead5-cd1c-4918-9ed1-3834be31f592",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3923d13e-bcae-46ea-8af9-e79c0116b0dd",
+      "alternativeTileIds" : "1da8ead5-cd1c-4918-9ed1-3834be31f592,462efa31-8b44-4373-af2f-571276193a1c",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5cf5bda3-333b-4660-b233-19c8037e8e82",
+      "alternativeTileIds" : "2b32ba7a-087c-42c9-a5c6-748f55ed7c85,1da8ead5-cd1c-4918-9ed1-3834be31f592",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ec6a720a-9c4e-413f-ab4c-b2188b8719c3",
+      "alternativeTileIds" : "1da8ead5-cd1c-4918-9ed1-3834be31f592,2b32ba7a-087c-42c9-a5c6-748f55ed7c85",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6516c6c7-fd55-40a7-9686-aecc5db2a9bf",
+      "alternativeTileIds" : "1da8ead5-cd1c-4918-9ed1-3834be31f592,b04eb320-ea35-405e-8cc4-63f12244d8db",
+      "output" : "  File \"<string>\", line 3\n    divisor -= 1\n    ^\nIndentationError: unexpected indent",
+      "userInput" : ""
+    }, {
+      "id" : "8259e0ba-9811-4cc9-9221-fb6a09e41fd2",
+      "alternativeTileIds" : "9e61fd8b-c899-4390-962c-ad735cbdbcc7,1da8ead5-cd1c-4918-9ed1-3834be31f592",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9b36a930-e93e-4ec0-a449-de7d2ee4654e",
+      "alternativeTileIds" : "1da8ead5-cd1c-4918-9ed1-3834be31f592,9e61fd8b-c899-4390-962c-ad735cbdbcc7",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0709254d-802a-45df-ace1-e98d48c9f961",
+      "alternativeTileIds" : "502c8605-e8d7-4dca-a0db-5d0e2dfdc1e6,1da8ead5-cd1c-4918-9ed1-3834be31f592",
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "debf0ac3-7bbb-4364-bdd8-f7f233bf6093",
+      "alternativeTileIds" : "1da8ead5-cd1c-4918-9ed1-3834be31f592,502c8605-e8d7-4dca-a0db-5d0e2dfdc1e6",
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

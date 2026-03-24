@@ -1,0 +1,190 @@
+{
+  "id" : "1985f010-9366-4272-8755-97dad145a4b4",
+  "language" : "JAVA",
+  "activityName" : "csedpad.22.Searching.searching(binarysearch)",
+  "activityGoals" : [ {
+    "id" : "e251f584-2c77-4687-9aee-036a859d0ea6",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.22.Searching.searching(binarysearch)",
+    "fileName" : "RecursiveBinarySearchAlgorithm.java",
+    "goalDescription" : "This program implements Binary Search using a recursive algorithm (recursion is used in this algorithm",
+    "correctOutput" : "45 is present at rank: 2 and the highest prize pull starts from '1' and then 2, 3 and so on.\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "39fd886f-2fd1-43d5-8f0b-d7598251d4d9",
+      "number" : 1,
+      "content" : "public class RecursiveBinarySearchAlgorithm {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0e7a9f0b-ff08-4d1d-ab53-4d29c8a70ae7",
+      "number" : 2,
+      "content" : "    public static int recursiveBinarySearch(int[] sortedArray, int start, int end, int lotNumber) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "921037ec-ffab-47c6-9382-c3a71c0f8e82",
+      "number" : 3,
+      "content" : "//Declaring an if-statement which is used and operates if the value of variable \"start\" is lesser than the value of the variable \"end\". Otherwise it does not enter if-statement.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b6b9c9c7-03d4-434a-b288-6f663d571224",
+      "number" : 4,
+      "content" : "        if (start < end) {",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "39b833a9-f33a-4e9c-a4cd-cf4262a6e16d",
+      "number" : 5,
+      "content" : "\t\tint mid = start + (end - start) / 2;",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "4054212a-5382-44bc-a09c-a1d3be4a6578",
+      "number" : 6,
+      "content" : "            if (lotNumber < sortedArray[mid]) {",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "f3a95902-1bf5-4155-bb11-f22ebc708d74",
+      "number" : 7,
+      "content" : "                return recursiveBinarySearch(sortedArray, start, mid, lotNumber);",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "f522ba8b-2ea8-448d-9a19-f335b963f9e9",
+      "number" : 8,
+      "content" : "            } else if (lotNumber > sortedArray[mid]) {",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "7899a030-6958-4b1e-9b63-483511cc7455",
+      "number" : 9,
+      "content" : "                return recursiveBinarySearch(sortedArray, mid+1, end , lotNumber);",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "2ca4ae30-dde9-44a0-92cf-31efb4895248",
+      "number" : 10,
+      "content" : "            } else {",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "9226a910-35f8-44e0-b96c-398ba9d7fd9a",
+      "number" : 11,
+      "content" : "                return mid;   ",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "222d6f42-f53f-48d5-830a-18652ff45e02",
+      "number" : 12,
+      "content" : "            }",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "b305794e-ea60-4578-9c47-cd0bfd335a79",
+      "number" : 13,
+      "content" : "        }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "26af3e92-b11d-425b-9be9-68d85403ca7b",
+      "number" : 14,
+      "content" : "        return -(start + 1);  ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0ef5e420-c77b-4398-b727-f7720fe56e1d",
+      "number" : 15,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "cfdc0026-f731-48be-9f51-65736b8b78d4",
+      "number" : 16,
+      "content" : "    public static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "30283e4e-5e5f-4364-a2d2-427aa793d650",
+      "number" : 17,
+      "content" : "        int[] array = {2,45,234,567,876,900,976,999};",
+      "commentList" : [ "Initialiing and array with 8 different integer variables as its elements question_1: Why the elements in the array is sorted in ascending order? answer_1: For the binary search algorithm to work the array should be sorted in ascending order." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6f36f1cd-ade6-464b-b5f2-c69e82b102ea",
+      "number" : 18,
+      "content" : "        int lotNumber = 45;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ef5618b7-1637-4004-9c89-beac1c9696f1",
+      "number" : 19,
+      "content" : "//Call the method recursiveBinarySearch to search for the value of the variable \"lotNumber\" in the array and will return the index of array if present.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "fbaef8ae-b38d-4507-8241-1caa020d9f0f",
+      "number" : 20,
+      "content" : "        int index = recursiveBinarySearch(array,0,array.length,lotNumber);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9e1e06ea-fe85-4f31-84ad-d83eb4694712",
+      "number" : 21,
+      "content" : "        if (index != -1) {",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c381bd35-b244-4e24-b16d-9d38e0157653",
+      "number" : 22,
+      "content" : "        \tindex = index + 1;",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "909271a0-2818-4780-81d0-0c4c19e89693",
+      "number" : 23,
+      "content" : "        \tSystem.out.println(lotNumber + \" is present at rank: \" + index + \" and the highest prize pull starts from '1' and then 2, 3 and so on.\");",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "1f777995-4029-4a35-9675-aeb039f4605f",
+      "number" : 24,
+      "content" : "        } else {",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "660acd7a-9abf-49b9-8661-1dc38ec76a74",
+      "number" : 25,
+      "content" : "        \tSystem.out.println(\"Sorry, Please Try Again!!!\");",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "19d558f4-9569-4029-9446-64018d1741a8",
+      "number" : 26,
+      "content" : "      \t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1b5fc9cd-fcde-418c-b1b2-20bdbd112d4f",
+      "number" : 27,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "49322215-38e5-4041-bbec-61ab186c1410",
+      "number" : 28,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

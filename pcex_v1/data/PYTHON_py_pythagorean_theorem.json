@@ -1,0 +1,314 @@
+{
+  "id" : "8bbf39b7-6a54-4151-926a-27efff55e82d",
+  "language" : "PYTHON",
+  "activityName" : "py_pythagorean_theorem",
+  "activityGoals" : [ {
+    "id" : "5aad0b86-a439-47fd-840b-c9bd77959f47",
+    "name" : "Pythagorean Theorem (Case 1)",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_pythagorean_theorem",
+    "fileName" : "py_pythagorean_theorem1.py",
+    "goalDescription" : "Construct a program that accepts two input values from the user, one for each side of a right-angle triangle. The program uses the Pythagorean theorem (c^2 = a^2 + b^2) to calculate the length of the triangle's hypotenuse.",
+    "correctOutput" : "Enter the length of side A:\nEnter the length of side B:\nGiven that side A is 3.0 and side B is 4.0 , the hypotenuse is 5.0",
+    "userInputList" : [ "3", "4" ],
+    "userInput" : "3 4",
+    "lineList" : [ {
+      "id" : "78d8c265-8d26-4650-91a1-73e3d6ed0699",
+      "number" : 1,
+      "content" : "#Step 1: Receive the values for each side of a right-angle triangle",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e396785b-d654-4736-a3ab-2501978cf459",
+      "number" : 2,
+      "content" : "text = input(\"Enter the length of side A:\")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the length of side A, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6e7ac26c-925b-4ed9-a83f-8eac4589b463",
+      "number" : 3,
+      "content" : "side_A = float(text)",
+      "commentList" : [ "We need to convert the input text to its float representation because side A could have a decimal point. For this purpose, we use the conversion function float().", "Note that this can only be done if user input could be translated into a valid floating-point value." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "7c83fb26-cf4f-4f1d-ab6e-4be34310f36f",
+      "number" : 4,
+      "content" : "text = input(\"Enter the length of side B:\")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the length of side B, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "ca57e49e-a10b-49a5-9a62-c81349e072e5",
+      "number" : 5,
+      "content" : "side_B = float(text)",
+      "commentList" : [ "We need to convert the input text to its float representation because side B could have a decimal point. For this purpose, we use the conversion function float().", "Note that this can only be done if user input could be translated into a valid floating-point value." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "3ae7c30d-6931-42c6-9115-874b8c44903e",
+      "number" : 6,
+      "content" : "#Step 2: Calculate square of side A",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "473394ad-723d-48ef-9545-3f880d2b2381",
+      "number" : 7,
+      "content" : "squareside_A = side_A ** 2",
+      "commentList" : [ "To compute the length of the triangle's hypotenuse, we need to first compute the square of side A. We square side A by using the exponent operator **. ", "Note that side_A ** 2 raises the value of side_A to the power of 2." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "a48322b5-d987-4941-b28e-8caf11e25053",
+      "number" : 8,
+      "content" : "#Step 3: Calculate square of side B",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b0013afe-8611-40de-a8fd-2a2d6e54c3d3",
+      "number" : 9,
+      "content" : "squareside_B = side_B ** 2",
+      "commentList" : [ "To compute the length of the triangle's hypotenuse, we need to compute the square of side B too. We square side B by using the exponent operator **. ", "Note that side_B ** 2 raises the value of side_B to the power of 2." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "66b47f9d-8c7e-48e8-9509-8fc92b49812d",
+      "number" : 10,
+      "content" : "#Step 4: Use Pythagorean theorem to calculate the length of the triangle's hypotenuse",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "1bcd42e9-dd20-437a-bd43-3e1b5d7265d3",
+      "number" : 11,
+      "content" : "hypotenuse = ( squareside_A + squareside_B ) ** 0.5",
+      "commentList" : [ "We use the Pythagorean theorem to obtain the length of the triangle's hypotenuse. To get the triangle's hypotenuse, we take the square root from the sum of square of side A and square of side B.", "Note that we could take square root of a number by raising that number to the power of 0.5." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "d6c03703-5c22-4b70-ba0d-a8f74f7c7ad0",
+      "number" : 12,
+      "content" : "#Step 5: Print the result",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2010aa6d-0545-4df5-80ff-a688f33f35a3",
+      "number" : 13,
+      "content" : "print(\"Given that side A is\", side_A, \"and side B is\", side_B, \", the hypotenuse is\", hypotenuse)",
+      "commentList" : [ "This statement prints to the default standard output stream the the length of the triangle's hypotenuse.<br>The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "10e6382d-76f6-4de1-8f00-f1b49a329f15",
+      "line" : {
+        "id" : "5abc3497-b279-4970-9267-33fdc8f8f5dc",
+        "number" : 0,
+        "content" : "hypotenuse = squareside_A ** 0.5 + squareside_B ** 0.5",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "4b7be4a0-f852-4210-89b1-0846c02d35f7",
+      "line" : {
+        "id" : "cc422cdd-701f-4647-b6a3-6c88f314388a",
+        "number" : 0,
+        "content" : "hypotenuse = ( squareside_A + squareside_B ) ** 0.5",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "c96351e4-122f-4306-8c2c-db93a5ed5a35",
+      "line" : {
+        "id" : "33f1b666-106f-42dd-a29a-27e749cead7f",
+        "number" : 0,
+        "content" : "hypotenuse = squareside_A ** squareside_B",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "a23b4b80-223d-4f5a-a85e-4cc3004ba98c",
+      "line" : {
+        "id" : "90d6cca7-6b7d-4512-8038-7c7ff738fc3c",
+        "number" : 0,
+        "content" : "hypotenuse = ( squareside_A ** 2 + squareside_B ** 2 ) ** 0.5",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "ed6ef560-ea4d-418b-94c1-0f75d54fb07f",
+      "line" : {
+        "id" : "1bcd42e9-dd20-437a-bd43-3e1b5d7265d3",
+        "number" : 11,
+        "content" : "hypotenuse = ( squareside_A + squareside_B ) ** 0.5",
+        "commentList" : [ "We use the Pythagorean theorem to obtain the length of the triangle's hypotenuse. To get the triangle's hypotenuse, we take the square root from the sum of square of side A and square of side B.", "Note that we could take square root of a number by raising that number to the power of 0.5." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We use the Pythagorean theorem to obtain the length of the triangle's hypotenuse. To get the triangle's hypotenuse, we take the square root from the sum of square of side A and square of side B.", "Note that we could take square root of a number by raising that number to the power of 0.5." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "2cc28691-c88d-43cc-b183-25d653d98e99",
+    "name" : "Pythagorean Theorem (Case 2)",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_pythagorean_theorem",
+    "fileName" : "py_pythagorean_theorem2.py",
+    "goalDescription" : "Suppose that the user provides two input values for a right-angle triangle. The first input is for the length of an adjacent side in the triangle and the second input is for the hypotenuse of that triangle. The program calculates the second adjacent side of the triangle using these two input values. Use the Pythagorean theorem (c^2 = a^2 + b^2) to find the length of the second adjacent side.",
+    "correctOutput" : "Enter the length of side A:\nEnter the length of the hypotenuse:\nGiven that side A is 3.0 and the hypotenuse is 5.0 , side B is 4.0",
+    "userInputList" : [ "3", "5" ],
+    "userInput" : "3 5",
+    "lineList" : [ {
+      "id" : "5b66dacc-9b94-41c3-915b-025b71362d2c",
+      "number" : 1,
+      "content" : "#Step 1: Receive the values for the first side of a right-angle triangle and the hypotenuse",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "cb8e7e8a-4454-40b4-8353-72642ccb2eb2",
+      "number" : 2,
+      "content" : "text = input(\"Enter the length of side A:\")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the length of side A, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "bf506461-2a1a-4359-bb93-cfedc9af24d8",
+      "number" : 3,
+      "content" : "side_A = float(text)",
+      "commentList" : [ "We need to convert the input text to its float representation because side A could have a decimal point. For this purpose, we use the conversion function float().", "Note that this can only be done if user input could be translated into a valid floating-point value." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "4f627399-f128-4358-964b-1f645ae6ab6f",
+      "number" : 4,
+      "content" : "text = input(\"Enter the length of the hypotenuse:\")",
+      "commentList" : [ "We need to read and process the input value that the user enters. To read the input value from the user, we need to use the input() function. This statement prompts the user to enter the length of the hypotenuse, then reads the text entered by the user and places it in the variable text. The value that will be stored in variable text is a string." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c24b6005-9f5b-4282-a466-431ee69f3659",
+      "number" : 5,
+      "content" : "hypotenuse = float(text)",
+      "commentList" : [ "We need to convert the input text to its float representation because the hypotenuse could have a decimal point. For this purpose, we use the conversion function float().", "Note that this can only be done if user input could be translated into a valid floating-point value." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "34f8866a-e3fe-4292-b949-bf4a0de42938",
+      "number" : 6,
+      "content" : "#Step 2: Calculate square of side A",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "db07d9b2-4169-45fb-8568-e622bac7d61d",
+      "number" : 7,
+      "content" : "square_side_A = side_A ** 2",
+      "commentList" : [ "To compute the length of the triangle's hypotenuse, we need to first compute the square of side A. We square side A by using the exponent operator **. ", "Note that side_A ** 2 raises the value of side_A to the power of 2." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e75c8bb5-f743-4153-8dd7-3d7bc9d0905f",
+      "number" : 8,
+      "content" : "#Step 3: Calculate square of hypotenuse",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "26b21dcd-d3ec-42bc-aaad-c81f2a6b2888",
+      "number" : 9,
+      "content" : "square_hypotenuse = hypotenuse ** 2",
+      "commentList" : [ "To find the length of side B, we need to compute the square of hypotenuse too. We square the hypotenuse by using the exponent operator **.", "Note that hypotenuse ** 2 raises the value of hypotenuse to the power of 2." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "c8929e43-90f9-435b-8633-f19afa74fee7",
+      "number" : 10,
+      "content" : "#Step 4: Use Pythagorean theorem to calculate the length of the triangle's other adjacent side",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "30d34ca0-98a5-43c4-ad96-0d47e2373418",
+      "number" : 11,
+      "content" : "side_B = (square_hypotenuse - square_side_A) ** 0.5",
+      "commentList" : [ "We use Pythagorean theorem to calculate the length of the triangle's other adjacent side. We know that hypotenuse ** 2 = side_A ** 2 + side_B ** 2. Therefore, side_B ** 2 = hypotenuse ** 2 - side_A ** 2. We could take a square root of both sides of this equation to get the length of the other adjacent side in the triangle, that is:<br>side_B = ( hypotenuse ** 2 - side_A ** 2 ) ** 0.5.", "Note that we could take a square root of a number by raising that number to the power of 0.5." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9012b557-f78a-413c-8cc9-eda39d39d89d",
+      "number" : 12,
+      "content" : "#Step 5: Print the result",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "25ccfa9c-55d2-4c72-9e60-ff71733824f2",
+      "number" : 13,
+      "content" : "print(\"Given that side A is\", side_A, \"and the hypotenuse is\", hypotenuse, \", side B is\", side_B)",
+      "commentList" : [ "This statement prints to the default standard output stream the length of the second adjacent side in the triangle.<br>The printed text shows the arguments of the print function separated by the default delimiter (i.e., single space character) and followed by the end-of-line character at the end." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "e6a0cbf9-cec6-42b1-92c6-5097c61d75d9",
+      "line" : {
+        "id" : "59d6b7fc-1911-4b38-afb3-8312de4c2e3e",
+        "number" : 0,
+        "content" : "side_B = ( square_hypotenuse + square_side_A ) ** 0.5",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "920a12cf-a589-428b-9326-c6fdb4bf5449",
+      "line" : {
+        "id" : "8f2ad597-3ebf-40d1-84e0-41a353041185",
+        "number" : 0,
+        "content" : "side_B = square_hypotenuse ** 0.5 + square_side_A ** 2",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "201f92d9-dfd9-464c-993a-ebd543ce0257",
+      "line" : {
+        "id" : "1f37456b-5138-40bc-8904-14edf3ab2a8e",
+        "number" : 0,
+        "content" : "side_B = ( square_side_A ** 2 - square_hypotenuse ** 2 ) ** 0.5",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "517f5b10-a929-4024-b3e1-0a9f64146c5b",
+      "line" : {
+        "id" : "7019877c-827a-41e9-b05b-96e42bb599ad",
+        "number" : 0,
+        "content" : "side_B = ( square_side_A - square_hypotenuse ) ** 2",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "a89f0b60-9c61-4091-bb7e-9c2a9ef74254",
+      "line" : {
+        "id" : "30d34ca0-98a5-43c4-ad96-0d47e2373418",
+        "number" : 11,
+        "content" : "side_B = (square_hypotenuse - square_side_A) ** 0.5",
+        "commentList" : [ "We use Pythagorean theorem to calculate the length of the triangle's other adjacent side. We know that hypotenuse ** 2 = side_A ** 2 + side_B ** 2. Therefore, side_B ** 2 = hypotenuse ** 2 - side_A ** 2. We could take a square root of both sides of this equation to get the length of the other adjacent side in the triangle, that is:<br>side_B = ( hypotenuse ** 2 - side_A ** 2 ) ** 0.5.", "Note that we could take a square root of a number by raising that number to the power of 0.5." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "We use Pythagorean theorem to calculate the length of the triangle's other adjacent side. We know that hypotenuse ** 2 = side_A ** 2 + side_B ** 2. Therefore, side_B ** 2 = hypotenuse ** 2 - side_A ** 2. We could take a square root of both sides of this equation to get the length of the other adjacent side in the triangle, that is:<br>side_B = ( hypotenuse ** 2 - side_A ** 2 ) ** 0.5.", "Note that we could take a square root of a number by raising that number to the power of 0.5." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "8cf6bbee-ddfd-488c-8fed-356ce1882801",
+      "alternativeTileIds" : "8f2ad597-3ebf-40d1-84e0-41a353041185",
+      "output" : null,
+      "userInput" : "3 5"
+    }, {
+      "id" : "28ebc39b-15cc-43e6-811e-34b7a5b44994",
+      "alternativeTileIds" : "1f37456b-5138-40bc-8904-14edf3ab2a8e",
+      "output" : null,
+      "userInput" : "3 5"
+    }, {
+      "id" : "820c9289-daa9-4135-bd27-15818ac1aa24",
+      "alternativeTileIds" : "59d6b7fc-1911-4b38-afb3-8312de4c2e3e",
+      "output" : null,
+      "userInput" : "3 5"
+    }, {
+      "id" : "686257a9-5b4b-44b3-9aa9-6b9a97f77b84",
+      "alternativeTileIds" : "7019877c-827a-41e9-b05b-96e42bb599ad",
+      "output" : null,
+      "userInput" : "3 5"
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

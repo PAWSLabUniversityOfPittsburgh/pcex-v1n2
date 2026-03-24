@@ -1,0 +1,538 @@
+{
+  "id" : "ee4db330-7784-44b0-811e-f2a2de788833",
+  "language" : "JAVA",
+  "activityName" : "booleans.rent_car",
+  "activityGoals" : [ {
+    "id" : "c0d77b0f-e6e3-43fe-a9d9-fe9ba0840d41",
+    "name" : "Determining When a Customer Could Rent a Car (Case 1)",
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "booleans.rent_car",
+    "fileName" : "JRentCar1.java",
+    "goalDescription" : "Construct a program that determines whether a customer could rent a car based on the inputs that it receives from the car rental agent. Rental cars are available to licensed drivers of 21 years of age or over.",
+    "correctOutput" : "Enter the customer's age:\nEnter whether the customer has driver's license (true or false):\ntrue\n",
+    "userInputList" : [ "21", "true" ],
+    "userInput" : "21 true",
+    "lineList" : [ {
+      "id" : "2af014d1-128c-47cc-95df-37013ffb5c03",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "494052b1-1b52-4954-b414-446f650a6957",
+      "number" : 2,
+      "content" : "public class JRentCar1 {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "68c8af4d-d1cf-49e2-a6b9-b847cf9857a4",
+      "number" : 3,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "42693c2c-64ec-4325-a153-8a98b17e3963",
+      "number" : 4,
+      "content" : "\t\t//Step 1: Read the inputs from the car rental agent",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a2339a34-3ebb-484f-b231-5bc9e6d8a307",
+      "number" : 5,
+      "content" : "\t\tScanner scan = new Scanner(System.in);",
+      "commentList" : [ "We need to read and process the values that the car rental agent enters. To read the input values from the car rental agent, we need to define a Scanner object.", "We can create a Scanner object using the operator new, as shown in this statement. The System.in object represents the standard input stream, which by default is the keyboard. It tells the java compiler that the input will be provided through keyboard." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0008532c-2d4c-4f0e-84f8-46f797d1cf0b",
+      "number" : 6,
+      "content" : "\t\tSystem.out.println(\"Enter the customer's age:\");",
+      "commentList" : [ "We prompt the car rental agent to enter the customer's age in years." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "892eac7c-ba93-44ba-9baa-e685bb87b63c",
+      "number" : 7,
+      "content" : "\t\tint age = scan.nextInt();",
+      "commentList" : [ "We need to read the customer's age that the car rental agent enters and store it in a variable. We read the customer's age by calling the nextInt() method because this input is an integer.", "Note that if the car rental agent provides a non-integer number, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., int." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0b93bd5f-f072-4e60-8b70-33fe1e87e7cc",
+      "number" : 8,
+      "content" : "\t\tSystem.out.println(\"Enter whether the customer has driver's license (true or false):\");",
+      "commentList" : [ "We prompt the car rental agent to enter whether the customer has driver's license." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d44247e8-e46f-47f2-968b-704bce148bb0",
+      "number" : 9,
+      "content" : "\t\tboolean hasLicense = scan.nextBoolean();\t\t\t",
+      "commentList" : [ "We need to read whether the customer has driver's license and store it in a variable. We read whether the customer has driver's license by calling the nextBoolean() method because this input is a boolean. The variable hasLicense is true when the customer has driver's license, and false otherwise.", "Note that if the car rental agent provides a non-boolean value, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., boolean." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5eba5afb-d0c1-4933-b649-d00fc0f407b6",
+      "number" : 10,
+      "content" : "\t\tscan.close();",
+      "commentList" : [ "We close the scanner as we do not want to process any input from the car rental agent in the rest of the program." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "09ff2060-ec5d-4620-8113-0e9d6ff5d275",
+      "number" : 11,
+      "content" : "\t\t//Step 2: Write the boolean expression to determine whether a customer could rent a car",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e509ef3c-a709-4afa-bb3f-cf6f14d73bea",
+      "number" : 12,
+      "content" : "\t\tboolean canRentCar = age >= 21 && hasLicense;",
+      "commentList" : [ "We need two conditions to determine whether the customer could rent a car. We use the && operator (called and) to combine the two conditions. The first condition is to test if the customer is 21 years of age or older and the second condition is to test if the customer has driver's license.", "Note that the && operator yields the result true if both conditions are true." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "54ca57fa-bdb5-483c-bcf4-ebcfdd8c7a8f",
+      "number" : 13,
+      "content" : "\t\tSystem.out.println(canRentCar);",
+      "commentList" : [ "This statement prints true/false depending on whether the customer could rent a car. The printed value is followed by an end-of-line character in the end." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "180478f0-34ca-47bc-825f-950def0a8e64",
+      "number" : 14,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "1d23d7c2-03ab-4289-8760-e461073eec90",
+      "number" : 15,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "a7d09e47-51a9-4c86-b1b5-a6772e1c1e86",
+      "line" : {
+        "id" : "e31df5e0-caa8-45e9-939b-ab7100b42907",
+        "number" : 0,
+        "content" : "boolean canRentCar = age > 21 && hasLicense;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "30e8b3ab-35f3-4406-a5a9-8d4c4ba98080",
+      "line" : {
+        "id" : "d2e158f3-0ee3-4162-a602-776eef5e337e",
+        "number" : 0,
+        "content" : "boolean canRentCar = age > 21 && !hasLicense;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "b23853cd-5c9d-4e13-b643-f01a1ba726ca",
+      "line" : {
+        "id" : "7476fddc-df26-4e2a-8570-0941edc8a683",
+        "number" : 0,
+        "content" : "boolean canRentCar = (age > 21) || !hasLicense;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "1fcbe339-f27e-4606-acba-65bf2cbc0b60",
+      "line" : {
+        "id" : "175e31d5-89e9-46e4-be8d-09f1cc73c1f5",
+        "number" : 0,
+        "content" : "boolean canRentCar = !(age >= 21) || !hasLicense;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "0da7ff4b-5e83-4a46-8536-078dcb93643d",
+      "line" : {
+        "id" : "e509ef3c-a709-4afa-bb3f-cf6f14d73bea",
+        "number" : 12,
+        "content" : "\t\tboolean canRentCar = age >= 21 && hasLicense;",
+        "commentList" : [ "We need two conditions to determine whether the customer could rent a car. We use the && operator (called and) to combine the two conditions. The first condition is to test if the customer is 21 years of age or older and the second condition is to test if the customer has driver's license.", "Note that the && operator yields the result true if both conditions are true." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need two conditions to determine whether the customer could rent a car. We use the && operator (called and) to combine the two conditions. The first condition is to test if the customer is 21 years of age or older and the second condition is to test if the customer has driver's license.", "Note that the && operator yields the result true if both conditions are true." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "7b1655f9-1ef3-4ea4-a118-505913c96245",
+    "name" : "Determining When a Customer Could Rent a Car (Case 2)",
+    "order" : 1,
+    "language" : "JAVA",
+    "activityName" : "booleans.rent_car",
+    "fileName" : "JRentCar2.java",
+    "goalDescription" : "Construct a program that determines whether a customer could rent a car based on the inputs that it receives from the car rental agent. Rental cars are available to licensed drivers of 21 years of age or over who have not had a car accident.",
+    "correctOutput" : "Enter the customer's age:\nEnter whether the customer has driver's license (true or false):\nEnter whether the customer has had an accident (true or false):\ntrue\n",
+    "userInputList" : [ "21", "true", "false" ],
+    "userInput" : "21 true false",
+    "lineList" : [ {
+      "id" : "1c23d736-9bc3-459b-bf72-d8b4fa6ed12b",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "720db1b5-9118-4e76-91d0-befde3887cd4",
+      "number" : 2,
+      "content" : "public class JRentCar2 {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "26dc1ab0-2b98-4f9f-904f-09ea54d3c04b",
+      "number" : 3,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "1313edd2-343b-4b92-9a40-56cc6cb9763d",
+      "number" : 4,
+      "content" : "\t\t//Step 1: Read the inputs from the car rental agent",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "33102f46-6451-423c-9b3e-7c90e8c38cfa",
+      "number" : 5,
+      "content" : "\t\tScanner scan = new Scanner(System.in);",
+      "commentList" : [ "We need to read and process the values that the car rental agent enters. To read the input values from the car rental agent, we need to define a Scanner object.", "We can create a Scanner object using the operator new, as shown in this statement. The System.in object represents the standard input stream, which by default is the keyboard. It tells the java compiler that the input will be provided through keyboard." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f240be45-4f14-4921-9964-61b24354f27d",
+      "number" : 6,
+      "content" : "\t\tSystem.out.println(\"Enter the customer's age:\");",
+      "commentList" : [ "We prompt the car rental agent to enter the customer's age in years." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "447c7dc6-b140-458f-8d3d-1f111df6effb",
+      "number" : 7,
+      "content" : "\t\tint age = scan.nextInt();",
+      "commentList" : [ "We need to read the customer's age that the car rental agent enters and store it in a variable. We read the customer's age by calling the nextInt() method because this input is an integer.", "Note that if the car rental agent provides a non-integer number, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., int." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "28a6bbf2-18b0-4834-8c50-71ddba448f88",
+      "number" : 8,
+      "content" : "\t\tSystem.out.println(\"Enter whether the customer has driver's license (true or false):\");",
+      "commentList" : [ "We prompt the car rental agent to enter whether the customer has driver's license." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0f1bead2-467a-4e34-a0c7-762bf73899e6",
+      "number" : 9,
+      "content" : "\t\tboolean hasLicense = scan.nextBoolean();\t",
+      "commentList" : [ "We need to read whether the customer has driver's license and store it in a variable. We read whether the customer has driver's license by calling the nextBoolean() method because this input is a boolean. The variable hasLicense is true when the customer has driver's license, and false otherwise.", "Note that if the car rental agent provides a non-boolean value, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., boolean." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "52f690c5-04e7-49fa-931d-d711e79b821b",
+      "number" : 10,
+      "content" : "\t\tSystem.out.println(\"Enter whether the customer has had an accident (true or false):\");",
+      "commentList" : [ "We prompt the car rental agent to enter whether the customer has had an accident." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a740fcc2-d92a-488f-86d3-64fb95cf5233",
+      "number" : 11,
+      "content" : "\t\tboolean hadAccidents = scan.nextBoolean();\t\t",
+      "commentList" : [ "We need to read whether the customer has had an accident and store it in a variable. We read whether the customer has had an accident by calling the nextBoolean() method because this input is a boolean. The variable hadAccidents is true when the customer has had an accident, and false otherwise.", "Note that if the car rental agent provides a non-boolean value, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., boolean." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c090aaf8-0c21-4928-86e6-fe187eec8965",
+      "number" : 12,
+      "content" : "\t\tscan.close();",
+      "commentList" : [ "We close the scanner as we do not want to process any input from the car rental agent in the rest of the program." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "db2753f6-f41c-4c2c-831d-34fcd4a3a09f",
+      "number" : 13,
+      "content" : "\t\t//Step 2: Write the boolean expression to determine whether a customer could rent a car",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ef6adc1b-e095-4cec-a079-98f77626b675",
+      "number" : 14,
+      "content" : "\t\tboolean canRentCar = age >= 21 && hasLicense && !hadAccidents;",
+      "commentList" : [ "We need three conditions to determine whether the customer could rent a car. We use the && operator (called and) to combine these conditions. The first condition is to test if the customer is 21 years of age or older, the second condition is to test if the customer has driver's license, and the third condition is to test if the customer has not had an accident.", "We could check whether the customer has not had an accident by inverting the condition that tests whether the customer has had an accident. We invert the condition by using ! (not) operator.", "Note that the && operator yields the result true if both conditions are true. Also note that the ! operator takes a single condition and evaluates to true if that condition is false and to false if the condition is true. " ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d10e3f9a-d4ef-4d5a-8b6a-7b352a99e6c0",
+      "number" : 15,
+      "content" : "\t\tSystem.out.println(canRentCar);",
+      "commentList" : [ "This statement prints true/false depending on whether the customer could rent a car. The printed value is followed by an end-of-line character in the end." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1d98a4be-eaeb-4325-a8f7-2156fa63e831",
+      "number" : 16,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e200b6e1-bdf7-47a6-84cc-f04d7b765fec",
+      "number" : 17,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "8292eb9e-dddd-4a31-a735-57f2c680fb55",
+      "line" : {
+        "id" : "dce61e13-7182-40df-8e1d-1678eae5cdf4",
+        "number" : 0,
+        "content" : "boolean canRentCar = age > 21 && hasLicense && !hadAccidents;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "78b5e8ac-7269-4ebe-9e7b-ad449e6fc796",
+      "line" : {
+        "id" : "854d34fb-a09c-4ca4-a984-3e6501448d2d",
+        "number" : 0,
+        "content" : "boolean canRentCar = age >= 21 && !hasLicense && !hadAccidents;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "9fe2c79d-2dfd-45c8-b56b-e7f038008f97",
+      "line" : {
+        "id" : "af1a9873-6508-4854-b649-16167ae68cc5",
+        "number" : 0,
+        "content" : "boolean canRentCar = age >= 21 && !hasLicense && hadAccidents;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "63945604-26ef-4619-9975-fdca3e162af7",
+      "line" : {
+        "id" : "1711dad3-45d6-4eea-be9d-e7159b99dc0e",
+        "number" : 0,
+        "content" : "boolean canRentCar = age > 21 || hasLicense && hadAccidents;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "e3cf1151-1f26-4514-86b7-964985c32f93",
+      "line" : {
+        "id" : "ef6adc1b-e095-4cec-a079-98f77626b675",
+        "number" : 14,
+        "content" : "\t\tboolean canRentCar = age >= 21 && hasLicense && !hadAccidents;",
+        "commentList" : [ "We need three conditions to determine whether the customer could rent a car. We use the && operator (called and) to combine these conditions. The first condition is to test if the customer is 21 years of age or older, the second condition is to test if the customer has driver's license, and the third condition is to test if the customer has not had an accident.", "We could check whether the customer has not had an accident by inverting the condition that tests whether the customer has had an accident. We invert the condition by using ! (not) operator.", "Note that the && operator yields the result true if both conditions are true. Also note that the ! operator takes a single condition and evaluates to true if that condition is false and to false if the condition is true. " ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need three conditions to determine whether the customer could rent a car. We use the && operator (called and) to combine these conditions. The first condition is to test if the customer is 21 years of age or older, the second condition is to test if the customer has driver's license, and the third condition is to test if the customer has not had an accident.", "We could check whether the customer has not had an accident by inverting the condition that tests whether the customer has had an accident. We invert the condition by using ! (not) operator.", "Note that the && operator yields the result true if both conditions are true. Also note that the ! operator takes a single condition and evaluates to true if that condition is false and to false if the condition is true. " ]
+    } ],
+    "alternatives" : [ {
+      "id" : "95960065-bd51-4252-9679-8cae60f2ed05",
+      "alternativeTileIds" : "af1a9873-6508-4854-b649-16167ae68cc5",
+      "output" : "Enter the customer's age:\nEnter whether the customer has driver's license (true or false):\nEnter whether the customer has had an accident (true or false):\nfalse\n",
+      "userInput" : "21 true false"
+    }, {
+      "id" : "8f533ea3-159f-4303-97ee-825343a22e83",
+      "alternativeTileIds" : "854d34fb-a09c-4ca4-a984-3e6501448d2d",
+      "output" : "Enter the customer's age:\nEnter whether the customer has driver's license (true or false):\nEnter whether the customer has had an accident (true or false):\nfalse\n",
+      "userInput" : "21 true false"
+    }, {
+      "id" : "4c32863a-5b21-49d8-8552-c97c12cea1ee",
+      "alternativeTileIds" : "1711dad3-45d6-4eea-be9d-e7159b99dc0e",
+      "output" : "Enter the customer's age:\nEnter whether the customer has driver's license (true or false):\nEnter whether the customer has had an accident (true or false):\nfalse\n",
+      "userInput" : "21 true false"
+    }, {
+      "id" : "4a309a1c-6740-4ca2-bac0-51d7ec6c487b",
+      "alternativeTileIds" : "dce61e13-7182-40df-8e1d-1678eae5cdf4",
+      "output" : "Enter the customer's age:\nEnter whether the customer has driver's license (true or false):\nEnter whether the customer has had an accident (true or false):\nfalse\n",
+      "userInput" : "21 true false"
+    } ],
+    "fullyWorkedOut" : false
+  }, {
+    "id" : "98abc899-5145-4d41-b32c-e8aa83b42f7d",
+    "name" : "Determining When a Customer Could Rent a Car (Case 3)",
+    "order" : 2,
+    "language" : "JAVA",
+    "activityName" : "booleans.rent_car",
+    "fileName" : "JRentCar3.java",
+    "goalDescription" : "Construct a program that determines whether a customer could rent a car based on the inputs that it receives from the car rental agent. Rental cars are available to licensed drivers who are either at least 21 years old or have a credit card with $10,000 or more of credit.",
+    "correctOutput" : "Enter the customer's age:\nEnter whether the customer has driver's license (true or false):\nEnter the customer's credit amount:\ntrue\n",
+    "userInputList" : [ "20", "true", "10000" ],
+    "userInput" : "20 true 10000",
+    "lineList" : [ {
+      "id" : "a78d4e36-9e8d-4a18-bde2-d0b31d35f9f9",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "5c76b4af-aa71-4313-a170-8ad49b672e18",
+      "number" : 2,
+      "content" : "public class JRentCar3 {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "71fd8bbd-33c1-432d-90c1-e89c145fcb90",
+      "number" : 3,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "57892589-9750-4366-8bf1-7d8380074212",
+      "number" : 4,
+      "content" : "\t\t//Step 1: Read the inputs from the car rental agent",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "eeee1b08-495c-4919-8b4c-d9f6c384f1fe",
+      "number" : 5,
+      "content" : "\t\tScanner scan = new Scanner(System.in);",
+      "commentList" : [ "We need to read and process the values that the car rental agent enters. To read the input values from the car rental agent, we need to define a Scanner object.", "We can create a Scanner object using the operator new, as shown in this statement. The System.in object represents the standard input stream, which by default is the keyboard. It tells the java compiler that the input will be provided through keyboard." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1a6f5978-d672-412b-8cdf-8317aad8fef5",
+      "number" : 6,
+      "content" : "\t\tSystem.out.println(\"Enter the customer's age:\");",
+      "commentList" : [ "We prompt the car rental agent to enter the customer's age in years." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ff8844da-89af-481e-bc6f-68f31eb4d769",
+      "number" : 7,
+      "content" : "\t\tint age = scan.nextInt();",
+      "commentList" : [ "We need to read the customer's age that the car rental agent enters and store it in a variable. We read the customer's age by calling the nextInt() method because this input is an integer.", "Note that if the car rental agent provides a non-integer number, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., int." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ccbaaeb3-7579-4408-b8e4-536e9b1bc29f",
+      "number" : 8,
+      "content" : "\t\tSystem.out.println(\"Enter whether the customer has driver's license (true or false):\");",
+      "commentList" : [ "We prompt the car rental agent to enter whether the customer has driver's license." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e56e02b5-16c1-4af7-9adf-835a0ad3ba40",
+      "number" : 9,
+      "content" : "\t\tboolean hasLicense = scan.nextBoolean();\t\t",
+      "commentList" : [ "We need to read whether the customer has driver's license and store it in a variable. We read whether the customer has driver's license by calling the nextBoolean() method because this input is a boolean. The variable hasLicense is true when the customer has driver's license, and false otherwise.", "Note that if the car rental agent provides a non-boolean value, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., boolean." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "63cbf930-4615-4364-be0e-8c723933eea3",
+      "number" : 10,
+      "content" : "\t\tSystem.out.println(\"Enter the customer's credit amount:\");",
+      "commentList" : [ "We prompt the car rental agent to enter the customer's credit amount." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ff809f70-d173-4324-a960-f4d0dfa9fd53",
+      "number" : 11,
+      "content" : "\t\tint credit = scan.nextInt();",
+      "commentList" : [ "We need to read the customer's credit amount that the car rental agent enters and store it in a variable. We read the customer's credit amount by calling the nextInt() method because this input is an integer.", "Note that if the car rental agent provides a non-integer number, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., int." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9cb0b1f2-8c5b-4925-9910-17cb394cb43f",
+      "number" : 12,
+      "content" : "\t\tscan.close();",
+      "commentList" : [ "We close the scanner as we do not want to process any input from the car rental agent in the rest of the program." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "88bfe619-6bfc-43e4-8663-1bc380e99dd5",
+      "number" : 13,
+      "content" : "\t\t//Step 2: Write the boolean expression to determine whether a customer could rent a car",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3fe318c3-6fc7-4bba-8339-741f8e55bb2a",
+      "number" : 14,
+      "content" : "\t\tboolean canRentCar = hasLicense && (age >= 21 || credit >= 10000);",
+      "commentList" : [ "We need two conditions to determine whether the customer could rent a car. We use the && (and) operator to combine these conditions. The first condition is to test if the user has driver's license. The second condition is to test if the user is at least 21 years old or have the minimum credit amount.", "The && operator yields the result true if both conditions are true while the || operator yields the result true if at least one of the conditions is true. " ],
+      "indentLevel" : 2
+    }, {
+      "id" : "07f6ac28-51e9-44e4-b67b-79d7a785c96f",
+      "number" : 15,
+      "content" : "\t\tSystem.out.println(canRentCar);",
+      "commentList" : [ "This statement prints true/false depending on whether the customer could rent a car. The printed value is followed by an end-of-line character in the end." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "cf3f4a34-ab66-439c-9524-39a34a139d2d",
+      "number" : 16,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "6ca9764e-907c-4e54-8199-be4e7a5823c5",
+      "number" : 17,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "3e2f96c2-cf9b-45e3-a213-ae521d5e4399",
+      "line" : {
+        "id" : "f7f9428d-7a69-4d1d-9723-46f4fe2b8149",
+        "number" : 0,
+        "content" : "boolean canRentCar = hasLicense && !(age >= 21 || credit >= 10000);",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "10413d5f-1abf-4018-95f4-09d139d2d780",
+      "line" : {
+        "id" : "0ddf47da-bb0e-48d7-b7ea-421607c13498",
+        "number" : 0,
+        "content" : "boolean canRentCar = hasLicense && age >= 21 && credit >= 10000;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "bf885a95-f6be-4626-b48f-b3398627bda9",
+      "line" : {
+        "id" : "3d5b93a1-91f5-408f-8634-6ec12b7dbc48",
+        "number" : 0,
+        "content" : "boolean canRentCar = hasLicense && age >= 21 || credit > 10000;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "0bd7bb86-5c2e-417f-a28a-dc155d055dd9",
+      "line" : {
+        "id" : "c7ef1ac4-f7bf-48c9-8363-1e91c31605bf",
+        "number" : 0,
+        "content" : "boolean canRentCar = !hasLicense || age >= 21 || credit > 10000;",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "3c70320f-4bcc-4063-aacb-79a80652f61c",
+      "line" : {
+        "id" : "3fe318c3-6fc7-4bba-8339-741f8e55bb2a",
+        "number" : 14,
+        "content" : "\t\tboolean canRentCar = hasLicense && (age >= 21 || credit >= 10000);",
+        "commentList" : [ "We need two conditions to determine whether the customer could rent a car. We use the && (and) operator to combine these conditions. The first condition is to test if the user has driver's license. The second condition is to test if the user is at least 21 years old or have the minimum credit amount.", "The && operator yields the result true if both conditions are true while the || operator yields the result true if at least one of the conditions is true. " ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need two conditions to determine whether the customer could rent a car. We use the && (and) operator to combine these conditions. The first condition is to test if the user has driver's license. The second condition is to test if the user is at least 21 years old or have the minimum credit amount.", "The && operator yields the result true if both conditions are true while the || operator yields the result true if at least one of the conditions is true. " ]
+    } ],
+    "alternatives" : [ {
+      "id" : "8f8f3c4b-7d52-4d06-b9e2-523e375a210c",
+      "alternativeTileIds" : "f7f9428d-7a69-4d1d-9723-46f4fe2b8149",
+      "output" : "Enter the customer's age:\nEnter whether the customer has driver's license (true or false):\nEnter the customer's credit amount:\nfalse\n",
+      "userInput" : "20 true 10000"
+    }, {
+      "id" : "e8e26e4a-8a19-4e25-94da-8c17a1870302",
+      "alternativeTileIds" : "c7ef1ac4-f7bf-48c9-8363-1e91c31605bf",
+      "output" : "Enter the customer's age:\nEnter whether the customer has driver's license (true or false):\nEnter the customer's credit amount:\nfalse\n",
+      "userInput" : "20 true 10000"
+    }, {
+      "id" : "e7332e96-ca5d-4c6f-bdb7-cf9f45ffcce8",
+      "alternativeTileIds" : "3d5b93a1-91f5-408f-8634-6ec12b7dbc48",
+      "output" : "Enter the customer's age:\nEnter whether the customer has driver's license (true or false):\nEnter the customer's credit amount:\nfalse\n",
+      "userInput" : "20 true 10000"
+    }, {
+      "id" : "f8f5e27d-b934-4a21-ac37-44fe41be1836",
+      "alternativeTileIds" : "0ddf47da-bb0e-48d7-b7ea-421607c13498",
+      "output" : "Enter the customer's age:\nEnter whether the customer has driver's license (true or false):\nEnter the customer's credit amount:\nfalse\n",
+      "userInput" : "20 true 10000"
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

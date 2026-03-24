@@ -1,0 +1,1667 @@
+{
+  "id" : "84e22bcf-9aec-4581-ba1b-83a303e48b3a",
+  "language" : "PYTHON",
+  "activityName" : "objects_classes_loan",
+  "activityGoals" : [ {
+    "id" : "5278209a-7c26-4b1d-9b0e-5a9740ce690c",
+    "name" : "The Class for Representing a Loan (Case 1)",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "objects_classes_loan",
+    "fileName" : "py_loan1.py",
+    "goalDescription" : "Construct a class that represents a loan. This class should contain data representing the interest rate, loan amount, and the length of loan period (in years); all of which could be accessed or changed only through the getter and setter methods. An instance of the class should be created by specifying annual interest rate, length of loan period, and loan amount.\\nThe other method of the this class should calculate the amount of monthly payments on the loan.",
+    "correctOutput" : "Enter the annual interest rate: \nEnter the number of years for the loan period: \nEnter the loan amount: \nThe monthly payment for the loan is: 17.97 ",
+    "userInputList" : [ "0.03", "5", "1000" ],
+    "userInput" : "0.03 5 1000",
+    "lineList" : [ {
+      "id" : "65ccf764-5ab2-4e1c-88ff-49459f48a90c",
+      "number" : 1,
+      "content" : "#Step 1: Define the class",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "783f03db-53df-48ec-bc93-4f66e45fe6c0",
+      "number" : 2,
+      "content" : "class Loan1 :",
+      "commentList" : [ "We define the class Loan1 to represent a loan with a service for calculating monthly payments." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0462ae04-f412-482d-8122-e9cbcfaf7be5",
+      "number" : 3,
+      "content" : "    #Step 1.1: Initialize the loan with the specified values ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "5139a1d9-25a0-4e16-9cb1-0392da120514",
+      "number" : 4,
+      "content" : "    def __init__(self, annual_interest_rate, number_of_years, loan_amount) :",
+      "commentList" : [ "To specify the initial values for the loan, we need to have an __init__ method in the class Loan1 that accepts initial values for the loan's properties. The __init__ accepts the annual interest rate for the loan, the number of years for the loan period, and the loan amount and stores them into the new Loan1 object’s annual_interest_rate, number_of_years, and loan_amount, respectively.", "The __init__ method is run automatically by Python each time an instance is created. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, the last three parameters must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d5b5fa4c-dcab-4199-b510-58dbf8c35ca2",
+      "number" : 5,
+      "content" : "        self.__annual_interest_rate = annual_interest_rate",
+      "commentList" : [ "This statement sets instance attribute annual_interest_rate to the first parameter value (annual_interest_rate).<br>self is the instance of the class and self.__annual_interest_rate is the loan's annual interest rate. We start the attribute name by two underscore to prevent accessing the attribute directly from outside of the class." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "fffd1bbb-9640-45b1-b684-4f46bd0c8001",
+      "number" : 6,
+      "content" : "        self.__number_of_years = number_of_years",
+      "commentList" : [ "This statement sets instance attribute number_of_years to the second parameter value (number_of_years).<br>self is the instance of the class and self.__number_of_years is the length of the loan period in years. We start the attribute name by two underscore to prevent accessing the attribute directly from outside of the class." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "fcdb5668-f8ba-4e75-b2c2-964f6a1fe9ed",
+      "number" : 7,
+      "content" : "        self.__loan_amount = loan_amount",
+      "commentList" : [ "This statement sets instance attribute loan_amount to the third parameter value (loan_amount). <br>self is the instance of the class and self.__loan_amount is the amount of the loan. We start the attribute name by two underscore to prevent accessing the attribute directly from outside of the class." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "fc914446-2973-4e4f-9393-ff8de55c4831",
+      "number" : 8,
+      "content" : "    #Step 1.2: Define the method that calculates the amount of monthly payments on the loan",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "eb50ea23-e4eb-4c8d-b780-5874c4c008e6",
+      "number" : 9,
+      "content" : "    def get_monthly_payment(self) :",
+      "commentList" : [ "This method calculates and returns the amount of monthly payments on the loan. Note that the first argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "3d3ffe51-c742-4a17-a649-039847c218ee",
+      "number" : 10,
+      "content" : "        monthly_interest_rate = self.__annual_interest_rate / 12",
+      "commentList" : [ "To calculate the amount of monthly payments on the loan, we need to know the monthly interest rate. We get the monthly interest rate of the loan by dividing the annual interest rate by the number of months in the year, i.e., 12.", "self is the instance of the class and self.__annual_interest_rate is the loan's annual interest rate. We start the attribute name by two underscore to prevent accessing the attribute directly from outside of the class." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4aa0ef0b-3beb-43d4-ab92-8452dd0d8103",
+      "number" : 11,
+      "content" : "        monthly_payment = self.__loan_amount * monthly_interest_rate / (1 -",
+      "commentList" : [ "The mathematical expression in this statement calculates the amount of the monthly payments on the loan. ", "self is the instance of the class, self.__loan_amount is the amount of loan, self.__number_of_years is the length of the loan period in years. We start the attribute name by two underscore to prevent accessing the attribute directly from outside of the class.", "Note that ** is the exponent operator that raises its left operand to the power of its right operand." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3e7781bb-0617-45af-b7d5-2d8ac2e8d96c",
+      "number" : 12,
+      "content" : "                (1 / (1 + monthly_interest_rate) ** (self.__number_of_years * 12) ))",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "74fba802-0549-42a7-9b4f-6b72067a711a",
+      "number" : 13,
+      "content" : "        return monthly_payment    ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1a73b210-7131-4570-ba20-112dd53b03bd",
+      "number" : 14,
+      "content" : "    #Step 1.3: Define the methods to get/set the properties of the loan",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "41c84bca-7e52-4f58-b694-617c6ab24ea5",
+      "number" : 15,
+      "content" : "    def get_annual_interest_rate(self) :",
+      "commentList" : [ "This method returns the annual interest rate of this loan. Note that the first argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "64330263-968b-444e-bed2-7fee9b7a004b",
+      "number" : 16,
+      "content" : "        return self.__annual_interest_rate",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5fe52364-05b6-4306-9e8c-1dfb42466120",
+      "number" : 17,
+      "content" : "    def set_annual_interest_rate(self, annual_interest_rate) :",
+      "commentList" : [ "This method sets the annual interest of the loan to the value that is specified as the method's parameter. The first argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, only the last parameter (annual_interest_rate) must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "f3590eea-4ce5-4736-a1be-6d2db526b744",
+      "number" : 18,
+      "content" : "        self.__annual_interest_rate = annual_interest_rate",
+      "commentList" : [ "This statement sets the instance attribute annual_interest_rate to the given value.<br>self is the instance of the class and self.__annual_interest_rate is the loan's annual interest rate. We start the attribute name by two underscore to prevent accessing the attribute directly from outside of the class." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f303e68c-8d3d-4736-8ffb-1b8c51f3495b",
+      "number" : 19,
+      "content" : "    def get_number_of_years(self) :",
+      "commentList" : [ "This method returns the number of years for the loan period. Note that the first argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c8bbd0b2-1732-4426-a87e-2a2dbca00cbe",
+      "number" : 20,
+      "content" : "        return self.__number_of_years",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "31392d6e-3f1a-497e-a3bc-9c75d8ee7be9",
+      "number" : 21,
+      "content" : "    def set_number_of_years(self, number_of_years) :",
+      "commentList" : [ "This method sets the number of years for the loan period to the value that is specified as the method's parameter. The first argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, only the last parameter (number_of_years) must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "77caaaf2-446f-4114-a940-00b97b9be076",
+      "number" : 22,
+      "content" : "        self.__number_of_years = number_of_years",
+      "commentList" : [ "This statement sets the instance attribute number_of_years to the given value.<br>self is the instance of the class and self.__number_of_years is the length of the loan periods in years. We start the attribute name by two underscore to prevent accessing the attribute directly from outside of the class." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "97eecefe-cbe3-4af9-8bd0-b0e38ea09e5e",
+      "number" : 23,
+      "content" : "    def get_loan_amount(self) :",
+      "commentList" : [ "This method returns the loan amount. Note that the first argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "24688cb3-269b-4100-a07e-5df1a239d4b6",
+      "number" : 24,
+      "content" : "        return self.__loan_amount",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6bd9d06e-9819-485f-b745-fba354b22534",
+      "number" : 25,
+      "content" : "    def set_loan_amount(self, loan_amount) :",
+      "commentList" : [ "This method sets the loan amount to the value that is specified as the method's parameter. The first argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, only the last parameter (loan_amount) must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c3898d2a-56bb-43fa-9d24-56b4a3223bd5",
+      "number" : 26,
+      "content" : "        self.__loan_amount = loan_amount",
+      "commentList" : [ "This statement sets the instance attribute loan_amount to the given value.<br>self is the instance of the class and self.__loan_amount is the amount of the loan. We start the attribute name by two underscore to prevent accessing the attribute directly from outside of the class." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a8d70541-9f0f-46a3-a4aa-9efd8eed91d7",
+      "number" : 27,
+      "content" : "#Step 2: Test the class",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "18ece235-7899-4263-b25a-997e104c0354",
+      "number" : 28,
+      "content" : "annual_interest_rate = float(input(\"Enter the annual interest rate: \"))",
+      "commentList" : [ "We need to read the value that the user enters for the loan's annual interest rate. To read the user input from command line, we use the input() function. This statement prints a text on the screen \"Enter the annual interest rate: \", then reads the text entered by the user.<br><br>The value that will be read is a string and we need to convert it to a float. We convert the input string to its float representation by using the float() function.", "The conversion of the value from string to float can only be done if the string could be translated into a valid floating-point value. Also note that we do not necessarily have to store the returned value from the input function in a variable. We could use the input function call directly as the float function parameter." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "48c803e7-2c1e-4fe8-9c5f-79d3ad1888d0",
+      "number" : 29,
+      "content" : "number_of_years = int(input(\"Enter the number of years for the loan period: \"))",
+      "commentList" : [ "We need to read and process the value that the user enters for the length of the loan period. To read the user input from command line, we use the input() function. This statement prints a text on the screen \"Enter the number of years for the loan period: \", then reads the text entered by the user.<br><br>The value that will be read is a string and we need to convert it to an integer. We convert the input string to its integer representation by using the int() function.", "The conversion of the value from string to int can only be done if the string actually presents a number. Also note that we do not necessarily have to store the returned value from the input function in a variable. We could use the input function call directly as the int function parameter." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e92d667b-73c5-4017-9491-b5404b5a2de8",
+      "number" : 30,
+      "content" : "loan_amount = (float(input(\"Enter the loan amount: \")))",
+      "commentList" : [ "We need to read the value that the user enters for the loan amount. To read the user input from command line, we use the input() function. This statement prints a text on the screen \"Enter the loan amount: \", then reads the text entered by the user.<br><br>The value that will be read is a string and we need to convert it to a float. We convert the input string to its float representation by using the float() function.", "The conversion of the value from string to float can only be done if the string could be translated into a valid floating-point value. Also note that we do not necessarily have to store the returned value from the input function in a variable. We could use the input function call directly as the float function parameter." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "5eb8f85a-ae5b-4b23-9603-0d6c3425b49a",
+      "number" : 31,
+      "content" : "loan1 = Loan1(annual_interest_rate, number_of_years, loan_amount)",
+      "commentList" : [ "We create an instance of the class Loan1 to demonstrate the creation and use of Loan1 instances. This statement creates a Loan1 object with the specified annual interest rate, number of years for the loan period, and loan amount.", "Note that we can create a Loan1  object with the specified annual interest rate, number of years for the loan period, and loan amount only when we have a __init__ method in the Loan1 class that accepts these parameters in the order that they are specified." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2d9e3d7b-f2fa-41ef-94c3-2c8ae6310d7d",
+      "number" : 32,
+      "content" : "print(\"The monthly payment for the loan is: {:.2f} \".format(loan1.get_monthly_payment()))",
+      "commentList" : [ "This statement prints the monthly payments on the loan. We get the amount of monthly payments by invoking the method get_monthly_payment of loan. Note that loan1 is the implied subject (instance) passed to self in both methods.<br>{:.2f} prints the amount of monthly payments with two decimal digits.", "Note that we do not necessarily have to store the returned value from the invoked method in a variable. We could use the returned value directly in the format method.", "The format function returns the result of replacing each {…} placeholder in the template string with its corresponding argument passed to the format function. Anything else, which is not contained in curly braces will be literally printed, i.e. without any changes.", "The format specification inside a pair of curly braces starts with a : and followed by the text that specifies the data type. The data type f requires a floating-point argument. An error will occur if the argument is not the expected data type." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "3e29ed90-889e-47c3-97d1-fe8956ca0e26",
+      "line" : {
+        "id" : "6193eddb-d8aa-40c0-9188-c96f78e5df30",
+        "number" : 0,
+        "content" : "def __init__(annual_interest_rate, number_of_years) :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "7cfb1b9b-7a7b-470f-9c8b-006ec98b9e8a",
+      "line" : {
+        "id" : "7243ce2c-b9c5-4c20-82e6-66b45ed85e9f",
+        "number" : 0,
+        "content" : "def __init__(annual_interest_rate, loan_amount) :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "8fee1723-b175-4521-ade1-b1bdc918b68c",
+      "line" : {
+        "id" : "1898c3cf-b063-4ee9-8831-b0098dc71c4c",
+        "number" : 0,
+        "content" : "def __init__(self) :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "d4df5caf-a868-4089-a280-840d8375c6ea",
+      "line" : {
+        "id" : "aef95088-8250-4243-b82e-ed47b32c324e",
+        "number" : 0,
+        "content" : "self.loan_amount = loan_amount",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "9b919b1a-2745-4fc9-a121-611194b24503",
+      "line" : {
+        "id" : "82278fce-f33c-461b-9239-86dafdbf5875",
+        "number" : 0,
+        "content" : "self.number_of_years = number_of_years",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "31e78176-085a-4d15-a2e8-8843c192a761",
+      "line" : {
+        "id" : "a4d48282-1130-4b0f-8bf9-62f5ffacd8b4",
+        "number" : 0,
+        "content" : "self.annual_interest_rate = annual_interest_rate",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "4e5e87e0-4b3b-4ec8-b759-a38d9583b30b",
+      "line" : {
+        "id" : "5139a1d9-25a0-4e16-9cb1-0392da120514",
+        "number" : 4,
+        "content" : "    def __init__(self, annual_interest_rate, number_of_years, loan_amount) :",
+        "commentList" : [ "To specify the initial values for the loan, we need to have an __init__ method in the class Loan1 that accepts initial values for the loan's properties. The __init__ accepts the annual interest rate for the loan, the number of years for the loan period, and the loan amount and stores them into the new Loan1 object’s annual_interest_rate, number_of_years, and loan_amount, respectively.", "The __init__ method is run automatically by Python each time an instance is created. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, the last three parameters must be passed to the method." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "The __init__ method is run automatically by Python each time an instance is created. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, the last three parameters must be passed to the method." ]
+    }, {
+      "id" : "21655e24-e35a-4e86-8b44-1d94696e16e4",
+      "line" : {
+        "id" : "d5b5fa4c-dcab-4199-b510-58dbf8c35ca2",
+        "number" : 5,
+        "content" : "        self.__annual_interest_rate = annual_interest_rate",
+        "commentList" : [ "This statement sets instance attribute annual_interest_rate to the first parameter value (annual_interest_rate).<br>self is the instance of the class and self.__annual_interest_rate is the loan's annual interest rate. We start the attribute name by two underscore to prevent accessing the attribute directly from outside of the class." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "This statement sets instance attribute annual_interest_rate to the first parameter value (annual_interest_rate).<br>self is the instance of the class and self.__annual_interest_rate is the loan's annual interest rate. We start the attribute name by two underscore to prevent accessing the attribute directly from outside of the class." ]
+    }, {
+      "id" : "a23c9ee6-041e-44d3-9103-46d0430ad210",
+      "line" : {
+        "id" : "fffd1bbb-9640-45b1-b684-4f46bd0c8001",
+        "number" : 6,
+        "content" : "        self.__number_of_years = number_of_years",
+        "commentList" : [ "This statement sets instance attribute number_of_years to the second parameter value (number_of_years).<br>self is the instance of the class and self.__number_of_years is the length of the loan period in years. We start the attribute name by two underscore to prevent accessing the attribute directly from outside of the class." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "This statement sets instance attribute number_of_years to the second parameter value (number_of_years).<br>self is the instance of the class and self.__number_of_years is the length of the loan period in years. We start the attribute name by two underscore to prevent accessing the attribute directly from outside of the class." ]
+    }, {
+      "id" : "b9f2b845-7620-442d-8cb2-0d332d6c66c9",
+      "line" : {
+        "id" : "fcdb5668-f8ba-4e75-b2c2-964f6a1fe9ed",
+        "number" : 7,
+        "content" : "        self.__loan_amount = loan_amount",
+        "commentList" : [ "This statement sets instance attribute loan_amount to the third parameter value (loan_amount). <br>self is the instance of the class and self.__loan_amount is the amount of the loan. We start the attribute name by two underscore to prevent accessing the attribute directly from outside of the class." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "This statement sets instance attribute loan_amount to the third parameter value (loan_amount). <br>self is the instance of the class and self.__loan_amount is the amount of the loan. We start the attribute name by two underscore to prevent accessing the attribute directly from outside of the class." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "07495695-d89f-427e-8e98-3f0dcd25659a",
+    "name" : "The Class for Representing a Loan (Case 2)",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "objects_classes_loan",
+    "fileName" : "py_loan2.py",
+    "goalDescription" : "Construct a class that represents a loan. This class should contain data representing the interest rate, loan amount, and the length of loan period (in years); all of which could be accessed or changed only through the getter and setter methods. An instance of the class should be created by specifying annual interest rate, length of loan period, and loan amount.\\nThe other methods of the this class should calculate the amount of monthly payments on the loan as well as the total payment.",
+    "correctOutput" : "Enter the annual interest rate: \nEnter the number of years for the loan period: \nEnter the loan amount: \nThe monthly payment for the loan is: 17.97 \nThe total payment for the loan is: 1078.12 ",
+    "userInputList" : [ "0.03", "5", "1000" ],
+    "userInput" : "0.03 5 1000",
+    "lineList" : [ {
+      "id" : "71047c61-f190-46e1-87c3-2f0570f26e7a",
+      "number" : 1,
+      "content" : "#Step 1: Define the class",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "fb1b934a-4a82-41ac-a954-959092cf1d4f",
+      "number" : 2,
+      "content" : "class Loan2 :",
+      "commentList" : [ "We define the class Loan2 to represent a loan with a service for calculating monthly and total payments." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0f3e9b41-e189-4e23-847b-62b0e7b936a9",
+      "number" : 3,
+      "content" : "    #Step 1.1: Initialize the loan with the specified values ",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "f057a79c-a701-4bd8-ae15-4e6efb5b6fdf",
+      "number" : 4,
+      "content" : "    def __init__(self, annual_interest_rate, number_of_years, loan_amount) :",
+      "commentList" : [ "To specify the initial values for the loan, we need to have an __init__ method in the class Loan2 that accepts initial values for the loan's properties. The __init__ accepts the annual interest rate for the loan, the number of years for the loan period, and the loan amount and stores them into the new Loan2 object’s annual_interest_rate, number_of_years, and loan_amount, respectively.", "The __init__ method is run automatically by Python each time an instance is created. The argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, the last three parameters must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "9b896bc0-50b4-40da-821c-7776a9a86f99",
+      "number" : 5,
+      "content" : "        self.__annual_interest_rate = annual_interest_rate",
+      "commentList" : [ "This statement sets instance attribute annual_interest_rate to the first parameter value (annual_interest_rate).<br>self is the instance of the class and self.__annual_interest_rate is the loan's annual interest rate. We start the attribute name by two underscore to prevent accessing the attribute directly from outside of the class." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f0655735-c8f6-48e7-9bb0-df7aee0faf0f",
+      "number" : 6,
+      "content" : "        self.__number_of_years = number_of_years",
+      "commentList" : [ "This statement sets instance attribute number_of_years to the second parameter value (number_of_years).<br>self is the instance of the class and self.__number_of_years is the length of the loan period in years. We start the attribute name by two underscore to prevent accessing the attribute directly from outside of the class." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "8b8ee6c5-3e90-4c0e-ac2c-aa2e0611d3c5",
+      "number" : 7,
+      "content" : "        self.__loan_amount = loan_amount",
+      "commentList" : [ "This statement sets instance attribute loan_amount to the third parameter value (loan_amount). <br>self is the instance of the class and self.__loan_amount is the amount of the loan. We start the attribute name by two underscore to prevent accessing the attribute directly from outside of the class." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d1ac7b0f-d42f-44b2-b9c8-49fa1cc484ff",
+      "number" : 8,
+      "content" : "    #Step 1.2: Define the method that calculates the amount of monthly payments on the loan",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "4ea2a493-30e5-4abc-b503-908a823ca6d4",
+      "number" : 9,
+      "content" : "    def get_monthly_payment(self) :",
+      "commentList" : [ "This method calculates and returns the amount of monthly payments on the loan. Note that the first argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "74cf7f9d-8077-4d8a-8cc8-0278d2c3d9bb",
+      "number" : 10,
+      "content" : "        monthly_interest_rate = self.__annual_interest_rate / 12",
+      "commentList" : [ "To calculate the amount of monthly payments on the loan, we need to know the monthly interest rate. We get the monthly interest rate of the loan by dividing the annual interest rate by the number of months in the year, i.e., 12.", "self is the instance of the class and self.__annual_interest_rate is the loan's annual interest rate. We start the attribute name by two underscore to prevent accessing the attribute directly from outside of the class." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "fcdeb2c4-7167-4fa5-9f56-a5660a6cfb0f",
+      "number" : 11,
+      "content" : "        monthly_payment = self.__loan_amount * monthly_interest_rate / (1 -",
+      "commentList" : [ "The mathematical expression in this statement calculates the amount of the monthly payments on the loan. ", "self is the instance of the class, self.__loan_amount is the amount of loan, self.__number_of_years is the length of the loan period in years. We start the attribute name by two underscore to prevent accessing the attribute directly from outside of the class.", "Note that ** is the exponent operator that raises its left operand to the power of its right operand." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e0beac40-fe53-45bb-9f62-c59208f39439",
+      "number" : 12,
+      "content" : "                (1 / (1 + monthly_interest_rate) ** (self.__number_of_years * 12) ))",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "7297e0c0-8efb-4ad4-b96d-7b9696e72931",
+      "number" : 13,
+      "content" : "        return monthly_payment    ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3e936da1-2998-4e7a-bb50-43f25cca2c63",
+      "number" : 14,
+      "content" : "    #Step 1.3: Define the method that calculates the amount of total payments on the loan",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "15426268-3dbd-410c-95fc-f687b009150a",
+      "number" : 15,
+      "content" : "    def get_total_payment(self) :",
+      "commentList" : [ "This method calculates and returns the total payment for the loan. Note that the first argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "24768965-709e-4e82-86a3-b7fe4e0881f6",
+      "number" : 16,
+      "content" : "        total_payment = self.get_monthly_payment() * self.__number_of_years * 12",
+      "commentList" : [ "We can calculate the total payment by multiplying the amount of monthly payments by the total months in the loan period.<br>self.__number_of_years * 12: gives us the number of months in the loan period.<br>self.get_monthly_payment(): gives us the monthly payment for the loan. Note that we need to use self. to call a method of the class from another method in the same class." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "cd71cbf0-608f-4e98-8ecb-1f2cdbe1e4ac",
+      "number" : 17,
+      "content" : "        return total_payment",
+      "commentList" : [ "This statement returns the total payment for the loan." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "956ef0da-8f60-4af1-9502-9802d8b25658",
+      "number" : 18,
+      "content" : "    #Step 1.4: Define the methods to get/set the properties of the loan",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "e1ac3309-0521-4170-9120-affedf365f8d",
+      "number" : 19,
+      "content" : "    def get_annual_interest_rate(self) :",
+      "commentList" : [ "This method returns the annual interest rate of this loan. Note that the first argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "97586f58-ab9a-487a-b197-c769c40dfa7c",
+      "number" : 20,
+      "content" : "        return self.__annual_interest_rate",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "29e0a4f9-021d-4cdf-bf52-a66641d115d9",
+      "number" : 21,
+      "content" : "    def set_annual_interest_rate(self, annual_interest_rate) :",
+      "commentList" : [ "This method sets the annual interest of the loan to the value that is specified as the method's parameter. The first argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, only the last parameter (annual_interest_rate) must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "fbebfd69-a8d2-4d27-89c6-631fd0390252",
+      "number" : 22,
+      "content" : "        self.__annual_interest_rate = annual_interest_rate",
+      "commentList" : [ "This statement sets the instance attribute annual_interest_rate to the given value.<br>self is the instance of the class and self.__annual_interest_rate is the loan's annual interest rate. We start the attribute name by two underscore to prevent accessing the attribute directly from outside of the class." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "da515b5a-8119-402f-831f-f2fab1dd06c5",
+      "number" : 23,
+      "content" : "    def get_number_of_years(self) :",
+      "commentList" : [ "This method returns the number of years for the loan period. Note that the first argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "6f61e49c-4a79-4331-80ff-f6d9593bdbd6",
+      "number" : 24,
+      "content" : "        return self.__number_of_years",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "cbd503f0-9fb1-4ca2-915c-9bdfef6fb486",
+      "number" : 25,
+      "content" : "    def set_number_of_years(self, number_of_years) :",
+      "commentList" : [ "This method sets the number of years for the loan period to the value that is specified as the method's parameter. The first argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, only the last parameter (number_of_years) must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b403f77b-7780-4d13-aa8f-8ee13236babf",
+      "number" : 26,
+      "content" : "        self.__number_of_years = number_of_years",
+      "commentList" : [ "This statement sets the instance attribute number_of_years to the given value.<br>self is the instance of the class and self.__number_of_years is the length of the loan periods in years. We start the attribute name by two underscore to prevent accessing the attribute directly from outside of the class." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "66292179-069e-4b2b-96a0-a9b3c8e6b24a",
+      "number" : 27,
+      "content" : "    def get_loan_amount(self) :",
+      "commentList" : [ "This method returns the loan amount. Note that the first argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "2aeae67c-5ff7-428f-bbcc-78c88d748497",
+      "number" : 28,
+      "content" : "        return self.__loan_amount",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "435f0919-3f9f-4db7-9c5d-0fe31c37eda1",
+      "number" : 29,
+      "content" : "    def set_loan_amount(self, loan_amount) :",
+      "commentList" : [ "This method sets the loan amount to the value that is specified as the method's parameter. The first argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Note that Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, only the last parameter (loan_amount) must be passed to the method." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "2d8e475a-8229-461c-89b3-2516057a5408",
+      "number" : 30,
+      "content" : "        self.__loan_amount = loan_amount",
+      "commentList" : [ "This statement sets the instance attribute loan_amount to the given value.<br>self is the instance of the class and self.__loan_amount is the amount of the loan. We start the attribute name by two underscore to prevent accessing the attribute directly from outside of the class." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d9efd80d-ee4c-4119-bfe5-18ddaae366cc",
+      "number" : 31,
+      "content" : "#Step 2: Test the class",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "87fe1da0-b573-4e55-af03-b372a5bf31d3",
+      "number" : 32,
+      "content" : "annual_interest_rate = float(input(\"Enter the annual interest rate: \"))",
+      "commentList" : [ "We need to read the value that the user enters for the loan's annual interest rate. To read the user input from command line, we use the input() function. This statement prints a text on the screen \"Enter the annual interest rate: \", then reads the text entered by the user.<br><br>The value that will be read is a string and we need to convert it to a float. We convert the input string to its float representation by using the float() function.", "The conversion of the value from string to float can only be done if the string could be translated into a valid floating-point value. Also note that we do not necessarily have to store the returned value from the input function in a variable. We could use the input function call directly as the float function parameter." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6484e5dc-cb68-41d3-aaa4-39c19166cd04",
+      "number" : 33,
+      "content" : "number_of_years = int(input(\"Enter the number of years for the loan period: \"))",
+      "commentList" : [ "We need to read and process the value that the user enters for the length of the loan period. To read the user input from command line, we use the input() function. This statement prints a text on the screen \"Enter the number of years for the loan period: \", then reads the text entered by the user.<br><br>The value that will be read is a string and we need to convert it to an integer. We convert the input string to its integer representation by using the int() function.", "The conversion of the value from string to int can only be done if the string actually presents a number. Also note that we do not necessarily have to store the returned value from the input function in a variable. We could use the input function call directly as the int function parameter." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "8e58c65c-caa9-43b8-88a8-2a4b14141632",
+      "number" : 34,
+      "content" : "loan_amount = (float(input(\"Enter the loan amount: \")))",
+      "commentList" : [ "We need to read the value that the user enters for the loan amount. To read the user input from command line, we use the input() function. This statement prints a text on the screen \"Enter the loan amount: \", then reads the text entered by the user.<br><br>The value that will be read is a string and we need to convert it to a float. We convert the input string to its float representation by using the float() function.", "The conversion of the value from string to float can only be done if the string could be translated into a valid floating-point value. Also note that we do not necessarily have to store the returned value from the input function in a variable. We could use the input function call directly as the float function parameter." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "618fc85e-eee1-4512-8e4e-25e944fd1e83",
+      "number" : 35,
+      "content" : "loan2 = Loan2(annual_interest_rate, number_of_years, loan_amount)",
+      "commentList" : [ "We create an instance of the class Loan2 to demonstrate the creation and use of Loan2 instances. This statement creates a Loan2 object with the specified annual interest rate, number of years for the loan period, and loan amount.", "Note that we can create a Loan2  object with the specified annual interest rate, number of years for the loan period, and loan amount only when we have a __init__ method in the Loan2 class that accepts these parameters in the order that they are specified." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f5a66007-f031-4501-ad54-f622c8fd7a0d",
+      "number" : 36,
+      "content" : "print(\"The monthly payment for the loan is: {:.2f} \".format(loan2.get_monthly_payment()))",
+      "commentList" : [ "This statement prints the monthly payments on the loan. We get the amount of monthly payments by invoking the method get_monthly_payment of loan. Note that loan2 is the implied subject (instance) passed to self in both methods.<br>{:.2f} prints the amount of monthly payments with two decimal digits.", "Note that we do not necessarily have to store the returned value from the invoked method in a variable. We could use the returned value directly in the format method.", "The format function returns the result of replacing each {…} placeholder in the template string with its corresponding argument passed to the format function. Anything else, which is not contained in curly braces will be literally printed, i.e. without any changes.", "The format specification inside a pair of curly braces starts with a : and followed by the text that specifies the data type. The data type f requires a floating-point argument. An error will occur if the argument is not the expected data type." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "72e8ada3-0a56-400f-8f76-6c6888c2a158",
+      "number" : 37,
+      "content" : "print(\"The total payment for the loan is: {:.2f} \".format(loan2.get_total_payment()))",
+      "commentList" : [ "This statement prints the total payments for the loan. We get the amount of total payments by invoking the method get_total_payment of loan. Note that loan2 is the implied subject (instance) passed to self in both methods.<br>{:.2f} prints the amount of total payments with two decimal digits.", "Note that we do not necessarily have to store the returned value from the invoked method in a variable. We could use the returned value directly in the format method.", "The format function returns the result of replacing each {…} placeholder in the template string with its corresponding argument passed to the format function. Anything else, which is not contained in curly braces will be literally printed, i.e. without any changes.", "The format specification inside a pair of curly braces starts with a : and followed by the text that specifies the data type. The data type f requires a floating-point argument. An error will occur if the argument is not the expected data type." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "b0d17e63-bd79-45ff-a07c-61c9244d098b",
+      "line" : {
+        "id" : "79e542da-8f1c-4b7c-9016-5c2f376728e4",
+        "number" : 0,
+        "content" : "total_payment = get_monthly_payment() * number_of_years * 12",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "19979e9a-262a-40eb-b438-d73bdf992576",
+      "line" : {
+        "id" : "9634373c-e53a-4fbb-a948-0b0d317acf4e",
+        "number" : 0,
+        "content" : "total_payment = Loan2.get_monthly_payment() * numberOfYears * 12",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "27a0843b-1196-4b50-b911-2b345abf6db7",
+      "line" : {
+        "id" : "6240b124-0a1f-4bde-935c-9bba5f563cce",
+        "number" : 0,
+        "content" : "total_payment = number_of_years * 12",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "c0ca66b2-12c6-4c59-bdd8-8a580d43eaee",
+      "line" : {
+        "id" : "8be8c7a7-face-403e-8af0-4386dd02418d",
+        "number" : 0,
+        "content" : "def get_total_payment() :",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "ab544e38-7ed6-4245-8226-eb79b4e76a47",
+      "line" : {
+        "id" : "15426268-3dbd-410c-95fc-f687b009150a",
+        "number" : 15,
+        "content" : "    def get_total_payment(self) :",
+        "commentList" : [ "This method calculates and returns the total payment for the loan. Note that the first argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class.", "Python automatically fills the first argument in with the instance object that is the implied subject of the method call. Therefore, when this method is invoked on an instance of the class, no parameter must be passed to the method." ],
+        "indentLevel" : 1
+      },
+      "helpList" : [ "This method calculates and returns the total payment for the loan. Note that the first argument (named self) is passed in automatically by the interpreter when the method is invoked on an instance of the class." ]
+    }, {
+      "id" : "ba3b322b-036c-4d2c-b421-5d9ea61903e1",
+      "line" : {
+        "id" : "24768965-709e-4e82-86a3-b7fe4e0881f6",
+        "number" : 16,
+        "content" : "        total_payment = self.get_monthly_payment() * self.__number_of_years * 12",
+        "commentList" : [ "We can calculate the total payment by multiplying the amount of monthly payments by the total months in the loan period.<br>self.__number_of_years * 12: gives us the number of months in the loan period.<br>self.get_monthly_payment(): gives us the monthly payment for the loan. Note that we need to use self. to call a method of the class from another method in the same class." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We can calculate the total payment by multiplying the amount of monthly payments by the total months in the loan period.<br>self.__number_of_years * 12: gives us the number of months in the loan period.<br>self.get_monthly_payment(): gives us the monthly payment for the loan. Note that we need to use self. to call a method of the class from another method in the same class." ]
+    }, {
+      "id" : "cb9a5517-7d75-42e3-8fbd-6d1831d65f8f",
+      "line" : {
+        "id" : "cd71cbf0-608f-4e98-8ecb-1f2cdbe1e4ac",
+        "number" : 17,
+        "content" : "        return total_payment",
+        "commentList" : [ "This statement returns the total payment for the loan." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "This statement returns the total payment for the loan." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "1cd8d3ab-d75b-49e9-b38c-7e42e6b77ecf",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "bb47d4e3-2576-4177-986f-9f3ebf61811c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "16ea2faf-ba34-4287-b15e-9f90796aad00",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "a268d4b4-a73e-481c-853c-55c9f328b23f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "93d41f24-0ed3-4b6f-b9ae-64ab0dd3efd3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "046d31b8-951d-45c1-b9aa-0bdbe112d5b1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "977a8963-9c2b-4ebb-8ce7-29c4659afc23",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "8c096224-6cce-4412-8d4c-b0b059b11392",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "da0a506f-a987-4db2-b1f0-af1cc6bb5a7c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "07d01e2e-e7a3-4417-a17a-2e256f3b35c5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "d8f7113e-a8ff-41cd-add7-58aa80ca3151",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "c9b76205-f46a-4e48-9724-d9fd75fb185d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "227be357-6f90-45d8-96f5-3a4d5a993436",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "40e20b84-9f7d-4160-a324-c967f166bfc7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "70041792-d43a-4999-a6d3-cf0177e2b95d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "1efe4333-8ad3-4187-a4b5-8e66172aa845",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "f33c8f8f-7f5a-4ae9-afc1-6dceb13e5c99",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "42c058f8-baf7-4153-ab4d-87ec7a8a0fbd",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "46baa26a-c55f-4429-9a64-507f3cc9c955",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "46920e46-c47e-41f4-9984-bcf895fbf3bc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "24495a7d-36fc-4772-996a-750c246be17a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "c3798cbb-0572-4e51-9fcc-aabaa1eaa734",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "326ba902-dcd9-4f76-ad67-49cce5ce2516",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "34eb4a79-0196-490e-a542-cb49ed4f813d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "1e51f3ef-a91c-496c-b200-51f2da265bf5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "0509694c-14fb-4bb0-8fbe-7ea5b3ade923",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "74d0b56e-6ec1-4124-bc09-a0f7838d2dbd",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "8b661b02-e994-42ee-8808-ceb19bdd5155",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "46ab0632-77f5-4d14-9398-fb1c89030a3e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "6bfe60d0-52d8-4820-a3bc-cdd41b88cccc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "69d1b69d-dde7-4e6c-be92-76e489b881dd",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "029bd128-fdba-49a1-b49d-da75388a7e01",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "55d26468-b360-421a-a7bf-6de15754e742",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "a0d11106-1b7e-4261-9629-3805b0579e16",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "7bd7c871-42e6-4f72-81eb-9b2f272c56e4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "260b9a8e-6d11-4da9-b89c-261c6877e0b9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "fa1b03c3-0ee0-4713-93a4-88f644c4a301",
+      "alternativeTileIds" : "15426268-3dbd-410c-95fc-f687b009150a,cd71cbf0-608f-4e98-8ecb-1f2cdbe1e4ac,24768965-709e-4e82-86a3-b7fe4e0881f6",
+      "output" : "Traceback (most recent call last):\n  File \"<string>\", line 37, in <module>\n  File \"<string>\", line 16, in get_total_payment\nUnboundLocalError: local variable 'total_payment' referenced before assignment",
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "f538298e-4228-403f-bb3c-db1afb289509",
+      "alternativeTileIds" : "cd71cbf0-608f-4e98-8ecb-1f2cdbe1e4ac,15426268-3dbd-410c-95fc-f687b009150a,24768965-709e-4e82-86a3-b7fe4e0881f6",
+      "output" : "Traceback (most recent call last):\n  File \"<string>\", line 37, in <module>\nTypeError: unsupported format string passed to NoneType.__format__",
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "64386110-0d73-4691-bea7-c93eb407bf7e",
+      "alternativeTileIds" : "cd71cbf0-608f-4e98-8ecb-1f2cdbe1e4ac,24768965-709e-4e82-86a3-b7fe4e0881f6,15426268-3dbd-410c-95fc-f687b009150a",
+      "output" : "  File \"<string>\", line 19\n    def get_annual_interest_rate(self) :\n      ^\nIndentationError: expected an indented block",
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "03244de6-32b4-4780-b266-fa3838b4a2c4",
+      "alternativeTileIds" : "24768965-709e-4e82-86a3-b7fe4e0881f6,cd71cbf0-608f-4e98-8ecb-1f2cdbe1e4ac,15426268-3dbd-410c-95fc-f687b009150a",
+      "output" : "  File \"<string>\", line 19\n    def get_annual_interest_rate(self) :\n      ^\nIndentationError: expected an indented block",
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "94409fd9-4873-4991-9f21-4e5c31e4e240",
+      "alternativeTileIds" : "24768965-709e-4e82-86a3-b7fe4e0881f6,15426268-3dbd-410c-95fc-f687b009150a,cd71cbf0-608f-4e98-8ecb-1f2cdbe1e4ac",
+      "output" : "Traceback (most recent call last):\n  File \"<string>\", line 37, in <module>\n  File \"<string>\", line 17, in get_total_payment\nNameError: name 'total_payment' is not defined",
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "93e00871-41ae-4483-b875-1634ffdbe31e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "a35e0c8a-e825-46f7-9c3f-89bb727489f6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "6f3b7547-c0f4-4ad1-8303-83b6b08e9317",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "eddfbbd8-8f60-421b-ba1a-26463016ffb5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "bc853b2c-6f7f-43a8-a45a-9541e31ba392",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "d56b7e55-b9e3-4793-b587-82b93a0c2678",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "10417112-8b57-49cd-b86e-413f13a4a228",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "1f4962b3-ea87-4715-9bea-40f81c0e5b68",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "f23fdf8c-bb44-466d-9aef-9728398b789f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "b8fb9f2e-7891-482b-8bbd-9e42a5b9ad2e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "c84aaf84-59d7-45ba-9e37-3b74354e218e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "ac05c4ec-1a5d-4201-af8e-e16f397c5264",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "db9486c1-b71f-4719-822c-13eb49cf57f7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "5195bf7a-7ff1-4900-926e-4d0b4aa41b01",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "7bbfe399-fb83-4d63-9f8e-7cce9e9ca3bd",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "346021c8-ff36-41b5-a167-ba419e972ecc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "c9936698-cba7-4090-a6e4-75bd1578ebca",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "17e86c86-a853-4054-badd-fb3598eb6125",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "efe1c9b3-6efe-4f81-b681-e68818a2fb31",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "cd3c6b08-bc24-4701-b76f-77fe552d596a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "64b03edb-1ea4-4a97-afe3-e0f8c52b3434",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "ee11c783-e378-439f-a2fb-59703bc280d1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "c67a1534-4ff7-4fc7-96b7-861821b8d4d3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "7deaa414-05dc-4c3d-bc95-cc3cbe01a46f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "0c995012-9a94-49bd-8fc6-5c1b0ea23ef0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "bbc888d8-80b6-40b3-9368-2ffdc8d867b8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "eb8e883b-a5cb-4541-970f-d90e87122b68",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "d3ae47dc-2178-4eae-9588-27dba7571746",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "1aed7c65-a3b0-457b-8b8f-99cff643e0d0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "79d17503-178f-4722-8bc2-8edf18261d81",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "2cb1e059-349d-4379-96b6-2a217e59af3a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "6531a926-082c-4326-a97d-44ad099dcd08",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "c0293cf9-0be4-49cf-808d-cd40a570e60e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "889016e8-b45f-454a-ba82-d1f438f7dd80",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "bb30303f-de17-44ad-be02-a0cda64f5ca0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "e728a22e-b978-4010-801e-8e3cc7666f2e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "512faa53-3a98-48ff-9710-741b1358a3ed",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "4f4d45f7-1ad0-4eef-9f9d-7d01d3f1a9d3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "8e8d13d3-f50a-4cc3-8b28-df4920b43e6c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "323bd172-eb01-4be7-b7e9-0ee094914fd8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "c7992e41-a8e9-4346-b1d0-ee7b498c246d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "7a7539af-0add-43ab-a6e2-149f2df64c10",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "e9cad22c-aa5d-4ba9-a7b1-64bc67dd3d11",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "7fdb13b6-c8e3-49b6-9a72-9aaad115005e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "c9afe37e-12a0-4eb6-bd1c-b81f856b2212",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "61a6b1d3-e22d-4151-bcf1-234d6bd946f3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "ccbaa96e-2803-4617-a09d-846e4fad0f7b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "6690bacd-afe4-4388-bb65-bf9512da70fc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "8622ec2f-119a-48b4-8218-0e64f1f183b4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "04901918-a381-46a1-b767-7381701bf730",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "67687a67-3e6e-4011-9bba-f647c95cf2b3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "958865b2-061c-48b8-af27-c2877f0cf403",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "35da6e46-75b1-474d-bfc0-985de10899d6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "31f49455-fb3e-4ca0-967d-720f9f011fbf",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "0f6b6a7d-07cf-40b7-894d-5d1dcaaf7220",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "ad0fd349-2dc8-4230-a404-2d69bfb4be0f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "1f22a9e9-b843-4120-b3f4-c1d02f0e8ca2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "87335112-1a08-41d2-9e17-e46da6c4e513",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "d5234b2c-982e-442e-a5e2-a71e24a30186",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "0480b697-ef91-4d90-95d6-c014e5bb5383",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "4e6129a5-c73b-4271-a62b-973c2c1b64c8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "c4f85020-1bb5-43ab-8202-9d6b93e71b4e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "7c270be4-aef4-4932-a902-9b44f76a95d5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "22d4137f-4494-4a1b-b6de-dfc8c446df81",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "6ee2968e-ccd6-471b-851d-403fa80d95c0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "fc60d51d-e425-4ed5-9302-7df7e4f6a17f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "0b9ef3a6-e3d5-4c7a-bf92-60a915f24f4a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "2674beb4-893e-4457-a534-7a28e5f10fa9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "9a804ab3-dce0-47fc-8890-27cbfc7d44ee",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "edcdbed5-cd92-48d7-9fc3-7f181ebda087",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "2314c88e-dcc6-40c9-8186-201073082957",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "cb25626b-5d47-4ab0-b1a5-d4be87f4e280",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "539f799f-de71-4ef7-b958-ed1610f91245",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "e2c7135b-0538-4a18-aa5e-c7bf7d8e92cc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "1dd2647d-42f0-4aa8-baac-98bf7797c6e0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "a7b6af26-b639-4e14-9043-8db09a499f83",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "1d347e6b-6d8c-43c9-9cf0-2a8e2c582c7e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "70ee9214-c996-480e-8078-1a48dbd9d95d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "4494b9ae-e631-45bd-bfaa-6e8c10e35b9e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "f6656938-8af8-47e2-a814-e41808b74c32",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "91990368-01cc-4e95-a959-a2acce79c617",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "710271a9-06d9-42b6-b41e-65220790663c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "63f5ea65-9c5d-476a-8b32-9caecb2f3bc5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "76acdec2-26f8-4387-b8d1-18699fd5aecd",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "0ff7fe1d-828d-475a-968b-8312bbab9860",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "684d6021-e887-4021-9434-710c5599fa39",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "36b64ffa-1b68-4717-bfc0-2ec67dda42d0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "8f5dc551-2ed9-4f6a-8ca9-e8b7f01f7e8c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "2031dba7-3319-48a2-8eaa-bc740a63e28e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "6cde58a4-a132-4a5a-b518-8f8c4b428c70",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "2f147b60-64e1-4d29-9a5d-3bd66970905b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "6e699962-6201-458c-ae67-a7004de7c7f6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "1b36adbb-7559-469c-b1b2-b6bbfd5e3400",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "7f935784-eb61-497a-815d-a773bf34b138",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "08c392d3-5e68-4fd5-9211-10fc5a843352",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "05d0caa7-5364-4007-8d6d-3c046ea4c2ab",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "6c6c4519-927c-4b8c-b7cb-0f07f033bd38",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "23a577f3-1e17-460d-a547-039d28d714a0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "c51a326d-e685-4273-9cdc-17807f00462c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "8796ecd2-c901-44b5-8f6a-e3fc0ac4977b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "fd00d4b4-3046-44fe-8c60-b87ceebc52fe",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "9b697fdc-fcf1-49b5-9083-9fc8af905c5c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "50d42a05-5ce8-45a8-bb23-864e2fa05093",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "112bacb2-2b7d-493e-bb53-f2e284709955",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "008cd142-70b0-4e88-9ec1-9cf7dcf71c21",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "07dfa8e7-fc90-48e5-84fc-61fead9a0d3f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "39ed5176-0fb8-4c72-ab67-06d1abca82f8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "4e7a1510-6e97-488c-a216-ae6efa7466a5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "9cc9d70f-b716-41df-9712-5b73ac4c5e27",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "8ab61280-b11c-48a0-af3c-8fff0327588f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "6413d01f-739a-4b38-900f-5b62fbdda260",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "70b1dfd7-99cc-4735-af37-9df74a16cda7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "45cdf429-74a6-4962-b7c8-ac7becb570d2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "7b737058-793f-45f4-a810-cb91fe84f047",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "eeb2a84f-ef07-457f-8e6e-62079369cd7b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "34dced90-97bf-48dd-9df4-7753c216db4b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "32ecf44f-9e8c-415d-953f-4353bf25bd9c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "eae1c5f8-a4d4-419b-b56b-558977c6e2bd",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "795aebb7-6537-4259-b11c-d7b70ed56197",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "e8907d29-f31f-4bb8-9bd3-f1ecc5360ac8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "416d0d4d-0b24-4940-a13e-280a7e55cc44",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "4bdac7f5-cdb8-46ba-a21b-b518a8183086",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "0a9d89b0-5835-4dac-adb9-0ed8f8019892",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "74326f41-2e39-423e-9d4e-188aced91623",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "5cf489c2-8c86-4e12-ae62-5daf9ba06828",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "39dfa8f5-f9f1-49b1-93fc-7a3830582723",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "e35790f0-59eb-43fe-a21b-3bccb558ee22",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "aded80d6-8569-4e41-8b79-35c47059088b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "1be58971-b273-4bd0-a928-cf4d5a0f8255",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "811240ad-586b-4992-ba35-b50d71f00b28",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "fedba046-952e-4dcd-adac-c6677916fea7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "84288f21-5626-4c3b-b247-6c925bcd939a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "9624bc4b-816e-4158-ad43-5d06a764b682",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "dadc3ac1-5d8e-46e7-a4e1-7411c6c07b52",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "b06ac0c5-fe1f-4b05-8bd5-4fb617472b66",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "d1577f63-dd26-4118-ada3-e8df8e6c8342",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "d132b428-9a9f-46b0-a4a5-f35c6da4de0d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "309fc857-7ad9-42b6-adeb-b1cec9e2d2db",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "256c5769-bcb6-44a7-bcf8-9933182a0be8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "21637201-aa4d-4407-8647-e8090fc66e2a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "ba8996df-4e63-49a2-8a8c-d3ba78f90c50",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "25344992-f7d2-46b5-83b5-3ae138513122",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "5282a4c1-50bb-4838-89b5-d9dea4d5f0a9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "74d80b52-f48c-4df2-867a-dce53fb30f6f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "0cc7976f-212b-4317-bceb-fc2d8b2ada6c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "ac8432ad-946c-4919-ae05-2df5f90cf37f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "8d01ac81-fbab-40ef-b5f4-6f92c7374aa1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "e09b60bf-3ee6-4210-9d74-c333ec4e781e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "14b8cdab-fdb8-4125-81de-8cd42984a1c9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "1e0fbbce-602e-4bc9-8e2a-563ec3680369",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "17125479-442d-4040-af3f-b416418903b1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "dc343ca6-c30e-4b52-b786-8c1e65602696",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "bd76e2ae-3143-4f95-8e4c-2311aa9f6886",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "e432b7f7-135a-4bc1-81c4-3e94803f4f96",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "c906eae0-b416-4e8b-a4db-8b42b3eea09b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "a88a6a95-8222-4de4-97cd-b39962b7b597",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "28285bd9-cd91-4487-9801-4f7a340bada5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "7a64a264-1531-4527-9bdd-3af4c76e0559",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "3c527ac1-88b7-4451-ac01-04386b2ad702",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "7a6052d0-6aef-4e06-95d9-1f538b62476e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "367efe3d-0453-48f1-8b06-19bd930f4bd3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "3a7166eb-defe-40f6-aeb7-b08ab82fa7ab",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "6526abf6-e928-47c6-b0db-06df8e931932",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "d0aeb5d0-6cd1-43dd-b5a6-e07f454817ac",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "64c5f410-4a1b-4fd5-9565-0901f1c8cde2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "e7359374-3cf5-41b5-b5cd-3e6cc9f14544",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "4899f6c4-40c7-4494-bdfa-4beea09052f4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    }, {
+      "id" : "037048cb-dd1f-4d29-a2c7-73a334b9d27f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : "0.03 5 1000"
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

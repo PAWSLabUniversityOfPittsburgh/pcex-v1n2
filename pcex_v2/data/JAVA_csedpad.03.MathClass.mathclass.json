@@ -1,0 +1,118 @@
+{
+  "id" : "79d77899-706c-4f06-9e28-cec6e30b88d2",
+  "language" : "JAVA",
+  "activityName" : "csedpad.03.MathClass.mathclass",
+  "activityGoals" : [ {
+    "id" : "5381fa9e-6f77-4c66-a78d-93b87ef18878",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.03.MathClass.mathclass",
+    "fileName" : "MathExample1.java",
+    "goalDescription" : "Demonstrate understanding of Math class concepts by constructing a program that finds the length of the hypotenuse in of a right triangle by using the Pythagoras theorem. Then this program finds the angles of that triangle.",
+    "correctOutput" : "The length of the hypotenuse (c) is: 10.0\nAngles are A = 36.87, B = 53.13, C = 90\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "dec6e9a6-164a-44f9-97f7-89b78df27672",
+      "number" : 1,
+      "content" : "public class MathExample1 {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "2dc54695-9288-4be4-8419-0b767befb7e8",
+      "number" : 2,
+      "content" : "  public static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "9e47f7e7-8c53-4dde-a4a6-d2aebb2aba2b",
+      "number" : 3,
+      "content" : "//Declare double variables called a, b, and c to represent each side of the triangle. Assign a value of 6 to a and 8 to b.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "daa3c181-033f-44c7-a986-8aeaee92105c",
+      "number" : 4,
+      "content" : "    double a = 6, b = 8, c;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5735a5d5-b17e-4ce0-aef9-926fff869776",
+      "number" : 5,
+      "content" : "//Calculate the length of the hypotenuse (c) by using the Pythagoras theorem.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6203bc61-5bfd-4817-a167-d35d89fe85af",
+      "number" : 6,
+      "content" : "    c = Math.sqrt(Math.pow(a, 2) + Math.pow(b, 2));",
+      "commentList" : [ "Assign the result of sqr root of a^2 + b^2 to c question_1: what does the function Math.pow do? answer_1: The function return the result of the first argument to the power of the second argument" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "252e3a40-34c9-4cab-b6bf-301a559d03e3",
+      "number" : 7,
+      "content" : "//Declare two double variables A and B. Assign the calculated values of the angles of the right triangle to these variables.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7b3abea0-f24b-4056-a31b-3c3418f53ff6",
+      "number" : 8,
+      "content" : "    double A = Math.acos((b * b + c * c - a * a) / (2 * b * c));",
+      "commentList" : [ "Initialize the variables A to the value of arc cosine((b * b + c * c - a * a) / (2 * b * c)) question_1: What does the function Math.acos do? answer_1: The function Math.acos calculate the arc cosin of an angle" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "feedaad5-cc35-477f-8fa0-005212cec793",
+      "number" : 9,
+      "content" : "    A = (A * 180) / Math.PI;",
+      "commentList" : [ "Assign the variable A to the value of (A * 180) divided by PI question_1: What is the value of Math.PI? answer_1: The value of Math.PI is 3.14" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "02e571d1-9fc1-4c22-9c77-6ecb0731815a",
+      "number" : 10,
+      "content" : "    double B = Math.acos((a * a + c * c - b * b) / (2 * a * c));",
+      "commentList" : [ "Initialize the variables B to the value of arc cosine((a * a + c * c - b * b) / (2 * a * c)) question_1: What does the function Math.acos do? answer_1: The function Math.acos calculate the arc cosin of an angle" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "fe2e08b9-c14c-416a-aecb-5973ace03833",
+      "number" : 11,
+      "content" : "    B = (B * 180) / Math.PI;",
+      "commentList" : [ "Assign the variable B to the value of (B * 180) divided by PI question_1: What is the value of Math.PI? answer_1: The value of Math.PI is 3.14" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "159fe26e-b082-4bca-903c-f710507a4635",
+      "number" : 12,
+      "content" : "//Print the length of the hypotenuse (c) and the angles of A and B.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2d0706a9-e4ba-4f78-96fa-32776d644b66",
+      "number" : 13,
+      "content" : "    System.out.println(\"The length of the hypotenuse (c) is: \" + c);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1068141a-cad6-493a-9563-b00c221105d5",
+      "number" : 14,
+      "content" : "    System.out.printf(\"Angles are A = %.02f, B = %.02f, C = 90\\n\", A, B);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9bedf79a-f049-404e-b8f8-048172abb7a1",
+      "number" : 15,
+      "content" : "  }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a2d5fb56-ecd9-4efa-b209-6f5264ffcc74",
+      "number" : 16,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

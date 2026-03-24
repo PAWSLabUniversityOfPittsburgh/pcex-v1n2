@@ -1,0 +1,1010 @@
+{
+  "id" : "65b7db5d-d14d-4d55-8606-23d6cf020f80",
+  "language" : "PYTHON",
+  "activityName" : "py_rich_compare",
+  "activityGoals" : [ {
+    "id" : "8534e073-cfdc-4913-8872-d29939795b99",
+    "name" : "Equality Comparison Method",
+    "order" : 0,
+    "language" : "PYTHON",
+    "activityName" : "py_rich_compare",
+    "fileName" : "rich_compare1.py",
+    "goalDescription" : "Construct a program with two classes, where each class has a comparison method. Test whether instances of each class is equal to each other using the comparison method.",
+    "correctOutput" : "A __eq__ called\nB __eq__ called\nTrue",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "8249249c-f7d7-4e28-87ee-52ef2ed4b887",
+      "number" : 1,
+      "content" : "# Step 1: Define the first class containing the comparison method",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "59d093c1-6a83-4685-8931-04d1e09a6bd0",
+      "number" : 2,
+      "content" : "class A:",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "3c8b0e76-0348-41cc-83af-ac33a59feaa6",
+      "number" : 3,
+      "content" : "    def __init__(self, value):",
+      "commentList" : [ "A value is passed in, and assigned to the class." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "00ecea87-a10e-4662-9f3a-964a5f9bb418",
+      "number" : 4,
+      "content" : "        self.value = value",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9e123f35-0822-4a9b-8689-50a73eeb1d52",
+      "number" : 5,
+      "content" : "    def __eq__(self, other):",
+      "commentList" : [ "The __eq__ method is implicity called whenever the \"==\" operator is used. The left side of the comparison operator is passed in as \"self\", and the right side is passed in as \"other\".", "The __eq__ method overrides the original function of \"==\", in this case it also prints \"A __eq__ is called\"" ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c02874b3-bd80-49fc-a858-95152639c475",
+      "number" : 6,
+      "content" : "        print (\"A __eq__ called\")",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ffdbeecb-6ea2-4110-83fd-946d3aaff7e4",
+      "number" : 7,
+      "content" : "        return self.value == other",
+      "commentList" : [ "Returns the original function of the \"==\" operator, a bool representing whether the values on either side of the comparison operator are equal." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "00bb29cc-7e06-4638-b6e8-d85bd2e9974d",
+      "number" : 8,
+      "content" : "# Step 2: Define the second class containing the comparison method",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "db7674f7-9c4d-4e89-94a9-9baf56a7a7af",
+      "number" : 9,
+      "content" : "class B:",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "dca92791-a5e2-4927-8db1-8b8433a3198e",
+      "number" : 10,
+      "content" : "    def __init__(self, value):",
+      "commentList" : [ "A value is passed in, and assigned to the class." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "39fe0add-4e47-462a-b0a6-14665a998d3c",
+      "number" : 11,
+      "content" : "        self.value = value",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1376afdc-3a41-4efe-903a-7d8a1fcef616",
+      "number" : 12,
+      "content" : "    def __eq__(self, other):",
+      "commentList" : [ "The __eq__ method is implicity called whenever the \"==\" operator is used. The left side of the comparison operator is passed in as \"self\", and the right side is passed in as \"other\".", "The __eq__ method overrides the original function of \"==\", in this case it also prints \"B __eq__ is called\"" ],
+      "indentLevel" : 1
+    }, {
+      "id" : "73151a13-45b9-422f-bdf6-29203bb5ac18",
+      "number" : 13,
+      "content" : "        print (\"B __eq__ called\")",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "51fd63a1-473d-4474-9bfb-88ea3cdb4d04",
+      "number" : 14,
+      "content" : "        return self.value == other",
+      "commentList" : [ "Returns the original function of the \"==\" operator, a bool representing whether the values on either side of the comparison operator are equal." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "89e93a48-7f0a-4df3-8a8e-424997e594ce",
+      "number" : 15,
+      "content" : "# Step 3: Test the comparison function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "7360c667-915c-4b02-bb2e-89a54df595a6",
+      "number" : 16,
+      "content" : "valueA = A(3)",
+      "commentList" : [ "Initializes an instance of each class, with a value passed in." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "b4b697d0-bd7c-4916-8a59-0ae7daa9fd34",
+      "number" : 17,
+      "content" : "valueB = B(3)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f2f71c94-ace5-4471-b640-0a6c1cd13eb9",
+      "number" : 18,
+      "content" : "print(valueA==valueB)",
+      "commentList" : [ "The __eq__ method of each class is called when the == operator is used on an instance of each class. In this example, whether the value of a equals the value of b is checked. When the __eq__ method is called, it prints a statement as well as returns a bool representing the equality of the two instances.", "The __eq__ method in class A is called first and the __eq__ method in class B is called second, because the instance of class A (valueA) appears first (on the left side of the == operator)." ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "f8401f7a-3027-4b8e-a8ed-ff1131419094",
+      "line" : {
+        "id" : "367e22dc-5ace-4ca3-9ebf-c8b66d4866ef",
+        "number" : 0,
+        "content" : "",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "1c78d021-3f15-4ffe-9174-39ed208328a6",
+      "line" : {
+        "id" : "cedb1e8a-daaf-4246-989d-4ce917eff79b",
+        "number" : 0,
+        "content" : "",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "ffe15079-f2aa-4573-be92-06dbad5f49a5",
+      "line" : {
+        "id" : "8de10e87-14fa-4931-a192-64f1ad3de634",
+        "number" : 0,
+        "content" : "",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "2b65794b-f716-4f29-965c-2f65cb6c4680",
+      "line" : {
+        "id" : "ffdbeecb-6ea2-4110-83fd-946d3aaff7e4",
+        "number" : 7,
+        "content" : "        return self.value == other",
+        "commentList" : [ "Returns the original function of the \"==\" operator, a bool representing whether the values on either side of the comparison operator are equal." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "Returns the original function of the \"==\" operator, a bool representing whether the values on either side of the comparison operator are equal." ]
+    }, {
+      "id" : "7af451ec-bac3-45f1-b7f9-d76b3a422af9",
+      "line" : {
+        "id" : "51fd63a1-473d-4474-9bfb-88ea3cdb4d04",
+        "number" : 14,
+        "content" : "        return self.value == other",
+        "commentList" : [ "Returns the original function of the \"==\" operator, a bool representing whether the values on either side of the comparison operator are equal." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "Returns the original function of the \"==\" operator, a bool representing whether the values on either side of the comparison operator are equal." ]
+    }, {
+      "id" : "9f6a394b-f4d2-4e4d-a020-0c00b32d4783",
+      "line" : {
+        "id" : "f2f71c94-ace5-4471-b640-0a6c1cd13eb9",
+        "number" : 18,
+        "content" : "print(valueA==valueB)",
+        "commentList" : [ "The __eq__ method of each class is called when the == operator is used on an instance of each class. In this example, whether the value of a equals the value of b is checked. When the __eq__ method is called, it prints a statement as well as returns a bool representing the equality of the two instances.", "The __eq__ method in class A is called first and the __eq__ method in class B is called second, because the instance of class A (valueA) appears first (on the left side of the == operator)." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "The __eq__ method of each class is called when the == operator is used on an instance of each class. In this example, whether the value of a equals the value of b is checked. When the __eq__ method is called, it prints a statement as well as returns a bool representing the equality of the two instances.", "The __eq__ method in class A is called first and the __eq__ method in class B is called second, because the instance of class A (valueA) appears first (on the left side of the == operator)." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "46f9d822-3a2c-4fb7-82cf-7fdd5f41beca",
+    "name" : "Greater Than Comparison Method",
+    "order" : 1,
+    "language" : "PYTHON",
+    "activityName" : "py_rich_compare",
+    "fileName" : "rich_compare1_challenge.py",
+    "goalDescription" : "Construct a program with two classes, where each class has a comparison method. Test whether the value of the first class is greater than the value of the second class using the comparison method.",
+    "correctOutput" : "A __gt__ called\nFalse\nB __gt__ called\nTrue",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "888eb987-a645-4248-9756-b69f784f0e77",
+      "number" : 1,
+      "content" : "# Step 1: Define the first class containing the comparison method",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "dbf15f17-8cd4-4530-85bb-e31b34c22226",
+      "number" : 2,
+      "content" : "class A:",
+      "commentList" : [ "object passed in as the default value for the class" ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e737efb7-3aad-464e-8ccd-97917605bfd8",
+      "number" : 3,
+      "content" : "    def __init__(self, value):",
+      "commentList" : [ "A value is passed in, and assigned to the class." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "cb461dd7-42ae-4a77-8b57-4f7e6df90e09",
+      "number" : 4,
+      "content" : "        self.value = value",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "ae99d083-c58e-42a6-8efc-e5da3d7d26f6",
+      "number" : 5,
+      "content" : "    def __gt__(self, other):",
+      "commentList" : [ "The __gt__ method is implicity called whenever the \">\" operator is used. The left side of the comparison operator is passed in as \"self\", and the right side is passed in as \"other\".", "The __gt__ method overrides the original function of \">\", in this case it also prints \"A __gt__ is called\"" ],
+      "indentLevel" : 1
+    }, {
+      "id" : "c557e47f-e76c-4fda-b4e2-b144e0f69f8a",
+      "number" : 6,
+      "content" : "        print (\"A __gt__ called\")",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "5937e634-4ddf-4b3e-a48e-80a5aa026fa3",
+      "number" : 7,
+      "content" : "        return self.value > other.value",
+      "commentList" : [ "Returns the original function of the \">\" operator, a bool representing whether the value on left side of the comparison operator is greater than the value on the right side." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "caa73345-b866-45be-9774-d8408a0689c7",
+      "number" : 8,
+      "content" : "# Step 2: Define the second class containing the comparison method",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "0be585be-bdc4-440c-be8c-086fba18f8bf",
+      "number" : 9,
+      "content" : "class B:",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "4fb4798f-0467-4f06-8307-cd6d531adc05",
+      "number" : 10,
+      "content" : "    def __init__(self, value):",
+      "commentList" : [ "A value is passed in, and assigned to the class." ],
+      "indentLevel" : 1
+    }, {
+      "id" : "1c131e11-1df5-478d-9831-fb3fd6752176",
+      "number" : 11,
+      "content" : "        self.value = value",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c1709de1-7a45-4d25-a8f2-96547ab4bfe6",
+      "number" : 12,
+      "content" : "    def __gt__(self, other):",
+      "commentList" : [ "The __gt__ method is implicity called whenever the \">\" operator is used. The left side of the comparison operator is passed in as \"self\", and the right side is passed in as \"other\".", "The __gt__ method overrides the original function of \">\", in this case it also prints \"A __gt__ is called\"" ],
+      "indentLevel" : 1
+    }, {
+      "id" : "2cc5c84e-311f-4560-92b3-39b787426746",
+      "number" : 13,
+      "content" : "        print (\"B __gt__ called\")",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "274c3c0c-ffa1-43e7-8fc0-c7bc8a9aac74",
+      "number" : 14,
+      "content" : "        return self.value > other.value",
+      "commentList" : [ "Returns the original function of the \">\" operator, a bool representing whether the value on left side of the comparison operator is greater than the value on the right side." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "123f2302-722d-43b3-87a9-d99fb48415a8",
+      "number" : 15,
+      "content" : "# Step 3: Test the comparison function",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "bb0a60e0-7b88-4400-8725-cbf3b99074b6",
+      "number" : 16,
+      "content" : "a = A(4)",
+      "commentList" : [ "Initializes an instance of each class, with a value passed in." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "1e082ba7-cb1f-4de0-b367-daeff341ce12",
+      "number" : 17,
+      "content" : "b = B(8)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "8b11b957-7c21-4ca2-afdc-fc246439b167",
+      "number" : 18,
+      "content" : "print(a > b)",
+      "commentList" : [ "The __gt__ method of each A is called when the > operator is used. In this example, whether the value of a is greater than the value of b is checked, a statement is printed, and a bool is returned." ],
+      "indentLevel" : 0
+    }, {
+      "id" : "6eebfeff-e12c-4011-af9c-9313a7543933",
+      "number" : 19,
+      "content" : "print(b > a)",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "818f50e4-2edb-4977-b824-4e5323157bdb",
+      "line" : {
+        "id" : "aa412a03-993b-4a3f-b7f7-27196f74b1e3",
+        "number" : 0,
+        "content" : "return self.value > other",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "a6cc8607-7631-4373-b821-4e9cb6cb3db4",
+      "line" : {
+        "id" : "2d0a0a79-b68b-4dec-95a4-9979ebc91c3a",
+        "number" : 0,
+        "content" : "return self.value > other",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "5174fa32-b1a6-4f5f-b1e6-1dcaf322f106",
+      "line" : {
+        "id" : "0cdf2191-9d5c-44ac-bd45-eea8b66e0f10",
+        "number" : 0,
+        "content" : "return self.value < other.value",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "c28004b1-942a-4115-b325-c379646f246c",
+      "line" : {
+        "id" : "e6a86fb1-3f1f-4556-adc5-d8982744654d",
+        "number" : 0,
+        "content" : "return self.value < other.value",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "98c869bc-51f2-4782-a467-1cb184ae01cb",
+      "line" : {
+        "id" : "87dce509-7171-46e4-948e-0b4f166144dd",
+        "number" : 0,
+        "content" : "print(b >= a)",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "544c3807-8ec4-4e05-8205-8b424ffad59b",
+      "line" : {
+        "id" : "51439076-85d3-4532-84cf-7b05e9bd8158",
+        "number" : 0,
+        "content" : "print(a >= b)",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "0ff78256-3b3e-4816-b11f-4600ce553f9f",
+      "line" : {
+        "id" : "5937e634-4ddf-4b3e-a48e-80a5aa026fa3",
+        "number" : 7,
+        "content" : "        return self.value > other.value",
+        "commentList" : [ "Returns the original function of the \">\" operator, a bool representing whether the value on left side of the comparison operator is greater than the value on the right side." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "Returns the original function of the \">\" operator, a bool representing whether the value on left side of the comparison operator is greater than the value on the right side." ]
+    }, {
+      "id" : "76dbb6b6-139a-4f10-b262-11f0805fe6e1",
+      "line" : {
+        "id" : "274c3c0c-ffa1-43e7-8fc0-c7bc8a9aac74",
+        "number" : 14,
+        "content" : "        return self.value > other.value",
+        "commentList" : [ "Returns the original function of the \">\" operator, a bool representing whether the value on left side of the comparison operator is greater than the value on the right side." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "Returns the original function of the \">\" operator, a bool representing whether the value on left side of the comparison operator is greater than the value on the right side." ]
+    }, {
+      "id" : "eb2f8c88-e44f-46d9-a058-49b991b3661c",
+      "line" : {
+        "id" : "8b11b957-7c21-4ca2-afdc-fc246439b167",
+        "number" : 18,
+        "content" : "print(a > b)",
+        "commentList" : [ "The __gt__ method of each A is called when the > operator is used. In this example, whether the value of a is greater than the value of b is checked, a statement is printed, and a bool is returned." ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "The __gt__ method of each A is called when the > operator is used. In this example, whether the value of a is greater than the value of b is checked, a statement is printed, and a bool is returned." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "77b40266-8b75-4f01-9fd4-f469d276adfd",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "887a0485-6fb0-495b-896f-6e4a8d4d13ce",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ba274c23-0d2f-4b12-9e4e-92cb95e6be50",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fc424aed-25e3-40a4-af84-af059b9660e6",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "21e12b84-3c06-45c7-923b-3194c03eb448",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f3004a06-7503-4e13-9d43-4033d6fcab03",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6f500184-8d91-499b-81b0-0ebc6e54827b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "de074da1-aecd-43ee-8231-5bfb182f6da3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4976a5a3-1f52-4783-8ca5-06ca996f4bf4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "449d97bd-23f2-46c8-8bbf-59a0b774b27b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "87504eda-dffc-4af3-8db2-45c704888dda",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a5883e8e-c05f-4e8a-8239-9759dc777f12",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "62a1d935-1bb1-4d4e-ba5c-7e3a12f370c8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f918ee2e-db40-443f-891a-ff0ee4dd61c7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e23bd2cf-2c4e-41c0-bbde-f03030c925b0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "31cbecf2-8833-46f9-b1a7-09b94f5f6df9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5dd4a83f-3195-47ae-a458-60cd19814189",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ae14a88a-2687-4e69-80f4-944ffbb18f19",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c8330b1a-0073-48ac-be10-5cfda2a74a08",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fc77671e-c503-4cc2-9789-248f291f009f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8bae29f5-08f6-4eac-8266-051aefd1c0fe",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4f0da2c0-2306-4868-9741-7638cdf6c81b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9f287a8f-f73f-4d70-9e3c-f1f65531d5a7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "681ddf04-43f8-44e2-8724-845406fd6cdf",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8c2c804e-2ae0-4477-a9ae-c7cc19ef39c1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "32e4433c-8a91-4ef8-b38b-85773e37e768",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "31c7dcd3-5103-4246-88f8-edaa9558db20",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6552730e-1067-4e17-9301-74ddad9acc3e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a92e7bf0-5c17-46ab-a60e-2d7c9a094650",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f9701eb9-6a4a-4fcb-8e6a-269867579485",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4c4a44b8-2565-4e9d-9b31-ac75a04c0b1d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ed032d1b-349d-42e5-9df2-f5cc610907cf",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "06494e9d-f3f4-4230-a426-04dc8807c014",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d03ed87d-3318-424e-9437-9ef4792f6577",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6cb7da53-857f-4849-8e28-3538d19156e2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2e5d0dcd-d68a-47ba-a8ee-e7cd0c3191d8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2252c6b9-a2b7-4af8-a1c9-3b84f2f1e6a2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3664977f-7eaf-4112-b4ed-4819af842e3b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "66b11653-c6b8-48b2-85bf-a1a363543b6e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4a0053c1-992e-4781-b233-c72d52fe77dc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d12744dd-01da-466f-9b9d-7140e063ed9f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "be090c89-2232-4c6c-8f17-62626c097273",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1f8ed1a8-13b5-4b96-8526-0b4529911d23",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a1ada8a1-9739-41fb-9d6f-de29db8c534b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4d229846-0aad-4dda-8b63-a3221a91e15e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "641d170f-99b9-4153-b2f2-aef46f06d4da",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0c476338-9514-4f6b-80b7-cb652b3bc36e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "25daaa27-a7c0-4740-b735-460a362ff033",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "3b3480d6-d90e-489b-95ee-e5c003c9b32a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5f9b56fa-2053-43c9-80aa-157b3fb7ab27",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "450f44a2-e5be-4758-b3ce-b3003c77abe3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b987dcaf-f064-49ce-84ad-51224c9902ec",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "cc1181ce-a3dd-4822-a6f0-d30577402e3f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0107580a-53f0-4995-931e-b4328c04b8f1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d8e2605f-8a44-4169-959e-1d56f37b1ab5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2d9abc5d-cd22-4b75-b7a5-c2689c2384b9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "44db513e-1a27-4631-a0b2-3f327bef6a37",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "79adb3ec-8043-448f-98ad-462a3c3d7686",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "caad243a-05a0-484f-8f46-a61381840be9",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "7d611bac-8bf3-4716-b772-e9c9c168e7da",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b36f2ed6-b032-49c6-b79a-1357befab11a",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5ca14717-b30f-4435-9c1b-36203bf751d5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4472ea27-60c0-4688-8aa7-323cfc21580d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b276472a-b92b-4dc9-9d8f-b0bce4a18311",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "5c81c6fd-310b-474e-92e5-1e7fb721fe58",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ea349619-f331-4299-bdc6-4f1777dd5b91",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "b03c1ea8-7a4b-4737-b741-d8213d8a663c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "df4bfd3c-8496-4a0e-954f-ade88e2525f0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "fe1c563f-5070-4644-b2fe-a968cc614bfb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "0110f700-4e07-4fd5-951f-0c3b485f55c0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "6a3aa10e-a314-497c-bbcb-369b62e77e5b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "68dea51d-36ab-445b-9408-82c66e2bc7d5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "babb2089-43b1-4466-bc66-9770564465cb",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "56bc22f5-da5b-4593-b41b-67918979243e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "19e39c04-f6e9-4d18-9be1-02fe96921132",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "43f2cbdb-ab3a-4845-bb4d-3d208d716300",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "623fd37e-0991-4351-9f2b-051f0b0ee43d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "1981110d-3958-4e27-87f5-6e7ee666bc9c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "da5ab857-09cf-455e-8c01-ceb600fb900d",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "9b259157-3128-4b05-b1cb-6e295d2e05e0",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ee1644a8-dca7-47c4-a5f1-56ba1205276c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e9accf67-16ee-4f39-a4ba-6c0b45fa4eae",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4ca09cfe-b66e-4fba-ad62-659e29b75d2f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8a3e5499-4fee-437d-8924-6bee250b91fd",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a8916025-6ae8-4095-911a-6f3671cb2fb1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "271a8414-36b9-4119-9bcd-275952384378",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "bf74baa6-7b28-449b-879e-4641ee472ba2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "67622a93-d1dc-4bc0-9749-187597dea370",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ab44f16a-ce1e-429d-9e76-bb57f483de09",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e3fba874-fae5-449f-ac96-a49651ef567b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4df00d1a-c7ef-434c-9253-9b4a5af76716",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "df19fc3b-498b-458b-8bd7-934dcf9f6635",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "749a358e-05fe-4be1-97df-0f58bf6f7cb2",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d24eb267-89ad-48a8-8ae3-7aa53f20bd48",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ca6786a2-7182-4123-876a-3afd430b25c1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "09d39905-4c1d-4fc7-aa66-b57178accde8",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "231a2e87-27fb-4f4b-8766-da5f9d21de6b",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "c6ca15f6-d569-4a84-a537-6157571f3ca4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4b17ed85-b4ac-49d3-84af-45eed9153495",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4f995031-fafb-489b-893c-33b8dc098427",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "55476a3c-1446-4eea-a384-72436541c2ee",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "838cdd4f-8045-4190-b549-f8599d4670e1",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "78f5f7c0-2791-4af1-a301-9b326df371bc",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f1c3143a-54e0-44e2-a9dd-a77a1855e807",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "d5e3ea07-0412-4bb9-a3b1-0a55cfea8b86",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e7eb54c7-24a0-4e72-866c-6eb5ce00523c",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4eefc094-68bb-4c36-8b65-8de29f929cfe",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "a8a69f4a-150b-4876-8dff-fb70607de5c4",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4c4454b4-619b-4b7e-997f-df90402ba3e5",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e2869fb8-3015-49ef-9bd9-6990e1b55aac",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "03e1fb1f-162f-4768-9e69-b261c8b3bf79",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "f6426c48-9904-41fb-9133-97ef320f2f91",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "eb907326-ec32-498c-82a0-d26e8c93ba4e",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "ed95a776-a093-4c70-84d6-20f9975e7ec7",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "da0bf95f-9145-4b8d-8c8b-897cd2f3c07f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "e4fa2f27-b53c-4f5e-8004-03422c00b9d3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "99f0a0c2-0642-4a2e-b591-6db8f4c903ec",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "2e1542a9-d289-46c0-b735-dd0d7e84c0f3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "8783264d-c37b-435c-ad02-d18aab1214d3",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    }, {
+      "id" : "4206b0b2-c2d3-4988-a8ac-d3f3adb0b53f",
+      "alternativeTileIds" : null,
+      "output" : null,
+      "userInput" : ""
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}

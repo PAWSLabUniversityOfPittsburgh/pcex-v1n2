@@ -1,0 +1,88 @@
+{
+  "id" : "29369841-3b4d-4b72-806a-f70caf789745",
+  "language" : "JAVA",
+  "activityName" : "csedpad.04.StringClass.no_topic",
+  "activityGoals" : [ {
+    "id" : "7ba76e4b-3738-4cd3-a8e6-3c60334b43fe",
+    "name" : "FirstThreeChars.java",
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.04.StringClass.no_topic",
+    "fileName" : "FirstThreeChars.java",
+    "goalDescription" : null,
+    "correctOutput" : "/FirstThreeChars.java:8: error: cannot find symbol\n        firstXChars = input.substring(0,3);\n        ^\n  symbol:   variable firstXChars\n  location: class FirstThreeChars\n1 error\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "c5c3ccae-54c4-4bb5-91dc-7ec195abea07",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f16d6c97-c66c-4cd2-9ed5-3d4af6bb53cb",
+      "number" : 2,
+      "content" : "public class FirstThreeChars {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "e0a1d193-d7b5-4413-bbd9-68711743960a",
+      "number" : 3,
+      "content" : "    public static void main(String[] args){",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "f0e48ac7-25eb-46a2-a8cc-43049f3abfbd",
+      "number" : 4,
+      "content" : "        Scanner keyboard = new Scanner(System.in);",
+      "commentList" : [ "Create a scanner to read from keyboard" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "42c3b38a-7790-4966-a19c-bf56a500384f",
+      "number" : 5,
+      "content" : "        System.out.print(\"Enter any string: \");",
+      "commentList" : [ "Prompt user for typing text input" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "945ec2a3-f7c4-47a9-8a60-220b55e6faf9",
+      "number" : 6,
+      "content" : "        String input = keyboard.nextLine();",
+      "commentList" : [ "Store user input in a String variable" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3758ce4f-ce2b-48c2-b20d-27b5115f5d02",
+      "number" : 7,
+      "content" : "        String firstThreeChars = \"\";",
+      "commentList" : [ "Define variable firstThreeChars to store the first X characters of the user input" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "cd6f78b0-942f-4314-8483-32ec83c6ba65",
+      "number" : 8,
+      "content" : "        firstXChars = input.substring(0,3);",
+      "commentList" : [ "Assign firstThreeChars the characters subset starting from position 0 until position 2" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "13f89a30-a9f1-4ee5-a80f-5a41160097b6",
+      "number" : 9,
+      "content" : "        System.out.println(\"First 3 characters: \" + firstThreeChars);",
+      "commentList" : [ "Prints to the console the three first characters of the user input" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "06de793f-abf1-4cd8-9e16-d4dc7f381327",
+      "number" : 10,
+      "content" : "  }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "13eee165-3bad-4099-ab0b-ad62446b1c92",
+      "number" : 11,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

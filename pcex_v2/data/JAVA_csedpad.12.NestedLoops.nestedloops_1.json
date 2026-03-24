@@ -1,0 +1,354 @@
+{
+  "id" : "20c9ebf0-90a2-4122-89eb-a4bfc3dd52d2",
+  "language" : "JAVA",
+  "activityName" : "csedpad.12.NestedLoops.nestedloops_1",
+  "activityGoals" : [ {
+    "id" : "d29d1b4e-bd6d-414b-ab3c-69cdf4abaf75",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.12.NestedLoops.nestedloops_1",
+    "fileName" : "nestedLoopsMultiplicationTable.java",
+    "goalDescription" : "Generate the multiplication table.",
+    "correctOutput" : " Multiplication Table\n      1   2   3   4   5   6   7   8   9\n———————————————————————————————————————\n1 |   1   2   3   4   5   6   7   8   9\n2 |   2   4   6   8  10  12  14  16  18\n3 |   3   6   9  12  15  18  21  24  27\n4 |   4   8  12  16  20  24  28  32  36\n5 |   5  10  15  20  25  30  35  40  45\n6 |   6  12  18  24  30  36  42  48  54\n7 |   7  14  21  28  35  42  49  56  63\n8 |   8  16  24  32  40  48  56  64  72\n9 |   9  18  27  36  45  54  63  72  81\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "a2bc9900-43ae-4b82-a30b-45fb150f8719",
+      "number" : 1,
+      "content" : "public class nestedLoopsMultiplicationTable {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "efaa54a4-6347-4870-aa52-ee207f2caa5d",
+      "number" : 2,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "5d8eaad5-ec3c-4be6-933a-cc01ebc746c4",
+      "number" : 3,
+      "content" : "//Display the table heading.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d1433a2b-c472-4a6d-b445-b63b37208615",
+      "number" : 4,
+      "content" : "\t\tSystem.out.println(\" Multiplication Table\");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d01f2e4c-50bd-4a68-915a-8df45f0edffd",
+      "number" : 5,
+      "content" : "//Displays the numbers 1 through 9 as the labels for the columns of the multiplication table.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "800ba12e-9386-4a64-9e9d-1269ba020b86",
+      "number" : 6,
+      "content" : "\t\tSystem.out.print(\"   \");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "169b37f1-ec34-4150-8a9e-cda0b6e01197",
+      "number" : 7,
+      "content" : "\t\tfor (int n = 1; n <= 9; n++)",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "05ab7c00-3696-447f-a9c5-ae7a3f8d29d1",
+      "number" : 8,
+      "content" : "\t\t  System.out.printf(\"%4d\", n);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a0bac169-e4d8-43c4-84e8-6b5c4b2e812c",
+      "number" : 9,
+      "content" : "\t\tSystem.out.println(\"\\n———————————————————————————————————————\");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "80f093f7-5585-47dc-a86b-3aaedfb2ec73",
+      "number" : 10,
+      "content" : "//Generate and display on screen the multiplication table.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "63121fbe-bce7-44a5-b26c-53698bbddaef",
+      "number" : 11,
+      "content" : "\t\tfor (int i = 1; i <= 9; i++) {",
+      "commentList" : [ "This is the outer loop with loop variable i and runs for 9 iterations, one iteration for each digit 1 to 9. question_1: How do you call this first loop? answer_1: This is the outer loop. question_2: What is the loop variable for this outer loop? answer_2: The loop variable for the outer loop is variable i. question_3: How many times does outer loop run? answer_3: The outer loop runs for 9 iterations, one iteration for each digit 1 to 9." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a74602c5-8845-4ed5-96df-69b0f7734dba",
+      "number" : 12,
+      "content" : "\t\t\tSystem.out.print(i + \" |\");",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "f9e3f31b-8dff-4c26-a6fd-f99ae54a4644",
+      "number" : 13,
+      "content" : "\t\t\tfor (int j = 1; j <= 9; j++) {",
+      "commentList" : [ "This is the nested or inner loop with loop variable j and runs for 9 iterations, one iteration for each digit 1 to 9. question_1: How do you call this second loop? answer_1: This is the inner loop. question_2: What is the loop variable for this inner loop? answer_2: The loop variable for the inner loop is variable j. question_3: How many times does inner loop run? answer_3: The inner loop runs for 9 iterations, one iteration for each digit 1 to 9." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "df73af5d-d439-4e01-bcc5-458679824a96",
+      "number" : 14,
+      "content" : "\t\t\t\tSystem.out.printf(\"%4d\", i * j);",
+      "commentList" : [ "Display the product between digit i and digit j. question_1: Which product is being displayed by the following print statement? answer_1: Display the product between digit i and digit j." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "792f84aa-2770-4656-a076-dcb4f42e2a44",
+      "number" : 15,
+      "content" : "\t\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "fcfb0c87-b871-4462-bd4a-34645cc05625",
+      "number" : 16,
+      "content" : "\t\t\tSystem.out.println();",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "528e2941-04ec-488d-b2e2-0a4c4899b63a",
+      "number" : 17,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0ff177b0-811a-4477-a1b6-b523cd109fdf",
+      "number" : 18,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "2cddf9d6-ee8c-4820-8959-fa1712c6cc23",
+      "number" : 19,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "5637244b-7e44-4c22-98f7-51afd7761e70",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.12.NestedLoops.nestedloops_1",
+    "fileName" : "nestedLoopsChessboard.java",
+    "goalDescription" : "Label all squares on a chessboard with numbers from 1 to 64 such that the top row's squares are labeled 1 to 8 from left to right, the row below's square's are labeled 9-16 from left to right, and so on.",
+    "correctOutput" : "Outer loop iteration 1\nSquare i = 1; j = 1 has label 1\nSquare i = 1; j = 2 has label 2\nSquare i = 1; j = 3 has label 3\nSquare i = 1; j = 4 has label 4\nSquare i = 1; j = 5 has label 5\nSquare i = 1; j = 6 has label 6\nSquare i = 1; j = 7 has label 7\nSquare i = 1; j = 8 has label 8\nOuter loop iteration 2\nSquare i = 2; j = 1 has label 2\nSquare i = 2; j = 2 has label 4\nSquare i = 2; j = 3 has label 6\nSquare i = 2; j = 4 has label 8\nSquare i = 2; j = 5 has label 10\nSquare i = 2; j = 6 has label 12\nSquare i = 2; j = 7 has label 14\nSquare i = 2; j = 8 has label 16\nOuter loop iteration 3\nSquare i = 3; j = 1 has label 3\nSquare i = 3; j = 2 has label 6\nSquare i = 3; j = 3 has label 9\nSquare i = 3; j = 4 has label 12\nSquare i = 3; j = 5 has label 15\nSquare i = 3; j = 6 has label 18\nSquare i = 3; j = 7 has label 21\nSquare i = 3; j = 8 has label 24\nOuter loop iteration 4\nSquare i = 4; j = 1 has label 4\nSquare i = 4; j = 2 has label 8\nSquare i = 4; j = 3 has label 12\nSquare i = 4; j = 4 has label 16\nSquare i = 4; j = 5 has label 20\nSquare i = 4; j = 6 has label 24\nSquare i = 4; j = 7 has label 28\nSquare i = 4; j = 8 has label 32\nOuter loop iteration 5\nSquare i = 5; j = 1 has label 5\nSquare i = 5; j = 2 has label 10\nSquare i = 5; j = 3 has label 15\nSquare i = 5; j = 4 has label 20\nSquare i = 5; j = 5 has label 25\nSquare i = 5; j = 6 has label 30\nSquare i = 5; j = 7 has label 35\nSquare i = 5; j = 8 has label 40\nOuter loop iteration 6\nSquare i = 6; j = 1 has label 6\nSquare i = 6; j = 2 has label 12\nSquare i = 6; j = 3 has label 18\nSquare i = 6; j = 4 has label 24\nSquare i = 6; j = 5 has label 30\nSquare i = 6; j = 6 has label 36\nSquare i = 6; j = 7 has label 42\nSquare i = 6; j = 8 has label 48\nOuter loop iteration 7\nSquare i = 7; j = 1 has label 7\nSquare i = 7; j = 2 has label 14\nSquare i = 7; j = 3 has label 21\nSquare i = 7; j = 4 has label 28\nSquare i = 7; j = 5 has label 35\nSquare i = 7; j = 6 has label 42\nSquare i = 7; j = 7 has label 49\nSquare i = 7; j = 8 has label 56\nOuter loop iteration 8\nSquare i = 8; j = 1 has label 8\nSquare i = 8; j = 2 has label 16\nSquare i = 8; j = 3 has label 24\nSquare i = 8; j = 4 has label 32\nSquare i = 8; j = 5 has label 40\nSquare i = 8; j = 6 has label 48\nSquare i = 8; j = 7 has label 56\nSquare i = 8; j = 8 has label 64\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "bd0044dd-6c50-400e-a6b9-04df89c745b8",
+      "number" : 1,
+      "content" : "public class nestedLoopsChessboard {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "fdb03069-14f3-49fc-9a82-8911a79ab395",
+      "number" : 2,
+      "content" : "   public static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "24c8632e-9488-433c-9886-935e798514ab",
+      "number" : 3,
+      "content" : "//Declare variable needed to store the label to be placed on a square.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e8a4ed22-0757-4e17-afa6-11e461027eaf",
+      "number" : 4,
+      "content" : "\tint squareLabel = -1;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "79854729-90e7-445e-bf27-a6c0ffb420bc",
+      "number" : 5,
+      "content" : "//Scan all the squares on the chessboard, scanning one row at a time.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a177b93a-3569-4708-8d47-4a7ea905212d",
+      "number" : 6,
+      "content" : "\tfor (int i = 1; i <= 8; ++i) {",
+      "commentList" : [ "This is the outer loop with loop variable i and runs for eight iterations. question_1: How do you call this first loop? answer_1: This is the outer loop. question_2: What is the loop variable for this outer loop? answer_2: The loop variable for the outer loop is variable i. question_3: How many times does outer loop run? answer_3: The outer loop runs for eight iterations." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "27bda1a5-52d9-452f-9bbc-72434a3d4710",
+      "number" : 7,
+      "content" : "\t\tSystem.out.println(\"Outer loop iteration \" + i);",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "3cf0c854-cabf-4961-95e9-af1aec9cacfc",
+      "number" : 8,
+      "content" : "        for (int j = 1; j <=8; ++j) {",
+      "commentList" : [ "This is the inner loop with loop variable j and runs for eight iterations. question_1: How do you call this second loop? answer_1: This is the inner loop. question_2: What is the loop variable for this inner loop? answer_2: The loop variable for the inner loop is variable j. question_3: How many times does inner loop run? answer_3: The inner loop runs for eight iterations." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "85a1e994-0a81-4244-a993-0f47591a9dcc",
+      "number" : 9,
+      "content" : "\t\t\tsquareLabel = i * j;",
+      "commentList" : [ "The label for square at row i and position j in that row is generated. question_1: What element of the chessboard is the following label generated for? answer_1: The label for square at row i and position j in that row is generated." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "733eea67-d022-4efe-8b84-f26bb8e66dc1",
+      "number" : 10,
+      "content" : "\t\t\tSystem.out.println(\"Square i = \" + i + \"; j = \" + j + \" has label \" + squareLabel);",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "5d183dd6-a01e-42f1-a087-90a3188f2822",
+      "number" : 11,
+      "content" : "         }",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "5fa0f0e6-94b6-4d4a-9dc7-712c296804af",
+      "number" : 12,
+      "content" : "    }",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4b8dc770-bd0a-442f-95a3-dfa46a23d085",
+      "number" : 13,
+      "content" : "  }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "a71b3f3e-2d48-4a0b-b8fe-1a7b93b98bfa",
+      "number" : 14,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "e442447e-bd80-421c-8fb9-903ac0e1f7a1",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.12.NestedLoops.nestedloops_1",
+    "fileName" : "nestedLoopsGridOfStars.java",
+    "goalDescription" : "Print a grid of stars.",
+    "correctOutput" : " Grid of Stars\n*****\n*****\n*****\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "adf19ab0-f83a-49ae-83e4-bd498944d363",
+      "number" : 1,
+      "content" : "public class nestedLoopsGridOfStars {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "af6933b1-78e1-4282-b279-234735b04c54",
+      "number" : 2,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "15169ee5-8455-47d5-88eb-f45107c47b77",
+      "number" : 3,
+      "content" : "//Display a heading.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e4432698-9db2-4aa0-ab9b-495ad64ce263",
+      "number" : 4,
+      "content" : "\tSystem.out.println(\" Grid of Stars\");",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "641e1c45-7c8f-48ef-a2a1-0446d44d1064",
+      "number" : 5,
+      "content" : "//Specify the size of the grid in terms of height and width measured in number of stars.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f5794493-fca3-4516-ac28-e996b83174c5",
+      "number" : 6,
+      "content" : "\tint height = 3, width = 5;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1ae64ba1-19c9-44c6-8858-8bc4e44904a1",
+      "number" : 7,
+      "content" : "//Use two nested loops to scan the grid and print a star in each cell of the grid.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "b0197018-8626-490c-b78c-11181b8fa567",
+      "number" : 8,
+      "content" : "\tfor ( int row = 0 ; row < height ; row++ )",
+      "commentList" : [ "This is the outer loop with loop variable row and runs for a number of iterations specified by height. question_1: How do you call this first loop? answer_1: This is the outer loop. question_2: What is the loop variable for this outer loop? answer_2: The loop variable for the outer loop is variable row. question_3: How many times does outer loop run? answer_3: The outer loop runs for height iterations." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e18f703d-ef9c-476c-b661-d8dd837be443",
+      "number" : 9,
+      "content" : "\t{",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "f26f3185-62db-444f-b753-67bbfdcc8560",
+      "number" : 10,
+      "content" : "\tfor ( int col = 0 ; col < width ; col++ )",
+      "commentList" : [ "This is the nested or inner loop with loop variable col and which in this case displays one row of stars and runs for a number of iterations given by the value of variable width. question_1: How do you call this second loop? answer_1: This is the inner loop. question_2: What is the loop variable for this inner loop? answer_2: The loop variable for the inner loop is variable col. question_3: How many times does inner loop run? answer_3: The inner loop runs for width iterations." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "01d4050b-97e2-4f9a-8eb1-553ea1df4cdf",
+      "number" : 11,
+      "content" : "      {",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "5369f6b4-2288-4e03-a063-5165c3200d1b",
+      "number" : 12,
+      "content" : "         System.out.print( \"*\" ) ;",
+      "commentList" : [ ],
+      "indentLevel" : 4
+    }, {
+      "id" : "94515281-50c2-4d35-9b49-ea8884085bed",
+      "number" : 13,
+      "content" : "      }",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "09381b0b-4646-4511-a1aa-06d1608b7339",
+      "number" : 14,
+      "content" : "    System.out.println( \"\" ) ;",
+      "commentList" : [ "Move to the new line when ending one row by printing a new line character. question_1: Why is the following statement needed? answer_1: The following println statement is needed in order to move to the new row by printing a new line character, i.e., in order to print one row of stars in  a separate line." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "99d1dec6-0fbe-4e5e-91b0-3b2aa026bfa8",
+      "number" : 15,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "39366d3d-2f01-43bc-923e-9f82952560a2",
+      "number" : 16,
+      "content" : "  }",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "73ba404c-16b1-4922-8982-1aea10901a5a",
+      "number" : 17,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

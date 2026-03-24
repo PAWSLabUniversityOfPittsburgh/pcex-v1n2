@@ -1,0 +1,82 @@
+{
+  "id" : "e4c3b1ed-cefb-42b3-a57a-d194d28d7a7d",
+  "language" : "JAVA",
+  "activityName" : "csedpad.05.LogicalOperators.logicaloperator",
+  "activityGoals" : [ {
+    "id" : "11564c7b-8a22-4469-a56d-fe02559b365e",
+    "name" : null,
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "csedpad.05.LogicalOperators.logicaloperator",
+    "fileName" : "LeapYear.java",
+    "goalDescription" : "this program checks whether a year is a leap year or not",
+    "correctOutput" : "It's a leap Year\n",
+    "userInputList" : [ ],
+    "userInput" : "",
+    "lineList" : [ {
+      "id" : "8677c3a1-d1ff-498b-8b48-0276cbf3d638",
+      "number" : 1,
+      "content" : "public class LeapYear {",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "f2e62ce8-4c42-41b0-bfc6-2018a1edcebd",
+      "number" : 2,
+      "content" : "\tpublic static void main(String[] args) {",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "6a303eea-9a18-4221-a9f9-af1a0b309f1e",
+      "number" : 3,
+      "content" : "//Specify the year",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "132abc80-4f63-4e0a-ad4f-800a019c460e",
+      "number" : 4,
+      "content" : "\t\tint year = 2020;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "d450f983-f591-432b-9964-0cf72f9a6623",
+      "number" : 5,
+      "content" : "\t\tString leapYear;",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6351aeef-3342-4905-9314-d4a8afbd3e74",
+      "number" : 6,
+      "content" : "//check whether a year is a leap year or not.",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "237eb60a-3e8e-4ace-9fa6-bb72f9a8d889",
+      "number" : 7,
+      "content" : "\t\tleapYear = (year % 400 == 0) || ((year % 4 == 0) && (year % 100 != 0)) ? \"It's a leap Year\": \"Not a Leap year!\";",
+      "commentList" : [ "the ternary operator '?:' is used to check the whether the year is leap year of not. Because the condition for a year to be leap year is satified. the leapYear variable has a value \"It's a leap Year\" question_1: Please expaling what the ternary operator does answer_1: Because the condition for a year to be leap year is satified. the leapYear variable has a value \"It's a leap Year\"" ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9b174c59-b475-448b-8b4c-c5fd1f5510f0",
+      "number" : 8,
+      "content" : "\t\tSystem.out.println(leapYear);",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2f2e66c3-9afe-4285-b47d-060f79b7b4a4",
+      "number" : 9,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b477dbd3-2639-4bd6-988f-9528d22db05f",
+      "number" : 10,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ ],
+    "blankLineList" : [ ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  } ]
+}

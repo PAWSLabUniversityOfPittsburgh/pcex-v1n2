@@ -1,0 +1,540 @@
+{
+  "id" : "2fea9510-6732-4f01-8a52-d490121e7b61",
+  "language" : "JAVA",
+  "activityName" : "ifelse.nested_if_min_max",
+  "activityGoals" : [ {
+    "id" : "ad3e2139-2bb0-4620-96a2-1d81a82d4cf8",
+    "name" : "Determining the Smallest of the Three Integers",
+    "order" : 0,
+    "language" : "JAVA",
+    "activityName" : "ifelse.nested_if_min_max",
+    "fileName" : "JNestedIfMinOfThree.java",
+    "goalDescription" : "Construct a program that determines the smallest of the three integer values entered by the user.",
+    "correctOutput" : "Enter three integers: \nMinimum value: 26\n",
+    "userInputList" : [ "43, 26, 69" ],
+    "userInput" : "43  26  69",
+    "lineList" : [ {
+      "id" : "07d229bd-d9ad-4842-ae3d-351b8391434f",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9f9634cf-2193-427f-8a7a-11a6470f327a",
+      "number" : 2,
+      "content" : "public class JNestedIfMinOfThree",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "98c5ed25-62df-4439-8cb6-c228266ee649",
+      "number" : 3,
+      "content" : "{",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "42c97804-49c6-4ed7-a132-45356173aa10",
+      "number" : 4,
+      "content" : "\tpublic static void main (String[] args)",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "df697dc6-afd9-4c34-97af-18949a23dda6",
+      "number" : 5,
+      "content" : "\t{",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "df024bb6-9ef3-454f-8e48-802d270d1d67",
+      "number" : 6,
+      "content" : "\t\t//Step 1: Read the three integers ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "bb55564c-23dc-43d9-8f03-95e94f469bde",
+      "number" : 7,
+      "content" : "\t\tScanner scan = new Scanner (System.in);",
+      "commentList" : [ "We need to read and process the values that the user enters. To read the input values from the user, we need to define a Scanner object.", "We can create a Scanner object using the operator new, as shown in this statement. The System.in object represents the standard input stream, which by default is the keyboard. It tells the java compiler that the input will be provided through keyboard." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3a559517-9802-4cfe-b8e8-c8d9c74ff422",
+      "number" : 8,
+      "content" : "\t\tSystem.out.println(\"Enter three integers: \");",
+      "commentList" : [ "We prompt the user to enter three integers." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "a6c073cd-dcfe-435b-8bb2-bf5adb699c73",
+      "number" : 9,
+      "content" : "\t\tint num1 = scan.nextInt();",
+      "commentList" : [ "We need to read the integers that the user enters. We read the input values by calling the nextInt() method because each input is an integer. Note that the user could separate the integers by a space character or enter one integer per line. Since the input consists of three integers, each call to the nextInt() method would return the next integer that the user has entered.", "Note that if the user provides non-integer numbers, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., int." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "2e51dd96-54f8-4e9d-90a6-fa4eab328007",
+      "number" : 10,
+      "content" : "\t\tint num2 = scan.nextInt();",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "6e51545c-dcbd-4393-9ab4-84a3adc25495",
+      "number" : 11,
+      "content" : "\t\tint num3 = scan.nextInt();",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4c5fd844-1f1b-4dce-8f4e-178c12960699",
+      "number" : 12,
+      "content" : "\t\tscan.close();",
+      "commentList" : [ "We close the scanner as we do not want to process any input from the user in the rest of the program." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "90693c06-6618-479d-9864-21939ad9d41c",
+      "number" : 13,
+      "content" : "\t\t//Step 2: Determine the minimum integer",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "84d22c95-310f-49b3-946b-0c0dac4744d8",
+      "number" : 14,
+      "content" : "\t\tint min;",
+      "commentList" : [ "We define variable min to store the minimum of the three integers." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c76bae2a-0936-40ad-8d01-92b48cca78d0",
+      "number" : 15,
+      "content" : "\t\tif (num1 < num2) {",
+      "commentList" : [ "We find the minimum by finding the smallest of the first two integers and then comparing the smallest value with the third integer. Here, we perform the first test (finding smallest of the first two integers) by comparing num1 and num2.", "If num1 is the smallest, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "0ed83edb-9099-4e1f-a55a-d52383229889",
+      "number" : 16,
+      "content" : "\t\t\tif (num1 < num3) {",
+      "commentList" : [ "When num1 is the smallest of num1 and num2, we need to compare num1 (smallest of the first two integers) with the third integer.", "If num1 (smallest of the first two integers) is also smaller than num3, then the body of this if statement gets executed and num1 is the minimum. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "3aac252e-67e2-411f-a607-b22ab6851cc3",
+      "number" : 17,
+      "content" : "\t\t\t\tmin = num1;",
+      "commentList" : [ "When num1 (smallest of the first two numbers) is also smaller than the third number, num1 is the minimum of the three integers and we assign it to variable min." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "9609fb96-2fcc-4824-b800-7a4ef4e2a6a6",
+      "number" : 18,
+      "content" : "\t\t\t} else {",
+      "commentList" : [ "When num1 (smallest of the first two integers) is not smaller than num3, then we could conclude that num3 is the minimum", "The statement inside the body of this else statement gets executed when the if condition is false, i.e., when num1 (smallest of the first two integers) is not smaller than num3. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "69ec073b-05ee-476c-8d7c-cadfbbcc350a",
+      "number" : 19,
+      "content" : "\t\t\t\tmin = num3;",
+      "commentList" : [ "When num3 is smaller than num1 (smallest of the first two integers), num3 is the minimum of the three integers and we assign it to variable min." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "866ab931-a048-446b-8fd5-4df2da7a511c",
+      "number" : 20,
+      "content" : "\t\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "e9b6f16b-999c-4be1-9913-f39f52152bd9",
+      "number" : 21,
+      "content" : "\t\t} else {",
+      "commentList" : [ "We need an else statement to process the case that num1 is the not the smallest of the first two integers.", "The statement inside the body of this else statement gets executed when num2 is the smallest of the first two integers. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "3198440d-18a3-4687-9a8f-ee54a4d8f73d",
+      "number" : 22,
+      "content" : "\t\t\tif (num2 < num3) {",
+      "commentList" : [ "When num2 is the smallest of num1 and num2, we need to compare num2 (smallest of the first two integers) with the third integer that is num3.", "If num2 (smallest of the first two integers) is also smaller than num3, then the body of this if statement gets executed and we could conclude that num2 is the minimum. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "7febc50f-a677-4422-82ca-fff5b01bf455",
+      "number" : 23,
+      "content" : "\t\t\t\tmin = num2;",
+      "commentList" : [ "When num2 (smallest of the first two numbers) is also smaller than the third number, then we could conclude that num2 is the minimum of the three integers and we assign it to variable min." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "746644fc-e157-4330-a60b-a32d32e33897",
+      "number" : 24,
+      "content" : "\t\t\t} else {",
+      "commentList" : [ "When num2 (smallest of the first two integers) is not smaller than num3, then we could conclude that num3 is the minimum. ", "The statement inside the body of this else statement gets executed when num3 is the smallest integer. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "3558b727-70ba-42ae-bd49-96a94d27fa87",
+      "number" : 25,
+      "content" : "\t\t\t\tmin = num3;",
+      "commentList" : [ "When num3 is smaller than num2 (smallest of the first two integers), then we could conclude that num3 is the minimum and we assign it to variable min." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "130b7be9-45e4-419a-ae48-c874168c8ca0",
+      "number" : 26,
+      "content" : "\t\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "886d3648-046f-4177-84e6-e69a7ca75dfb",
+      "number" : 27,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "c7c48a54-189d-42d0-ad0d-1cb3bb11da36",
+      "number" : 28,
+      "content" : "\t\t//Step 3: Print the minimum integer",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "aaf9aea7-3234-44f8-b870-2f1c21e9f604",
+      "number" : 29,
+      "content" : "\t\tSystem.out.println (\"Minimum value: \" + min);",
+      "commentList" : [ "This statement prints to the default standard output stream the text \"Minimum value: \", and the value of variable min. The printed text is followed by the end-of-line character at the end.", "The expression in the argument of the println method returns a string that is obtained by concatenating the given string and value of the variable." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1c75eb16-34b3-447e-8959-78a35ec4583b",
+      "number" : 30,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "08e41f3d-60d6-4e1e-84c5-43e47899634f",
+      "number" : 31,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "5f733c25-0a82-4b94-be75-c21837064f99",
+      "line" : {
+        "id" : "fcac132e-9d6d-43ed-a1d2-5ac59087f95c",
+        "number" : 0,
+        "content" : "} else if ( num1 < num3) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "7d2e9c24-875f-4cc3-9735-049dac2f8ccd",
+      "line" : {
+        "id" : "04fdcdae-5d74-4bd5-a452-eda9d49fd284",
+        "number" : 0,
+        "content" : "} else if ( num1 > num3) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "b0a57db4-47a2-444a-b1cb-b0735e379f4c",
+      "line" : {
+        "id" : "76d8aa1f-697e-4dc8-8a8c-f0bc451ddcec",
+        "number" : 0,
+        "content" : "if (num3 < num1) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "ad1aaf2e-e639-4389-9584-69583e001b8e",
+      "line" : {
+        "id" : "cfb83f5a-5198-4b98-aa0c-7378af6cf036",
+        "number" : 0,
+        "content" : "if (num2 > num1) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "1a96913b-ffc6-4b37-9d12-2a222d4cc316",
+      "line" : {
+        "id" : "e9b6f16b-999c-4be1-9913-f39f52152bd9",
+        "number" : 21,
+        "content" : "\t\t} else {",
+        "commentList" : [ "We need an else statement to process the case that num1 is the not the smallest of the first two integers.", "The statement inside the body of this else statement gets executed when num2 is the smallest of the first two integers. Otherwise, the body of this else statement is skipped." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We need an else statement to process the case that num1 is the not the smallest of the first two integers.", "The statement inside the body of this else statement gets executed when num2 is the smallest of the first two integers. Otherwise, the body of this else statement is skipped." ]
+    }, {
+      "id" : "91b5ca84-b6fe-4bb8-b1a1-f67240b9c51b",
+      "line" : {
+        "id" : "3198440d-18a3-4687-9a8f-ee54a4d8f73d",
+        "number" : 22,
+        "content" : "\t\t\tif (num2 < num3) {",
+        "commentList" : [ "When num2 is the smallest of num1 and num2, we need to compare num2 (smallest of the first two integers) with the third integer that is num3.", "If num2 (smallest of the first two integers) is also smaller than num3, then the body of this if statement gets executed and we could conclude that num2 is the minimum. Otherwise, the body of this if statement is skipped." ],
+        "indentLevel" : 3
+      },
+      "helpList" : [ "When num2 is the smallest of num1 and num2, we need to compare num2 (smallest of the first two integers) with the third integer that is num3.", "If num2 (smallest of the first two integers) is also smaller than num3, then the body of this if statement gets executed and we could conclude that num2 is the minimum. Otherwise, the body of this if statement is skipped." ]
+    } ],
+    "alternatives" : [ ],
+    "fullyWorkedOut" : true
+  }, {
+    "id" : "308149cd-ae35-4905-ad5f-45be3f502c4f",
+    "name" : "Determining the Largest of the Three Integers",
+    "order" : 1,
+    "language" : "JAVA",
+    "activityName" : "ifelse.nested_if_min_max",
+    "fileName" : "JNestedIfMaxOfThree.java",
+    "goalDescription" : "Construct a program that determines the largest of the three integer values entered by the user.",
+    "correctOutput" : "Enter three integers: \nMaximum value: 69\n",
+    "userInputList" : [ "43, 69, 26" ],
+    "userInput" : "43  69  26",
+    "lineList" : [ {
+      "id" : "c5cd80d5-1c04-45ae-bcc2-d5cca19946ed",
+      "number" : 1,
+      "content" : "import java.util.Scanner;",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "9964d78d-2a13-43d3-a133-2d7b0ddb087d",
+      "number" : 2,
+      "content" : "public class JNestedIfMaxOfThree",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "eb958c22-aede-446d-962d-1e6c694cdc27",
+      "number" : 3,
+      "content" : "{",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    }, {
+      "id" : "67648ac4-41d1-49c8-b505-15ed5e9f2d83",
+      "number" : 4,
+      "content" : "\tpublic static void main (String[] args)",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "b95d2224-1ef1-46a8-ba78-dd6805b2f88d",
+      "number" : 5,
+      "content" : "\t{",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "0b2fc012-a172-4ea7-951b-184d66f6dc24",
+      "number" : 6,
+      "content" : "\t\t//Step 1: Read the three integers ",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e4b031e9-faf7-4047-ac60-5eb40f997c1b",
+      "number" : 7,
+      "content" : "\t\tScanner scan = new Scanner (System.in);",
+      "commentList" : [ "We need to read and process the values that the user enters. To read the input values from the user, we need to define a Scanner object.", "We can create a Scanner object using the operator new, as shown in this statement. The System.in object represents the standard input stream, which by default is the keyboard. It tells the java compiler that the input will be provided through keyboard." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "23cd8b34-45c1-410e-91da-e05610bdf98f",
+      "number" : 8,
+      "content" : "\t\tSystem.out.println(\"Enter three integers: \");",
+      "commentList" : [ "We prompt the user to enter three integers." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "34ad1ea5-2ec1-43e4-845e-8812d12b724d",
+      "number" : 9,
+      "content" : "\t\tint num1 = scan.nextInt();",
+      "commentList" : [ "We need to read the integers that the user enters. We read the input values by calling the nextInt() method because each input is an integer. Note that the user could separate the integers by a space character or enter one integer per line. Since the input consists of three integers, each call to the nextInt() method would return the next integer that the user has entered.", "Note that if the user provides non-integer numbers, an exception will be thrown because the input type is inconsistent with the expected data type, i.e., int." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1734f114-034a-4586-9749-4818368d814d",
+      "number" : 10,
+      "content" : "\t\tint num2 = scan.nextInt();",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "7dc4b7a4-a239-4e01-b4f9-7ae21248ae04",
+      "number" : 11,
+      "content" : "\t\tint num3 = scan.nextInt();",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "dbf57b0f-6694-4655-980e-2f24a265db1c",
+      "number" : 12,
+      "content" : "\t\tscan.close();",
+      "commentList" : [ "We close the scanner as we do not want to process any input from the user in the rest of the program." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9bc2b0de-31c6-47cd-95b5-7e6b3dda82ae",
+      "number" : 13,
+      "content" : "\t\t//Step 2: Determine the maximum integer",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "1413c02f-1a81-4475-b236-a7890d023826",
+      "number" : 14,
+      "content" : "\t\tint max;",
+      "commentList" : [ "We define variable max to store the maximum of the three integers." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "750e2234-9d33-4dcc-a59a-3a162e476ecc",
+      "number" : 15,
+      "content" : "\t\tif (num1 > num2) {",
+      "commentList" : [ "We find the maximum by finding the largest of the first two integers and then comparing the largest value with the third integer. Here, we perform the first test (finding largest of the first two integers) by comparing num1 and num2.", "If num1 is the largest, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "249e6658-1fd8-49f6-88c5-385118d415cd",
+      "number" : 16,
+      "content" : "\t\t\tif (num1 > num3) {",
+      "commentList" : [ "When num1 is the largest of num1 and num2, then we need to compare num1 (largest of the first two integers) with the third integer.", "If num1 (largest of the first two integers) is also larger than num3, then the body of this if statement gets executed and num1 is the maximum. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "5957692f-e608-4591-b9a6-6c2bd80b9259",
+      "number" : 17,
+      "content" : "\t\t\t\tmax = num1;",
+      "commentList" : [ "When num1 (largest of the first two numbers) is also larger than the third number, num1 is the maximum of the three integers and we assign it to variable max." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "22e23aea-aed9-433f-abc1-019e8c718f87",
+      "number" : 18,
+      "content" : "\t\t\t} else {",
+      "commentList" : [ "When num1 (largest of the first two integers) is not larger than num3, then we could conclude that num3 is the maximum", "The statement inside the body of this else statement gets executed when the if condition is false, i.e., when num1 (largest of the first two integers) is not larger than num3. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "a421ee0c-4d3b-491b-836e-53d69e008a68",
+      "number" : 19,
+      "content" : "\t\t\t\tmax = num3;",
+      "commentList" : [ "When num3 is larger than num1 (largest of the first two integers), num3 is the maximum of the three integers and we assign it to variable max." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "9ae92470-e3d3-4041-b2f8-461f266acd4d",
+      "number" : 20,
+      "content" : "\t\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "5283e04e-3f35-42ef-a770-d4b3fc3a9959",
+      "number" : 21,
+      "content" : "\t\t} else {",
+      "commentList" : [ "We need an else statement to process the case that num1 is the not the largest of the first two integers.", "The statement inside the body of this else statement gets executed when num2 is the largest of the first two integers. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "e4f3a1e9-13e1-4fa8-9952-9790af898307",
+      "number" : 22,
+      "content" : "\t\t\tif (num2 > num3) {",
+      "commentList" : [ "When num2 is the largest of num1 and num2, we need to compare num2 (largest of the first two integers) with the third integer that is num3.", "If num2 (largest of the first two integers) is also larger than num3, then the body of this if statement gets executed and we could conclude that num2 is the maximum. Otherwise, the body of this if statement is skipped." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "d547d411-c308-4322-8a63-2d2ef448348d",
+      "number" : 23,
+      "content" : "\t\t\t\tmax = num2;",
+      "commentList" : [ "When num2 (largest of the first two numbers) is also larger than the third number, then we could conclude that num2 is the maximum of the three integers and we assign it to variable max." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "08213fe4-56dd-43bb-b9ca-0a4248e37756",
+      "number" : 24,
+      "content" : "\t\t\t} else {",
+      "commentList" : [ "When num2 (largest of the first two integers) is not larger than num3, then we could conclude that num3 is the maximum. ", "The statement inside the body of this else statement gets executed when num3 is the largest integer. Otherwise, the body of this else statement is skipped." ],
+      "indentLevel" : 3
+    }, {
+      "id" : "7f3228cb-6f09-49ee-a118-40c52535abc8",
+      "number" : 25,
+      "content" : "\t\t\t\tmax = num3;",
+      "commentList" : [ "When num3 is larger than num2 (largest of the first two integers), then we could conclude that num3 is the maximum and we assign it to variable max." ],
+      "indentLevel" : 4
+    }, {
+      "id" : "18e7aeb7-d4b9-421a-9c76-4bb64ae4a958",
+      "number" : 26,
+      "content" : "\t\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 3
+    }, {
+      "id" : "924e879e-688e-4c63-b887-2b90790c78d5",
+      "number" : 27,
+      "content" : "\t\t}",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "85c75c7d-bc96-43be-ba7a-b11703c4d4ef",
+      "number" : 28,
+      "content" : "\t\t//Step 3: Print the maximum integer",
+      "commentList" : [ ],
+      "indentLevel" : 2
+    }, {
+      "id" : "9cead7d6-f9c1-4146-8dc5-5634c1907eef",
+      "number" : 29,
+      "content" : "\t\tSystem.out.println (\"Maximum value: \" + max);",
+      "commentList" : [ "This statement prints to the default standard output stream the text \"Maximum value: \", and the value of variable max. The printed text is followed by the end-of-line character at the end.", "The expression in the argument of the println method returns a string that is obtained by concatenating the given string and value of the variable." ],
+      "indentLevel" : 2
+    }, {
+      "id" : "4277187f-2a8b-406a-8153-38a8178290b3",
+      "number" : 30,
+      "content" : "\t}",
+      "commentList" : [ ],
+      "indentLevel" : 1
+    }, {
+      "id" : "d247b66a-b21b-44f5-bd65-aebbb45b2b71",
+      "number" : 31,
+      "content" : "}",
+      "commentList" : [ ],
+      "indentLevel" : 0
+    } ],
+    "distractorList" : [ {
+      "id" : "4c5dce2a-aa62-442e-a533-d0db3d494eb5",
+      "line" : {
+        "id" : "590bd616-cb2c-4510-b3bf-1087eb3d6e62",
+        "number" : 0,
+        "content" : "if (num1 < num2) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "89137b58-d436-4e56-9321-06da78520381",
+      "line" : {
+        "id" : "903ecd6c-38b1-4af3-9057-685e8f4786f3",
+        "number" : 0,
+        "content" : "if (num1 > num3) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "4b6c2dc0-3572-4cf9-99d6-256e6f305b9a",
+      "line" : {
+        "id" : "1f6319f8-810b-4c46-a077-cead6d7ebb48",
+        "number" : 0,
+        "content" : "if (num1 != num3) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    }, {
+      "id" : "c202c060-a10b-4c69-afc8-63a1edc4f033",
+      "line" : {
+        "id" : "12877922-174e-4ae8-8410-dcc0e1fabc20",
+        "number" : 0,
+        "content" : "if (num2 != num3) {",
+        "commentList" : [ "" ],
+        "indentLevel" : 0
+      },
+      "helpList" : [ "" ]
+    } ],
+    "blankLineList" : [ {
+      "id" : "68469a21-cda4-4797-abb3-1262ac289fe3",
+      "line" : {
+        "id" : "750e2234-9d33-4dcc-a59a-3a162e476ecc",
+        "number" : 15,
+        "content" : "\t\tif (num1 > num2) {",
+        "commentList" : [ "We find the maximum by finding the largest of the first two integers and then comparing the largest value with the third integer. Here, we perform the first test (finding largest of the first two integers) by comparing num1 and num2.", "If num1 is the largest, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ],
+        "indentLevel" : 2
+      },
+      "helpList" : [ "We find the maximum by finding the largest of the first two integers and then comparing the largest value with the third integer. Here, we perform the first test (finding largest of the first two integers) by comparing num1 and num2.", "If num1 is the largest, then the body of this if statement gets executed. Otherwise, the body of this if statement is skipped." ]
+    } ],
+    "alternatives" : [ {
+      "id" : "090f20c1-dd84-4bc3-b0b2-d42fa7c4b11d",
+      "alternativeTileIds" : "1f6319f8-810b-4c46-a077-cead6d7ebb48",
+      "output" : "Enter three integers: \nMaximum value: 43\n",
+      "userInput" : "43  69  26"
+    }, {
+      "id" : "fa11c947-d936-4095-bd7b-72a29a01e40c",
+      "alternativeTileIds" : "12877922-174e-4ae8-8410-dcc0e1fabc20",
+      "output" : "Enter three integers: \nMaximum value: 43\n",
+      "userInput" : "43  69  26"
+    }, {
+      "id" : "6c8e309e-217f-4405-999e-16b17312f9fa",
+      "alternativeTileIds" : "903ecd6c-38b1-4af3-9057-685e8f4786f3",
+      "output" : "Enter three integers: \nMaximum value: 43\n",
+      "userInput" : "43  69  26"
+    }, {
+      "id" : "cdbbe54c-74eb-49a8-8a27-6f9d9cc6680b",
+      "alternativeTileIds" : "590bd616-cb2c-4510-b3bf-1087eb3d6e62",
+      "output" : "Enter three integers: \nMaximum value: 43\n",
+      "userInput" : "43  69  26"
+    } ],
+    "fullyWorkedOut" : false
+  } ]
+}
